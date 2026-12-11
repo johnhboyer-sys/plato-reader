@@ -183,3 +183,13 @@ English next falls short. No English text changes.
 +
 +<said who="#Socrates"><p>[Fowler does not translate this line and the reply that follows in the Greek: Socrates’ <foreign xml:lang="grc">Οὐκοῦν ἄλλο τι τὸ γιγνόμενον, ἄλλο δὲ τὸ ποιοῦν;</foreign> and Hippias’ <foreign xml:lang="grc">Ναί.</foreign>]</p></said>
 ```
+
+## Phaedrus — `254c`
+
+- Greek incipit: `χαλινοῦ τε ἔσχεν καὶ τοῦ πτώματος`
+- Reported by Martijn Linssen (email, 2026-12-10): an OCR error in the printed English. Fowler's text has "fail" where the sense needs "fall", as in the Greek `πτώματος`.
+
+```diff
+-the pain of the bit and the fail, before he
++the pain of the bit and the fall, before he
+```
