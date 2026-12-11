@@ -193,3 +193,17 @@ English next falls short. No English text changes.
 -the pain of the bit and the fail, before he
 +the pain of the bit and the fall, before he
 ```
+
+## Corpus OCR pass — clear non-word errors
+
+A dictionary check of all 36 English files found these OCR and spacing errors in the printed English. Each word occurs once in its file, and each fix changes only that word. Words in the Greek and Latin quotations are checked against the sense.
+
+- Theaetetus (tlg006–007): `0ceanus` → `Oceanus`; `accorling` → `according`; `asume` → `assume`; `grap` → `grasp`; `reaonable` → `reasonable`
+- Sophist (tlg008): `sarting-point` → `starting-point`
+- Phaedrus (tlg012): `bringto` → `bring to`
+- Laches (tlg019): `ifwe` → `if we`; `weree` → `were`; `sayng` → `saying`; `fiightened` → `frightened`
+- Laws (tlg030): `cowardiy` → `cowardly`; `pIebem` → `plebem`; `radicaIs` → `radicals`; `DieIs` → `Diels`; `ApeIt` → `Apelt`
+- Critias (tlg032): `pocesses` → `possesses`
+- Laws (tlg034): `Iawgiver` → `lawgiver`; `EIeusis` → `Eleusis`; `househoIds` → `households`; `vaIueless` → `valueless`; `equivaIent` → `equivalent`; `equaIizing` → `equalizing`; `benevolentIy` → `benevolently`; `ignobIy` → `ignobly`; `illiberaI` → `illiberal`
+
+Capital I stands for lowercase l in the Laws cases. Not changed: `asselt` (tlg036), which needs a check against the scan, and spelling variants such as `geneology`, `succesful` and `quarelling`, which may be the translator's own choice.
