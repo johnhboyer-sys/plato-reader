@@ -198,11 +198,12 @@ English next falls short. No English text changes.
 
 A dictionary check of all 36 English files found these OCR and spacing errors in the printed English. Each word occurs once in its file, and each fix changes only that word. Words in the Greek and Latin quotations are checked against the sense.
 
-- Theaetetus (tlg006–007): `0ceanus` → `Oceanus`; `accorling` → `according`; `asume` → `assume`; `grap` → `grasp`; `reaonable` → `reasonable`
-- Sophist (tlg008): `sarting-point` → `starting-point`
+- Theaetetus (tlg006): `0ceanus` → `Oceanus`
+- Sophist (tlg007): `accorling` → `according`; `asume` → `assume`; `grap` → `grasp`; `reaonable` → `reasonable`
+- Statesman (tlg008): `sarting-point` → `starting-point`
 - Phaedrus (tlg012): `bringto` → `bring to`
 - Laches (tlg019): `ifwe` → `if we`; `weree` → `were`; `sayng` → `saying`; `fiightened` → `frightened`
-- Laws (tlg030): `cowardiy` → `cowardly`; `pIebem` → `plebem`; `radicaIs` → `radicals`; `DieIs` → `Diels`; `ApeIt` → `Apelt`
+- Republic (tlg030): `cowardiy` → `cowardly`; `pIebem` → `plebem`; `radicaIs` → `radicals`; `DieIs` → `Diels`; `ApeIt` → `Apelt`
 - Critias (tlg032): `pocesses` → `possesses`
 - Laws (tlg034): `Iawgiver` → `lawgiver`; `EIeusis` → `Eleusis`; `househoIds` → `households`; `vaIueless` → `valueless`; `equivaIent` → `equivalent`; `equaIizing` → `equalizing`; `benevolentIy` → `benevolently`; `ignobIy` → `ignobly`; `illiberaI` → `illiberal`
 
