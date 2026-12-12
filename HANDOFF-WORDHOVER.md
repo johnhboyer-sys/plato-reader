@@ -1,0 +1,27 @@
+# HANDOFF — word-by-word hover alignment (Plato pilot)
+
+Track: Greek ↔ English word hover for Plato, starting with a pilot that tests aristotle-reader's method on a Plato passage. The method, John's rulings, and the review page come from aristotle-reader: read its `HANDOFF-WORDHOVER.md` and `docs/mockups/2026-11-18-word-hover/PROCESS.md` first. Do not edit that repo from here.
+
+The pilot lives in `docs/mockups/2026-12-12-word-hover-pilot/`.
+
+## State (2026-12-12)
+
+- **Passage:** Apology 17a1–18a6, from Ὅτι μὲν ὑμεῖς to τἀληθῆ λέγειν. 314 Greek tokens, 441 words of Fowler (Loeb, 1914), the reader's primary translation. It is continuous speech, so it tests the method without speaker turns.
+- **Cut:** `ap17.json`, made once by `prep.py` from the live `Apology/book-01.json`. It is committed: Fowler is public domain, and the Greek is already in `corpus/greek/`. Every alignment and correction points at its word numbers, so **never re-cut it**.
+- **Prompt:** Aristotle's v4, unchanged except for three phrases (`prompt_plato.py`). Its worked examples are still Aristotle's NE I.2.
+- **Aligners:** Opus 5.5 and Sonnet 5.5, run as subagents in the session (`out4s-ap17-*.json`). No Codex run and no Batch run, so nothing was spent outside the session.
+- **Review page:** built by `build.py` into `page/index.html` (gitignored), from Aristotle's template with two changes: Stephanus references (`17a, line 3`) in the panel, and section labels in the gutters. Every unit starts at Opus's reading. Units where Opus and Sonnet differ are dotted.
+- **Nothing is deployed**, and no site code has changed.
+
+## Next
+
+1. John reviews the page in Correct mode, as he did NE I.3.
+2. When he is done, snapshot `corrections` and `units` into `john-db/` and score Opus and Sonnet against him, with Aristotle's I.3 scorer as the model.
+3. Compare with Aristotle: are the error kinds the same? Does Fowler need rulings Ostwald did not (vocatives such as ὦ ἄνδρες Ἀθηναῖοι, the oath μὰ Δία, particles such as γε and δήπου)?
+4. Prompt v5 (Supplied as its own label, more pair units) is planned on the Aristotle track. Test it here too when it exists.
+
+## Watch out
+
+- A word split by a line-end hyphen (ἀναισχυν-|τότατον) is one live token on its first line. `build.py` shows it whole there and drops the tail from the next line.
+- Greek stops are U+0387 and U+037E.
+- Before republishing the review page while John is mid-review, snapshot the database first.

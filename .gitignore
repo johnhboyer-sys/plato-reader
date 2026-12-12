@@ -19,3 +19,6 @@ __pycache__/
 
 # NOTE: manifests/ and vendored PD/CC sources/ ARE tracked — they are our own
 # metadata and public-domain/CC-licensed translation text, not TLG-derived.
+
+# Word-hover pilot: the built review page (it embeds the whole cut; rebuild with build.py)
+docs/mockups/2026-12-12-word-hover-pilot/page/
