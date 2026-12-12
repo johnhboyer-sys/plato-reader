@@ -74,7 +74,7 @@ def build():
     order = [BASE] + [l for l in FILES if l != BASE]
     data = {"head": HEAD, "greek": greek_rows(d), "english": d["english"], "paras": [],
             "ticks": d["ticks"], "aligns": {l: aligns[l] for l in order}, "groups": {l: groups[l] for l in order},
-            "units": [list(u) for u in bunits], "base": BASE, "correct": {"todo": todo}}
+            "units": [list(u) for u in bunits], "base": BASE, "correct": {"todo": todo}, "morph": json.loads((HERE / "morph.json").read_text())}
     out = HERE / "page"; out.mkdir(exist_ok=True)
     html = (HERE / "template.html").read_text().replace("<title>Word Hover, NE I.1</title>", "<title>Alignment Review, Apology 17a–18a</title>\n<meta name=\"claude:search\" content=\"A word-by-word alignment review page for the opening of Plato's Apology: Greek on the left, an English translation on the right. Pointing at a word lights its partners in the other language; a correction mode lets the editor mark English words as literal, loose or supplied for each Greek word and saves each click.\">")
     (out / "index.html").write_text(html.replace("__DATA__", json.dumps(data, ensure_ascii=False)))
