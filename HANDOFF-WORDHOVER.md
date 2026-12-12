@@ -11,6 +11,7 @@ The pilot lives in `docs/mockups/2026-12-12-word-hover-pilot/`.
 - **Prompt:** Aristotle's v4, unchanged except for three phrases (`prompt_plato.py`). Its worked examples are still Aristotle's NE I.2.
 - **Aligners:** Opus 5.5 and Sonnet 5.5, run as subagents in the session (`out4s-ap17-*.json`). No Codex run and no Batch run, so nothing was spent outside the session.
 - **Review page:** built by `build.py` into `page/index.html` (gitignored), from Aristotle's template with two changes: Stephanus references (`17a, line 3`) in the panel, and section labels in the gutters. Every unit starts at Opus's reading. Units where Opus and Sonnet differ are dotted.
+- **Page:** private artifact https://claude.ai/artifact/JbucKyWgQprXDpKTv47H9s, with its database on (owner writes). 297 units from Opus. 53 are dotted, against Sonnet's 298 units. On NE I.3, Opus and Codex differed on 75 of 232.
 - **Nothing is deployed**, and no site code has changed.
 
 ## Next
