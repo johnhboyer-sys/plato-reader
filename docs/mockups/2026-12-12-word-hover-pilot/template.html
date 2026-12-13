@@ -98,6 +98,8 @@ body { background: var(--bg); color: var(--ink); font-family: var(--text); }
 
 /* unmatched words, when asked for */
 .show-gaps .gap { text-decoration: underline dotted var(--faint); text-underline-offset: 4px; }
+/* English the aligner judged supplied but serving no single Greek word ("free"), with its note */
+.show-gaps .w.free { text-decoration: underline dashed var(--faint) 1.5px; text-underline-offset: 4px; }
 
 @media (max-width: 640px) {
   .text { grid-template-columns: minmax(0, 1fr); row-gap: 36px; font-size: 18px; }
@@ -139,6 +141,11 @@ body.side .mpanel { left: 268px; }
 .panel .alts button { font-family: var(--text); font-size: 16px; }
 .panel .alts .ext { box-shadow: inset 0 -3px 0 var(--grp); }
 .panel .alts .core { background: var(--hl); }
+.panel .alts .supx { text-decoration: underline dashed var(--grp) 2px; text-underline-offset: 4px; }
+.panel .why { flex-basis: 100%; color: var(--mid); font-size: 13px; }
+.panel .why:empty { display: none; }
+.morph .note { padding: 2px 0; }
+.morph .note b { font-weight: 600; }
 .panel .status { color: var(--faint); }
 .panel .status.bad { color: var(--red-ink); }
 .correcting-pad { height: 0; }
@@ -206,6 +213,7 @@ body.side .mpanel { left: 268px; }
 <div class="panel" id="panel" hidden>
   <div class="row">
     <div class="word" id="p-word"></div>
+    <div class="why" id="p-why"></div>
     <div class="brush" role="group" aria-label="Mark English words as">
       <button id="b-lit" aria-pressed="true"><span class="lit-k">Literal</span></button>
       <button id="b-loose" aria-pressed="false"><span class="loose-k">Loose</span></button>
@@ -252,7 +260,7 @@ for (const l of D.greek) {
 }
 
 // English: words as spans; paragraphs at the stored offsets; tick anchors.
-let A = {}, e2g = {}, GR = [], SUP = {};
+let A = {}, e2g = {}, GR = [], SUP = {}, WHY = {}, FREE = {};
 const wordEls = [];
 const breaks = new Set(D.paras);
 const ticks = new Map(D.ticks.map(t => [t[1], t]));
@@ -484,13 +492,17 @@ function loosesOf(k) {               // a token's loose words in the shown align
 function setAlign(name, keep) {
   current = name;
   [A, GR] = name === 'Yours' ? yours() : [D.aligns[name], (D.groups || {})[name] || []];
-  SUP = {};
+  SUP = {}; WHY = {}; FREE = {};
+  const src = name === 'Yours' ? D.base : name, mine = k => name === 'Yours' && FIX[k];
+  for (const [k, v] of Object.entries((D.sups || {})[src] || {})) if (!mine(k)) SUP[k] = v;
+  for (const [k, v] of Object.entries((D.whys || {})[src] || {})) if (!mine(k)) WHY[k] = v;
   if (name === 'Yours') for (const [k, f] of Object.entries(FIX)) if (f.sup.length) SUP[k] = f.sup;
+  for (const [e, why] of (D.free || {})[src] || []) for (const i of e) FREE[i] = why;
   e2g = {};
   for (const [k, ws] of Object.entries(A)) for (const i of ws) (e2g[i] ||= []).push(k);
   const inG = new Set(GR.flatMap(([g]) => g)), inE = new Set(GR.flatMap(([, e]) => e));
   for (const [k, el] of Object.entries(tokEls)) el.classList.toggle('gap', !A[k] && !inG.has(k));
-  wordEls.forEach((w, i) => w.classList.toggle('gap', !e2g[i] && !inE.has(i)));
+  wordEls.forEach((w, i) => { w.classList.toggle('gap', !e2g[i] && !inE.has(i)); w.classList.toggle('free', i in FREE && !e2g[i] && !inE.has(i)); });
   for (const [k, el] of Object.entries(tokEls)) el.classList.toggle('fixed', !!FIX[k]);
   if (!keep) { pinned = null; clear(); showMorph(null); }
   document.querySelectorAll('[data-align]').forEach(x => x.setAttribute('aria-pressed', x.dataset.align === name));
@@ -517,13 +529,13 @@ function markTodo() {
 markTodo();
 const say = (t, bad) => { pStatus.textContent = t; pStatus.classList.toggle('bad', !!bad); };
 
-function phraseEl(core, ext) {
-  const s = document.createElement('span'), ws = [...core, ...ext].sort((a, b) => a - b);
+function phraseEl(core, ext, sup = []) {
+  const s = document.createElement('span'), ws = [...core, ...ext, ...sup].sort((a, b) => a - b);
   if (!ws.length) { s.textContent = 'No English'; return s; }
   ws.forEach((i, n) => {
     if (n) s.append(i === ws[n - 1] + 1 ? ' ' : ' … ');
     const w = document.createElement('span'); w.textContent = wordEls[i].textContent;
-    w.className = ext.includes(i) ? 'ext' : 'core'; s.append(w);
+    w.className = sup.includes(i) ? 'supx' : ext.includes(i) ? 'ext' : 'core'; s.append(w);
   });
   return s;
 }
@@ -531,11 +543,12 @@ function alts(U) {                    // every aligner's reading of the unit, on
   const seen = new Set(), out = [];
   for (const n of Object.keys(D.aligns)) {
     const core = [...new Set(U.flatMap(k => D.aligns[n][k] || []))].sort((a, b) => a - b);
+    const sup = [...new Set(U.flatMap(k => ((D.sups || {})[n] || {})[k] || []))].filter(i => !core.includes(i)).sort((a, b) => a - b);
     const ext = [...new Set(((D.groups || {})[n] || []).filter(([g]) => g.length === 1 && U.includes(g[0])).flatMap(([, e]) => e))]
-      .filter(i => !core.includes(i)).sort((a, b) => a - b);
-    const key = core + '|' + ext;
-    if (seen.has(key) || (!core.length && !ext.length)) continue;
-    seen.add(key); out.push([core, ext]);
+      .filter(i => !core.includes(i) && !sup.includes(i)).sort((a, b) => a - b);
+    const key = core + '|' + ext + '|' + sup;
+    if (seen.has(key) || (!core.length && !ext.length && !sup.length)) continue;
+    seen.add(key); out.push([core, ext, sup]);
   }
   return out;
 }
@@ -566,10 +579,29 @@ function morphInto(box, keys) {
     box.append(line);
   }
 }
-function showMorph(el) {                 // outside Correct mode: the pinned Greek word
-  const on = !!(el && el.classList.contains('tok'));
+function noteInto(box, i) {              // an English word the aligner marked Supplied: what it is doing
+  box.replaceChildren();
+  const add = (label, txt) => {
+    const d = document.createElement('div'); d.className = 'note';
+    const b = document.createElement('b'); b.textContent = label; d.append(b, ' ' + (txt || 'no note'));
+    box.append(d);
+  };
+  const ks = Object.keys(SUP).filter(k => SUP[k].includes(i));
+  const seen = new Set();
+  for (const k of ks) {
+    const U = unitOf(k).filter(x => ks.includes(x)), key = U.join('+');
+    if (seen.has(key)) continue; seen.add(key);
+    add('“' + wordEls[i].textContent + '” supplied for ' + U.map(x => tokEls[x].textContent).join(' ') + ':', U.map(x => WHY[x]).find(Boolean));
+  }
+  if (i in FREE) add('“' + wordEls[i].textContent + '” supplied, serving no single Greek word:', FREE[i]);
+  return box.children.length > 0;
+}
+function showMorph(el) {                 // outside Correct mode: the pinned word
+  const box = document.getElementById('m-body');
+  let on = !!(el && el.classList.contains('tok'));
+  if (on) morphInto(box, [el.dataset.k]);
+  else if (el && el.classList.contains('w')) on = noteInto(box, +el.dataset.i);
   mpanel.hidden = !on;
-  if (on) morphInto(document.getElementById('m-body'), [el.dataset.k]);
   mpad.style.height = on ? mpanel.offsetHeight + 'px' : '0';
 }
 function showSel() {
@@ -577,6 +609,7 @@ function showSel() {
   panel.classList.toggle('empty', !selK);
   if (!selK) {
     const w = document.getElementById('p-word'); w.innerHTML = '<span class="hint">Click a Greek word</span>';
+    document.getElementById('p-why').textContent = '';
     showMorph(null); clear(); return;
   }
   const U = selU();
@@ -585,12 +618,14 @@ function showSel() {
   const r = document.createElement('span'); r.className = 'ref';
   r.textContent = bek(U[0]) + (U.some(k => FIX[k]) ? ' · corrected' : U.some(k => TODO.has(k)) ? ' · to check' : '');
   w.append(r);
+  const bw = (D.whys || {})[D.base] || {}, notes = [...new Set(U.map(k => bw[k]).filter(Boolean))];
+  document.getElementById('p-why').textContent = notes.length ? D.base + ' says the supplied English is: ' + notes.join('; ') : '';
   document.getElementById('p-split').hidden = U.length < 2;
   document.getElementById('p-join').setAttribute('aria-pressed', joining);
   const box = document.getElementById('p-alts'); box.replaceChildren();
-  alts(U).forEach(([c, e]) => {
-    const b = document.createElement('button'); b.append(phraseEl(c, e));
-    b.addEventListener('click', () => commit(U, c, e)); box.append(b);
+  alts(U).forEach(([c, e, s]) => {
+    const b = document.createElement('button'); b.append(phraseEl(c, e, s));
+    b.addEventListener('click', () => commit(U, c, e, s)); box.append(b);
   });
   mpanel.hidden = false; morphInto(document.getElementById('m-body'), U); mpad.style.height = mpanel.offsetHeight + 'px';
   lightFromGreek(U, tokEls[selK], [...new Set(U.map(lineOf))]);
