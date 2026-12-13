@@ -1,0 +1,972 @@
+[
+ {
+  "g": [
+   "17a2.6"
+  ],
+  "verdict": "opus",
+  "lit": [],
+  "loose": [],
+  "sup": [],
+  "why": "δ' οὖν 'but at any rate': sets his own sure experience against what he cannot know; not rendered",
+  "smyth": [
+   2959
+  ],
+  "reason": "Sonnet's note calls οὖν a clause connective; with δ' it means 'at any rate'."
+ },
+ {
+  "g": [
+   "17a2.7",
+   "17a2.8"
+  ],
+  "verdict": "sonnet",
+  "lit": [
+   17,
+   18,
+   19
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "καὶ αὐτός 'I myself too'; 'for my part' is the English for it",
+  "smyth": [
+   2882
+  ],
+  "reason": "Emphatic καί with the pronoun ('I on my part') is one phrase; 'for my part' renders it."
+ },
+ {
+  "g": [
+   "17a4.0"
+  ],
+  "verdict": "opus",
+  "lit": [
+   38
+  ],
+  "loose": [
+   37
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2012
+  ],
+  "reason": "ἀληθές agrees with οὐδέν; 'of' belongs to the English frame 'a word of truth', not to a case ending."
+ },
+ {
+  "g": [
+   "17a4.2",
+   "17a4.4"
+  ],
+  "verdict": "sonnet",
+  "lit": [],
+  "loose": [
+   34
+  ],
+  "sup": [],
+  "why": "ὡς ἔπος εἰπεῖν 'so to speak' softens οὐδέν: 'nothing, so to speak' becomes 'hardly a word'",
+  "smyth": [
+   2012
+  ],
+  "reason": "With ἔπος ruled 'word', ὡς … εἰπεῖν is the rest of the idiom; Opus's three-token unit takes 'word' away from ἔπος."
+ },
+ {
+  "g": [
+   "17a4.5"
+  ],
+  "verdict": "neither",
+  "lit": [],
+  "loose": [
+   32,
+   33,
+   34,
+   35
+  ],
+  "sup": [],
+  "why": "οὐδέν 'nothing'; with ὡς ἔπος εἰπεῖν it becomes 'hardly a'",
+  "smyth": [
+   2012
+  ],
+  "reason": "Opus gives οὐδέν 'word' (ruled for ἔπος); Sonnet makes 'a' Literal for 'nothing' and leaves out 'hardly'."
+ },
+ {
+  "g": [
+   "17a5.0"
+  ],
+  "verdict": "opus",
+  "lit": [],
+  "loose": [],
+  "sup": [],
+  "why": "genitive with ἐθαύμασα, 'at them'; the English names them only in 'they told'",
+  "smyth": [
+   1405
+  ],
+  "reason": "'of' is ruled for τῶν πολλῶν; αὐτῶν has no English."
+ },
+ {
+  "g": [
+   "17a5.8",
+   "17a5.9"
+  ],
+  "verdict": "opus",
+  "lit": [],
+  "loose": [
+   58
+  ],
+  "sup": [],
+  "why": "ἐν ᾧ 'in which' (the lie in which they said); the English turns it into 'when'",
+  "smyth": [
+   2383
+  ],
+  "reason": "One phrase, one mark: Sonnet makes ἐν Loose and ᾧ Literal for the same 'when'."
+ },
+ {
+  "g": [
+   "17b1.4",
+   "17b1.7"
+  ],
+  "verdict": "opus",
+  "lit": [
+   93,
+   95
+  ],
+  "loose": [
+   91,
+   92
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2031,
+   937
+  ],
+  "reason": "Article and infinitive are one unit; the infinitive has no person, so 'they' is Loose (John's ruling on ὄντος)."
+ },
+ {
+  "g": [
+   "17b2.2"
+  ],
+  "verdict": "neither",
+  "lit": [
+   97,
+   98,
+   100,
+   101
+  ],
+  "loose": [
+   104,
+   105
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "'of falsehood' spells out what ἐξελέγχω itself means (refute); by John's ruling on 'identity' that is Loose, not Supplied."
+ },
+ {
+  "g": [
+   "17b3.1"
+  ],
+  "verdict": "opus",
+  "lit": [
+   122
+  ],
+  "loose": [
+   121
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2002
+  ],
+  "reason": "John's ruling on δεινοῦ λέγειν at 17b1: adjective Literal 'clever', 'a' Loose."
+ },
+ {
+  "g": [
+   "17b3.2"
+  ],
+  "verdict": "opus",
+  "lit": [],
+  "loose": [
+   123
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2002
+  ],
+  "reason": "John's ruling at 17b1: λέγειν is Loose 'speaker'."
+ },
+ {
+  "g": [
+   "17b3.7"
+  ],
+  "verdict": "both",
+  "lit": [
+   84,
+   85,
+   86
+  ],
+  "loose": [],
+  "sup": [
+   87
+  ],
+  "why": "noun the neuter adjective implies",
+  "smyth": [],
+  "reason": "Opus makes 'the' Literal, Sonnet Loose; the convention has no rule for English articles, and either will do."
+ },
+ {
+  "g": [
+   "17b4.4"
+  ],
+  "verdict": "opus",
+  "lit": [
+   130
+  ],
+  "loose": [
+   129
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2002
+  ],
+  "reason": "As 17b3.1."
+ },
+ {
+  "g": [
+   "17b4.7"
+  ],
+  "verdict": "opus",
+  "lit": [],
+  "loose": [
+   131
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2002
+  ],
+  "reason": "As 17b3.2."
+ },
+ {
+  "g": [
+   "17b5.3"
+  ],
+  "verdict": "opus",
+  "lit": [],
+  "loose": [],
+  "sup": [],
+  "why": "μέν with no δέ: the other case ('if they mean something else') is left unsaid",
+  "smyth": [
+   2896
+  ],
+  "reason": "There is no δέ clause; Sonnet's note says there is."
+ },
+ {
+  "g": [
+   "17b6.2",
+   "17b6.3"
+  ],
+  "verdict": "sonnet",
+  "lit": [
+   152,
+   153
+  ],
+  "loose": [
+   154
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   1690
+  ],
+  "reason": "'fashion' renders the sense of κατά (Smyth: 'an orator after their style'); it is not a noun the Greek leaves out."
+ },
+ {
+  "g": [
+   "17b6.4"
+  ],
+  "verdict": "neither",
+  "lit": [
+   148
+  ],
+  "loose": [
+   146,
+   147
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   937
+  ],
+  "reason": "'I' restates the main subject the infinitive leaves unexpressed: Loose (rule 4, John's ὄντος); 'that' is the English clause frame."
+ },
+ {
+  "g": [
+   "17b6.7",
+   "17b7.9"
+  ],
+  "verdict": "neither",
+  "lit": [
+   166
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2904
+  ],
+  "reason": "John's convention: μέν … δέ is one unit and takes the δέ's 'but'."
+ },
+ {
+  "g": [
+   "17b7.2",
+   "17b7.4"
+  ],
+  "verdict": "neither",
+  "lit": [
+   163
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2856
+  ],
+  "reason": "ἢ … ἤ is a pair; it takes 'or'."
+ },
+ {
+  "g": [
+   "17b7.3"
+  ],
+  "verdict": "sonnet",
+  "lit": [
+   162
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "τι 'something': ἤ τι ἢ οὐδέν, 'either something or nothing', is the English idiom 'little or nothing'",
+  "smyth": [
+   2856
+  ],
+  "reason": "Smyth glosses this very phrase 'little or nothing'; John marked ὀλίγου's 'almost' Literal on the same footing."
+ },
+ {
+  "g": [
+   "17b8.0"
+  ],
+  "verdict": "both",
+  "lit": [],
+  "loose": [
+   172,
+   173
+  ],
+  "sup": [],
+  "why": "πᾶσαν 'all', 'the whole truth'; the English uses the set phrase 'nothing but the truth'",
+  "smyth": [],
+  "reason": "Marks right; a note is needed."
+ },
+ {
+  "g": [
+   "17b8.5",
+   "17b8.6"
+  ],
+  "verdict": "both",
+  "lit": [],
+  "loose": [],
+  "sup": [],
+  "why": "oath 'no, by Zeus', strengthening the οὐ; not translated",
+  "smyth": [
+   1596,
+   2894
+  ],
+  "reason": "Marks and notes right; one unit, and the note should say μά is negative."
+ },
+ {
+  "g": [
+   "17b8.7",
+   "17b8.8"
+  ],
+  "verdict": "neither",
+  "lit": [
+   178
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   1284
+  ],
+  "reason": "John's convention: ὦ ἄνδρες is one unit, 'men'."
+ },
+ {
+  "g": [
+   "17b9.5",
+   "17b9.6"
+  ],
+  "verdict": "opus",
+  "lit": [
+   190
+  ],
+  "loose": [],
+  "sup": [
+   191
+  ],
+  "why": "verb the Greek leaves understood",
+  "smyth": [
+   944
+  ],
+  "reason": "Sonnet gives 'theirs' to both tokens."
+ },
+ {
+  "g": [
+   "17c1.0"
+  ],
+  "verdict": "opus",
+  "lit": [
+   185,
+   188
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "ῥῆμα is 'phrase', ὄνομα 'word'; the English reverses the order (rule 8)."
+ },
+ {
+  "g": [
+   "17c1.1",
+   "17c1.2"
+  ],
+  "verdict": "sonnet",
+  "lit": [
+   187
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2974
+  ],
+  "reason": "τε … καί is a pair rendered 'and'; Smyth: it 'will not easily bear the translation both … and', so Opus's note is off."
+ },
+ {
+  "g": [
+   "17c1.3"
+  ],
+  "verdict": "opus",
+  "lit": [
+   185,
+   186
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "As 17c1.0; one 'with' renders both datives."
+ },
+ {
+  "g": [
+   "17c1.5"
+  ],
+  "verdict": "sonnet",
+  "lit": [
+   194
+  ],
+  "loose": [
+   193
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "'carefully' brings out the sense of κοσμέω (adorn, set in order); Loose, by John's 'identity' ruling."
+ },
+ {
+  "g": [
+   "17c2.2",
+   "17c2.3"
+  ],
+  "verdict": "opus",
+  "lit": [
+   204,
+   206,
+   207,
+   208,
+   209
+  ],
+  "loose": [],
+  "sup": [
+   210,
+   211
+  ],
+  "why": "'to me' names whom the words occur to",
+  "smyth": [],
+  "reason": "Sonnet's seven-word block loses the word level and makes 'to me' Loose."
+ },
+ {
+  "g": [
+   "17c2.4"
+  ],
+  "verdict": "opus",
+  "lit": [
+   203,
+   205
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "As above."
+ },
+ {
+  "g": [
+   "17c3.2"
+  ],
+  "verdict": "opus",
+  "lit": [
+   219
+  ],
+  "loose": [
+   215
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "'that' is the English frame for the infinitive (rule 5); see Patterns on whether John wants it Literal."
+ },
+ {
+  "g": [
+   "17c4.8"
+  ],
+  "verdict": "sonnet",
+  "lit": [
+   239
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   1241,
+   1242
+  ],
+  "reason": "ὅδε points to the speaker himself; 'my' is its sense here, like the article as possessive (rule 1)."
+ },
+ {
+  "g": [
+   "17c6.1"
+  ],
+  "verdict": "opus",
+  "lit": [],
+  "loose": [],
+  "sup": [],
+  "why": "καὶ … μέντοι 'and moreover'; the English has only 'And'",
+  "smyth": [
+   2918
+  ],
+  "reason": "Sonnet's note calls μέντοι a connective folded into 'And'."
+ },
+ {
+  "g": [
+   "17c6.2",
+   "17c6.3"
+  ],
+  "verdict": "opus",
+  "lit": [],
+  "loose": [
+   256
+  ],
+  "sup": [],
+  "why": "καὶ πάνυ 'very much indeed'; the English puts the force into 'urgently'",
+  "smyth": [
+   2882
+  ],
+  "reason": "'urgently' moves the intensity onto the verb: Loose."
+ },
+ {
+  "g": [
+   "17c6.4",
+   "17c6.5"
+  ],
+  "verdict": "neither",
+  "lit": [
+   252
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   1284
+  ],
+  "reason": "John's convention: ὦ ἄνδρες is one unit, 'men'."
+ },
+ {
+  "g": [
+   "17c7.4",
+   "17c7.5"
+  ],
+  "verdict": "opus",
+  "lit": [
+   269,
+   270
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   1210
+  ],
+  "reason": "ὁ αὐτός 'the same': the article goes with αὐτῶν, not with λόγων."
+ },
+ {
+  "g": [
+   "17c7.6"
+  ],
+  "verdict": "opus",
+  "lit": [
+   271
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   1210
+  ],
+  "reason": "As above."
+ },
+ {
+  "g": [
+   "17c8.8",
+   "17c9.0"
+  ],
+  "verdict": "neither",
+  "lit": [
+   286,
+   288
+  ],
+  "loose": [
+   287
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "'bankers' spells out what τράπεζα means in the agora; Loose by John's 'identity' ruling, not Supplied."
+ },
+ {
+  "g": [
+   "17d1.5"
+  ],
+  "verdict": "opus",
+  "lit": [
+   313
+  ],
+  "loose": [
+   311,
+   312
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   1438
+  ],
+  "reason": "ἔχω with an adverb is 'be'; 'the fact' is the subject English builds for it."
+ },
+ {
+  "g": [
+   "17d1.7"
+  ],
+  "verdict": "opus",
+  "lit": [],
+  "loose": [
+   314
+  ],
+  "sup": [],
+  "why": "οὑτωσί 'thus, as follows' points ahead; with ἔχει, 'it stands thus', in English 'the fact is that'",
+  "smyth": [
+   333,
+   1438
+  ],
+  "reason": "'the fact' is not 'thus'; Sonnet's Literal is wrong."
+ },
+ {
+  "g": [
+   "17d2.7"
+  ],
+  "verdict": "neither",
+  "lit": [
+   326,
+   328,
+   331
+  ],
+  "loose": [
+   327
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2066
+  ],
+  "reason": "A participle has no person: 'I' is Loose (John's ὄντος); 'old' renders γεγονώς with ἔτη."
+ },
+ {
+  "g": [
+   "17d3.3"
+  ],
+  "verdict": "opus",
+  "lit": [
+   337
+  ],
+  "loose": [
+   335
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   1438,
+   1441
+  ],
+  "reason": "'to' renders the genitive with ξένως ἔχω and belongs to τῆς λέξεως."
+ },
+ {
+  "g": [
+   "17d3.5",
+   "17d3.7"
+  ],
+  "verdict": "neither",
+  "lit": [
+   338,
+   339,
+   342
+  ],
+  "loose": [
+   340,
+   341
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   1441
+  ],
+  "reason": "'to' Literal for the genitive (as Opus); 'manner of' unpacks λέξις, Loose (John's 'identity'); Sonnet's Supplied is wrong."
+ },
+ {
+  "g": [
+   "17d4.7",
+   "17d4.8"
+  ],
+  "verdict": "both",
+  "lit": [
+   352,
+   353
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "ἐτύγχανον ὤν 'happened to be', here simply 'were'",
+  "smyth": [
+   2096
+  ],
+  "reason": "Marks right; better one unit with a note."
+ },
+ {
+  "g": [
+   "17d5.1"
+  ],
+  "verdict": "opus",
+  "lit": [
+   348
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   1765
+  ],
+  "reason": "ἄν is placed early and repeated with the verb; the one 'would' renders both."
+ },
+ {
+  "g": [
+   "17d5.8",
+   "17d5.9"
+  ],
+  "verdict": "sonnet",
+  "lit": [
+   365
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2974
+  ],
+  "reason": "As 17c1.1."
+ },
+ {
+  "g": [
+   "18a1.4",
+   "18a1.5",
+   "18a1.6"
+  ],
+  "verdict": "neither",
+  "lit": [],
+  "loose": [
+   375
+  ],
+  "sup": [],
+  "why": "καὶ δὴ καί 'and so in particular': applies the comparison to the present case; the English has 'so'",
+  "smyth": [
+   2890,
+   2885
+  ],
+  "reason": "One idiom; Sonnet makes δή Literal 'so', Opus splits it three ways."
+ },
+ {
+  "g": [
+   "18a2.0"
+  ],
+  "verdict": "opus",
+  "lit": [
+   377,
+   380
+  ],
+  "loose": [
+   378
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "'make' is the English light verb around 'request'."
+ },
+ {
+  "g": [
+   "18a2.1"
+  ],
+  "verdict": "sonnet",
+  "lit": [
+   384
+  ],
+  "loose": [
+   383
+  ],
+  "sup": [
+   385
+  ],
+  "why": "'one' stands for the request",
+  "smyth": [],
+  "reason": "John's ruling on δεινοῦ: the article on an adjective is Loose."
+ },
+ {
+  "g": [
+   "18a2.7",
+   "18a4.0"
+  ],
+  "verdict": "neither",
+  "lit": [
+   408
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2904
+  ],
+  "reason": "μέν … δέ pair takes 'and'."
+ },
+ {
+  "g": [
+   "18a3.0"
+  ],
+  "verdict": "opus",
+  "lit": [
+   393
+  ],
+  "loose": [
+   391,
+   392
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   937
+  ],
+  "reason": "'you' is the infinitive's subject named in English: Loose; Sonnet makes it Literal."
+ },
+ {
+  "g": [
+   "18a3.2",
+   "18a3.6"
+  ],
+  "verdict": "neither",
+  "lit": [
+   405
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2904
+  ],
+  "reason": "μέν … δέ pair takes 'and'."
+ },
+ {
+  "g": [
+   "18a4.1"
+  ],
+  "verdict": "opus",
+  "lit": [
+   415
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "One 'this' renders τοῦτο and τούτῳ; 'to' renders τούτῳ's dative, not something carried to τοῦτο."
+ },
+ {
+  "g": [
+   "18a4.9"
+  ],
+  "verdict": "opus",
+  "lit": [
+   421
+  ],
+  "loose": [
+   420
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "No εἶναι here; 'is' is the frame of the recast clause."
+ },
+ {
+  "g": [
+   "18a5.4",
+   "18a5.9"
+  ],
+  "verdict": "neither",
+  "lit": [
+   432
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   2904
+  ],
+  "reason": "μέν … δέ pair takes 'and'."
+ },
+ {
+  "g": [
+   "18a5.7"
+  ],
+  "verdict": "both",
+  "lit": [
+   427,
+   428
+  ],
+  "loose": [],
+  "sup": [
+   426
+  ],
+  "why": "copula the Greek leaves out",
+  "smyth": [
+   944
+  ],
+  "reason": "As 17b3.7: 'the' Literal (Opus) or Loose (Sonnet); no rule for articles."
+ }
+]
