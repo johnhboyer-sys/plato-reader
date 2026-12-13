@@ -9,8 +9,9 @@ Changes from v4:
    these Supplied on the review page (his rulings 5 and 6, once Loose).
 2. A note per unit, "why", for the reader: what the supplied English does, or,
    for Greek the translation leaves out, why it is left out (John: a μέν … δέ
-   contrast the English does not express). The Greek-side notes were added
-   after the first v5p runs, by a follow-up to the same two aligners.
+   contrast the English does not express). In the first v5p runs (2026-12-13,
+   in git history) these were added by a follow-up to the same two aligners;
+   the rerun the same day had them in the prompt from the start.
 3. Rule 7 reversed: every English word is accounted for. English that serves
    no single unit goes in a top-level "free" list, each entry with its own note.
 4. Rules 4 and 9 send supplied content to Supplied, not Loose. Rule 2 (a named
