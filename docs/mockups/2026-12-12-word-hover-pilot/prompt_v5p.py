@@ -7,7 +7,10 @@ Changes from v4:
 1. A third list per unit, "sup" (Supplied): English with no Greek word of its
    own that the translator added to carry this unit. Since 2026-11-19 John marks
    these Supplied on the review page (his rulings 5 and 6, once Loose).
-2. A note per unit, "why", saying in a few words what the supplied English does.
+2. A note per unit, "why", for the reader: what the supplied English does, or,
+   for Greek the translation leaves out, why it is left out (John: a μέν … δέ
+   contrast the English does not express). The Greek-side notes were added
+   after the first v5p runs, by a follow-up to the same two aligners.
 3. Rule 7 reversed: every English word is accounted for. English that serves
    no single unit goes in a top-level "free" list, each entry with its own note.
 4. Rules 4 and 9 send supplied content to Supplied, not Loose. Rule 2 (a named
@@ -30,7 +33,7 @@ SWAPS = [
 - "lit" (Literal): English words that themselves mean what the Greek means, word for word.
 - "loose" (Loose): English words that render the unit only as part of a construction or frame the translator built around it.
 - "sup" (Supplied): English words with no Greek word behind them that the translator added from context to carry this unit: a noun the Greek leaves implied ("thing", "men"), a word or phrase carried over from an earlier clause, a frame such as "it achieves" or "some people".
-- "why": when "sup" is not empty, a few words saying what the supplied English does, such as "noun the Greek implies", "verb carried over from the previous clause", "frame for the comparison". Otherwise "".
+- "why": a note for the reader, in a few words, in two cases. When "sup" is not empty, say what the supplied English does, such as "noun the Greek implies", "verb carried over from the previous clause", "frame for the comparison". When the unit has no English at all, say why the translation leaves it out, such as "contrast with the δέ clause not expressed in English", "connective; the English runs the sentences together", "emphasis carried only by word order". Otherwise "".
 A word is in at most one of a unit's three lists."""),
     ("""4. Words the Greek leaves understood: where the English spells out or repeats something the Greek states only once or leaves unstated (a noun, a subject, a phrase carried over from the previous clause), that English is Loose for the Greek word it restates, or for the predicate whose unstated subject it is.""",
      """4. Words the Greek leaves understood: where the English spells out or repeats something the Greek states only once or leaves unstated (a noun, a phrase carried over from the previous clause), that English is Supplied for the Greek word it restates or serves. A named subject the Greek leaves unstated stays Loose for its verb (rule 2)."""),

@@ -59,7 +59,7 @@ def build():
                 lit[k] = sorted(set(x["lit"]))
                 sup[k] = sorted(set(x.get("sup") or []) - set(x["lit"]))
                 loose[k] = sorted(set(x["loose"]) - set(x["lit"]) - set(sup[k]))
-                if sup[k] and x.get("why"): why[k] = x["why"]
+                if x.get("why") and (sup[k] or not (lit[k] or loose[k])): why[k] = x["why"]
         missing = [k for k in form if k not in lit]
         assert not missing, (label, "missing tokens", missing[:5])
         got[label] = (lit, loose, units)

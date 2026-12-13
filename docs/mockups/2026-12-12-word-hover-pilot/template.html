@@ -599,7 +599,15 @@ function noteInto(box, i) {              // an English word the aligner marked S
 function showMorph(el) {                 // outside Correct mode: the pinned word
   const box = document.getElementById('m-body');
   let on = !!(el && el.classList.contains('tok'));
-  if (on) morphInto(box, [el.dataset.k]);
+  if (on) {
+    morphInto(box, [el.dataset.k]);
+    const U = unitOf(el.dataset.k), why = U.map(k => WHY[k]).find(Boolean);
+    const none = !U.some(k => (A[k] || []).length || GR.some(([g, e]) => g.includes(k) && e.length));
+    if (why && none) {
+      const d = document.createElement('div'); d.className = 'note';
+      const b = document.createElement('b'); b.textContent = 'Not in the English:'; d.append(b, ' ' + why); box.append(d);
+    }
+  }
   else if (el && el.classList.contains('w')) on = noteInto(box, +el.dataset.i);
   mpanel.hidden = !on;
   mpad.style.height = on ? mpanel.offsetHeight + 'px' : '0';
@@ -619,7 +627,7 @@ function showSel() {
   r.textContent = bek(U[0]) + (U.some(k => FIX[k]) ? ' · corrected' : U.some(k => TODO.has(k)) ? ' · to check' : '');
   w.append(r);
   const bw = (D.whys || {})[D.base] || {}, notes = [...new Set(U.map(k => bw[k]).filter(Boolean))];
-  document.getElementById('p-why').textContent = notes.length ? D.base + ' says the supplied English is: ' + notes.join('; ') : '';
+  document.getElementById('p-why').textContent = notes.length ? D.base + ' note: ' + notes.join('; ') : '';
   document.getElementById('p-split').hidden = U.length < 2;
   document.getElementById('p-join').setAttribute('aria-pressed', joining);
   const box = document.getElementById('p-alts'); box.replaceChildren();
