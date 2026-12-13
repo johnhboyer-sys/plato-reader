@@ -144,6 +144,13 @@ body.side .mpanel { left: 268px; }
 .panel .alts .supx { text-decoration: underline dashed var(--grp) 2px; text-underline-offset: 4px; }
 .panel .why { flex-basis: 100%; color: var(--mid); font-size: 13px; }
 .panel .why:empty { display: none; }
+.panel .mynote { display: flex; flex-direction: column; gap: 6px; }
+.panel .mynote label { color: var(--faint); font-size: 12px; }
+.panel .mynote textarea { font: 15px/1.4 var(--sans); color: var(--ink); background: var(--bg); border: 1px solid var(--line);
+  border-radius: 4px; padding: 6px 8px; resize: vertical; min-height: 54px; }
+.panel .mynote textarea:focus-visible { outline: 2px solid var(--red-ink); outline-offset: 1px; }
+.panel .mynote .btns { display: flex; gap: 6px; flex-wrap: wrap; }
+.panel.empty .mynote { display: none; }
 .morph .note { padding: 2px 0; }
 .morph .note b { font-weight: 600; }
 .panel .status { color: var(--faint); }
@@ -227,6 +234,11 @@ body.side .mpanel { left: 268px; }
     <span class="status" id="p-status"></span>
   </div>
   <div class="row alts" id="p-alts" style="margin-top:12px"></div>
+  <div class="mynote" style="margin-top:14px">
+      <label for="p-note">Your note for the reader: what the supplied English does, or why the Greek is left out</label>
+      <textarea id="p-note" rows="2"></textarea>
+      <div class="btns"><button id="p-note-save">Save note</button><button id="p-note-use">Use model’s note</button><button id="p-note-del">Delete note</button></div>
+    </div>
 </div>
 
 <script>
@@ -472,6 +484,7 @@ document.querySelectorAll('[data-gaps]').forEach(b => b.addEventListener('click'
 // as the alignment "Yours". lit = the literal partners; loose = the rest of the
 // translator's phrase for that word. Kept in the page's store when it has one.
 const FIX = {};                       // token -> {lit:[], loose:[], sup:[]}
+const NOTE = {};                      // token -> John's own note for the reader (his note wins)
 let store = null, current = null;
 function yours() {
   const BASE = D.base || 'Reference';
@@ -497,6 +510,7 @@ function setAlign(name, keep) {
   for (const [k, v] of Object.entries((D.sups || {})[src] || {})) if (!mine(k)) SUP[k] = v;
   for (const [k, v] of Object.entries((D.whys || {})[src] || {})) if (!mine(k)) WHY[k] = v;
   if (name === 'Yours') for (const [k, f] of Object.entries(FIX)) if (f.sup.length) SUP[k] = f.sup;
+  if (name === 'Yours') for (const [k, v] of Object.entries(NOTE)) WHY[k] = v;
   for (const [e, why] of (D.free || {})[src] || []) for (const i of e) FREE[i] = why;
   e2g = {};
   for (const [k, ws] of Object.entries(A)) for (const i of ws) (e2g[i] ||= []).push(k);
@@ -628,6 +642,11 @@ function showSel() {
   w.append(r);
   const bw = (D.whys || {})[D.base] || {}, notes = [...new Set(U.map(k => bw[k]).filter(Boolean))];
   document.getElementById('p-why').textContent = notes.length ? D.base + ' note: ' + notes.join('; ') : '';
+  const mine = U.map(k => NOTE[k]).find(Boolean) || '', ta = document.getElementById('p-note');
+  if (document.activeElement !== ta || ta.dataset.k !== U.join('+')) ta.value = mine;
+  ta.dataset.k = U.join('+'); ta.dataset.saved = mine;
+  document.getElementById('p-note-use').hidden = !notes.length;
+  document.getElementById('p-note-del').hidden = !mine;
   document.getElementById('p-split').hidden = U.length < 2;
   document.getElementById('p-join').setAttribute('aria-pressed', joining);
   const box = document.getElementById('p-alts'); box.replaceChildren();
@@ -663,6 +682,31 @@ function setBrush(b) {
   for (const x of ['lit', 'loose', 'sup']) document.getElementById('b-' + x).setAttribute('aria-pressed', b === x);
 }
 for (const x of ['lit', 'loose', 'sup']) document.getElementById('b-' + x).addEventListener('click', () => setBrush(x));
+// Notes: saved per member of the unit in `notes/<token id>`, like corrections.
+function saveNote(txt) {
+  if (!selK) return;
+  const U = selU(), why = txt.trim();
+  for (const k of U) { if (why) NOTE[k] = why; else delete NOTE[k]; }
+  setAlign(current, true); showSel();
+  if (!store) { say('Not saved in this view', true); return; }
+  say('Saving…');
+  const at = new Date().toISOString(), unit = U.join('+');
+  for (const k of U) write('note:' + k, () => why
+    ? store.collection('notes').doc(k).set({why, word: tokEls[k].textContent, unit, at})
+    : store.collection('notes').doc(k).delete(), why ? 'Note saved' : 'Note deleted');
+}
+const noteTA = document.getElementById('p-note');
+document.getElementById('p-note-save').addEventListener('click', () => saveNote(noteTA.value));
+document.getElementById('p-note-del').addEventListener('click', () => { noteTA.value = ''; saveNote(''); });
+document.getElementById('p-note-use').addEventListener('click', () => {
+  const bw = (D.whys || {})[D.base] || {};
+  noteTA.value = [...new Set(selU().map(k => bw[k]).filter(Boolean))].join('; '); noteTA.focus();
+});
+noteTA.addEventListener('keydown', ev => {
+  if (ev.key === 'Enter' && !ev.shiftKey) { ev.preventDefault(); saveNote(noteTA.value); }
+  ev.stopPropagation();
+});
+noteTA.addEventListener('blur', () => { if (noteTA.value.trim() !== (noteTA.dataset.saved || '') && noteTA.dataset.k === selU().join('+')) saveNote(noteTA.value); });
 // Units: Join, then click another Greek word, makes one unit of the two (and
 // pools their English); Split breaks a unit back into single words.
 const ORDER = Object.keys(tokEls);
@@ -760,6 +804,12 @@ if (D.correct) {
       if (current === 'Yours') setAlign('Yours', true);
       if (correcting) showSel();
     }, err => say('Saved units cannot be read: ' + err.code, true));
+    store.collection('notes').onSnapshot(snap => {
+      for (const k of Object.keys(NOTE)) delete NOTE[k];
+      for (const d of snap.docs) { const v = d.data(); if (tokEls[d.id] && v.why) NOTE[d.id] = String(v.why); }
+      if (current === 'Yours') setAlign('Yours', true);
+      if (correcting) showSel();
+    }, err => say('Saved notes cannot be read: ' + err.code, true));
   })();
 }
 
