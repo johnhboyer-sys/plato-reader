@@ -151,6 +151,19 @@ body.side .mpanel { left: 268px; }
 .panel .mynote textarea:focus-visible { outline: 2px solid var(--red-ink); outline-offset: 1px; }
 .panel .mynote .btns { display: flex; gap: 6px; flex-wrap: wrap; }
 .panel.empty .mynote { display: none; }
+/* English supplied by the construction, serving no Greek word ("free") */
+.correcting .w.free { text-decoration: underline dashed var(--faint) 1.5px; text-underline-offset: 4px; }
+.correcting .w.fsel { background: var(--hl-soft); }
+.panel .freebox { display: flex; flex-direction: column; gap: 8px; }
+.panel .freebox .fwords { font-family: var(--text); font-size: 20px; color: var(--red-ink); }
+.panel .freebox .fhelp { color: var(--faint); font-size: 12px; }
+.panel .freebox textarea { font: 15px/1.4 var(--sans); color: var(--ink); background: var(--bg); border: 1px solid var(--line);
+  border-radius: 4px; padding: 6px 8px; resize: vertical; min-height: 54px; }
+.panel .freebox .btns { display: flex; gap: 6px; flex-wrap: wrap; }
+.panel.fmode > .row, .panel.fmode > .alts, .panel.fmode > .mynote { display: none; }
+.panel:not(.fmode) > .freebox { display: none; }
+.panel.empty .hint2 { display: block; }
+.panel .hint2 { display: none; color: var(--faint); font-size: 12px; margin-top: 10px; }
 .morph .note { padding: 2px 0; }
 .morph .note b { font-weight: 600; }
 .panel .status { color: var(--faint); }
@@ -239,6 +252,17 @@ body.side .mpanel { left: 268px; }
       <textarea id="p-note" rows="2"></textarea>
       <div class="btns"><button id="p-note-save">Save note</button><button id="p-note-use">Use model’s note</button><button id="p-note-del">Delete note</button></div>
     </div>
+  <div class="hint2">Or click English that renders no Greek to mark it as supplied by the construction.</div>
+  <div class="freebox" id="p-free">
+    <div class="fwords" id="f-words"></div>
+    <div class="fhelp" id="f-state"></div>
+    <div class="fhelp">Supplied by the construction: English that serves no single Greek word. Click other English words to add or remove them.</div>
+    <div class="why" id="f-model"></div>
+    <label class="fhelp" for="f-note">Your note for the reader: what this English does</label>
+    <textarea id="f-note" rows="2"></textarea>
+    <div class="btns"><button id="f-mark">Mark as supplied by the construction</button><button id="f-save">Save note</button><button id="f-del">Remove mark</button><button id="f-done">Done</button></div>
+    <span class="status" id="f-status"></span>
+  </div>
 </div>
 
 <script>
@@ -485,6 +509,8 @@ document.querySelectorAll('[data-gaps]').forEach(b => b.addEventListener('click'
 // translator's phrase for that word. Kept in the page's store when it has one.
 const FIX = {};                       // token -> {lit:[], loose:[], sup:[]}
 const NOTE = {};                      // token -> John's own note for the reader (his note wins)
+const FREEJ = {};                     // id -> {e: [word numbers], why}: John's English supplied by the construction
+let selF = null;                      // the free stretch being edited: {id, e: [], why, saved}
 let store = null, current = null;
 function yours() {
   const BASE = D.base || 'Reference';
@@ -512,6 +538,7 @@ function setAlign(name, keep) {
   if (name === 'Yours') for (const [k, f] of Object.entries(FIX)) if (f.sup.length) SUP[k] = f.sup;
   if (name === 'Yours') for (const [k, v] of Object.entries(NOTE)) WHY[k] = v;
   for (const [e, why] of (D.free || {})[src] || []) for (const i of e) FREE[i] = why;
+  if (name === 'Yours') for (const f of Object.values(FREEJ)) for (const i of f.e) FREE[i] = f.why;
   e2g = {};
   for (const [k, ws] of Object.entries(A)) for (const i of ws) (e2g[i] ||= []).push(k);
   const inG = new Set(GR.flatMap(([g]) => g)), inE = new Set(GR.flatMap(([, e]) => e));
@@ -541,7 +568,7 @@ function markTodo() {
   for (const k of TODO) for (const m of unitOf(k)) tokEls[m] && tokEls[m].classList.add('todo');
 }
 markTodo();
-const say = (t, bad) => { pStatus.textContent = t; pStatus.classList.toggle('bad', !!bad); };
+const say = (t, bad) => { for (const el of [pStatus, document.getElementById('f-status')]) { el.textContent = t; el.classList.toggle('bad', !!bad); } };
 
 function phraseEl(core, ext, sup = []) {
   const s = document.createElement('span'), ws = [...core, ...ext, ...sup].sort((a, b) => a - b);
@@ -626,8 +653,26 @@ function showMorph(el) {                 // outside Correct mode: the pinned wor
   mpanel.hidden = !on;
   mpad.style.height = on ? mpanel.offsetHeight + 'px' : '0';
 }
+function showFree() {
+  wordEls.forEach((w, i) => w.classList.toggle('fsel', !!selF && selF.e.includes(i)));
+  panel.classList.toggle('fmode', !!selF);
+  if (!selF) return false;
+  clear();
+  const e = [...selF.e].sort((a, b) => a - b);
+  document.getElementById('f-words').textContent = e.map((i, n) => (n && i !== e[n - 1] + 1 ? '… ' : '') + wordEls[i].textContent).join(' ') || '(no words)';
+  document.getElementById('f-state').textContent = selF.saved ? 'Marked' : 'Not marked yet';
+  const model = [...new Set(e.map(i => ((D.free || {})[D.base] || []).find(([w]) => w.includes(i))).filter(Boolean).map(([, why]) => why))];
+  document.getElementById('f-model').textContent = model.length ? D.base + ' note: ' + model.join('; ') : '';
+  const ta = document.getElementById('f-note');
+  if (document.activeElement !== ta) ta.value = selF.why || '';
+  document.getElementById('f-mark').hidden = selF.saved;
+  document.getElementById('f-save').hidden = !selF.saved;
+  document.getElementById('f-del').hidden = !selF.saved;
+  return true;
+}
 function showSel() {
   panel.hidden = !correcting;
+  if (showFree()) { panel.classList.remove('empty'); return; }
   panel.classList.toggle('empty', !selK);
   if (!selK) {
     const w = document.getElementById('p-word'); w.innerHTML = '<span class="hint">Click a Greek word</span>';
@@ -695,6 +740,32 @@ function saveNote(txt) {
     ? store.collection('notes').doc(k).set({why, word: tokEls[k].textContent, unit, at})
     : store.collection('notes').doc(k).delete(), why ? 'Note saved' : 'Note deleted');
 }
+function saveFree() {                 // write the stretch being edited, as it stands
+  if (!selF) return;
+  const f = {e: [...selF.e].sort((a, b) => a - b), why: (document.getElementById('f-note').value || '').trim()};
+  if (!f.e.length) { delFree(); return; }
+  selF.why = f.why; selF.saved = true; FREEJ[selF.id] = f;
+  setAlign(current, true); showSel();
+  if (!store) { say('Not saved in this view', true); return; }
+  say('Saving…');
+  const id = selF.id;
+  write('free:' + id, () => store.collection('free').doc(id).set({e: f.e, why: f.why, words: f.e.map(i => wordEls[i].textContent).join(' '), at: new Date().toISOString()}), 'Saved');
+}
+function delFree() {
+  if (!selF) return;
+  const id = selF.id, was = selF.saved;
+  delete FREEJ[id]; selF = null;
+  setAlign(current, true); showSel();
+  if (!was || !store) { if (was) say('Not saved in this view', true); return; }
+  write('free:' + id, () => store.collection('free').doc(id).delete(), 'Mark removed');
+}
+document.getElementById('f-mark').addEventListener('click', saveFree);
+document.getElementById('f-save').addEventListener('click', saveFree);
+document.getElementById('f-del').addEventListener('click', delFree);
+document.getElementById('f-done').addEventListener('click', () => { selF = null; showSel(); });
+const fTA = document.getElementById('f-note');
+fTA.addEventListener('keydown', ev => { if (ev.key === 'Enter' && !ev.shiftKey) { ev.preventDefault(); saveFree(); } ev.stopPropagation(); });
+fTA.addEventListener('blur', () => { if (selF && selF.saved && fTA.value.trim() !== (selF.why || '')) saveFree(); });
 const noteTA = document.getElementById('p-note');
 document.getElementById('p-note-save').addEventListener('click', () => saveNote(noteTA.value));
 document.getElementById('p-note-del').addEventListener('click', () => { noteTA.value = ''; saveNote(''); });
@@ -742,7 +813,7 @@ document.getElementById('p-next').addEventListener('click', () => {
 });
 
 function setCorrect(on) {
-  correcting = on; selK = null; pinned = null; showMorph(null);
+  correcting = on; selK = null; selF = null; pinned = null; showMorph(null);
   text.classList.toggle('correcting', on);
   document.getElementById('pad').hidden = !on;
   document.body.classList.toggle('side', on);
@@ -767,13 +838,27 @@ if (D.correct) {
         setUnits([U]); commit(U, lit, loose, sup);
         return;
       }
-      joining = false;
+      joining = false; selF = null;
       selK = selU().includes(k) ? null : k; showSel(); return;
     }
     const i = +el.dataset.i;
+    const rendersGreek = !!(e2g[i] || GR.some(([, e]) => e.includes(i)) || Object.values(SUP).some(s => s.includes(i)));
+    if (selF) {                        // editing a stretch supplied by the construction: add or remove the word
+      if (selF.e.includes(i)) selF.e = selF.e.filter(x => x !== i);
+      else if (rendersGreek && !(i in FREE)) { say('That word already belongs to a Greek word', true); return; }
+      else selF.e = [...selF.e, i];
+      if (selF.saved) saveFree(); else showSel();
+      return;
+    }
     if (!selK) {                       // no Greek picked yet: pick the Greek this word renders
       const k = (e2g[i] || [])[0] || (GR.find(([, e]) => e.includes(i)) || [[]])[0][0];
-      if (k) { selK = k; showSel(); }
+      if (k && !(i in FREE)) { selK = k; showSel(); return; }
+      const mine = Object.entries(FREEJ).find(([, f]) => f.e.includes(i));
+      const model = ((D.free || {})[D.base] || []).find(([w]) => w.includes(i));
+      if (mine) selF = {id: mine[0], e: [...mine[1].e], why: mine[1].why, saved: true};
+      else if (model) selF = {id: 'f' + Date.now().toString(36), e: [...model[0]], why: model[1], saved: false};
+      else if (!rendersGreek) selF = {id: 'f' + Date.now().toString(36), e: [i], why: '', saved: false};
+      showSel();
       return;
     }
     const U = selU();
@@ -784,7 +869,7 @@ if (D.correct) {
   }, true);
   text.addEventListener('pointerover', ev => { if (correcting) ev.stopImmediatePropagation(); }, true);
   text.addEventListener('pointerleave', ev => { if (correcting) ev.stopImmediatePropagation(); }, true);
-  document.addEventListener('keydown', ev => { if (correcting && ev.key === 'Escape') { if (joining) joining = false; else selK = null; showSel(); } });
+  document.addEventListener('keydown', ev => { if (correcting && ev.key === 'Escape') { if (joining) joining = false; else { selK = null; selF = null; } showSel(); } });
 
   (async () => {
     store = window.claude && window.claude.use ? await window.claude.use('db') : null;
@@ -810,6 +895,12 @@ if (D.correct) {
       if (current === 'Yours') setAlign('Yours', true);
       if (correcting) showSel();
     }, err => say('Saved notes cannot be read: ' + err.code, true));
+    store.collection('free').onSnapshot(snap => {
+      for (const k of Object.keys(FREEJ)) delete FREEJ[k];
+      for (const d of snap.docs) { const v = d.data(); const e = (v.e || []).filter(i => Number.isInteger(i) && wordEls[i]); if (e.length) FREEJ[d.id] = {e, why: String(v.why || '')}; }
+      if (current === 'Yours') setAlign('Yours', true);
+      if (correcting) showSel();
+    }, err => say('Saved construction marks cannot be read: ' + err.code, true));
   })();
 }
 
