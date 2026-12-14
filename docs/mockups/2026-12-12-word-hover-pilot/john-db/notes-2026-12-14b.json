@@ -1,0 +1,42 @@
+[
+{
+"id": "17b8.5",
+"data": {
+"at": "2026-12-14T17:58:02.802Z",
+"unit": "17b8.5+17b8.6",
+"why": "The exclamation \"by Zeus\" has been omitted.",
+"word": "μὰ"
+},
+"updatedAt": "2026-12-14T17:58:03.098536Z"
+},
+{
+"id": "17b8.6",
+"data": {
+"at": "2026-12-14T17:58:02.802Z",
+"unit": "17b8.5+17b8.6",
+"why": "The exclamation \"by Zeus\" has been omitted.",
+"word": "Δία"
+},
+"updatedAt": "2026-12-14T17:58:03.105898Z"
+},
+{
+"id": "17c4.6",
+"data": {
+"at": "2026-12-14T19:10:42.701Z",
+"unit": "17c4.6+17c4.7",
+"why": "\"O men\" omitted from translation.",
+"word": "ὦ"
+},
+"updatedAt": "2026-12-14T19:10:42.994458Z"
+},
+{
+"id": "17c4.7",
+"data": {
+"at": "2026-12-14T19:10:42.701Z",
+"unit": "17c4.6+17c4.7",
+"why": "\"O men\" omitted from translation.",
+"word": "ἄνδρες"
+},
+"updatedAt": "2026-12-14T19:10:43.003916Z"
+}
+]
