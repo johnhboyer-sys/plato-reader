@@ -51,6 +51,7 @@ body { background: var(--bg); color: var(--ink); font-family: var(--text); }
 .text { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 56px;
   font-size: 19.5px; }
 .col { position: relative; padding-left: 52px; min-width: 0; }
+.eng { transition: transform .3s ease; }
 .gut { position: absolute; left: 0; width: 44px; text-align: right;
   font-family: var(--sans); font-size: 13px; color: var(--faint); line-height: 1; }
 .gut.col-start { color: var(--red-ink); }
@@ -108,7 +109,7 @@ body { background: var(--bg); color: var(--ink); font-family: var(--text); }
   .gut { width: 34px; font-size: 12px; }
   .flips { margin-left: 0; }
 }
-@media (prefers-reduced-motion: reduce) { .tok, .w { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .tok, .w, .eng { transition: none; } }
 
 /* Correct mode: words still to check are dotted, words you have corrected are underlined in red */
 .correcting .tok.todo { text-decoration: underline dotted var(--faint); text-underline-offset: 5px; }
@@ -495,6 +496,27 @@ function lightEl(el) {
 }
 function target(ev) { return ev.target.closest && ev.target.closest('.tok,.w'); }
 
+// A tapped Greek word brings its English level with it: the English column
+// slides so the start of the lit rendering sits beside the start of the Greek
+// sentence (or line). If that leaves the word's own English off screen, the
+// word's first English partner sits beside the word instead. Positions come
+// from offsetTop, which ignores the slide already applied.
+function moveEng(srcEl) {
+  if (getComputedStyle(text).gridTemplateColumns.split(' ').length < 2) { eEl.style.transform = ''; return; }
+  const y = (col, el) => col.offsetTop + el.offsetTop;
+  const g = gEl.querySelector('.ctx') || srcEl;
+  const e = eEl.querySelector('.w.ctx') || eEl.querySelector('.w.lit');
+  if (!e) return;                       // nothing in the English: leave it where it is
+  let s = y(gEl, g) - y(eEl, e);
+  const lit = eEl.querySelector('.w.lit');
+  if (lit) {
+    const top = gEl.getBoundingClientRect().top - gEl.offsetTop;   // page offset of the columns' grid
+    const at = top + y(eEl, lit) + s, room = innerHeight - (mpanel.hidden ? 0 : mpanel.offsetHeight);
+    if (at < 0 || at + lit.offsetHeight > room) s = y(gEl, srcEl) - y(eEl, lit);
+  }
+  eEl.style.transform = s ? `translateY(${s}px)` : '';
+}
+
 text.addEventListener('pointerover', ev => {
   if (ev.pointerType !== 'mouse' || pinned) return;
   const el = target(ev); if (el) lightEl(el); else clear();
@@ -504,6 +526,7 @@ text.addEventListener('click', ev => {
   const el = target(ev);
   if (!el || el === pinned) { pinned = null; clear(); showMorph(null); return; }
   pinned = el; lightEl(el); showMorph(el);
+  if (el.classList.contains('tok')) moveEng(el);
 });
 text.addEventListener('focusin', ev => { const el = target(ev); if (el && !pinned) lightEl(el); });
 document.addEventListener('keydown', ev => { if (ev.key === 'Escape') { pinned = null; clear(); showMorph(null); } });
@@ -715,6 +738,7 @@ function showSel() {
   });
   mpanel.hidden = false; morphInto(document.getElementById('m-body'), U); mpad.style.height = mpanel.offsetHeight + 'px';
   lightFromGreek(U, tokEls[selK], [...new Set(U.map(lineOf))]);
+  moveEng(tokEls[selK]);
 }
 const queue = {};
 function write(k, fn, ok) {
@@ -919,6 +943,10 @@ if (D.correct) {
 }
 
 gutter();
-addEventListener('resize', gutter);
+addEventListener('resize', () => {
+  gutter();
+  const k = correcting ? selK : pinned && pinned.classList.contains('tok') && pinned.dataset.k;
+  if (k) moveEng(tokEls[k]); else if (getComputedStyle(text).gridTemplateColumns.split(' ').length < 2) eEl.style.transform = '';
+});
 document.fonts && document.fonts.ready.then(gutter);
 </script>
