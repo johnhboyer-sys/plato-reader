@@ -17,7 +17,13 @@ Then:
    ὁμολογοίην … εἶναι (17b6) and πιστεύω … εἶναι (17c3).
 5. John's ruling, 2026-12-14: an English "the" with no Greek article behind it
    is Loose ("the most shameless" for ἀναισχυντότατον). τἀληθῆ is crasis of τὰ
-   ἀληθῆ and keeps its "the". ὁπωστιοῦν "in the least" waits for the idiom ruling.
+   ἀληθῆ and keeps its "the".
+6. John's idiom ruling, 2026-12-14 (the evaluator's proposal): an idiom is one
+   unit, except for words in it with their own English; its standard English
+   equivalent is Literal; English that recasts it with neighbouring words is
+   Loose; every idiom gets a note with its literal sense. Most idiom units came
+   in with the evaluation; this adds ἔχει … οὑτωσί as one unit and the notes
+   it lacked.
 
   python3 -I revise.py
 """
@@ -33,6 +39,16 @@ JOINS = [  # preposition + object phrase
     "17d2.3 17d2.4", "17d5.4 17d5.5 17d5.6 17d5.7 17d5.10 17d5.11", "18a1.1 18a1.2",
 ]
 THAT = {"17b6.4": 146, "17c3.2": 215}
+IDIOM_UNITS = {("17d1.5", "17d1.7"): {"lit": [], "loose": [311, 312, 313, 314], "sup": [],
+                                       "why": "ἔχει οὑτωσί 'it stands thus', οὑτωσί pointing ahead: in English 'the fact is that'"}}
+IDIOM_NOTES = {
+    "17a3.0": "ὀλίγου (δεῖν) 'by a little': almost",
+    "17b2.6": "ὁπωστιοῦν 'in any way whatever'; with μηδ', 'not in the least'",
+    "17d2.7": "ἔτη γεγονώς 'having been born … years': … years old",
+    "17d3.3": "ξένως ἔχω 'I am in a stranger's state': adverb with ἔχω for an adjective with εἰμί",
+    "17d4.4": "τῷ ὄντι 'in what is': in reality",
+    "18a4.7": "τὸν νοῦν προσέχειν 'to hold the mind to': pay attention",
+}
 THE = {"17b3.7": 84, "17c8.5": 282, "17d2.3": 324, "18a5.7": 427}  # "the" with no Greek article -> Loose  # infinitive after a verb of saying or thinking -> its English "that"
 
 
@@ -114,6 +130,14 @@ def main():
                 assert i in u["lit"], (k, u)
                 u["lit"] = [x for x in u["lit"] if x != i]
                 u["loose"] = sorted(set(u["loose"]) | {i})
+
+    for g, v in IDIOM_UNITS.items():
+        assert all(any(set(g) == set(u["g"]) or set(u["g"]) <= set(g) for u in units if k in u["g"]) for k in g), g
+        units = [u for u in units if not set(u["g"]) & set(g)] + [{"g": list(g), **v}]
+    for u in units:
+        for k in u["g"]:
+            if k in IDIOM_NOTES:
+                u["why"] = IDIOM_NOTES[k]
 
     units.sort(key=lambda u: pos[u["g"][0]])
     seen = [k for u in units for k in u["g"]]

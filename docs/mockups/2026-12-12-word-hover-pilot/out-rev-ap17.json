@@ -164,7 +164,7 @@
 ],
 "loose": [],
 "sup": [],
-"why": ""
+"why": "ὀλίγου (δεῖν) 'by a little': almost"
 },
 {
 "g": [
@@ -712,7 +712,7 @@
 ],
 "loose": [],
 "sup": [],
-"why": ""
+"why": "ὁπωστιοῦν 'in any way whatever'; with μηδ', 'not in the least'"
 },
 {
 "g": [
@@ -2194,17 +2194,18 @@
 },
 {
 "g": [
-"17d1.5"
+"17d1.5",
+"17d1.7"
 ],
-"lit": [
-313
-],
+"lit": [],
 "loose": [
 311,
-312
+312,
+313,
+314
 ],
 "sup": [],
-"why": ""
+"why": "ἔχει οὑτωσί 'it stands thus', οὑτωσί pointing ahead: in English 'the fact is that'"
 },
 {
 "g": [
@@ -2216,17 +2217,6 @@
 "loose": [],
 "sup": [],
 "why": ""
-},
-{
-"g": [
-"17d1.7"
-],
-"lit": [],
-"loose": [
-314
-],
-"sup": [],
-"why": "οὑτωσί 'thus, as follows' points ahead; with ἔχει, 'it stands thus', in English 'the fact is that'"
 },
 {
 "g": [
@@ -2316,7 +2306,7 @@
 327
 ],
 "sup": [],
-"why": ""
+"why": "ἔτη γεγονώς 'having been born … years': … years old"
 },
 {
 "g": [
@@ -2362,7 +2352,7 @@
 335
 ],
 "sup": [],
-"why": ""
+"why": "ξένως ἔχω 'I am in a stranger's state': adverb with ἔχω for an adjective with εἰμί"
 },
 {
 "g": [
@@ -2459,7 +2449,7 @@
 ],
 "loose": [],
 "sup": [],
-"why": ""
+"why": "τῷ ὄντι 'in what is': in reality"
 },
 {
 "g": [
@@ -2956,7 +2946,7 @@
 ],
 "loose": [],
 "sup": [],
-"why": ""
+"why": "τὸν νοῦν προσέχειν 'to hold the mind to': pay attention"
 },
 {
 "g": [
