@@ -15,13 +15,18 @@ Changes from v5p:
    spells out a word the Greek has is Loose (his "identity" for ἐμαυτοῦ, 17a3).
 6. A note on a particle with no English gives its sense, not a label.
    For γε, its sense in context (Smyth 2821): "'at least'", "'at any rate'".
-8. Units (John, 2026-12-14, particle rulings): μήτε … μήτε, οὔτε … οὔτε and
-   εἴτε … εἴτε join the correlatives; Smyth's particle combinations
-   (καίτοι … γε, καὶ μέντοι καί) are one unit.
 7. Idioms (John, 2026-12-14): one unit, except for words in them with their
    own English; a standard English equivalent is Literal; English that recasts
    the idiom with neighbouring words is Loose; every idiom gets a note with its
    literal sense, even when its lists are not empty.
+8. Units (John, 2026-12-14, particle rulings): μήτε … μήτε, οὔτε … οὔτε and
+   εἴτε … εἴτε join the correlatives; Smyth's particle combinations
+   (καίτοι … γε, καὶ μέντοι καί) are one unit.
+9. Resumptive constructions (John, 2026-12-14, on Euthyphro 10b: "it's an
+   idiom thing ... the model note isn't bad, but it's not enough"): διότι … διὰ
+   τοῦτο and the like fall under the idiom rule; the note on the part the
+   English drops gives the literal sense of the whole, not only its function.
+   Added after the Euthyphro and Ion runs, so those runs did not have it.
 
 Many examples come from Apology 17a1–18a6 itself, since the rulings were made
 there. A run on that passage is no longer a fair test: test v6p on a passage
@@ -51,7 +56,7 @@ SWAPS = [
 6. An idiom, a phrase whose sense belongs to the phrase: ὀλίγου (δεῖν) "almost", ἤ τι ἢ οὐδέν, καὶ δὴ καί, ὡς ἔπος εἰπεῖν. A word in it that has its own English stays a unit of its own: in "hardly a word" for ὡς ἔπος εἰπεῖν οὐδέν, ἔπος is "word", and ὡς … εἰπεῖν is the idiom unit.
 7. A particle combination Smyth treats as one expression: καίτοι … γε "and yet" (Smyth 2893), καὶ μέντοι καί "and what is more" (2880), καὶ δὴ καί. Where a combination's last καί goes with the next word in English, as in καὶ πάνυ "urgently", decide by the combination first: καὶ μέντοι καί is one unit and πάνυ stands alone. Particles Smyth gives separate force stay separate: μὲν οὖν (2901), δ' οὖν after μέν … δέ, where οὖν gets a note (2959)."""),
     ("""When the unit has no English at all, say why the translation leaves it out""",
-     """For an idiom, always give its literal sense, even when the unit has English: "ὀλίγου (δεῖν) 'by a little': almost". When the unit has no English at all, say why the translation leaves it out"""),
+     """For an idiom, always give its literal sense, even when the unit has English: "ὀλίγου (δεῖν) 'by a little': almost". A resumptive construction is an idiom too: in ὅτι νέος ἐστί, διὰ τοῦτο συγγνώμης τυγχάνει, rendered "he is pardoned because he is young", ὅτι keeps "because" and διὰ τοῦτο has no English, so the note on διὰ τοῦτο gives the literal sense of the whole: "'because he is young, for this reason he gets pardon': διὰ τοῦτο resumes the ὅτι clause; the English drops it". Saying what the word does is not enough; give the literal sense. When the unit has no English at all, say why the translation leaves it out"""),
     ("""in a few words, in two cases.""", """in a few words, in three cases."""),
     ("""- "sup" (Supplied): English words with no Greek word behind them""",
      """- "sup" (Supplied): only English words with no Greek word behind them"""),
