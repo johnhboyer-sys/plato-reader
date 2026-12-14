@@ -1,0 +1,489 @@
+[
+ {
+  "g": [
+   "17d2.7"
+  ],
+  "kind": "ruling",
+  "lit": [
+   326,
+   328
+  ],
+  "loose": [
+   327,
+   331
+  ],
+  "sup": [],
+  "why": "ἔτη γεγονώς 'having been born … years': … years old",
+  "smyth": [],
+  "reason": "A participle has no person ending, so 'I' is Loose, as John ruled for ὄντος at 17b1."
+ },
+ {
+  "g": [
+   "17a1.7",
+   "17a1.8",
+   "17a2.0",
+   "17a2.1"
+  ],
+  "kind": "ruling",
+  "lit": [
+   8,
+   9,
+   10
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "Saved on 12 December as three units; the 14 December ruling makes a preposition and its whole object phrase one unit, with this phrase as its example."
+ },
+ {
+  "g": [
+   "17b7.3"
+  ],
+  "kind": "ruling",
+  "lit": [
+   162
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "τι 'something': ἤ τι ἢ οὐδέν, 'either something or nothing', in English 'little or nothing'",
+  "smyth": [
+   2856
+  ],
+  "reason": "The idiom ruling makes the standard English of ἤ τι ἢ οὐδέν Literal, and John has 'or' and 'nothing' Literal already."
+ },
+ {
+  "g": [
+   "18a5.8"
+  ],
+  "kind": "inconsistent",
+  "lit": [
+   433,
+   434
+  ],
+  "loose": [],
+  "sup": [
+   435,
+   436
+  ],
+  "why": "\"virtue is\" carried over from the previous clause",
+  "smyth": [
+   944
+  ],
+  "reason": "The omitted ἐστί is Supplied at 18a5.7 and 17b9.5, so 'is' (436) should be Supplied here too."
+ },
+ {
+  "g": [
+   "18a6.1"
+  ],
+  "kind": "inconsistent",
+  "lit": [
+   437,
+   438
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [
+   944
+  ],
+  "reason": "'is' (436) moves to ῥήτορος as Supplied; λέγειν keeps 'to speak'."
+ },
+ {
+  "g": [
+   "18a4.1"
+  ],
+  "kind": "slip",
+  "lit": [
+   415
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "'to' (414) is the dative of τούτῳ and has Greek behind it; σκοπεῖν takes τοῦτο as a plain object."
+ },
+ {
+  "g": [
+   "17c8.7",
+   "17c8.8",
+   "17c9.0"
+  ],
+  "kind": "inconsistent",
+  "lit": [
+   285,
+   286,
+   288
+  ],
+  "loose": [
+   287
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "'bankers' spells out the sense of τράπεζαι, which the 'identity' ruling makes Loose, as John has 'of falsehood', 'carefully', 'fashion' and 'manner of'."
+ },
+ {
+  "g": [
+   "17b3.6"
+  ],
+  "kind": "inconsistent",
+  "lit": [
+   88,
+   89
+  ],
+  "loose": [
+   90
+  ],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "'conduct' spells out αὐτῶν as 'identity' spells out ἐμαυτοῦ, which John ruled Loose."
+ },
+ {
+  "g": [
+   "17a3.0"
+  ],
+  "kind": "note",
+  "lit": [
+   20
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "ὀλίγου (δεῖν) 'by a little': almost",
+  "smyth": [
+   1399,
+   2012
+  ],
+  "reason": "Every idiom gets a note with its literal sense; the page hides the model's note on a saved row."
+ },
+ {
+  "g": [
+   "17b2.6"
+  ],
+  "kind": "note",
+  "lit": [
+   118,
+   119,
+   120
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "ὁπωστιοῦν 'in any way whatever'; with μηδ', 'not in the least'",
+  "smyth": [],
+  "reason": "Idiom without a note."
+ },
+ {
+  "g": [
+   "17d1.5",
+   "17d1.7"
+  ],
+  "kind": "note",
+  "lit": [],
+  "loose": [
+   311,
+   312,
+   313,
+   314
+  ],
+  "sup": [],
+  "why": "ἔχει οὑτωσί 'it stands thus', οὑτωσί pointing ahead: in English 'the fact is that'",
+  "smyth": [
+   1438
+  ],
+  "reason": "Idiom without a note."
+ },
+ {
+  "g": [
+   "17d3.3"
+  ],
+  "kind": "note",
+  "lit": [
+   337
+  ],
+  "loose": [
+   335
+  ],
+  "sup": [],
+  "why": "ξένως ἔχω 'I am in a stranger's state': adverb with ἔχω for an adjective with εἰμί",
+  "smyth": [
+   1438
+  ],
+  "reason": "Idiom without a note."
+ },
+ {
+  "g": [
+   "17d4.7",
+   "17d4.8"
+  ],
+  "kind": "note",
+  "lit": [
+   352,
+   353
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "ἐτύγχανον ὤν 'happened to be', here simply 'were'",
+  "smyth": [
+   2096
+  ],
+  "reason": "Idiom without a note."
+ },
+ {
+  "g": [
+   "18a1.4",
+   "18a1.5",
+   "18a1.6"
+  ],
+  "kind": "note",
+  "lit": [],
+  "loose": [
+   375
+  ],
+  "sup": [],
+  "why": "καὶ δὴ καί 'and in particular': applies the comparison to the present case; the English has 'so'",
+  "smyth": [
+   2890
+  ],
+  "reason": "Idiom without a note."
+ },
+ {
+  "g": [
+   "18a4.7"
+  ],
+  "kind": "note",
+  "lit": [
+   411
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "τὸν νοῦν προσέχειν 'to hold the mind to': pay attention",
+  "smyth": [],
+  "reason": "Idiom without a note."
+ },
+ {
+  "g": [
+   "17b3.7"
+  ],
+  "kind": "judgment",
+  "lit": [
+   85,
+   86
+  ],
+  "loose": [
+   84
+  ],
+  "sup": [
+   87
+  ],
+  "why": "",
+  "smyth": [],
+  "reason": "No unit rule joins a predicate adjective with εἶναι; split so that εἶναι shows as left out."
+ },
+ {
+  "g": [
+   "17b4.0"
+  ],
+  "kind": "judgment",
+  "lit": [],
+  "loose": [],
+  "sup": [],
+  "why": "\"to be\" dropped after \"thought it\"",
+  "smyth": [],
+  "reason": "εἶναι has no English in 'I thought it the most shameless part'."
+ },
+ {
+  "g": [
+   "17d2.6"
+  ],
+  "kind": "judgment",
+  "lit": [
+   330
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "No unit rule joins a noun with its numeral; ἔτη is 'years'."
+ },
+ {
+  "g": [
+   "17d3.0"
+  ],
+  "kind": "judgment",
+  "lit": [
+   329
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "ἑβδομήκοντα is 'seventy' and has its own English."
+ },
+ {
+  "g": [
+   "17c2.2",
+   "17c2.4"
+  ],
+  "kind": "inconsistent",
+  "lit": [
+   203,
+   204,
+   205
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "",
+  "smyth": [],
+  "reason": "At 17d3 the word between article and noun (ἐνθάδε) stays its own unit; the same split here gives τοῖς … ὀνόμασιν 'with the words'."
+ },
+ {
+  "g": [
+   "17c2.3"
+  ],
+  "kind": "inconsistent",
+  "lit": [
+   206,
+   207,
+   208,
+   209
+  ],
+  "loose": [],
+  "sup": [
+   210,
+   211
+  ],
+  "why": "'to me' names whom the words occur to",
+  "smyth": [],
+  "reason": "ἐπιτυχοῦσιν alone carries 'that happen to occur'."
+ },
+ {
+  "g": [
+   "17d5.4",
+   "17d5.5",
+   "17d5.6",
+   "17d5.7",
+   "17d5.10",
+   "17d5.11"
+  ],
+  "kind": "judgment",
+  "lit": [
+   362,
+   363,
+   364,
+   367
+  ],
+  "loose": [],
+  "sup": [
+   366
+  ],
+  "why": "\"that\" repeated from \"that dialect\"",
+  "smyth": [],
+  "reason": "The Greek has ἐκείνῃ once; rule 4 makes the repeated 'that' Supplied."
+ },
+ {
+  "g": [
+   "17a2.9",
+   "17a2.10"
+  ],
+  "kind": "note",
+  "lit": [],
+  "loose": [],
+  "sup": [],
+  "why": "ὑπ' αὐτῶν 'by them', under their influence; left out, \"did they talk\" names them",
+  "smyth": [],
+  "reason": "A unit with no English should say why; this row was saved before notes existed."
+ },
+ {
+  "g": [
+   "17b8.5",
+   "17b8.6"
+  ],
+  "kind": "note",
+  "lit": [],
+  "loose": [],
+  "sup": [],
+  "why": "oath 'no, by Zeus', strengthening the οὐ; not translated",
+  "smyth": [
+   1596
+  ],
+  "reason": "μὰ Δία is an oath and μά is negative; 'exclamation' undersells it."
+ },
+ {
+  "g": [
+   "17a4.1"
+  ],
+  "kind": "note",
+  "lit": [],
+  "loose": [],
+  "sup": [],
+  "why": "γε 'at least' stresses ἀληθές: 'and yet of truth, at least, …'; with καίτοι a stronger 'and yet'; not rendered",
+  "smyth": [
+   2821,
+   2893
+  ],
+  "reason": "Open question 5 (revised unit): the note should give the sense of γε."
+ },
+ {
+  "g": [
+   "17b9.2"
+  ],
+  "kind": "note",
+  "lit": [],
+  "loose": [],
+  "sup": [],
+  "why": "γε 'at any rate': the truth, yes, but not in speeches tricked out like theirs; not rendered",
+  "smyth": [
+   2821
+  ],
+  "reason": "Open question 5 (revised unit): the note should give the sense of γε."
+ },
+ {
+  "g": [
+   "18a2.3"
+  ],
+  "kind": "note",
+  "lit": [],
+  "loose": [],
+  "sup": [],
+  "why": "γε 'at least': 'as it seems to me, at least'; not rendered",
+  "smyth": [
+   2821
+  ],
+  "reason": "Open question 5 (revised unit): the note should give the sense of γε."
+ },
+ {
+  "g": [
+   "17c6.0",
+   "17c6.1",
+   "17c6.2"
+  ],
+  "kind": "judgment",
+  "lit": [
+   251
+  ],
+  "loose": [],
+  "sup": [],
+  "why": "καὶ μέντοι καί 'and what is more': the English has only 'And'",
+  "smyth": [
+   2880
+  ],
+  "reason": "Open question 3, my view only: Smyth lists καὶ μέντοι καί as a combination and John joins καὶ δὴ καί the same way."
+ },
+ {
+  "g": [
+   "17c6.3"
+  ],
+  "kind": "judgment",
+  "lit": [],
+  "loose": [
+   256
+  ],
+  "sup": [],
+  "why": "πάνυ 'very much' with δέομαι; the English puts the force into 'urgently'",
+  "smyth": [
+   2880
+  ],
+  "reason": "Open question 3, my view only: πάνυ stands alone once καὶ μέντοι καί is one unit."
+ }
+]
