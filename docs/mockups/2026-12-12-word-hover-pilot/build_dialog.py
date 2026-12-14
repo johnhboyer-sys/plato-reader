@@ -14,7 +14,7 @@ import json, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from build import greek_rows
+from build import greek_rows, clean_notes
 
 HERE = Path(__file__).parent
 BASE, OTHER = "Opus v6", "Sonnet v6"
@@ -39,7 +39,7 @@ def build(cut, files=None):
     form = dict(d["greek"])
     got, sups, whys, free = {}, {}, {}, {}
     for label, f in files.items():
-        r = json.loads((HERE / f).read_text())
+        r = clean_notes(cut, label, json.loads((HERE / f).read_text()))
         lit, loose, sup, why, units = {}, {}, {}, {}, []
         for x in r.get("units") or []:
             g = [k for k in x["g"] if k in form]

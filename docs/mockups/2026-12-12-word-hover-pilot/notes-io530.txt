@@ -1,0 +1,111 @@
+# Plain-English rewrites of the model notes for io530 (Ion 530a-531b).
+# One line per note: model label | unit tokens joined by + (or free:<English word ids>) | note.
+# build_dialog.py puts these in place of the notes in the raw outputs, and stops if a note is missing or extra.
+Opus v6 | 530a1.2 | τὸν Ἴωνα χαίρειν '(I bid) Ion rejoice', the usual greeting: "Welcome".
+Opus v6 | 530a1.4+530a1.5 | τὰ νῦν 'the things now', that is, 'now'.
+Opus v6 | 530a2.0 | ἤ 'or' offers a guess: 'or (have you come) from home?' Lamb asks a second question without "or".
+Opus v6 | 530a3.3 | ἀλλά 'but' brings the correction after Οὐδαμῶς 'not at all'; Lamb uses a semicolon.
+Opus v6 | 530a7.0+530a7.1 | πάνυ γε 'very much so', that is, 'certainly'.
+Opus v6 | 530a7.5 | γε stresses τῆς ἄλλης μουσικῆς 'the rest of music' too.
+Opus v6 | 530a8.3 | ἠγωνίζου τι 'did you compete in something?': τι has no noun; Lamb adds "contest".
+Opus v6 | 530a8.4 | ἡμῖν 'for us', an ethical dative: 'tell us'.
+Opus v6 | 530a8.7 | πῶς τι ἠγωνίσω 'how did you do at all?': τι softens the question.
+Opus v6 | 530b2.0+530b2.1 | εὖ λέγεις 'you speak well'; Lamb has "Well done".
+Opus v6 | 530b2.2+530b2.3 | ἄγε δή 'come now'; Lamb has "so now".
+Opus v6 | 530b4.3 | ἐὰν θεὸς ἐθέλῃ 'if the god is willing'; Lamb has "God willing".
+Opus v6 | 530b5.0+530b5.1 | καὶ μήν 'and truly' opens a new point; Lamb has "I must say".
+Opus v6 | 530b5.3 | γε stresses πολλάκις 'often'.
+Opus v6 | 530b6.4 | τό makes the whole run of infinitives, κεκοσμῆσθαι … ἐκμανθάνειν, the subject of ζηλωτόν ἐστιν 'is enviable'. Lamb recasts it as "besides that … the necessity of".
+Opus v6 | 530b6.6+530b6.7+530b8.0+530b8.1 | ἅμα μὲν … ἅμα δέ 'at the same time … and at the same time', that is, 'both … and'; Lamb has "besides that".
+Opus v6 | 530b7.0 | ἀεί 'always', with κεκοσμῆσθαι: 'always to be adorned'.
+Opus v6 | 530b8.5+530b9.3+530b9.4+530b9.5 | τε … καὶ δὴ καί 'both … and in particular'; Lamb has "and", and gives μάλιστα as "especially".
+Opus v6 | 530b9.1 | πολλοῖς καὶ ἀγαθοῖς 'many and good'; Lamb has "a number of good".
+Opus v6 | 530c1.3+530c1.4 | Lamb repeats the verb ἐκμανθάνειν 'learn thoroughly' with τὰ ἔπη: "learning off his words".
+Opus v6 | 530d2.1 | οὔτε ἄλλος οὐδείς 'nor any other'; Lamb has "nor any one".
+Opus v6 | 530d3.2 | οὕτω 'so' goes with both πολλάς and καλάς; Lamb repeats it as "such".
+Opus v6 | 530d3.7 | ὅσας ἐγώ 'as many as I': the verb is understood from ἔσχεν 'had'.
+Opus v6 | 530d4.0+530d4.1 | εὖ λέγεις 'you speak well'; Lamb has "That is good news".
+Opus v6 | 530d4.4+530d4.6 | δῆλον ὅτι 'it is clear that', that is, 'obviously'.
+Opus v6 | 530d5.1 | ἐπιδεῖξαι 'to show (them)' has no object in the Greek; Lamb adds "of them", the comments on Homer.
+Opus v6 | 530d6.0+530d6.1 | καὶ μήν 'and truly'; Lamb has "And indeed".
+Opus v6 | 530d6.3 | γε stresses ἄξιον 'worth it'.
+Opus v6 | 530d9.0+530d9.1 | καὶ μήν 'and truly'; Lamb has "Yes, and".
+Opus v6 | 531a1.3 | μοι 'to me': ἀπόκριναι μοι 'answer me'.
+Opus v6 | 531a1.4 | τοσόνδε 'this much' has no noun; Lamb adds "question".
+Opus v6 | 531a1.6 | πότερον 'which of the two' opens a question with two choices; Lamb marks it with "or".
+Opus v6 | 531a3.1 | ἀλλά 'but' brings the correction after Οὐδαμῶς 'not at all'; Lamb has "No, no, only in Homer".
+Opus v6 | 531a4.2 | δοκεῖ εἶναι 'seems to be'; Lamb has "seems … enough".
+Opus v6 | 531a5.0 | ἔστι … περὶ ὅτου 'is there (anything) about which': the antecedent of ὅτου is understood.
+Opus v6 | 531a6.3 | καὶ πολλά 'even many'; Lamb has "many".
+Opus v6 | 531a6.4 | Οἶμαι ἔγωγε καὶ πολλά 'I think so, and many'; Lamb adds "there are" and "such cases".
+Opus v6 | 531a6.5 | πότερον 'which of the two' opens a question with two choices; Lamb marks it with "than".
+Opus v6 | 531a7.1+531a7.2 | περὶ τούτων 'about these' has no noun; Lamb adds "cases".
+Opus v6 | 531a8.2 | ἃ Ἡσίοδος 'what Hesiod (says)': the verb is understood from λέγει.
+Opus v6 | 531a8.4 | ὁμοίως ἄν (sc. ἐξηγησαίμην) 'I would (expound) equally well': the verb is understood from ἐξηγήσαιο. Lamb has "I should do it".
+Opus v6 | 531a8.5+531a8.7 | περὶ τούτων 'about these' has no noun; Lamb adds "cases".
+Opus v6 | 531a8.6 | γε 'at least' limits the answer to these cases (Smyth 2821).
+Opus v6 | 531b1.7+531b2.0 | Τί δὲ ὧν πέρι 'what about (those) about which': the antecedent is understood; Lamb adds "those".
+Opus v6 | 531b2.5+531b2.6 | Lamb turns the next clause into a relative clause and adds "on which".
+Opus v6 | 531b3.4+531b3.5 | πάνυ γε 'very much so'; Lamb has "Quite so".
+Opus v6 | 531b4.5 | ὅσα τε … καὶ ὅσα 'both what … and what'; Lamb has "what" once.
+Opus v6 | 531b5.4 | πότερον 'which of the two' opens a question with two choices; Lamb marks it with "or".
+Opus v6 | 531b6.6+531b7.0 | τῶν μάντεων 'of the seers': τις 'one' is understood from the question; Lamb adds "One".
+Opus v6 | 531b8.3+531b8.4 | οἷός τε 'such as to', that is, 'able'; Lamb has "with an ability".
+Opus v6 | 531b8.5 | οἷός τ' ἦσθα 'you were able'; Lamb turns it into the phrase "with an ability".
+Opus v6 | 531b8.8+531b9.0+531b9.2 | περὶ τῶν … λεγομένων 'about the things said' has no noun; Lamb adds "points".
+Opus v6 | 531b10.0+531b10.1 | δῆλον ὅτι 'it is clear that', that is, 'of course'.
+Opus v6 | free:388 | Lamb adds "Yes" before Ion's answer; no Greek word stands behind it.
+Sonnet v6 | 530a1.4+530a1.5 | τὰ νῦν 'the things now', that is, 'now'.
+Sonnet v6 | 530a2.0 | ἤ 'or' offers a guess: 'or (have you come) from home?' Lamb asks a second question without "or".
+Sonnet v6 | 530a3.3 | ἀλλά 'but' brings the correction after Οὐδαμῶς 'not at all'; Lamb uses a semicolon.
+Sonnet v6 | 530a7.1 | πάνυ γε 'very much so': γε strengthens the assent. Lamb has "Certainly".
+Sonnet v6 | 530a7.5 | γε stresses τῆς ἄλλης μουσικῆς 'the rest of music' too.
+Sonnet v6 | 530a8.3 | ἠγωνίζου τι 'did you compete in something?': τι has no noun; Lamb adds "contest".
+Sonnet v6 | 530a8.4 | ἡμῖν 'for us', an ethical dative: 'tell us'.
+Sonnet v6 | 530a8.7 | πῶς τι ἠγωνίσω 'how did you do at all?': τι softens the question.
+Sonnet v6 | 530b2.0+530b2.1 | εὖ λέγεις 'you speak well'; Lamb has "Well done".
+Sonnet v6 | 530b2.2+530b2.3 | ἄγε δή 'come now'; Lamb has "so now".
+Sonnet v6 | 530b4.3 | ἐὰν θεὸς ἐθέλῃ 'if the god is willing'; Lamb has "God willing".
+Sonnet v6 | 530b5.0+530b5.1 | καὶ μήν 'and truly' opens a new point; Lamb has "I must say".
+Sonnet v6 | 530b5.3 | γε stresses πολλάκις 'often'.
+Sonnet v6 | 530b6.7+530b8.1 | ἅμα μὲν … ἅμα δέ 'at the same time … and at the same time'; Lamb marks the pair only with "besides".
+Sonnet v6 | 530b7.0 | ἀεί 'always', with κεκοσμῆσθαι: 'always to be adorned'.
+Sonnet v6 | 530b7.3 | πρέπον εἶναι 'to be fitting'; Lamb has "it is fitting".
+Sonnet v6 | 530b8.0 | ἅμα 'at the same time' answers ἅμα μέν (530b6); Lamb's "besides" covers both.
+Sonnet v6 | 530b8.3 | ἀναγκαῖον εἶναι 'to be necessary'; Lamb has "the necessity of".
+Sonnet v6 | 530b8.5 | τε 'both' pairs with καὶ δὴ καί; Lamb has "and especially".
+Sonnet v6 | 530b9.3+530b9.4+530b9.5 | καὶ δὴ καί 'and in particular'; Lamb has "and", and gives μάλιστα as "especially".
+Sonnet v6 | 530c1.3+530c1.4 | Lamb repeats the verb ἐκμανθάνειν 'learn thoroughly' with τὰ ἔπη: "learning off his words".
+Sonnet v6 | 530c2.6+530c2.7 | εἰ μὴ συνείη 'if he did not understand'; Lamb has "without understanding".
+Sonnet v6 | 530d2.1+530d2.2 | οὔτε ἄλλος οὐδείς 'nor any other'; Lamb has "nor any one".
+Sonnet v6 | 530d3.7 | ὅσας ἐγώ 'as many as I': the verb is understood from ἔσχεν 'had'.
+Sonnet v6 | 530d4.0+530d4.1 | εὖ λέγεις 'you speak well'; Lamb has "That is good news".
+Sonnet v6 | 530d4.4+530d4.6 | δῆλον ὅτι 'it is clear that', that is, 'obviously'.
+Sonnet v6 | 530d5.1 | ἐπιδεῖξαι 'to show (them)' has no object in the Greek; Lamb adds "of them", the comments on Homer.
+Sonnet v6 | 530d6.3 | γε stresses ἄξιον 'worth it'.
+Sonnet v6 | 530d8.0 | ἄξιος εἶναι 'to be worthy'; Lamb has "I deserve".
+Sonnet v6 | 531a1.4 | τοσόνδε 'this much' has no noun; Lamb adds "question".
+Sonnet v6 | 531a1.6 | πότερον 'which of the two' opens a question with two choices; Lamb marks it with "or".
+Sonnet v6 | 531a3.1 | ἀλλά 'but' brings the correction after Οὐδαμῶς 'not at all'; Lamb has "No, no, only in Homer".
+Sonnet v6 | 531a4.2 | δοκεῖ εἶναι 'seems to be'; Lamb has "seems … enough".
+Sonnet v6 | 531a5.2+531a5.3 | περὶ ὅτου 'about which': the antecedent is understood; Lamb adds "anything".
+Sonnet v6 | 531a6.3 | καὶ πολλά 'even many'; Lamb has "many".
+Sonnet v6 | 531a6.4 | Οἶμαι ἔγωγε καὶ πολλά 'I think so, and many'; Lamb adds "there are" and "such cases".
+Sonnet v6 | 531a6.5 | πότερον 'which of the two' opens a question with two choices; Lamb marks it with "than".
+Sonnet v6 | 531a7.1+531a7.2 | περὶ τούτων 'about these' has no noun; Lamb adds "cases".
+Sonnet v6 | 531a8.2 | ἃ Ἡσίοδος 'what Hesiod (says)': the verb is understood from λέγει.
+Sonnet v6 | 531a8.4 | ὁμοίως ἄν (sc. ἐξηγησαίμην) 'I would (expound) equally well': the verb is understood from ἐξηγήσαιο. Lamb has "I should do it".
+Sonnet v6 | 531a8.5+531a8.7 | περὶ τούτων 'about these' has no noun; Lamb adds "cases".
+Sonnet v6 | 531a8.6 | γε 'at least' limits the answer to these cases (Smyth 2821).
+Sonnet v6 | 531b1.7+531b2.0 | Τί δὲ ὧν πέρι 'what about (those) about which': the antecedent is understood; Lamb adds "those".
+Sonnet v6 | 531b3.5 | πάνυ γε 'very much so': γε strengthens the assent. Lamb has "Quite so".
+Sonnet v6 | 531b3.6+531b4.0 | τί οὖν; 'what then?'; Lamb has "Well then".
+Sonnet v6 | 531b5.4 | πότερον 'which of the two' opens a question with two choices; Lamb marks it with "or".
+Sonnet v6 | 531b6.6+531b7.0 | τῶν μάντεων 'of the seers': τις 'one' is understood from the question; Lamb adds "One".
+Sonnet v6 | 531b7.7 | εἴπερ 'if indeed'; Lamb turns the condition into "with an ability".
+Sonnet v6 | 531b8.3+531b8.4 | οἷός τε 'such as to', that is, 'able'; Lamb has "with an ability".
+Sonnet v6 | 531b8.5 | οἷός τ' ἦσθα 'you were able'; Lamb turns it into the phrase "with an ability".
+Sonnet v6 | 531b10.0+531b10.1 | δῆλον ὅτι 'it is clear that', that is, 'of course'.
+Sonnet v6 | free:23 | Lamb joins ἐξ Ἐπιδαύρου and ἐκ τῶν Ἀσκληπιείων with "and"; the Greek has no connective.
+Sonnet v6 | free:156 | Lamb adds "and" before "not merely"; the Greek has no connective there.
+Sonnet v6 | free:388 | Lamb adds "Yes" before Ion's answer; no Greek word stands behind it.

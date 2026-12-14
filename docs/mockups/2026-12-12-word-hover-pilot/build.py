@@ -56,12 +56,36 @@ def greek_rows(d):
     return rows
 
 
+def clean_notes(cut, label, r):
+    """Put the plain-English rewrites in notes-<cut>.txt in place of a model's
+    notes (2026-12-14). A label the file covers must have a rewrite for every
+    note and a note for every rewrite. The raw output is not changed."""
+    p = HERE / f"notes-{cut}.txt"
+    if not p.exists():
+        return r
+    rows = [l.split(" | ", 2) for l in p.read_text().splitlines() if l.strip() and not l.startswith("#")]
+    assert all(len(x) == 3 for x in rows), (cut, "a line without two ' | '")
+    mine = [(k, n) for lab, k, n in rows if lab == label]
+    if not mine:
+        return r
+    new = dict(mine)
+    assert len(new) == len(mine), (cut, label, "a unit given twice")
+    r = json.loads(json.dumps(r))
+    seen = set()
+    for x, k in [(x, "+".join(x["g"])) for x in r.get("units") or []] + [(f, "free:" + "+".join(map(str, f["e"]))) for f in r.get("free") or []]:
+        if x.get("why"):
+            assert k in new, (cut, label, "no rewrite for", k)
+            x["why"] = new[k]; seen.add(k)
+    assert seen == set(new), (cut, label, "rewrites with no note", sorted(set(new) - seen))
+    return r
+
+
 def build():
     d = json.loads((HERE / "ap17.json").read_text())
     form = dict(d["greek"])
     got, sups, whys, free = {}, {}, {}, {}
     for label, f in FILES.items():
-        r = json.loads((HERE / f).read_text())
+        r = clean_notes("ap17", label, json.loads((HERE / f).read_text()))
         lit, loose, sup, why, units = {}, {}, {}, {}, []
         for x in r.get("units") or []:
             g = [k for k in x["g"] if k in form]

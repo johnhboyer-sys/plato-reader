@@ -1,0 +1,44 @@
+# Plain-English rewrites of the Revised notes for ap17 (Apology 17a-18a).
+# One line per note: label | unit tokens joined by + | note.
+# build.py puts these in place of the notes in out-rev-ap17.json, and stops if a note is missing or extra.
+Revised | 17a2.6 | δ' οὖν 'but at any rate': he sets what he knows of his own case against what he cannot know of theirs.
+Revised | 17a2.7+17a2.8 | καὶ αὐτός 'I myself too', for which "for my part" is the usual English.
+Revised | 17a2.9+17a2.10 | Fowler leaves out ὑπ' αὐτῶν 'by them'; his "did they talk" names them.
+Revised | 17a3.0 | ὀλίγου (sc. δεῖν) 'by a little', that is, 'almost'.
+Revised | 17a3.6+17a4.1 | καίτοι … γε 'and yet' (Smyth 2893); γε stresses ἀληθές: 'true, at least'. Fowler has only "and yet".
+Revised | 17a4.2+17a4.4 | ὡς ἔπος εἰπεῖν 'so to speak' softens οὐδέν: 'nothing, so to speak', in Fowler "hardly a word".
+Revised | 17a4.5 | οὐδέν 'nothing'; softened by ὡς ἔπος εἰπεῖν, it becomes Fowler's "hardly a".
+Revised | 17a5.0 | αὐτῶν 'at them', genitive with ἐθαύμασα 'I wondered'; Fowler names them only in "they told".
+Revised | 17a5.7 | τοῦτο 'this' points to the lie that follows; Fowler's dash does the same.
+Revised | 17a5.8+17a5.9 | ἐν ᾧ 'in which' (the lie in which they said); Fowler has "when".
+Revised | 17b2.6 | ὁπωστιοῦν 'in any way whatever'; with μηδ', 'not in the least'.
+Revised | 17b3.6 | αὐτῶν 'of them' has no noun; Fowler adds "conduct".
+Revised | 17b3.7 | The neuter ἀναισχυντότατον 'most shameless (thing)' has no noun; Fowler adds "part".
+Revised | 17b4.0 | εἶναι 'to be' is implied in "thought it … the most shameless part".
+Revised | 17b5.3 | μέν has no answering δέ: the other case, 'if they mean something else', is left unsaid.
+Revised | 17b7.3 | ἤ τι ἢ οὐδέν 'either something or nothing'; Fowler has the English idiom "little or nothing".
+Revised | 17b8.0 | πᾶσαν τὴν ἀλήθειαν 'the whole truth'; Fowler has the set phrase "nothing but the truth".
+Revised | 17b8.5+17b8.6 | μὰ Δία 'no, by Zeus': an oath that strengthens οὐ.
+Revised | 17b9.2 | γε 'at any rate' (Smyth 2821): the truth, but not in fine speeches like theirs.
+Revised | 17b9.5+17b9.6 | ὥσπερ οἱ τούτων 'like theirs': the Greek leaves the verb understood.
+Revised | 17c2.1 | λεγόμενα 'being said' has no noun; Fowler adds "things".
+Revised | 17c2.2+17c2.3 | Fowler's "to me" says whom the words occur to.
+Revised | 17c4.6 | ὦ ἄνδρες 'O men': Fowler leaves the address out of this sentence.
+Revised | 17c4.7 | ὦ ἄνδρες 'O men': Fowler leaves the address out of this sentence.
+Revised | 17c4.9+17c5.0 | τῇδε τῇ ἡλικίᾳ 'this age'; Fowler adds "one of" to make the age a person: "one of my age".
+Revised | 17c6.0+17c6.1+17c6.2 | καὶ μέντοι καί 'and what is more' (Smyth 2880); Fowler has only "And".
+Revised | 17c6.3 | πάνυ 'very much'; Fowler puts its force into "urgently".
+Revised | 17c6.7 | τοῦτο 'this' points ahead to the request; Fowler goes straight to it.
+Revised | 17c9.4 | ἀκηκόασι 'have heard' has no object in the Greek; Fowler adds "me".
+Revised | 17d1.5+17d1.7 | ἔχει οὑτωσί 'it stands thus', with οὑτωσί pointing ahead; Fowler has "the fact is that".
+Revised | 17d2.7 | ἔτη γεγονώς 'having been born … years', that is, '… years old'.
+Revised | 17d3.3 | ξένως ἔχω 'I am in a stranger's state': an adverb with ἔχω stands for an adjective with εἰμί.
+Revised | 17d4.4+17d4.5 | τῷ ὄντι 'in what is', that is, 'in reality'.
+Revised | 17d4.7+17d4.8 | ἐτύγχανον ὤν 'happened to be', here simply 'were'.
+Revised | 17d5.4+17d5.5+17d5.6+17d5.7+17d5.10+17d5.11 | Fowler repeats "that" from "that dialect".
+Revised | 18a1.4+18a1.5+18a1.6 | καὶ δὴ καί 'and so in particular' applies the comparison to the present case; Fowler has "so".
+Revised | 18a2.1 | δίκαιον 'fair' has no noun; Fowler's "one" stands for the request.
+Revised | 18a2.3 | γε 'at least' (Smyth 2821): 'as it seems to me, at least'.
+Revised | 18a4.7 | τὸν νοῦν προσέχειν 'to hold the mind to', that is, 'pay attention'.
+Revised | 18a5.7 | δικαστοῦ μὲν γὰρ αὕτη ἀρετή 'for this (is) a judge's virtue': the Greek has no verb.
+Revised | 18a5.8 | ῥήτορος δέ 'and an orator's': Fowler repeats "virtue is" from the clause before.

@@ -1,0 +1,169 @@
+# Plain-English rewrites of the model notes for eu10 (Euthyphro 10a-e).
+# One line per note: model label | unit tokens joined by + (or free:<English word ids>) | note.
+# build_dialog.py puts these in place of the notes in the raw outputs, and stops if a note is missing or extra.
+Opus v6 | 10a1.3 | εἰσόμεθα 'we shall know' has no object in the Greek.
+Opus v6 | 10a1.4 | Fowler adds "Just" to soften the command.
+Opus v6 | 10a1.5 | γάρ 'for' introduces the question Socrates asks him to consider.
+Opus v6 | 10a3.3 | Fowler repeats ὑπὸ τῶν θεῶν 'by the gods' from the first question.
+Opus v6 | 10a6.0 | λέγομέν τι φερόμενον 'we speak of something carried'; Fowler speaks of the participles alone: "being carried".
+Opus v6 | 10a6.4 | καί 'and'; Fowler puts a comma between the pairs.
+Opus v6 | 10a6.8 | καί 'and'; Fowler puts a comma between the pairs.
+Opus v6 | 10a7.5+10a7.6 | τὰ τοιαῦτα 'such things' has no noun; Fowler adds "expressions".
+Opus v6 | 10a7.7 | Fowler makes μανθάνεις 'you understand' a question by adding "do you not".
+Opus v6 | 10a8.0 | ἕτερα ἀλλήλων 'different from each other' does not say in what respect; Fowler adds "in meaning".
+Opus v6 | 10a8.5 | ᾗ ἕτερα 'in what way (they are) different': the subject is understood from the clause before.
+Opus v6 | 10a9.1+10a9.2 | μοι δοκῶ 'I seem to myself', that is, 'I think'.
+Opus v6 | 10a10.7 | τούτου ἕτερον τὸ φιλοῦν 'the loving (is) other than this': the Greek leaves ἐστί understood.
+Opus v6 | 10a11.0+10a11.1 | Fowler repeats "and of" from the line before, to set "a thing loving" beside "a thing being loved".
+Opus v6 | 10a12.0+10a12.1+10a12.2 | πῶς γὰρ οὔ 'for how (could it) not (be)?', that is, 'of course'.
+Opus v6 | 10b1.7 | Fowler makes the passive φέρεται 'it is carried' active, and so needs a subject.
+Opus v6 | 10b2.3+10b2.4+10b2.5 | δι' ἄλλο τι 'because of something else' has no noun; Fowler adds "reason".
+Opus v6 | 10b3.1 | ἀλλά 'but': Οὔκ, ἀλλὰ διὰ τοῦτο 'no, but because of this'. Fowler has "No, for that reason".
+Opus v6 | 10b3.2+10b3.3 | διὰ τοῦτο 'because of this' has no noun; Fowler adds "reason".
+Opus v6 | 10b4.1+10b4.2 | The predicate is understood: τὸ ἀγόμενον δὴ διότι ἄγεται (sc. ἀγόμενόν ἐστιν) 'the led thing (is a led thing) because it is led'.
+Opus v6 | 10b4.3 | δή 'then' marks the next step in the series.
+Opus v6 | 10b4.5 | Fowler makes the passive ἄγεται 'it is led' active, and so needs a subject.
+Opus v6 | 10b4.7+10b4.8 | The predicate is understood here too: (sc. ὁρώμενόν ἐστιν) 'is a seen thing'. Fowler has "is so".
+Opus v6 | 10b5.1 | Fowler makes the passive ὁρᾶται 'it is seen' active, and so needs a subject.
+Opus v6 | 10b6.0+10b6.1 | πάνυ γε 'very much so', that is, 'certainly'.
+Opus v6 | 10b7.4 | γε 'at least' stresses ὁρώμενον 'a seen thing' (Smyth 2821).
+Opus v6 | 10b7.6+10b7.7 | διὰ τοῦτο 'for this reason' takes up the διότι clause: 'not because it is a seen thing, for this reason is it seen'. English says this with "because" alone.
+Opus v6 | 10b7.8 | Fowler makes the passive ὁρᾶται 'it is seen' active, and so needs a subject.
+Opus v6 | 10b8.4 | Fowler makes the passive ὁρᾶται 'it is seen' active, and so needs a subject.
+Opus v6 | 10b8.5+10b8.6 | διὰ τοῦτο 'for this reason' takes up the διότι clause: 'because it is seen, for this reason (it is) a seen thing'. English says this with "because" alone.
+Opus v6 | 10b8.7 | διὰ τοῦτο ὁρώμενον (sc. ἐστί): the Greek leaves the verb understood.
+Opus v6 | 10b9.3+10b9.4 | διὰ τοῦτο 'for this reason' takes up the διότι clause: 'not because it is a led thing, for this reason is it led'. English says this with "because" alone.
+Opus v6 | 10b9.5 | Fowler makes the passive ἄγεται 'it is led' active, and so needs a subject.
+Opus v6 | 10b9.8 | Fowler makes the passive ἄγεται 'it is led' active, and so needs a subject.
+Opus v6 | 10b10.0+10b10.1 | διὰ τοῦτο 'for this reason' takes up the διότι clause: 'because it is led, for this reason (it is) a led thing'. English says this with "because" alone.
+Opus v6 | 10b10.2 | The Greek leaves ἐστί understood.
+Opus v6 | 10b10.5 | The Greek leaves ἐστί understood.
+Opus v6 | 10b10.6 | Fowler makes the passive φέρεται 'it is carried' active, and so needs a subject.
+Opus v6 | 10b11.1 | Fowler makes the passive φέρεται 'it is carried' active, and so needs a subject.
+Opus v6 | 10b11.2 | The Greek leaves ἐστί understood.
+Opus v6 | 10c1.2 | βούλομαι δὲ τόδε 'I mean this': λέγειν is understood from ὃ βούλομαι λέγειν just before.
+Opus v6 | 10c1.3 | δέ 'and' joins Socrates' answer to his own question.
+Opus v6 | 10c1.10 | The Greek has τι twice, εἴ τι γίγνεται ἤ τι πάσχει; Fowler has "anything" once for both verbs.
+Opus v6 | 10c5.0 | Ἔγωγε 'I (do)': the verb is understood from συγχωρεῖς 'do you agree'.
+Opus v6 | 10c6.1 | καί 'also': the loved thing too is one of these cases.
+Opus v6 | 10c7.2+10c7.3 | ὑπό του 'by someone': whoever loves it or acts on it.
+Opus v6 | 10c8.0+10c8.1 | πάνυ γε 'very much so', that is, 'certainly'.
+Opus v6 | 10c9.1 | τοῦτο 'this' has no noun; Fowler adds "case".
+Opus v6 | 10c9.2 | ἄρα 'then' draws the conclusion from what was agreed.
+Opus v6 | 10c9.3+10c9.4 | οὕτως ἔχει ὥσπερ 'holds thus, as', that is, 'is like'.
+Opus v6 | 10c9.6+10c9.7 | τὰ πρότερα 'the earlier things' has no noun; Fowler adds "ones".
+Opus v6 | 10c11.0 | Fowler makes the passive φιλεῖται 'it is loved' active, and so needs a subject.
+Opus v6 | 10c11.1 | The Greek leaves ἐστί understood.
+Opus v6 | 10d1.1 | τί δή 'what then?': δή presses the question.
+Opus v6 | 10d2.0+10d2.1 | ἄλλο τι (sc. ἤ) 'is it anything other than that …?' asks for a yes: "is it not" (Smyth 2652).
+Opus v6 | 10d4.0 | ἆρα marks a question (Smyth 2650); Fowler shows it with the question mark.
+Opus v6 | 10d4.1+10d4.2 | διὰ τοῦτο 'because of this' has no noun; Fowler adds "reason".
+Opus v6 | 10d4.7+10d4.8+10d4.9 | δι' ἄλλο τι 'because of something else' has no noun; Fowler adds "reason".
+Opus v6 | 10d5.1 | ἀλλά 'but': Οὔκ, ἀλλὰ διὰ τοῦτο 'no, but because of this'. Fowler has "No, for this reason".
+Opus v6 | 10d5.2+10d5.3 | διὰ τοῦτο 'because of this' has no noun; Fowler adds "reason".
+Opus v6 | 10d6.1 | ἄρα 'then' draws the conclusion from what Euthyphro has granted.
+Opus v6 | 10d6.5 | ἀλλ' οὐχ 'but not'; Fowler has only "not".
+Opus v6 | 10d7.1+10d7.2 | διὰ τοῦτο 'for this reason' takes up the ὅτι clause: 'but not because it is loved, for this reason is it holy'. English says this with "because" alone.
+Opus v6 | 10d7.4 | Fowler drops "it is" in the short second clause: "not holy because it is loved".
+Opus v6 | 10d9.0+10d9.1+10d9.2 | ἀλλὰ μὲν δή 'but surely', here simply 'but'.
+Opus v6 | 10d9.4 | γε 'at least' stresses the διότι clause: 'because it is loved, at least'.
+Opus v6 | 10d9.8 | ὑπὸ θεῶν 'by gods' stands in the because-clause; Fowler repeats it here as "by them".
+Opus v6 | 10d11.0+10d11.1+10d11.2 | πῶς γὰρ οὔ 'for how (could it) not (be)?', that is, 'of course'.
+Opus v6 | 10d12.6+10d12.7 | ὦ Εὐθύφρων 'O Euthyphro': Fowler leaves out the address.
+Opus v6 | 10d13.3 | ὡς σὺ λέγεις 'as you say': Fowler leaves out the clause.
+Opus v6 | 10d13.4 | ὡς σὺ λέγεις 'as you say': Fowler leaves out the clause.
+Opus v6 | 10d13.5 | ὡς σὺ λέγεις 'as you say': Fowler leaves out the clause.
+Opus v6 | 10e2.5+10e2.6 | διὰ τοῦτο 'for this reason' points ahead to the ὅτι clause: 'the holy is loved for this reason, that it is holy'. English says this with "because" alone.
+Opus v6 | 10e3.9+10e3.10 | ἦ γάρ 'is it not so?'; Fowler has the tag "are we not".
+Opus v6 | 10e5.2 | τὸ δέ γε θεοφιλές 'but the god-loved, for its part': γε marks the contrast with the holy.
+Opus v6 | 10e5.8 | αὐτῷ τούτῳ τῷ φιλεῖσθαι 'by this very being loved'; Fowler has "by reason of this love".
+Opus v6 | 10e6.4 | The infinitive depends on ὁμολογοῦμεν 'we agree' in the speech before; Fowler repeats "we are agreed".
+Opus v6 | 10e6.5 | ἀλλ' οὐχ 'but not'; Fowler has only "not".
+Opus v6 | 10e6.8 | The Greek has only θεοφιλές 'god-loved'; Fowler adds "it is".
+Opus v6 | 10e7.0+10e7.1 | διὰ τοῦτο 'for this reason' takes up the ὅτι clause: 'and not because it is god-loved, for this reason is it loved'. English says this with "because" alone.
+Opus v6 | 10e7.2 | The infinitive depends on ὁμολογοῦμεν 'we agree' in the speech before; Fowler repeats "we are agreed".
+Opus v6 | 10e8.0+10e8.1 | ἀληθῆ λέγεις 'you say true things'; Fowler has "Very true".
+Opus v6 | free:517+518 | Fowler's "that is" introduces his restatement; no Greek word stands behind it.
+Sonnet v6 | 10a1.3 | εἰσόμεθα 'we shall know' has no object in the Greek.
+Sonnet v6 | 10a1.5 | γάρ 'for' introduces the question Socrates asks him to consider.
+Sonnet v6 | 10a1.6+10a2.0 | τὸ τοιόνδε 'the following' has no noun; Fowler adds "question".
+Sonnet v6 | 10a2.1 | ἆρα marks a question (Smyth 2650); Fowler shows it by word order.
+Sonnet v6 | 10a3.3 | Fowler repeats ὑπὸ τῶν θεῶν 'by the gods' from the first question.
+Sonnet v6 | 10a6.0 | λέγομέν τι φερόμενον 'we speak of something carried'; Fowler speaks of the participles alone: "being carried".
+Sonnet v6 | 10a6.4 | καί 'and'; Fowler puts a comma between the pairs.
+Sonnet v6 | 10a6.8 | καί 'and'; Fowler puts a comma between the pairs.
+Sonnet v6 | 10a7.4 | πάντα τὰ τοιαῦτα 'all such things' has no noun; Fowler adds "expressions".
+Sonnet v6 | 10a7.5+10a7.6 | τὰ τοιαῦτα 'such things' has no noun; Fowler adds "expressions".
+Sonnet v6 | 10a8.0 | ἕτερα ἀλλήλων 'different from each other' has no subject and does not say in what respect; Fowler adds "the two parts" and "in meaning".
+Sonnet v6 | 10a9.1 | μοι 'to myself': μοι δοκῶ 'I seem to myself' is Fowler's "I think".
+Sonnet v6 | 10a10.4 | φιλούμενόν τί ἐστιν 'there is something loved'; Fowler recasts it as "we conceive of a thing being loved".
+Sonnet v6 | 10a11.0+10a11.1 | τὸ φιλοῦν 'the loving (one)' has no noun; Fowler adds "thing".
+Sonnet v6 | 10a12.0+10a12.1+10a12.2 | πῶς γὰρ οὔ 'for how (could it) not (be)?', that is, 'of course'.
+Sonnet v6 | 10b1.3 | πότερον 'which of the two' opens a question with two choices; Fowler marks it with "or".
+Sonnet v6 | 10b1.4+10b1.5 | τὸ φερόμενον 'the carried' has no noun; Fowler adds "thing".
+Sonnet v6 | 10b2.0 | φερόμενον 'carried' has no noun; Fowler adds "thing".
+Sonnet v6 | 10b2.3+10b2.4+10b2.5 | δι' ἄλλο τι 'because of something else' has no noun; Fowler adds "reason".
+Sonnet v6 | 10b3.1 | ἀλλά 'but': Οὔκ, ἀλλὰ διὰ τοῦτο 'no, but because of this'. Fowler has "No, for that reason".
+Sonnet v6 | 10b3.2+10b3.3 | διὰ τοῦτο 'because of this' has no noun; Fowler adds "reason".
+Sonnet v6 | 10b4.1+10b4.2 | τὸ ἀγόμενον 'the led' has no noun, and the predicate is understood: (sc. ἀγόμενόν ἐστιν) 'is a led thing'. Fowler adds "thing" and "is led".
+Sonnet v6 | 10b4.3 | δή 'then' marks the next step in the series.
+Sonnet v6 | 10b4.7+10b4.8 | τὸ ὁρώμενον 'the seen' has no noun, and the predicate is understood: (sc. ὁρώμενόν ἐστιν) 'is a seen thing'. Fowler adds "thing" and "is so".
+Sonnet v6 | 10b6.1 | πάνυ γε 'very much so': γε strengthens the assent. Fowler has "Certainly".
+Sonnet v6 | 10b7.3 | ὁρώμενον 'seen' has no noun; Fowler adds "thing".
+Sonnet v6 | 10b7.4 | γε 'at least' stresses ὁρώμενον 'a seen thing' (Smyth 2821).
+Sonnet v6 | 10b7.6+10b7.7 | διὰ τοῦτο 'for this reason' takes up the διότι clause: 'not because it is a seen thing, for this reason is it seen'. English says this with "because" alone.
+Sonnet v6 | 10b8.1+10b8.2 | τὸ ἐναντίον 'the opposite', used as an adverb: 'on the contrary'.
+Sonnet v6 | 10b8.5+10b8.6 | διὰ τοῦτο 'for this reason' takes up the διότι clause: 'because it is seen, for this reason (it is) a seen thing'. English says this with "because" alone.
+Sonnet v6 | 10b8.7 | ὁρώμενον 'seen' has no noun, and ἐστί is understood; Fowler adds "it is" and "thing".
+Sonnet v6 | 10b9.1 | ἀγόμενον 'led' has no noun; Fowler adds "thing".
+Sonnet v6 | 10b9.3+10b9.4 | διὰ τοῦτο 'for this reason' takes up the διότι clause: 'not because it is a led thing, for this reason is it led'. English says this with "because" alone.
+Sonnet v6 | 10b10.0+10b10.1 | διὰ τοῦτο 'for this reason' takes up the διότι clause: 'because it is led, for this reason (it is) a led thing'. English says this with "because" alone.
+Sonnet v6 | 10b10.2 | ἀγόμενον 'led' has no noun, and ἐστί is understood; Fowler adds "it is" and "thing".
+Sonnet v6 | 10b10.5 | φερόμενον 'carried' has no noun, and ἐστί is understood; Fowler adds "it is" and "thing".
+Sonnet v6 | 10b11.2 | φερόμενον 'carried' has no noun, and ἐστί is understood; Fowler adds "it is" and "thing".
+Sonnet v6 | 10b11.3 | ἆρα marks a question (Smyth 2650); Fowler shows it by word order.
+Sonnet v6 | 10c1.3 | δέ 'and' joins Socrates' answer to his own question.
+Sonnet v6 | 10c1.4 | βούλομαι δὲ τόδε 'I mean this': λέγειν is understood from ὃ βούλομαι λέγειν just before; Fowler repeats "to say".
+Sonnet v6 | 10c3.4 | πάσχον 'undergoing' has no noun; Fowler adds "thing".
+Sonnet v6 | 10c4.1 | πάσχον 'undergoing' has no noun; Fowler adds "thing".
+Sonnet v6 | 10c5.0 | Ἔγωγε 'I (do)': the verb is understood from συγχωρεῖς 'do you agree'.
+Sonnet v6 | 10c6.1 | καί 'also': the loved thing too is one of these cases.
+Sonnet v6 | 10c7.2+10c7.3 | ὑπό του 'by someone': whoever loves it or acts on it.
+Sonnet v6 | 10c8.1 | πάνυ γε 'very much so': γε strengthens the assent. Fowler has "Certainly".
+Sonnet v6 | 10c9.1 | τοῦτο 'this' has no noun; Fowler adds "case".
+Sonnet v6 | 10c9.2 | ἄρα 'then' draws the conclusion from what was agreed.
+Sonnet v6 | 10c9.3+10c9.4 | οὕτως ἔχει ὥσπερ 'holds thus, as', that is, 'is like'.
+Sonnet v6 | 10c9.6+10c9.7 | τὰ πρότερα 'the earlier things' has no noun; Fowler adds "ones".
+Sonnet v6 | 10c10.1 | φιλούμενον 'loved' has no noun; Fowler adds "thing".
+Sonnet v6 | 10c11.1 | φιλούμενον 'loved' has no noun, and ἐστί is understood; Fowler adds "it is" and "thing".
+Sonnet v6 | 10d1.2 | οὖν 'then' moves from the general case to the holy; Fowler has "Now".
+Sonnet v6 | 10d2.0+10d2.1 | ἄλλο τι (sc. ἤ) 'is it anything other than that …?' asks for a yes: "is it not" (Smyth 2652).
+Sonnet v6 | 10d4.0 | ἆρα marks a question (Smyth 2650); Fowler shows it with the question mark.
+Sonnet v6 | 10d4.1+10d4.2 | διὰ τοῦτο 'because of this' has no noun; Fowler adds "reason".
+Sonnet v6 | 10d4.7+10d4.8+10d4.9 | δι' ἄλλο τι 'because of something else' has no noun; Fowler adds "reason".
+Sonnet v6 | 10d5.1 | ἀλλά 'but': Οὔκ, ἀλλὰ διὰ τοῦτο 'no, but because of this'. Fowler has "No, for this reason".
+Sonnet v6 | 10d5.2+10d5.3 | διὰ τοῦτο 'because of this' has no noun; Fowler adds "reason".
+Sonnet v6 | 10d6.1 | ἄρα 'then' draws the conclusion from what Euthyphro has granted.
+Sonnet v6 | 10d6.5 | ἀλλ' οὐχ 'but not'; Fowler has only "not".
+Sonnet v6 | 10d7.1+10d7.2 | διὰ τοῦτο 'for this reason' takes up the ὅτι clause: 'but not because it is loved, for this reason is it holy'. English says this with "because" alone.
+Sonnet v6 | 10d7.4 | Fowler drops "it is" in the short second clause: "not holy because it is loved".
+Sonnet v6 | 10d9.1 | μέν has no answering δέ here; with ἀλλὰ … δή it means 'but surely'.
+Sonnet v6 | 10d9.2 | δή 'surely': ἀλλὰ μὲν δή 'but surely'. Fowler has "But".
+Sonnet v6 | 10d9.4 | γε 'at least' stresses the διότι clause: 'because it is loved, at least'.
+Sonnet v6 | 10d11.0+10d11.1+10d11.2 | πῶς γὰρ οὔ 'for how (could it) not (be)?', that is, 'of course'.
+Sonnet v6 | 10d12.6+10d12.7 | ὦ Εὐθύφρων 'O Euthyphro': Fowler leaves out the address.
+Sonnet v6 | 10d13.2 | θεοφιλές 'god-loved': the Greek repeats the predicate in the second clause; Fowler folds both clauses into "are not identical".
+Sonnet v6 | 10d13.3+10d13.4+10d13.5 | ὡς σὺ λέγεις 'as you say': Fowler leaves out the clause.
+Sonnet v6 | 10e2.3 | μέν 'on the one hand' sets the holy against the god-loved (τὸ δέ γε θεοφιλές, 10e5).
+Sonnet v6 | 10e2.5+10e2.6 | διὰ τοῦτο 'for this reason' points ahead to the ὅτι clause: 'the holy is loved for this reason, that it is holy'. English says this with "because" alone.
+Sonnet v6 | 10e3.9+10e3.10 | ἦ γάρ 'is it not so?'; Fowler has the tag "are we not".
+Sonnet v6 | 10e5.2 | τὸ δέ γε θεοφιλές 'but the god-loved, for its part': γε marks the contrast with the holy.
+Sonnet v6 | 10e5.8 | αὐτῷ τούτῳ τῷ φιλεῖσθαι 'by this very being loved'; Fowler has "by reason of this love".
+Sonnet v6 | 10e6.4 | The infinitive depends on ὁμολογοῦμεν 'we agree' in the speech before; Fowler repeats "we are agreed".
+Sonnet v6 | 10e6.5 | ἀλλ' οὐχ 'but not'; Fowler has only "not".
+Sonnet v6 | 10e6.8 | The Greek has only θεοφιλές 'god-loved'; Fowler adds "it is".
+Sonnet v6 | 10e7.0+10e7.1 | διὰ τοῦτο 'for this reason' takes up the ὅτι clause: 'and not because it is god-loved, for this reason is it loved'. English says this with "because" alone.
+Sonnet v6 | 10e8.1 | ἀληθῆ λέγεις 'you say true things': Fowler's "Very true" covers λέγεις too.
+Sonnet v6 | free:75+76+77 | Fowler adds the tag "do you not"; the Greek asks with μανθάνεις alone.
+Sonnet v6 | free:115 | Fowler adds "and" before "the two are different".
+Sonnet v6 | free:517+518 | Fowler's "that is" introduces his restatement; no Greek word stands behind it.
