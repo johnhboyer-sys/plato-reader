@@ -15,6 +15,9 @@ Then:
    (Smyth 2016a: the infinitive stands for the finite verb of the statement).
    A subject English adds stays Loose (his ὄντος ruling). In this passage:
    ὁμολογοίην … εἶναι (17b6) and πιστεύω … εἶναι (17c3).
+5. John's ruling, 2026-12-14: an English "the" with no Greek article behind it
+   is Loose ("the most shameless" for ἀναισχυντότατον). τἀληθῆ is crasis of τὰ
+   ἀληθῆ and keeps its "the". ὁπωστιοῦν "in the least" waits for the idiom ruling.
 
   python3 -I revise.py
 """
@@ -29,7 +32,8 @@ JOINS = [  # preposition + object phrase
     "17c8.0 17c8.1", "17c8.5 17c8.6", "17c8.7 17c8.8 17c9.0", "17d1.3 17d1.4",
     "17d2.3 17d2.4", "17d5.4 17d5.5 17d5.6 17d5.7 17d5.10 17d5.11", "18a1.1 18a1.2",
 ]
-THAT = {"17b6.4": 146, "17c3.2": 215}  # infinitive after a verb of saying or thinking -> its English "that"
+THAT = {"17b6.4": 146, "17c3.2": 215}
+THE = {"17b3.7": 84, "17c8.5": 282, "17d2.3": 324, "18a5.7": 427}  # "the" with no Greek article -> Loose  # infinitive after a verb of saying or thinking -> its English "that"
 
 
 def units_of(f):
@@ -105,6 +109,11 @@ def main():
                 assert i in u["loose"] or i in u["lit"], (k, u)
                 u["loose"] = [x for x in u["loose"] if x != i]
                 u["lit"] = sorted(set(u["lit"]) | {i})
+            if k in THE:
+                i = THE[k]
+                assert i in u["lit"], (k, u)
+                u["lit"] = [x for x in u["lit"] if x != i]
+                u["loose"] = sorted(set(u["loose"]) | {i})
 
     units.sort(key=lambda u: pos[u["g"][0]])
     seen = [k for u in units for k in u["g"]]

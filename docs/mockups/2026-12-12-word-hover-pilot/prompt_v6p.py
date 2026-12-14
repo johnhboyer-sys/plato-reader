@@ -7,14 +7,15 @@ Changes from v5p:
    English (his μὲν … δ' "but" at 17a1); ὦ with its vocative (his ὦ ἄνδρες "men").
 2. Rule 2: only a finite verb's person ending makes a pronoun Literal; the
    subject English gives a participle or infinitive is Loose (his ὄντος, 17b1).
-3. Rule 2a: the "that" English puts before an infinitive after a verb of saying
+3. Rule 1 (John, 2026-12-14): an English "the" with no Greek article behind
+   it is Loose ("the most shameless" for ἀναισχυντότατον).
+4. Rule 2a: the "that" English puts before an infinitive after a verb of saying
    or thinking is Literal for the infinitive (John, 2026-12-14; Smyth 2016a).
-4. Supplied is only for content with no Greek word behind it; English that
+5. Supplied is only for content with no Greek word behind it; English that
    spells out a word the Greek has is Loose (his "identity" for ἐμαυτοῦ, 17a3).
-5. A note on a particle with no English gives its sense, not a label.
+6. A note on a particle with no English gives its sense, not a label.
 
-Not yet in it, because John has not ruled: the evaluator's idiom proposal, and
-whether an English "the" with no Greek article is Literal or Loose.
+Not yet in it, because John has not ruled: the evaluator's idiom proposal.
 
   python3 -I prompt_v6p.py > prompt-v6p-ap17.txt
 """
@@ -40,6 +41,8 @@ SWAPS = [
 A word is in at most one of a unit's three lists."""),
     ("""the named subject is Loose for the verb (ἐστιν → Literal "is", Loose "the Good" in "the Good is the same").""",
      """the named subject is Loose for the verb (ἐστιν → Literal "is", Loose "the Good" in "the Good is the same"). Only a finite verb's person ending makes an English pronoun Literal. A participle or infinitive has none: the subject English gives it is Loose (ὄντος "I was" → "was" Literal, "I" Loose)."""),
+    ("""1. Article as possessive: when the translator renders the article as "our", "its" and so on, that word is Literal for the unit (τῶν πρακτῶν → "our actions").""",
+     """1. Article as possessive: when the translator renders the article as "our", "its" and so on, that word is Literal for the unit (τῶν πρακτῶν → "our actions"). An English "the" with no Greek article behind it is Loose for the unit it goes with: ἀναισχυντότατον "the most shameless" → "most shameless" Literal, "the" Loose; ἐν ἀγορᾷ "in the market place" → "the" Loose."""),
     ("""τοῦ σώματος "of the body" → Literal "of the body".""",
      """τοῦ σώματος "of the body" → Literal "of the body". The same holds for the "that" English puts before an infinitive after a verb of saying or thinking, where the infinitive stands for the finite verb of the statement: it is Literal for the infinitive (πιστεύω δίκαια εἶναι "I trust that what I say is just" → "that" and "is" Literal for εἶναι; the verb of saying or thinking takes no part of the clause)."""),
 ]
