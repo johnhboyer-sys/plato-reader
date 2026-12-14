@@ -41,6 +41,9 @@ def greek_rows(d):
             cut = out[0][1]
             text = text[cut:]
             for t in out: t[1] -= cut
+        for t in out:                                    # an opening bracket or quote: the live offset points at it, the word follows
+            if text[t[1]:t[1] + len(t[0])] != t[0] and text[t[1]:t[1] + 1] in "[⟨\"“‘(" and text[t[1] + 1:t[1] + 1 + len(t[0])] == t[0]:
+                t[1] += 1
         last = out[-1]
         if text[last[1]:last[1] + len(last[0])] != last[0]:
             assert text.endswith("-"), (ln, last)

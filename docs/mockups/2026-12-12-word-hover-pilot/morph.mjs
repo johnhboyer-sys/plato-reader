@@ -5,6 +5,7 @@
 //   curl -s https://plato-data.johnhboyer.com/Apology/book-01.json -o book-01.json
 //   curl -s https://plato-data.johnhboyer.com/Apology/analyses.json -o analyses.json
 //   node morph.mjs book-01.json analyses.json     # writes morph.json
+//   node morph.mjs crito.json crito-an.json cr43   # Crito cut: cr43.json -> morph-cr43.json
 //
 // morph.json: {token id: [card, ...]}, one card per headword, as the reader's
 // word popup groups them (shared/components/WordPopup.svelte), likely readings
@@ -14,10 +15,10 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { betaToGreek } from '../../../shared/lib/betacode.ts';
 import { classLine, withoutIndeclform } from '../../../shared/lib/popup-class.ts';
 
-const [bookPath, anPath] = process.argv.slice(2);
+const [bookPath, anPath, cutName] = process.argv.slice(2);
 const book = JSON.parse(readFileSync(bookPath, 'utf8'));
 const an = JSON.parse(readFileSync(anPath, 'utf8'));
-const cut = JSON.parse(readFileSync(new URL('./ap17.json', import.meta.url), 'utf8'));
+const cut = JSON.parse(readFileSync(new URL(`./${cutName || 'ap17'}.json`, import.meta.url), 'utf8'));
 const key = {};
 for (const s of book.segments) for (const l of s.greek) l.tokens.forEach((t, i) => { key[`${s.column}${l.n}.${i}`] = [t.t, t.k]; });
 const out = {}, missing = [];
@@ -41,5 +42,5 @@ for (const [id, form] of cut.greek) {
   const likely = all.filter(c => !c.u), less = all.filter(c => c.u);
   out[id] = likely.length && less.length ? [...likely, ...less] : all.map(c => ({ ...c, u: false }));
 }
-writeFileSync(new URL('./morph.json', import.meta.url), JSON.stringify(out, null, 0).replace(/\],"/g, '],\n"'));
+writeFileSync(new URL(cutName ? `./morph-${cutName}.json` : './morph.json', import.meta.url), JSON.stringify(out, null, 0).replace(/\],"/g, '],\n"'));
 console.log(Object.keys(out).length, 'of', cut.greek.length, 'tokens have analyses; missing:', missing.join(', ') || 'none');

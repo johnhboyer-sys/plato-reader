@@ -55,6 +55,7 @@ body { background: var(--bg); color: var(--ink); font-family: var(--text); }
   font-family: var(--sans); font-size: 13px; color: var(--faint); line-height: 1; }
 .gut.col-start { color: var(--red-ink); }
 .gut.est { font-style: italic; }
+.spk { font-variant: small-caps; letter-spacing: .04em; color: var(--red-ink); margin-right: .35em; user-select: none; }
 .greek .ln { display: block; line-height: 1.4; padding-block: 4px; padding-left: 1em; text-indent: -1em; }
 .eng p { margin: 0; line-height: 1.72; }
 .eng p + p { text-indent: 1.1em; }
@@ -276,6 +277,7 @@ document.getElementById('htitle').textContent = D.head.title;
 if (D.head.work) document.getElementById('work').textContent = D.head.work;
 document.getElementById('hsub').innerHTML = `<b>${D.head.bekker}</b> · English: ${D.head.translator}`;
 
+function spk(t) { const b = document.createElement('span'); b.className = 'spk'; b.textContent = t; return b; }
 // Greek: one block per Bekker line, tokens as spans at their offsets.
 const tokEls = {};
 for (const l of D.greek) {
@@ -283,6 +285,7 @@ for (const l of D.greek) {
   row.className = 'ln';
   row.dataset.n = l.id;
   row.dataset.label = l.label || '';
+  if (l.sp) row.append(spk(l.sp));         // speaker label of a dialogue turn: not a token
   let at = 0;
   l.toks.forEach(([t, o, idx]) => {
     if (o > at) row.append(l.text.slice(at, o));
@@ -298,7 +301,8 @@ for (const l of D.greek) {
 // English: words as spans; paragraphs at the stored offsets; tick anchors.
 let A = {}, e2g = {}, GR = [], SUP = {}, WHY = {}, FREE = {};
 const wordEls = [];
-const breaks = new Set(D.paras);
+const SPK = new Map(D.eturns || []);     // dialogue turns: a paragraph and a speaker label at each
+const breaks = new Set([...D.paras, ...SPK.keys()]);
 const ticks = new Map(D.ticks.map(t => [t[1], t]));
 let p = document.createElement('p');
 const re = /[A-Za-z’'-]+/g;
@@ -317,6 +321,7 @@ while ((m = re.exec(D.english))) {
   flushText(at, m.index);
   if (breaks.has(m.index) && m.index > 0) { eEl.append(p); p = document.createElement('p'); }
   if (ticks.has(m.index)) p.append(anchor(ticks.get(m.index)));
+  if (SPK.has(m.index)) p.append(spk(SPK.get(m.index)));
   const s = document.createElement('span');
   s.className = 'w'; s.textContent = m[0]; s.dataset.i = wi;
   s._o = m.index; s._e = m.index + m[0].length;

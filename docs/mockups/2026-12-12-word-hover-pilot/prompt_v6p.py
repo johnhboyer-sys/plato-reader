@@ -25,6 +25,7 @@ John has not reviewed.
 
 
   python3 -I prompt_v6p.py > prompt-v6p-ap17.txt
+  python3 -I prompt_v6p.py cr43 > prompt-v6p-cr43.txt   # the Crito, with speaker labels
 """
 import json, sys
 from pathlib import Path
@@ -64,10 +65,31 @@ for old, new in SWAPS:
     INSTRUCTIONS = INSTRUCTIONS.replace(old, new)
 
 
+TURNS = """This passage is a dialogue. In <greek_lines> and <english_text> each speaker's turn starts with a label in brackets, such as [ΣΩ.] and [Socrates.]. The labels are not tokens or words: align nothing to them."""
+
+
 def prompt(d, title):
-    return _p2(d, title).replace(V2, INSTRUCTIONS, 1)
+    """With speaker turns (cr43.json), the Greek lines and the English text show
+    each turn's label in brackets; the token and word lists stay unlabelled, so
+    word numbers do not change."""
+    p = _p2(d, title).replace(V2, INSTRUCTIONS, 1)
+    if not d.get("gturns"):
+        return p
+    sp = {ln: lab for ln, _, lab in d["gturns"]}
+    old_g = "\n".join(f"{k}: {v}" for k, v in d["lines"].items())
+    new_g = "\n".join(f"{k}: {'[' + sp[k] + '] ' if k in sp else ''}{v}" for k, v in d["lines"].items())
+    e, out, at = d["english"], [], 0
+    for o, lab in d["eturns"]:
+        out += [e[at:o], f"[{lab}] "]; at = o
+    new_e = "".join(out + [e[at:]])
+    assert p.count(old_g) == 1 and p.count(f"<english_text>\n{e}\n") == 1
+    p = p.replace(old_g, new_g).replace(f"<english_text>\n{e}\n", f"<english_text>\n{new_e}\n")
+    return p.replace(INSTRUCTIONS, INSTRUCTIONS + "\n\n" + TURNS, 1)
 
 
 if __name__ == "__main__":
     here = Path(__file__).parent
-    print(prompt(json.loads((here / "ap17.json").read_text()), "Plato, Apology 17a1–18a6"))
+    if sys.argv[1:] == ["cr43"]:
+        print(prompt(json.loads((here / "cr43.json").read_text()), "Plato, Crito 43a1–44b4"))
+    else:
+        print(prompt(json.loads((here / "ap17.json").read_text()), "Plato, Apology 17a1–18a6"))
