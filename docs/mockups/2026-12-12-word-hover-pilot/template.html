@@ -644,9 +644,9 @@ function showMorph(el) {                 // outside Correct mode: the pinned wor
     morphInto(box, [el.dataset.k]);
     const U = unitOf(el.dataset.k), why = U.map(k => WHY[k]).find(Boolean);
     const none = !U.some(k => (A[k] || []).length || GR.some(([g, e]) => g.includes(k) && e.length));
-    if (why && none) {
+    if (why) {                           // a unit left out of the English says why; any other note (an idiom's literal sense) shows as a note
       const d = document.createElement('div'); d.className = 'note';
-      const b = document.createElement('b'); b.textContent = 'Not in the English:'; d.append(b, ' ' + why); box.append(d);
+      const b = document.createElement('b'); b.textContent = none ? 'Not in the English:' : 'Note:'; d.append(b, ' ' + why); box.append(d);
     }
   }
   else if (el && el.classList.contains('w')) on = noteInto(box, +el.dataset.i);

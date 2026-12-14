@@ -12,14 +12,17 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 # Prompt v5p (2026-12-13) adds Supplied, a note on what it does, and "free" English.
-FILES = {"Opus v5": "out5s-ap17-claude-opus-5-5.json", "Sonnet v5": "out5s-ap17-claude-sonnet-5-5.json",
+FILES = {"Revised": "out-rev-ap17.json", "Opus v5": "out5s-ap17-claude-opus-5-5.json", "Sonnet v5": "out5s-ap17-claude-sonnet-5-5.json",
          "Opus v4": "out4s-ap17-claude-opus-5-5.json", "Sonnet v4": "out4s-ap17-claude-sonnet-5-5.json"}
 # The page's starting reading, "Opus 5.5": John reviewed in order from the v4
 # reading and had reached 17b1.6 on 2026-12-13 (48 of the first 62 tokens
 # corrected). Up to there the start stays Opus v4, so no unit he passed over
 # and accepted changes; after it, Opus v5. v5's notes on Greek the English
 # leaves out are shown throughout, since they change no ruling.
-BASE, OLD, NEW, FRONTIER = "Opus 5.5", ("Opus v4", "Sonnet v4"), ("Opus v5", "Sonnet v5"), "17b1.6"
+# Since 2026-12-14 the page starts from "Revised" (revise.py): Opus 5.5 with the
+# Smyth evaluation's readings, John's own rulings, and prepositions joined to
+# their object phrases. Dotted units are where Revised differs from Opus 5.5.
+BASE, MERGED, OLD, NEW, FRONTIER = "Revised", "Opus 5.5", ("Opus v4", "Sonnet v4"), ("Opus v5", "Sonnet v5"), "17b1.6"
 HEAD = {"work": "Apology", "where": "Opening", "num": "", "title": "Socrates’ preface: how he will speak",
         "bekker": "17a1–18a6", "translator": "H. N. Fowler, 1914", "scheme": "stephanus"}
 
@@ -64,7 +67,7 @@ def build():
                 lit[k] = sorted(set(x["lit"]))
                 sup[k] = sorted(set(x.get("sup") or []) - set(x["lit"]))
                 loose[k] = sorted(set(x["loose"]) - set(x["lit"]) - set(sup[k]))
-                if x.get("why") and (sup[k] or not (lit[k] or loose[k])): why[k] = x["why"]
+                if x.get("why") and (label == BASE or sup[k] or not (lit[k] or loose[k])): why[k] = x["why"]
         missing = [k for k in form if k not in lit]
         assert not missing, (label, "missing tokens", missing[:5])
         got[label] = (lit, loose, units)
@@ -77,17 +80,15 @@ def build():
     blit = {k: (o4l if old(k) else o5l)[k] for k in form}
     bloose = {k: (o4o if old(k) else o5o)[k] for k in form}
     bunits_ = [u for u in o4u if all(old(k) for k in u)] + [u for u in o5u if not any(old(k) for k in u)]
-    got[BASE] = (blit, bloose, bunits_)
-    sups[BASE] = {k: v for k, v in sups[NEW[0]].items() if not old(k)}
-    whys[BASE] = {k: v for k, v in whys[NEW[0]].items() if not old(k) or not (blit[k] or bloose[k])}
-    free[BASE] = free[NEW[0]]
+    got[MERGED] = (blit, bloose, bunits_)
+    sups[MERGED] = {k: v for k, v in sups[NEW[0]].items() if not old(k)}
+    whys[MERGED] = {k: v for k, v in whys[NEW[0]].items() if not old(k) or not (blit[k] or bloose[k])}
+    free[MERGED] = free[NEW[0]]
     aligns = {label: {k: v for k, v in lit.items() if v} for label, (lit, _, _) in got.items()}
     groups = {label: [[[k], sorted(set(lit[k]) | set(loose[k]) | set(sups[label].get(k, [])))] for k in loose if loose[k] or sups[label].get(k)]
               for label, (lit, loose, _) in got.items()}
     bl, bo, bunits = got[BASE]
-    (s4l, s4o, _), (s5l, s5o, _) = got[OLD[1]], got[NEW[1]]
-    ol = {k: (s4l if old(k) else s5l)[k] for k in form}
-    oo = {k: (s4o if old(k) else s5o)[k] for k in form}
+    ol, oo, _ = got[MERGED]
     unit_of = {k: u for u in bunits for k in u}
     todo, seen = [], set()
     for g, _ in d["greek"]:
@@ -96,7 +97,7 @@ def build():
         seen.add(u)
         if not all(bl.get(k) == ol.get(k) and bo.get(k) == oo.get(k) for k in u):
             todo.extend(u)
-    order = [BASE] + [l for l in FILES if l != BASE]
+    order = [BASE, MERGED] + [l for l in FILES if l != BASE]
     data = {"head": HEAD, "greek": greek_rows(d), "english": d["english"], "paras": [],
             "ticks": d["ticks"], "aligns": {l: aligns[l] for l in order}, "groups": {l: groups[l] for l in order},
             "units": [list(u) for u in bunits], "base": BASE, "sups": sups, "whys": whys, "free": free, "correct": {"todo": todo}, "morph": json.loads((HERE / "morph.json").read_text())}

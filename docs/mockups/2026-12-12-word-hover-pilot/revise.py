@@ -1,0 +1,103 @@
+"""Make the revised alignment, out-rev-ap17.json, in the aligners' own format.
+
+Start: the page's "Opus 5.5" reading (Opus v4 up to FRONTIER, Opus v5 after).
+Then:
+1. eval-ap17.json, the Smyth-based evaluation (2026-12-13): each of its units
+   replaces whatever the start had for those tokens. Its notes are kept even
+   where the unit has English, so idioms carry the literal Greek.
+2. John's corrections and joins on the review page (john-db, the 2026-12-13
+   snapshot, still equal to the live database on 2026-12-14) replace the
+   reading for every token he corrected.
+3. John's ruling, 2026-12-14: a preposition and its whole object phrase are one
+   unit. τε καί between two objects stays its own unit ("and").
+
+  python3 -I revise.py
+"""
+import json
+from pathlib import Path
+
+HERE = Path(__file__).parent
+FRONTIER = "17b1.6"
+JOINS = [  # preposition + object phrase
+    "17a1.7 17a1.8 17a2.0 17a2.1", "17a2.9 17a2.10", "17a5.8 17a5.9", "17a6.6 17a6.7",
+    "17b2.0 17b2.1", "17b6.2 17b6.3", "17c5.5 17c5.6", "17c7.3 17c7.4 17c7.5 17c7.6",
+    "17c8.0 17c8.1", "17c8.5 17c8.6", "17c8.7 17c8.8 17c9.0", "17d1.3 17d1.4",
+    "17d2.3 17d2.4", "17d5.4 17d5.5 17d5.6 17d5.7 17d5.10 17d5.11", "18a1.1 18a1.2",
+]
+
+
+def units_of(f):
+    return json.loads((HERE / f).read_text())
+
+
+def main():
+    d = json.loads((HERE / "ap17.json").read_text())
+    ids = [g for g, _ in d["greek"]]
+    pos = {g: i for i, g in enumerate(ids)}
+    old = lambda k: pos[k] <= pos[FRONTIER]
+    v4, v5 = units_of("out4s-ap17-claude-opus-5-5.json"), units_of("out5s-ap17-claude-opus-5-5.json")
+    why5 = {}
+    for x in v5["units"]:
+        for k in x["g"]:
+            if x.get("why"): why5[k] = x["why"]
+
+    def norm(x, g):
+        return {"g": list(g), "lit": sorted(set(x["lit"])), "loose": sorted(set(x["loose"])),
+                "sup": sorted(set(x.get("sup") or [])), "why": x.get("why") or ""}
+
+    units = []
+    for src, keep in ((v4, old), (v5, lambda k: not old(k))):
+        for x in src["units"]:
+            g = [k for k in x["g"] if k in pos and keep(k)]
+            if not g: continue
+            if len(g) < len([k for k in x["g"] if k in pos]):   # unit crosses the frontier: one unit per token
+                units += [norm(x, [k]) for k in g]
+            else:
+                units.append(norm(x, g))
+    for u in units:                                            # v5's notes on Greek with no English, before the frontier too
+        if not (u["lit"] or u["loose"] or u["sup"]) and not u["why"]:
+            u["why"] = next((why5[k] for k in u["g"] if k in why5), "")
+
+    ev = json.loads((HERE / "eval-ap17.json").read_text())
+    john = {}
+    for x in json.loads((HERE / "john-db/corrections-2026-12-13.json").read_text()):
+        c = x["data"]
+        john.setdefault(c["unit"], {"g": c["unit"].split("+"), "lit": c["lit"], "loose": c["loose"], "sup": c["sup"], "why": ""})
+    for j in john.values():                                    # a unit John left without English keeps the model's note
+        if not (j["lit"] or j["loose"] or j["sup"]):
+            j["why"] = next((u["why"] for u in units if set(u["g"]) & set(j["g"]) and u["why"]), "")
+    for e in ev + list(john.values()):
+        E, words = set(e["g"]), set(e["lit"]) | set(e["loose"]) | set(e["sup"])
+        out = []
+        for u in units:
+            if not E & set(u["g"]):
+                out.append(u); continue
+            rest = [k for k in u["g"] if k not in E]
+            if rest:
+                u = {**u, "g": rest, **{l: [i for i in u[l] if i not in words] for l in ("lit", "loose", "sup")}}
+                print("left over:", rest, {l: u[l] for l in ("lit", "loose", "sup")})
+                out.append(u)
+        out.append(norm(e, e["g"]))
+        units = out
+
+    for j in JOINS:
+        J = j.split()
+        hit = [u for u in units if set(u["g"]) & set(J)]
+        g = sorted({k for u in hit for k in u["g"]}, key=pos.get)
+        assert set(g) == set(J), (J, g)
+        m = {"g": g, **{l: sorted({i for u in hit for i in u[l]}) for l in ("lit", "loose", "sup")},
+             "why": "; ".join(dict.fromkeys(u["why"] for u in hit if u["why"]))}
+        for l in ("loose", "sup"):
+            m[l] = [i for i in m[l] if i not in m["lit"]]
+        m["sup"] = [i for i in m["sup"] if i not in m["loose"]]
+        units = [u for u in units if u not in hit] + [m]
+
+    units.sort(key=lambda u: pos[u["g"][0]])
+    seen = [k for u in units for k in u["g"]]
+    assert sorted(seen, key=pos.get) == ids and len(seen) == len(ids), "every token exactly once"
+    (HERE / "out-rev-ap17.json").write_text(json.dumps({"units": units, "free": v5.get("free") or []}, ensure_ascii=False, indent=0))
+    print(len(units), "units;", sum(1 for u in units if u["sup"]), "with Supplied;", sum(1 for u in units if u["why"]), "with notes")
+
+
+if __name__ == "__main__":
+    main()
