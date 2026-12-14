@@ -228,7 +228,8 @@
 },
 {
 "g": [
-"17a3.6"
+"17a3.6",
+"17a4.1"
 ],
 "lit": [
 30,
@@ -236,7 +237,7 @@
 ],
 "loose": [],
 "sup": [],
-"why": ""
+"why": "καίτοι … γε 'and yet' (Smyth 2893); γε stresses ἀληθές, 'true, at least'; the English has only 'and yet'"
 },
 {
 "g": [
@@ -250,15 +251,6 @@
 ],
 "sup": [],
 "why": ""
-},
-{
-"g": [
-"17a4.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "emphasis on \"true\" not expressed in English"
 },
 {
 "g": [
@@ -1323,7 +1315,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "emphasis not expressed in English"
+"why": "γε 'at any rate' (Smyth 2821): the truth, but not in speeches tricked out like theirs; not rendered"
 },
 {
 "g": [
@@ -1804,27 +1796,19 @@
 },
 {
 "g": [
-"17c6.0"
+"17c6.0",
+"17c6.1",
+"17c6.2"
 ],
 "lit": [
 251
 ],
 "loose": [],
 "sup": [],
-"why": ""
+"why": "καὶ μέντοι καί 'and what is more' (Smyth 2880); the English has only 'And'"
 },
 {
 "g": [
-"17c6.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "καὶ … μέντοι 'and moreover'; the English has only 'And'"
-},
-{
-"g": [
-"17c6.2",
 "17c6.3"
 ],
 "lit": [],
@@ -1832,7 +1816,7 @@
 256
 ],
 "sup": [],
-"why": "καὶ πάνυ 'very much indeed'; the English puts the force into 'urgently'"
+"why": "πάνυ 'very much'; the English puts its force into 'urgently'"
 },
 {
 "g": [
@@ -2700,7 +2684,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "emphasis not expressed in English"
+"why": "γε 'at least' (Smyth 2821): 'as it seems to me, at least'; not rendered"
 },
 {
 "g": [

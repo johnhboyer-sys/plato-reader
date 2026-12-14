@@ -24,6 +24,11 @@ Then:
    Loose; every idiom gets a note with its literal sense. Most idiom units came
    in with the evaluation; this adds ἔχει … οὑτωσί as one unit and the notes
    it lacked.
+7. John's particle rulings, 2026-12-14 (Smyth's combinations): καίτοι … γε is
+   one unit "and yet" (2893); καὶ μέντοι καί is one unit "And" (2880), with
+   πάνυ alone Loose "urgently"; δ' οὖν stays as it was (μὲν … δ' "but", οὖν with
+   a note, 2959). A γε with no English gets a note with its sense (2821), not
+   "emphasis not expressed".
 
   python3 -I revise.py
 """
@@ -48,6 +53,18 @@ IDIOM_NOTES = {
     "17d3.3": "ξένως ἔχω 'I am in a stranger's state': adverb with ἔχω for an adjective with εἰμί",
     "17d4.4": "τῷ ὄντι 'in what is': in reality",
     "18a4.7": "τὸν νοῦν προσέχειν 'to hold the mind to': pay attention",
+}
+REGROUP = [  # particle combinations; the groups must cover every unit they touch
+    {"g": ["17a3.6", "17a4.1"], "lit": [30, 31], "loose": [], "sup": [],
+     "why": "καίτοι … γε 'and yet' (Smyth 2893); γε stresses ἀληθές, 'true, at least'; the English has only 'and yet'"},
+    {"g": ["17c6.0", "17c6.1", "17c6.2"], "lit": [251], "loose": [], "sup": [],
+     "why": "καὶ μέντοι καί 'and what is more' (Smyth 2880); the English has only 'And'"},
+    {"g": ["17c6.3"], "lit": [], "loose": [256], "sup": [],
+     "why": "πάνυ 'very much'; the English puts its force into 'urgently'"},
+]
+PARTICLE_NOTES = {
+    "17b9.2": "γε 'at any rate' (Smyth 2821): the truth, but not in speeches tricked out like theirs; not rendered",
+    "18a2.3": "γε 'at least' (Smyth 2821): 'as it seems to me, at least'; not rendered",
 }
 THE = {"17b3.7": 84, "17c8.5": 282, "17d2.3": 324, "18a5.7": 427}  # "the" with no Greek article -> Loose  # infinitive after a verb of saying or thinking -> its English "that"
 
@@ -138,6 +155,16 @@ def main():
         for k in u["g"]:
             if k in IDIOM_NOTES:
                 u["why"] = IDIOM_NOTES[k]
+
+    new = {k for r in REGROUP for k in r["g"]}
+    hit = [u for u in units if set(u["g"]) & new]
+    assert {k for u in hit for k in u["g"]} == new, "a regroup leaves part of a unit behind"
+    units = [u for u in units if u not in hit] + [dict(r) for r in REGROUP]
+    for u in units:
+        for k in u["g"]:
+            if k in PARTICLE_NOTES:
+                assert not (u["lit"] or u["loose"] or u["sup"]), (k, u)
+                u["why"] = PARTICLE_NOTES[k]
 
     units.sort(key=lambda u: pos[u["g"][0]])
     seen = [k for u in units for k in u["g"]]

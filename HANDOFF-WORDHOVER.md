@@ -4,7 +4,7 @@ Track: Greek ↔ English word hover for Plato, starting with a pilot that tests 
 
 The pilot lives in `docs/mockups/2026-12-12-word-hover-pilot/`.
 
-## State (2026-12-12)
+## State (2026-12-14)
 
 - **Passage:** Apology 17a1–18a6, from Ὅτι μὲν ὑμεῖς to τἀληθῆ λέγειν. 314 Greek tokens, 441 words of Fowler (Loeb, 1914), the reader's primary translation. It is continuous speech, so it tests the method without speaker turns.
 - **Cut:** `ap17.json`, made once by `prep.py` from the live `Apology/book-01.json`. It is committed: Fowler is public domain, and the Greek is already in `corpus/greek/`. Every alignment and correction points at its word numbers, so **never re-cut it**.
@@ -28,7 +28,14 @@ The pilot lives in `docs/mockups/2026-12-12-word-hover-pilot/`.
 - **John's idiom ruling, 2026-12-14 (the evaluator's proposal, all four parts):** an idiom is one unit, except for words in it with their own English; its standard English equivalent is Literal; English that recasts it with neighbouring words is Loose; every idiom gets a note with its literal sense, even when it has English. In Revised: ἔχει … οὑτωσί joined (Loose "the fact is that") and notes added to ὀλίγου, ὁπωστιοῦν, γεγονώς, ξένως, τῷ ὄντι, προσέχειν. In prompt v6p as unit rule 6 and a third case for "why". In the Yours view a model note does not show on a token John has corrected; his own note does.
 - **v6p is complete and not yet run.** Its examples come from 17a1–18a6, so a run there is no fair test.
 - **John's impression on finishing the Apology review (2026-12-14):** the models aligned this passage better than they did Aristotle, probably because Plato's sentences are less compressed and elliptical. Not yet measured: the scoring should check it.
-- **John finished the Apology review on 2026-12-14** (snapshot `john-db/*-2026-12-14b.json`; `john_reading.py` → `john-ap17.json`, his reading as one file). A Fable agent reviewed it (`review-john-ap17.md`, `.json`): 14 problems. At his word the clear ones were written to his saved rows the same evening: ὑπὸ τῶν ἐμῶν κατηγόρων joined (rows and unit rows), γεγονώς "I" Loose, "to" off τοῦτο (18a4), "is" Supplied on ῥήτορος and off λέγειν (18a5–6), notes on ten idioms and ὑπ' αὐτῶν, and the μὰ Δία note ("no, by Zeus"). Left to him: τι "little" Loose, "bankers" and "conduct" Supplied, three joins outside his unit rules, the second "that" at 17d5, the γε notes and the particle questions. The 14b snapshot is the record of his rows before these edits.
+- **John finished the Apology review on 2026-12-14** (snapshot `john-db/*-2026-12-14b.json`; `john_reading.py` → `john-ap17.json`, his reading as one file). A Fable agent reviewed it (`review-john-ap17.md`, `.json`): 14 problems. At his word the clear ones were written to his saved rows the same evening: ὑπὸ τῶν ἐμῶν κατηγόρων joined (rows and unit rows), γεγονώς "I" Loose, "to" off τοῦτο (18a4), "is" Supplied on ῥήτορος and off λέγειν (18a5–6), notes on ten idioms and ὑπ' αὐτῶν, and the μὰ Δία note ("no, by Zeus"). The 14b snapshot is the record of his rows before these edits; `john-db/*-2026-12-14c.json` is them after.
+- **The last judgment calls, settled by John on 2026-12-14 and written to his rows at his word** (45 writes in one call, each read back; snapshot after: `john-db/*-2026-12-14d.json`; `john_reading.py 2026-12-14d` → `john-ap17.json`, 253 units, 239 his):
+  - τι (17b7) "little" Literal; "bankers" Loose for ἐπὶ τῶν τραπεζῶν, with a note; "conduct" (17b3) stays Supplied.
+  - Split: ἔτη | ἑβδομήκοντα; τοῖς … ὀνόμασιν "with the words" | ἐπιτυχοῦσιν "that happen to occur", Supplied "to me", with a note; ἀναισχυντότατον | εἶναι, εἶναι with no English and the note "'to be' implied". He had joined the last because Fowler implies "to be"; the note now carries that.
+  - The second "that" at 17d5 (ἐν ἐκείνῃ τῇ φωνῇ … τῷ τρόπῳ) Supplied, with a note.
+  - Particles (Smyth's combinations): καίτοι … γε one unit "and yet" (2893); καὶ μέντοι καί one unit "And" (2880), πάνυ alone Loose "urgently"; δ' οὖν stays as it was (μὲν … δ' "but", οὖν with its note, 2959); the γε notes at 17b9 and 18a2 give the sense "at any rate", "at least" (2821). μήτε … μήτε he had joined himself.
+  - In Revised as `revise.py` step 7 and in v6p as unit rule 7 and the wider correlatives rule 4 (μήτε … μήτε, οὔτε … οὔτε, εἴτε … εἴτε). Revised stays the pre-review base the page starts from (256 units); `john-ap17.json` is the final reading. Page republished the same evening ("Revised: particle rulings").
+  - Still open: answers that carry words over from the question, and answer formulas. John is unsure. The Crito run will show how often they come up.
 - **Order of work (John, 2026-12-14):** finish reviewing 17a1–18a6 first; then test v6p on a proper turn-based dialogue.
 - **The dialogue test is cut and ready:** Crito 43a1–44b4, Fowler, 369 tokens, 477 words, 25 speaker turns (`prep_crito.py` → `cr43.json`, committed; never re-cut). `morph.mjs … cr43` makes `morph-cr43.json`. `prompt_v6p.py cr43` labels each turn in the Greek lines and English text ([ΣΩ.], [Socrates.]) and tells the aligner the labels are not tokens or words. `build_crito.py` writes `page-cr43/` from `out6-cr43-claude-{opus,sonnet}-5-5.json`, with speaker labels on both sides (the template shows them only when the data has turns, so the Apology page is unchanged). The live Crito offsets point at an opening bracket or quote before a word ([τῶν ἀγγέλων], "Ὦ); `greek_rows` steps past it. Not yet run, and its page needs a new artifact with its own database.
 - **John reviewed on 2026-12-14 from Revised:** snapshot `john-db/*-2026-12-14.json` (140 corrections through 17c3, 13 unit rows, 2 notes) taken before the republish that day.
@@ -36,8 +43,8 @@ The pilot lives in `docs/mockups/2026-12-12-word-hover-pilot/`.
 
 ## Next
 
-1. John reviews the page in Correct mode, from the Revised reading.
-2. When he is done, snapshot `corrections` and `units` into `john-db/` and score Opus and Sonnet against him, with Aristotle's I.3 scorer as the model.
+1. Score Opus and Sonnet (v4 and v5) against `john-ap17.json`, with Aristotle's I.3 scorer as the model, and check John's impression that Plato aligned better than Aristotle.
+2. Run Opus and Sonnet on v6p for the Crito (`cr43`), build `page-cr43/`, and publish it as a new artifact with its own database.
 3. Compare with Aristotle: are the error kinds the same? Does Fowler need rulings Ostwald did not (vocatives such as ὦ ἄνδρες Ἀθηναῖοι, the oath μὰ Δία, particles such as γε and δήπου)?
 4. Prompt v5 (Supplied as its own label, more pair units) is planned on the Aristotle track. Test it here too when it exists.
 

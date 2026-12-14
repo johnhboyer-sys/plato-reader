@@ -79,35 +79,15 @@
 },
 {
 "g": [
-"17a1.7"
-],
-"lit": [
-8
-],
-"loose": [],
-"sup": [],
-"why": "",
-"src": "john"
-},
-{
-"g": [
+"17a1.7",
 "17a1.8",
+"17a2.0",
 "17a2.1"
 ],
 "lit": [
+8,
+9,
 10
-],
-"loose": [],
-"sup": [],
-"why": "",
-"src": "john"
-},
-{
-"g": [
-"17a2.0"
-],
-"lit": [
-9
 ],
 "loose": [],
 "sup": [],
@@ -185,7 +165,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "",
+"why": "ὑπ' αὐτῶν 'by them', under their influence; left out, \"did they talk\" names them",
 "src": "john"
 },
 {
@@ -197,7 +177,7 @@
 ],
 "loose": [],
 "sup": [],
-"why": "",
+"why": "ὀλίγου (δεῖν) 'by a little': almost",
 "src": "john"
 },
 {
@@ -267,7 +247,8 @@
 },
 {
 "g": [
-"17a3.6"
+"17a3.6",
+"17a4.1"
 ],
 "lit": [
 30,
@@ -275,7 +256,7 @@
 ],
 "loose": [],
 "sup": [],
-"why": "",
+"why": "καίτοι … γε 'and yet' (Smyth 2893); γε stresses ἀληθές, 'true, at least'; the English has only 'and yet'",
 "src": "john"
 },
 {
@@ -290,16 +271,6 @@
 ],
 "sup": [],
 "why": "",
-"src": "revised"
-},
-{
-"g": [
-"17a4.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "emphasis on \"true\" not expressed in English",
 "src": "revised"
 },
 {
@@ -790,7 +761,7 @@
 ],
 "loose": [],
 "sup": [],
-"why": "",
+"why": "ὁπωστιοῦν 'in any way whatever'; with μηδ', 'not in the least'",
 "src": "john"
 },
 {
@@ -889,8 +860,7 @@
 },
 {
 "g": [
-"17b3.7",
-"17b4.0"
+"17b3.7"
 ],
 "lit": [
 85,
@@ -903,6 +873,16 @@
 87
 ],
 "why": "",
+"src": "john"
+},
+{
+"g": [
+"17b4.0"
+],
+"lit": [],
+"loose": [],
+"sup": [],
+"why": "εἶναι 'to be': implied in 'thought it … the most shameless part'; not rendered",
 "src": "john"
 },
 {
@@ -1252,12 +1232,12 @@
 "g": [
 "17b7.3"
 ],
-"lit": [],
-"loose": [
+"lit": [
 162
 ],
+"loose": [],
 "sup": [],
-"why": "",
+"why": "τι 'something': ἤ τι ἢ οὐδέν, 'either something or nothing', in English 'little or nothing'",
 "src": "john"
 },
 {
@@ -1394,7 +1374,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "The exclamation \"by Zeus\" has been omitted.",
+"why": "Oath 'no, by Zeus' (μά is negative), strengthening the οὐ; omitted from the translation.",
 "src": "john"
 },
 {
@@ -1444,7 +1424,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "emphasis not expressed in English",
+"why": "γε 'at any rate' (Smyth 2821): the truth, but not in speeches tricked out like theirs; not rendered",
 "src": "revised"
 },
 {
@@ -1607,13 +1587,23 @@
 {
 "g": [
 "17c2.2",
-"17c2.3",
 "17c2.4"
 ],
 "lit": [
 203,
 204,
-205,
+205
+],
+"loose": [],
+"sup": [],
+"why": "",
+"src": "john"
+},
+{
+"g": [
+"17c2.3"
+],
+"lit": [
 206,
 207,
 208,
@@ -1624,7 +1614,7 @@
 210,
 211
 ],
-"why": "",
+"why": "τοῖς ἐπιτυχοῦσιν 'the chance (words)', those that happen along; 'to me' names whom they occur to",
 "src": "john"
 },
 {
@@ -1937,29 +1927,20 @@
 },
 {
 "g": [
-"17c6.0"
+"17c6.0",
+"17c6.1",
+"17c6.2"
 ],
 "lit": [
 251
 ],
 "loose": [],
 "sup": [],
-"why": "",
+"why": "καὶ μέντοι καί 'and what is more' (Smyth 2880); the English has only 'And'",
 "src": "john"
 },
 {
 "g": [
-"17c6.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "καὶ … μέντοι 'and moreover'; the English has only 'And'",
-"src": "revised"
-},
-{
-"g": [
-"17c6.2",
 "17c6.3"
 ],
 "lit": [],
@@ -1967,8 +1948,8 @@
 256
 ],
 "sup": [],
-"why": "καὶ πάνυ 'very much indeed'; the English puts the force into 'urgently'",
-"src": "revised"
+"why": "πάνυ 'very much'; the English puts its force into 'urgently'",
+"src": "john"
 },
 {
 "g": [
@@ -2206,11 +2187,11 @@
 286,
 288
 ],
-"loose": [],
-"sup": [
+"loose": [
 287
 ],
-"why": "",
+"sup": [],
+"why": "τράπεζαι 'tables': the money-changers' tables in the agora; 'bankers' spells this out",
 "src": "john"
 },
 {
@@ -2360,7 +2341,7 @@
 314
 ],
 "sup": [],
-"why": "",
+"why": "ἔχει οὑτωσί 'it stands thus', οὑτωσί pointing ahead: in English 'the fact is that'",
 "src": "john"
 },
 {
@@ -2446,11 +2427,9 @@
 },
 {
 "g": [
-"17d2.6",
-"17d3.0"
+"17d2.6"
 ],
 "lit": [
-329,
 330
 ],
 "loose": [],
@@ -2464,12 +2443,24 @@
 ],
 "lit": [
 326,
-327,
 328
 ],
 "loose": [
+327,
 331
 ],
+"sup": [],
+"why": "ἔτη γεγονώς 'having been born … years': … years old",
+"src": "john"
+},
+{
+"g": [
+"17d3.0"
+],
+"lit": [
+329
+],
+"loose": [],
 "sup": [],
 "why": "",
 "src": "john"
@@ -2509,7 +2500,7 @@
 335
 ],
 "sup": [],
-"why": "",
+"why": "ξένως ἔχω 'I am in a stranger's state': adverb with ἔχω for an adjective with εἰμί",
 "src": "john"
 },
 {
@@ -2641,7 +2632,7 @@
 ],
 "loose": [],
 "sup": [],
-"why": "",
+"why": "ἐτύγχανον ὤν 'happened to be', here simply 'were'",
 "src": "john"
 },
 {
@@ -2719,12 +2710,13 @@
 362,
 363,
 364,
-366,
 367
 ],
 "loose": [],
-"sup": [],
-"why": "",
+"sup": [
+366
+],
+"why": "'that' before 'manner' repeated from 'that dialect'",
 "src": "john"
 },
 {
@@ -2794,7 +2786,7 @@
 375
 ],
 "sup": [],
-"why": "",
+"why": "καὶ δὴ καί 'and in particular': applies the comparison to the present case; the English has 'so'",
 "src": "john"
 },
 {
@@ -2882,7 +2874,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "emphasis not expressed in English",
+"why": "γε 'at least' (Smyth 2821): 'as it seems to me, at least'; not rendered",
 "src": "revised"
 },
 {
@@ -3086,9 +3078,7 @@
 415
 ],
 "loose": [],
-"sup": [
-414
-],
+"sup": [],
 "why": "",
 "src": "john"
 },
@@ -3151,7 +3141,7 @@
 ],
 "loose": [],
 "sup": [],
-"why": "",
+"why": "τὸν νοῦν προσέχειν 'to hold the mind to': pay attention",
 "src": "john"
 },
 {
@@ -3296,7 +3286,8 @@
 ],
 "loose": [],
 "sup": [
-435
+435,
+436
 ],
 "why": "",
 "src": "john"
@@ -3322,9 +3313,7 @@
 437,
 438
 ],
-"loose": [
-436
-],
+"loose": [],
 "sup": [],
 "why": "",
 "src": "john"
