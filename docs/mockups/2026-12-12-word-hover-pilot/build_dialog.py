@@ -1,8 +1,11 @@
-"""Build the Crito review page (cr43.json, the turn-based test of prompt v6p)
-from template.html and the aligner outputs. The page shows each turn's speaker
-on both sides; the labels are not tokens or words.
+"""Build a dialogue review page (the turn-based tests of prompt v6p) from
+template.html and the aligner outputs. The page shows each turn's speaker on
+both sides, mid-line where a turn starts mid-line; the labels are not tokens
+or words.
 
-  python3 -I build_crito.py        # writes page-cr43/index.html (gitignored)
+  python3 -I build_dialog.py cr43    # Crito 43a-44b: writes page-cr43/index.html (gitignored)
+  python3 -I build_dialog.py eu10    # Euthyphro 10a-e: page-eu10/
+  python3 -I build_dialog.py io530   # Ion 530a-531b: page-io530/
 
 Every unit starts at BASE's reading. Dotted units are those where BASE and
 OTHER disagree.
@@ -14,14 +17,25 @@ sys.path.insert(0, str(Path(__file__).parent))
 from build import greek_rows
 
 HERE = Path(__file__).parent
-FILES = {"Opus v6": "out6-cr43-claude-opus-5-5.json", "Sonnet v6": "out6-cr43-claude-sonnet-5-5.json"}
 BASE, OTHER = "Opus v6", "Sonnet v6"
-HEAD = {"work": "Crito", "where": "Opening", "num": "", "title": "Crito at dawn: the ship and the dream",
-        "bekker": "43a1–44b4", "translator": "H. N. Fowler, 1914", "scheme": "stephanus"}
+CUTS = {
+    "cr43": {"work": "Crito", "where": "Opening", "num": "", "title": "Crito at dawn: the ship and the dream",
+             "bekker": "43a1–44b4", "translator": "H. N. Fowler, 1914", "scheme": "stephanus",
+             "page": "Crito 43a–44b", "desc": "the opening of Plato's Crito"},
+    "eu10": {"work": "Euthyphro", "where": "", "num": "", "title": "Loved because holy, or holy because loved?",
+             "bekker": "10a1–10e8", "translator": "H. N. Fowler, 1914", "scheme": "stephanus",
+             "page": "Euthyphro 10a–10e", "desc": "Plato's Euthyphro 10a–10e"},
+    "io530": {"work": "Ion", "where": "Opening", "num": "", "title": "Ion back from Epidaurus: Homer and Hesiod",
+              "bekker": "530a1–531b10", "translator": "W. R. M. Lamb, 1925", "scheme": "stephanus",
+              "page": "Ion 530a–531b", "desc": "the opening of Plato's Ion"},
+}
 
 
-def build(files=FILES):
-    d = json.loads((HERE / "cr43.json").read_text())
+def build(cut, files=None):
+    C = CUTS[cut]
+    HEAD = {k: v for k, v in C.items() if k not in ("page", "desc")}
+    files = files or {"Opus v6": f"out6-{cut}-claude-opus-5-5.json", "Sonnet v6": f"out6-{cut}-claude-sonnet-5-5.json"}
+    d = json.loads((HERE / f"{cut}.json").read_text())
     form = dict(d["greek"])
     got, sups, whys, free = {}, {}, {}, {}
     for label, f in files.items():
@@ -57,17 +71,22 @@ def build(files=FILES):
         if not all(bl.get(k) == ol.get(k) and bo.get(k) == oo.get(k) for k in u):
             todo.extend(u)
     rows = greek_rows(d)
-    sp = {ln: lab for ln, o, lab in d["gturns"]}
-    assert all(o == 0 for _, o, _ in d["gturns"]), "a Greek turn starts mid-line"
+    sps = {}
+    for ln, o, lab in d["gturns"]:
+        sps.setdefault(ln, []).append([o, lab])
     for r in rows:
-        if r["id"] in sp: r["sp"] = sp[r["id"]]
+        if r["id"] in sps:
+            orig = d["lines"][r["id"]]                  # greek_rows may drop a hyphenated word's tail from the front
+            shift = len(orig) - len(r["text"]) if orig.endswith(r["text"]) else 0
+            r["sps"] = sorted([o - shift, lab] for o, lab in sps[r["id"]])
+            assert all(0 <= o <= len(r["text"]) for o, _ in r["sps"]), (r["id"], r["sps"])
     order = [base] + [l for l in got if l != base]
     data = {"head": HEAD, "greek": rows, "english": d["english"], "paras": [], "eturns": d["eturns"],
             "ticks": d["ticks"], "aligns": {l: aligns[l] for l in order}, "groups": {l: groups[l] for l in order},
             "units": [list(u) for u in bunits], "base": base, "sups": sups, "whys": whys, "free": free,
-            "correct": {"todo": todo}, "morph": json.loads((HERE / "morph-cr43.json").read_text())}
-    out = HERE / "page-cr43"; out.mkdir(exist_ok=True)
-    html = (HERE / "template.html").read_text().replace("<title>Word Hover, NE I.1</title>", "<title>Alignment Review, Crito 43a–44b</title>\n<meta name=\"claude:search\" content=\"A word-by-word alignment review page for the opening of Plato's Crito, a dialogue in short speaker turns: Greek on the left, an English translation on the right. Pointing at a word lights its partners in the other language; a correction mode lets the editor mark English words as literal, loose or supplied for each Greek word and saves each click.\">")
+            "correct": {"todo": todo}, "morph": json.loads((HERE / f"morph-{cut}.json").read_text())}
+    out = HERE / f"page-{cut}"; out.mkdir(exist_ok=True)
+    html = (HERE / "template.html").read_text().replace("<title>Word Hover, NE I.1</title>", f"<title>Alignment Review, {C['page']}</title>\n<meta name=\"claude:search\" content=\"A word-by-word alignment review page for {C['desc']}, a dialogue in short speaker turns: Greek on the left, an English translation on the right. Pointing at a word lights its partners in the other language; a correction mode lets the editor mark English words as literal, loose or supplied for each Greek word and saves each click.\">")
     (out / "index.html").write_text(html.replace("__DATA__", json.dumps(data, ensure_ascii=False)))
     for l in order:
         print(l, 'units with Supplied:', len({unit_of.get(k, (k,)) for k in sups[l]}), '· free entries:', len(free[l]))
@@ -75,4 +94,4 @@ def build(files=FILES):
 
 
 if __name__ == "__main__":
-    build()
+    build(sys.argv[1])

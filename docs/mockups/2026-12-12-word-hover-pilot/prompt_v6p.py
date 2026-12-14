@@ -30,6 +30,8 @@ John has not reviewed.
 
   python3 -I prompt_v6p.py > prompt-v6p-ap17.txt
   python3 -I prompt_v6p.py cr43 > prompt-v6p-cr43.txt   # the Crito, with speaker labels
+  python3 -I prompt_v6p.py eu10 > prompt-v6p-eu10.txt   # Euthyphro 10a-e (prep_dialog.py)
+  python3 -I prompt_v6p.py io530 > prompt-v6p-io530.txt # Ion 530a-531b
 """
 import json, sys
 from pathlib import Path
@@ -80,9 +82,16 @@ def prompt(d, title):
     p = _p2(d, title).replace(V2, INSTRUCTIONS, 1)
     if not d.get("gturns"):
         return p
-    sp = {ln: lab for ln, _, lab in d["gturns"]}
+    sp = {}
+    for ln, o, lab in d["gturns"]:
+        sp.setdefault(ln, []).append((o, lab))
+
+    def labelled(ln, v):                 # a label at its offset; a turn can start mid-line (the Ion)
+        for o, lab in sorted(sp.get(ln, []), reverse=True):
+            v = v[:o] + f"[{lab.lstrip('—')}] " + v[o:]
+        return v
     old_g = "\n".join(f"{k}: {v}" for k, v in d["lines"].items())
-    new_g = "\n".join(f"{k}: {'[' + sp[k] + '] ' if k in sp else ''}{v}" for k, v in d["lines"].items())
+    new_g = "\n".join(f"{k}: {labelled(k, v)}" for k, v in d["lines"].items())
     e, out, at = d["english"], [], 0
     for o, lab in d["eturns"]:
         out += [e[at:o], f"[{lab}] "]; at = o
@@ -96,5 +105,8 @@ if __name__ == "__main__":
     here = Path(__file__).parent
     if sys.argv[1:] == ["cr43"]:
         print(prompt(json.loads((here / "cr43.json").read_text()), "Plato, Crito 43a1–44b4"))
+    elif sys.argv[1:]:                   # a prep_dialog.py cut: eu10, io530
+        d = json.loads((here / f"{sys.argv[1]}.json").read_text())
+        print(prompt(d, d["title"]))
     else:
         print(prompt(json.loads((here / "ap17.json").read_text()), "Plato, Apology 17a1–18a6"))

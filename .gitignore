@@ -23,4 +23,4 @@ __pycache__/
 # Word-hover pilot: the built review page (it embeds the whole cut; rebuild with build.py)
 docs/mockups/2026-12-12-word-hover-pilot/page/
 docs/mockups/2026-12-12-word-hover-pilot/smyth-cache/
-docs/mockups/2026-12-12-word-hover-pilot/page-cr43/
+docs/mockups/2026-12-12-word-hover-pilot/page-*/

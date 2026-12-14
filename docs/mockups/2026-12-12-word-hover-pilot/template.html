@@ -285,16 +285,25 @@ for (const l of D.greek) {
   row.className = 'ln';
   row.dataset.n = l.id;
   row.dataset.label = l.label || '';
-  if (l.sp) row.append(spk(l.sp));         // speaker label of a dialogue turn: not a token
+  // speaker labels of dialogue turns, at their offsets in the line: not tokens
+  const sps = (l.sps || (l.sp ? [[0, l.sp]] : [])).slice();
+  const text = (a, b) => {                 // the line's text from a to b, with any labels that fall in it
+    while (sps.length && sps[0][0] <= b) {
+      const [o, lab] = sps.shift();
+      if (o > a) { row.append(l.text.slice(a, o)); a = o; }
+      row.append(spk(lab));
+    }
+    if (b > a) row.append(l.text.slice(a, b));
+  };
   let at = 0;
   l.toks.forEach(([t, o, idx]) => {
-    if (o > at) row.append(l.text.slice(at, o));
+    text(at, o);
     const s = document.createElement('span');
     const k = l.id + '.' + idx;
     s.className = 'tok'; s.textContent = t; s.dataset.k = k; s.tabIndex = 0;
     tokEls[k] = s; row.append(s); at = o + t.length;
   });
-  if (at < l.text.length) row.append(l.text.slice(at));
+  text(at, l.text.length);
   gEl.append(row);
 }
 

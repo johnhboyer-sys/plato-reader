@@ -6,6 +6,7 @@
 //   curl -s https://plato-data.johnhboyer.com/Apology/analyses.json -o analyses.json
 //   node morph.mjs book-01.json analyses.json     # writes morph.json
 //   node morph.mjs crito.json crito-an.json cr43   # Crito cut: cr43.json -> morph-cr43.json
+//   node morph.mjs euth.json euth-an.json eu10     # prep_dialog.py cuts: eu10, io530
 //
 // morph.json: {token id: [card, ...]}, one card per headword, as the reader's
 // word popup groups them (shared/components/WordPopup.svelte), likely readings
