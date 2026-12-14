@@ -30,6 +30,11 @@ Then:
    a note, 2959). A γε with no English gets a note with its sense (2821), not
    "emphasis not expressed".
 
+8. John's note style, 2026-12-14 (the common scholarly convention): Greek
+   bare; its meaning in single quotes; Fowler's English in double quotes; sc.
+   for a word the Greek leaves understood; (Smyth N). STYLE restyles each note
+   that broke it, and fails if the note it expects has changed.
+
   python3 -I revise.py
 """
 import json
@@ -65,6 +70,54 @@ REGROUP = [  # particle combinations; the groups must cover every unit they touc
 PARTICLE_NOTES = {
     "17b9.2": "γε 'at any rate' (Smyth 2821): the truth, but not in speeches tricked out like theirs; not rendered",
     "18a2.3": "γε 'at least' (Smyth 2821): 'as it seems to me, at least'; not rendered",
+}
+STYLE = {  # John's note style (2026-12-14): Greek bare, its meaning in single quotes, Fowler's English in double quotes, sc. for an understood word
+    '17a2.7': ("καὶ αὐτός 'I myself too'; 'for my part' is the English for it",
+               'καὶ αὐτός \'I myself too\'; "for my part" is the English for it'),
+    '17a2.9': ('"by them" left out; "did they talk" names the agents',
+               'ὑπ\' αὐτῶν \'by them\' left out; "did they talk" names the agents'),
+    '17a3.0': ("ὀλίγου (δεῖν) 'by a little': almost",
+               "ὀλίγου (sc. δεῖν) 'by a little', that is, 'almost'"),
+    '17a3.6': ("καίτοι … γε 'and yet' (Smyth 2893); γε stresses ἀληθές, 'true, at least'; the English has only 'and yet'",
+               'καίτοι … γε \'and yet\' (Smyth 2893); γε stresses ἀληθές, \'true, at least\'; the English has only "and yet"'),
+    '17a4.2': ("ὡς ἔπος εἰπεῖν 'so to speak' softens οὐδέν: 'nothing, so to speak' becomes 'hardly a word'",
+               'ὡς ἔπος εἰπεῖν \'so to speak\' softens οὐδέν: \'nothing, so to speak\' becomes "hardly a word"'),
+    '17a4.5': ("οὐδέν 'nothing'; with ὡς ἔπος εἰπεῖν it becomes 'hardly a'",
+               'οὐδέν \'nothing\'; with ὡς ἔπος εἰπεῖν it becomes "hardly a"'),
+    '17a5.0': ("genitive with ἐθαύμασα, 'at them'; the English names them only in 'they told'",
+               'genitive with ἐθαύμασα, \'at them\'; the English names them only in "they told"'),
+    '17a5.7': ('"this one" not repeated; the dash introduces the lie',
+               "τοῦτο 'this' not rendered; the dash introduces the lie"),
+    '17a5.8': ("ἐν ᾧ 'in which' (the lie in which they said); the English turns it into 'when'",
+               'ἐν ᾧ \'in which\' (the lie in which they said); the English turns it into "when"'),
+    '17b4.0': ('"to be" dropped after "thought it"',
+               'εἶναι \'to be\' implied in "thought it … the most shameless part"; not rendered'),
+    '17b7.3': ("τι 'something': ἤ τι ἢ οὐδέν, 'either something or nothing', is the English idiom 'little or nothing'",
+               'τι \'something\': ἤ τι ἢ οὐδέν, \'either something or nothing\', is the English idiom "little or nothing"'),
+    '17b8.0': ("πᾶσαν 'all', 'the whole truth'; the English uses the set phrase 'nothing but the truth'",
+               'πᾶσαν \'all\', \'the whole truth\'; the English uses the set phrase "nothing but the truth"'),
+    '17c2.2': ("'to me' names whom the words occur to",
+               '"to me" names whom the words occur to'),
+    '17c4.9': ('"one of" turns the age into a person',
+               '"one of" turns the age into a person'),
+    '17c6.0': ("καὶ μέντοι καί 'and what is more' (Smyth 2880); the English has only 'And'",
+               'καὶ μέντοι καί \'and what is more\' (Smyth 2880); the English has only "And"'),
+    '17c6.3': ("πάνυ 'very much'; the English puts its force into 'urgently'",
+               'πάνυ \'very much\'; the English puts its force into "urgently"'),
+    '17c6.7': ('"this" anticipates the request; the English goes straight to it',
+               "τοῦτο 'this' anticipates the request; the English goes straight to it"),
+    '17d1.5': ("ἔχει οὑτωσί 'it stands thus', οὑτωσί pointing ahead: in English 'the fact is that'",
+               'ἔχει οὑτωσί \'it stands thus\', οὑτωσί pointing ahead: in English "the fact is that"'),
+    '17d2.7': ("ἔτη γεγονώς 'having been born … years': … years old",
+               "ἔτη γεγονώς 'having been born … years', that is, '… years old'"),
+    '17d4.4': ("τῷ ὄντι 'in what is': in reality",
+               "τῷ ὄντι 'in what is', that is, 'in reality'"),
+    '18a1.4': ("καὶ δὴ καί 'and so in particular': applies the comparison to the present case; the English has 'so'",
+               'καὶ δὴ καί \'and so in particular\': applies the comparison to the present case; the English has "so"'),
+    '18a2.1': ("'one' stands for the request",
+               '"one" stands for the request'),
+    '18a4.7': ("τὸν νοῦν προσέχειν 'to hold the mind to': pay attention",
+               "τὸν νοῦν προσέχειν 'to hold the mind to', that is, 'pay attention'"),
 }
 THE = {"17b3.7": 84, "17c8.5": 282, "17d2.3": 324, "18a5.7": 427}  # "the" with no Greek article -> Loose  # infinitive after a verb of saying or thinking -> its English "that"
 
@@ -165,6 +218,12 @@ def main():
             if k in PARTICLE_NOTES:
                 assert not (u["lit"] or u["loose"] or u["sup"]), (k, u)
                 u["why"] = PARTICLE_NOTES[k]
+
+    for u in units:                                            # step 8: the note style
+        if u["g"][0] in STYLE:
+            was, now = STYLE[u["g"][0]]
+            assert u["why"] == was, (u["g"], u["why"])
+            u["why"] = now
 
     units.sort(key=lambda u: pos[u["g"][0]])
     seen = [k for u in units for k in u["g"]]
