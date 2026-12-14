@@ -10,6 +10,11 @@ Then:
    reading for every token he corrected.
 3. John's ruling, 2026-12-14: a preposition and its whole object phrase are one
    unit. τε καί between two objects stays its own unit ("and").
+4. John's ruling, 2026-12-14: the "that" English puts before an infinitive
+   after a verb of saying or thinking goes with the infinitive, Literal
+   (Smyth 2016a: the infinitive stands for the finite verb of the statement).
+   A subject English adds stays Loose (his ὄντος ruling). In this passage:
+   ὁμολογοίην … εἶναι (17b6) and πιστεύω … εἶναι (17c3).
 
   python3 -I revise.py
 """
@@ -24,6 +29,7 @@ JOINS = [  # preposition + object phrase
     "17c8.0 17c8.1", "17c8.5 17c8.6", "17c8.7 17c8.8 17c9.0", "17d1.3 17d1.4",
     "17d2.3 17d2.4", "17d5.4 17d5.5 17d5.6 17d5.7 17d5.10 17d5.11", "18a1.1 18a1.2",
 ]
+THAT = {"17b6.4": 146, "17c3.2": 215}  # infinitive after a verb of saying or thinking -> its English "that"
 
 
 def units_of(f):
@@ -91,6 +97,14 @@ def main():
             m[l] = [i for i in m[l] if i not in m["lit"]]
         m["sup"] = [i for i in m["sup"] if i not in m["loose"]]
         units = [u for u in units if u not in hit] + [m]
+
+    for u in units:
+        for k in u["g"]:
+            if k in THAT:
+                i = THAT[k]
+                assert i in u["loose"] or i in u["lit"], (k, u)
+                u["loose"] = [x for x in u["loose"] if x != i]
+                u["lit"] = sorted(set(u["lit"]) | {i})
 
     units.sort(key=lambda u: pos[u["g"][0]])
     seen = [k for u in units for k in u["g"]]

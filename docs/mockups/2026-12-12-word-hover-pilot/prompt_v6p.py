@@ -1,0 +1,58 @@
+"""Prompt v6p: v5p with John's rulings that the 2026-12-13 Smyth evaluation
+(eval-ap17.md) found both models missing, and his two rulings of 2026-12-14.
+
+Changes from v5p:
+1. Units: a preposition with its whole object phrase (John, 2026-12-14);
+   correlatives μέν … δέ, τε … καί, ἤ … ἤ as one unit taking the connective's
+   English (his μὲν … δ' "but" at 17a1); ὦ with its vocative (his ὦ ἄνδρες "men").
+2. Rule 2: only a finite verb's person ending makes a pronoun Literal; the
+   subject English gives a participle or infinitive is Loose (his ὄντος, 17b1).
+3. Rule 2a: the "that" English puts before an infinitive after a verb of saying
+   or thinking is Literal for the infinitive (John, 2026-12-14; Smyth 2016a).
+4. Supplied is only for content with no Greek word behind it; English that
+   spells out a word the Greek has is Loose (his "identity" for ἐμαυτοῦ, 17a3).
+5. A note on a particle with no English gives its sense, not a label.
+
+Not yet in it, because John has not ruled: the evaluator's idiom proposal, and
+whether an English "the" with no Greek article is Literal or Loose.
+
+  python3 -I prompt_v6p.py > prompt-v6p-ap17.txt
+"""
+import json, sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from prompt_v5p import INSTRUCTIONS as V5P
+from prompt_v2 import prompt as _p2, INSTRUCTIONS as V2  # noqa: F401
+
+SWAPS = [
+    ("""WORK IN UNITS. A unit is usually one Greek token. Two kinds of unit join tokens:""",
+     """WORK IN UNITS. A unit is usually one Greek token. These units join tokens:"""),
+    ("""2. A pair whose meaning belongs to the pair, such as concessive εἰ … καί "although" (Smyth 2369, 2375).""",
+     """2. A pair whose meaning belongs to the pair, such as concessive εἰ … καί "although" (Smyth 2369, 2375).
+3. A preposition with its whole object phrase: ὑπ' ἐμοῦ, ἐν ἀγορᾷ, ὑπὸ τῶν ἐμῶν κατηγόρων "by my accusers". Where τε καί joins two objects of one preposition, τε καί stays a unit of its own.
+4. Correlatives: μέν … δέ, τε … καί and ἤ … ἤ are one unit, and the unit takes the English of the connective ("but", "and", "or"). A μέν with no δέ is a unit of its own.
+5. ὦ with its vocative: ὦ ἄνδρες "men"."""),
+    ("""- "sup" (Supplied): English words with no Greek word behind them""",
+     """- "sup" (Supplied): only English words with no Greek word behind them"""),
+    ("""A word is in at most one of a unit's three lists.""",
+     """English that spells out the sense of a Greek word that is there is Loose for that word, not Supplied: "my own identity" for ἐμαυτοῦ → "my own" Literal, "identity" Loose. When a particle has no English, its note gives the particle's sense ("but at any rate", "and moreover"), not a label such as "connective".
+A word is in at most one of a unit's three lists."""),
+    ("""the named subject is Loose for the verb (ἐστιν → Literal "is", Loose "the Good" in "the Good is the same").""",
+     """the named subject is Loose for the verb (ἐστιν → Literal "is", Loose "the Good" in "the Good is the same"). Only a finite verb's person ending makes an English pronoun Literal. A participle or infinitive has none: the subject English gives it is Loose (ὄντος "I was" → "was" Literal, "I" Loose)."""),
+    ("""τοῦ σώματος "of the body" → Literal "of the body".""",
+     """τοῦ σώματος "of the body" → Literal "of the body". The same holds for the "that" English puts before an infinitive after a verb of saying or thinking, where the infinitive stands for the finite verb of the statement: it is Literal for the infinitive (πιστεύω δίκαια εἶναι "I trust that what I say is just" → "that" and "is" Literal for εἶναι; the verb of saying or thinking takes no part of the clause)."""),
+]
+INSTRUCTIONS = V5P
+for old, new in SWAPS:
+    assert INSTRUCTIONS.count(old) == 1, old[:60]
+    INSTRUCTIONS = INSTRUCTIONS.replace(old, new)
+
+
+def prompt(d, title):
+    return _p2(d, title).replace(V2, INSTRUCTIONS, 1)
+
+
+if __name__ == "__main__":
+    here = Path(__file__).parent
+    print(prompt(json.loads((here / "ap17.json").read_text()), "Plato, Apology 17a1–18a6"))
