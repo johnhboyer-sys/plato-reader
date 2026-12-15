@@ -6,7 +6,7 @@
 
 - **ὑπακοῦσαι "let in"** (43a6): LSJ II.1 "of porters, answer a knock at the door … Cri. 43a"; Ast I *fores aperio, intromitto*, citing this sentence.
 - **τῆς ἑτέρας "tomorrow"** (44a6): LSJ "τῆς ἑτέρας (sc. ἡμέρας) on the morrow, Pl. Cri. 44a".
-- **κινδυνεύεις "perhaps"** (44a7): Ast II, κινδυνεύειν of what is likely (*veri simile est, videtur*), citing this passage; LSJ II gives "it may be, possibly".
+- **κινδυνεύεις "perhaps"** (44a7): Ast II, κινδυνεύειν of what is likely (*veri simile est, videtur*), citing this passage; LSJ: "to express chance, i.e. what may possibly or probably happen".
 - **ὅπως "that"** (43a5) after θαυμάζω: LSJ ὅπως II, introducing the substance of a statement after verbs of perceiving, "that, how".
 - **εἰ "because"** (43b11) after ἀγανακτεῖν: Ast VI, εἰ with the force of ὅτι, chiefly after θαυμάζειν; this passage cited. ("because" is near "that"; your call.)
 - **ηὐδαιμόνισα "thought … happy"** (43b7): Ast I *beatum iudico* 'judge happy', this passage cited; "thought that you were happy" is that sense spelt out.

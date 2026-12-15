@@ -102,7 +102,7 @@ def lookup(word, cite=None, short=False):
                 for c in lsj_cites(t, abbr, page):
                     print(f"{name} cites this passage: …{c}")
             if not short or name == "Middle Liddell":
-                print(f"{name}: {t[:3000]}{' …' if len(t) > 3000 else ''}")
+                print(f"{name}: {t}")
     d = ast(word)
     if not d or d.get("error") or not d.get("token"):
         print("Ast: no entry" + (f" ({d.get('error')})" if d and d.get("error") else ""))

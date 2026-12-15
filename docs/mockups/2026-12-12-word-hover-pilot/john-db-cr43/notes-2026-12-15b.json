@@ -1,0 +1,29 @@
+[
+ {
+  "id": "43a5.1",
+  "data": {
+   "at": "2026-12-15T19:53:11.663Z",
+   "unit": "43a5.1",
+   "why": "ὅπως 'how' introduces what he wonders at; the translator gives \"that\".",
+   "word": "ὅπως"
+  }
+ },
+ {
+  "id": "43a8.5",
+  "data": {
+   "at": "2026-12-15T20:08:58.892Z",
+   "unit": "43a8.5",
+   "why": "εὐεργέτηται 'he has been benefited' is passive; the translator makes it active, \"I have done something for him\".",
+   "word": "εὐεργέτηται"
+  }
+ },
+ {
+  "id": "43a9.1",
+  "data": {
+   "at": "2026-12-15T20:12:58.242Z",
+   "unit": "43a9.1",
+   "why": "δέ 'and' links the question to what was said; untranslated.",
+   "word": "δὲ"
+  }
+ }
+]
