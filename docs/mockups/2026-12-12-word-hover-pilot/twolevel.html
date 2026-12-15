@@ -46,6 +46,12 @@ main{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1f
 /* Style e: coloured word, phrase underlined in the same colour; no fill, so it cannot be mistaken for the parse */
 body[data-s=e] .ph{text-decoration:underline 2px var(--wc);text-underline-offset:5px;text-decoration-skip-ink:none}
 body[data-s=e] .wd{color:var(--wc)}
+/* Emphasis on the linked word, for style e */
+body[data-s=e][data-em=bold] .wd{text-shadow:.45px 0 0 currentColor,-.45px 0 0 currentColor}
+body[data-s=e][data-em=tint] .wd{background:color-mix(in srgb,var(--wc) 16%,transparent)}
+body[data-s=e][data-em=tint] #gr .wd.act{background:var(--fill)}
+body[data-s=e][data-em=line] .ph{text-decoration-thickness:1.5px}
+body[data-s=e][data-em=line] .wd{text-decoration:underline 4px var(--wc);text-underline-offset:5px;text-decoration-skip-ink:none}
 #en{line-height:1.85}
 .w{cursor:pointer;border-radius:3px;padding:1px 1px;transition:background .12s,color .12s}
 .w.on-none{opacity:1}
@@ -79,6 +85,7 @@ body[data-s=d] .wd{background:var(--hl)}
  <p>Apology 17a, Fowler. Hover or tap a word, Greek or English. The phrase it belongs to and the word's own English light up in two different ways. Tapping a Greek word also opens its parse, with the site's own fill on the word.</p>
  <div class="bar" id="site"><b>Site</b><button id="site-plato" data-v="plato">Plato</button><button id="site-aristotle" data-v="aristotle">Aristotle</button></div>
  <div class="bar" id="sty"><b>Style</b></div>
+ <div class="bar" id="emph"><b>Emphasis</b><button id="em-none" data-v="none">Red only</button><button id="em-bold" data-v="bold">Red + bolder</button><button id="em-tint" data-v="tint">Red + pale red tint</button><button id="em-line" data-v="line">Red + heavier underline</button></div>
  <div class="bar" id="wcol"><b>Word colour</b><button id="wc-red" data-v="red">Red (chosen)</button><button id="wc-acc" data-v="acc">Site accent</button><button id="wc-comp" data-v="comp">Complement</button></div>
  <div class="bar" id="try"><b>Try</b></div>
 </header>
@@ -117,10 +124,11 @@ const put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 sty.insertAdjacentHTML("beforeend",STY.map(([k,n])=>`<button id="s-${k}" data-v="${k}">${esc(n)}</button>`).join(""));
 const wcBar=document.getElementById("wcol");
 const toggle=(bar,attr,key,def)=>{const set=v=>{document.body.dataset[attr]=v;bar.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));put(key,v);
-    if(attr==="s")wcBar.hidden=v!=="e"};
+    if(attr==="s"){wcBar.hidden=v!=="e";document.getElementById("emph").hidden=v!=="e"}};
   bar.addEventListener("click",e=>{const b=e.target.closest("button");if(b)set(b.dataset.v)});set(get(key,def))};
 toggle(document.getElementById("site"),"site","tl-site","plato");
 toggle(wcBar,"wc","tl-wc2","red");
+toggle(document.getElementById("emph"),"em","tl-em","tint");
 toggle(sty,"s","tl-style3","e");
 
 // Try chips: the phrases, selecting their first word with English
