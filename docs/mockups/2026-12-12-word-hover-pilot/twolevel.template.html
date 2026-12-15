@@ -13,13 +13,13 @@
 /* The two readers' own colours and fonts (shared/styles/global.css on each repo's main). */
 body[data-site=plato]{--bg:light-dark(#e4e7ea,#14181e);--paper:light-dark(#f3f4f6,#1a1f26);--ink:light-dark(#12161c,#e6e9ee);
  --mid:light-dark(#59616c,#98a1ad);--line:light-dark(#c8ced6,#2d343d);--fill:light-dark(#d9e2f4,#26355a);
- --acc:light-dark(#23479b,#8eaaf0);--comp:light-dark(#8a3a22,#e0947a);
+ --acc:light-dark(#23479b,#8eaaf0);--comp:light-dark(#8a3a22,#e0947a);--rd:light-dark(#a3241b,#f08a82);
  --gkf:"Gentium Book Plus",Georgia,serif;--enf:"Gentium Book Plus",Georgia,serif;--sans:Geologica,system-ui,sans-serif}
 body[data-site=aristotle]{--bg:light-dark(#f3efe6,#181511);--paper:light-dark(#faf8f3,#211d18);--ink:light-dark(#1a1814,#e9e2d4);
  --mid:light-dark(#5a5550,#b6ac9b);--line:light-dark(#d8d0c4,#3a332a);--fill:light-dark(#ffe0b2,#4a3c22);
- --acc:light-dark(#7a4e2d,#cf9d68);--comp:light-dark(#23479b,#8eaaf0);
+ --acc:light-dark(#7a4e2d,#cf9d68);--comp:light-dark(#23479b,#8eaaf0);--rd:light-dark(#b22323,#f08a82);
  --gkf:Cardo,Georgia,serif;--enf:"EB Garamond",Georgia,serif;--sans:system-ui,sans-serif}
-body[data-wc=acc]{--wc:var(--acc)}body[data-wc=comp]{--wc:var(--comp)}
+body[data-wc=red]{--wc:var(--rd)}body[data-wc=acc]{--wc:var(--acc)}body[data-wc=comp]{--wc:var(--comp)}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--enf);overflow-x:clip}
 .band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 header{padding-block:28px 8px;max-width:1240px;margin:auto}
@@ -79,7 +79,7 @@ body[data-s=d] .wd{background:var(--hl)}
  <p>Apology 17a, Fowler. Hover or tap a word, Greek or English. The phrase it belongs to and the word's own English light up in two different ways. Tapping a Greek word also opens its parse, with the site's own fill on the word.</p>
  <div class="bar" id="site"><b>Site</b><button id="site-plato" data-v="plato">Plato</button><button id="site-aristotle" data-v="aristotle">Aristotle</button></div>
  <div class="bar" id="sty"><b>Style</b></div>
- <div class="bar" id="wcol"><b>Word colour</b><button id="wc-acc" data-v="acc">Site accent</button><button id="wc-comp" data-v="comp">Complement</button></div>
+ <div class="bar" id="wcol"><b>Word colour</b><button id="wc-red" data-v="red">Red (chosen)</button><button id="wc-acc" data-v="acc">Site accent</button><button id="wc-comp" data-v="comp">Complement</button></div>
  <div class="bar" id="try"><b>Try</b></div>
 </header>
 <main class="band">
@@ -91,7 +91,7 @@ body[data-s=d] .wd{background:var(--hl)}
 <script>
 {
 const D=/*DATA*/null;
-const STY=[["e","Coloured word, underlined phrase"],["a","Red phrase, highlighted word"],["b","Highlighted phrase, red word"],["c","Underlined phrase, highlighted word"],["d","Two shades"]];
+const STY=[["e","Red word, underlined phrase (chosen)"],["a","Red phrase, highlighted word"],["b","Highlighted phrase, red word"],["c","Underlined phrase, highlighted word"],["d","Two shades"]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const gtext={};D.lines.forEach(([,ts])=>ts.forEach(([t,w])=>gtext[t]=w));
 const order=Object.keys(gtext);
@@ -120,8 +120,8 @@ const toggle=(bar,attr,key,def)=>{const set=v=>{document.body.dataset[attr]=v;ba
     if(attr==="s")wcBar.hidden=v!=="e"};
   bar.addEventListener("click",e=>{const b=e.target.closest("button");if(b)set(b.dataset.v)});set(get(key,def))};
 toggle(document.getElementById("site"),"site","tl-site","plato");
-toggle(wcBar,"wc","tl-wc","comp");
-toggle(sty,"s","tl-style2","e");
+toggle(wcBar,"wc","tl-wc2","red");
+toggle(sty,"s","tl-style3","e");
 
 // Try chips: the phrases, selecting their first word with English
 const span=g=>{const ix=g.map(t=>order.indexOf(t)).sort((a,b)=>a-b);let out=[];ix.forEach((x,k)=>{if(k&&x>ix[k-1]+1)out.push("…");out.push(gtext[order[x]])});return out.join(" ")};
