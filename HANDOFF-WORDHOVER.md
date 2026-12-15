@@ -4,7 +4,7 @@ Track: Greek ↔ English word hover for Plato, starting with a pilot that tests 
 
 The pilot lives in `docs/mockups/2026-12-12-word-hover-pilot/`.
 
-## State (2026-12-14)
+## State (2026-12-15)
 
 - **Passage:** Apology 17a1–18a6, from Ὅτι μὲν ὑμεῖς to τἀληθῆ λέγειν. 314 Greek tokens, 441 words of Fowler (Loeb, 1914), the reader's primary translation. It is continuous speech, so it tests the method without speaker turns.
 - **Cut:** `ap17.json`, made once by `prep.py` from the live `Apology/book-01.json`. It is committed: Fowler is public domain, and the Greek is already in `corpus/greek/`. Every alignment and correction points at its word numbers, so **never re-cut it**.
@@ -54,6 +54,7 @@ The pilot lives in `docs/mockups/2026-12-12-word-hover-pilot/`.
 
 ## Next
 
+0. **Start here (2026-12-15): build a grammar-based guide for the aligners.** John's plan, in a fresh session: `docs/mockups/2026-12-12-word-hover-pilot/GUIDE-BRIEF.md`. It sets his Literal test (within the standard range of renderings = Literal), a construction table from Smyth, Smyth as a lookup, a code checker, a judge on flagged units only, and a fair test before scaling. The participle and adjective rules wait on it. The Euthyphro is reviewed except the 10e5.8–10e7.2 units.
 1. John reviews the Euthyphro and Ion pages. Snapshot each page's store, write a scorer from `score_ap17.py` (gold = Opus v6 + his corrections and units), and score Sonnet against the bar. If it passes, scale up as he chooses.
 2. The Crito (`cr43`) is cut and ready but not run; run it only if John asks.
 3. Compare with Aristotle: are the error kinds the same? Does Fowler need rulings Ostwald did not (vocatives such as ὦ ἄνδρες Ἀθηναῖοι, the oath μὰ Δία, particles such as γε and δήπου)?
