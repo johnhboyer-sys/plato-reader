@@ -56,7 +56,12 @@ Considered and not proposed:
 ## 3. Grammars
 
 - **Smyth** and **Goodwin, *Moods and Tenses*** are in the `grammars` repo as section files (`data/smyth/sections.jsonl`, `data/goodwin-gmt/sections.jsonl`), with a construction-to-Smyth table from the Perseus treebank guidelines (`data/smyth/constructions.json`, CC BY-SA). Faster than `smyth.py`, which reads the website.
-- **Cambridge Grammar** (2019): John's copy is a scan with an English-only OCR layer, so the Greek in that layer is garbage. Re-OCR'd with Tesseract (`grc+eng`, 300 dpi) to `/home/user/cgcg/ocr/pNNN.txt`, in this container and outside git. The Greek comes through with accents and breathings; the article τῇ sometimes reads as "TH". Cite it by section. It lists the range of renderings John's test needs, for example:
+- **Cambridge Grammar** (2019): John's copy is a scan with an English-only OCR layer, so the Greek in that layer is garbage. Two OCRs, both in this container and outside git:
+  - **History Genie** (John's, 2026-12-15; `.docx`, text at `/home/user/cgcg/hg/cgcg-hg.txt`): clean on 734 of 856 pages, including short words (οἱ, αἱ, οἵ τε), arrows (→26.16) and tables. On 122 pages it wrote the Greek as LaTeX and lost information: breathings became accents (ἡ as `\acute{\eta}`) and some letters dropped.
+  - **Tesseract** (`grc+eng`, 300 dpi; `/home/user/cgcg/ocr/pNNN.txt`): long Greek good; short Greek words often read as Latin letters (οἱ as "oi"), arrows lost or read as "4".
+  - **Merged:** `/home/user/cgcg/cgcg-best.txt`, History Genie's page where it is clean, Tesseract's for the 122 LaTeX pages; each page headed `=== page N (source)`. Check short Greek words and cross-references on a Tesseract page against the image.
+
+  Cite it by section. It lists the range of renderings John's test needs, for example:
   - 52.46: οἱ ἀπόντες "the absent ones, absentees, those who are/were absent".
   - 28.24 and note 1: τὸ ἀγαθόν "the good thing, goodness"; τὰ ἀγαθά "the things that are good"; "a relative clause often conveys such senses well". This supports making "which is" and "thing" Literal in the rows the brief lists.
 
