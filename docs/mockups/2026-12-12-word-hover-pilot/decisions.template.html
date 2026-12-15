@@ -1,0 +1,143 @@
+<title>Table decisions</title>
+<meta name="claude:search" content="Twenty-two decisions on a Greek–English alignment guide for Plato, each explained with its passage: the Greek and H. N. Fowler's English with the words in question marked, the current Literal, Loose or Supplied call, what Smyth and the Cambridge Grammar say, what would change, and a recommendation. The reader picks an answer and adds a note for each, and the answers are saved.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Geologica:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#e4e7ea,#14181e);--paper:light-dark(#f3f4f6,#1a1f26);--ink:light-dark(#12161c,#e6e9ee);
+ --mid:light-dark(#59616c,#98a1ad);--line:light-dark(#c8ced6,#2d343d);--acc:light-dark(#23479b,#8eaaf0);
+ --red:light-dark(#a3241b,#f08a82);--mark:light-dark(#f2d9d6,#4a2622);--ok:light-dark(#195b37,#7fc79b);
+ --gk:"Gentium Book Plus",Georgia,serif;--ui:Geologica,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--ui);overflow-x:clip}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:900px;margin:auto}
+header{padding-block:32px 8px}
+h1{font:700 clamp(32px,5vw,46px)/1.05 var(--ui);margin:0 0 12px;letter-spacing:-.01em}
+header p{margin:0 0 10px;max-width:68ch;color:var(--mid)}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;margin:12px 0 4px}
+.key span b{font-weight:600}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:var(--bg);padding-block:10px;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+nav a{display:inline-grid;place-items:center;min-width:36px;height:36px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+nav a.done{background:var(--acc);border-color:var(--acc);color:var(--paper)}
+nav .count{margin-left:auto;font-size:14px;color:var(--mid)}
+html{scroll-padding-top:72px}
+h2{font:600 22px/1.2 var(--ui);margin:36px 0 6px}
+h2+p{margin:0 0 12px;color:var(--mid);max-width:68ch}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px clamp(16px,3vw,28px);margin:16px 0}
+.hd{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.num{font:700 15px var(--ui);color:var(--acc)}
+.hd h3{font:600 19px/1.3 var(--ui);margin:0;flex:1 1 280px}
+.tid{font-size:12px;color:var(--mid)}
+.pas{margin:14px 0;padding:12px 14px;border-left:3px solid var(--line);background:var(--bg);border-radius:0 8px 8px 0}
+.ref{font-size:13px;color:var(--mid);margin-bottom:4px}
+.gr{font:19px/1.75 var(--gk)}
+.gr i{font:12px var(--ui);font-style:normal;color:var(--mid);margin-right:8px}
+.en{font:17px/2.3 var(--gk);margin-top:6px}
+.m{background:var(--mark);border-radius:3px;padding:1px 2px}
+.w{position:relative;display:inline-block;line-height:1.2}
+.w .lab{display:block;font:600 10.5px/1.2 var(--ui);color:var(--mid);text-align:center;white-space:nowrap}
+.w.ch .lab{color:var(--red)}
+.ex{font:18px/1.6 var(--gk)}
+dl{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:8px 14px;margin:14px 0 0}
+dt{font-size:13px;font-weight:600;color:var(--mid);padding-top:2px}
+dd{margin:0}
+dd.rec{color:var(--acc);font-weight:500}
+@media(max-width:560px){dl{grid-template-columns:minmax(0,1fr)}dt{padding-top:6px}}
+.ans{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);display:grid;gap:10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+button{font:500 15px/1.2 var(--ui);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer;text-align:left}
+button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--paper)}
+button:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+textarea{font:16px/1.45 var(--ui);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;width:100%;min-height:44px;resize:vertical}
+.st{font-size:13px;color:var(--mid);min-height:1.2em}
+.st.saved{color:var(--ok)}
+.bulk{margin:4px 0 0}
+#warn{margin:10px 0 0;font-size:14px;color:var(--red)}
+footer{padding-block:24px 48px;color:var(--mid);font-size:14px}
+</style>
+
+<header class="band"><div class="wrap">
+ <h1>Table decisions</h1>
+ <p>Twenty-two questions from the draft construction table, each with its passage. Where your ruling or row and the grammar disagree, the table follows the grammar until you decide. Pick an answer for each; add a note if you want. Answers save as you go and I read them from here.</p>
+ <div class="key"><span><b>Literal</b>: within the standard range of renderings</span><span><b>Loose</b>: the sense, by a rendering outside it</span><span><b>Supplied</b>: no Greek behind it</span></div>
+ <p style="font-size:14px">In each passage the words in question are highlighted. Under each English word: its call now, and → the call proposed, in red where it would change.</p>
+ <p id="warn" hidden></p>
+</div></header>
+<nav class="band" aria-label="Decisions"><div class="wrap" id="nav"></div></nav>
+<main class="band"><div class="wrap" id="main"></div></main>
+<footer class="band"><div class="wrap">Sources: Smyth, <i>Greek Grammar</i> (1920); van Emde Boas et al., <i>Cambridge Grammar of Classical Greek</i> (2019); Goodwin, <i>Moods and Tenses</i>. Passages from the reader's Apology and Euthyphro, Fowler's translation (1914). Full entries in CONSTRUCTION-TABLE.md.</div></footer>
+
+<script>
+{
+const D=/*DATA*/null;
+const GROUPS={A:["The grammar lists the rendering; your row has it Loose or Supplied","Under your Literal test each of these would become Literal."],
+  B:["Judgment calls","The grammar alone doesn't settle these, or they involve a choice between two rules."],
+  C:["Your saved rows","A data fix that writes to your rows, so it needs your yes."]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const short={Literal:"L",Loose:"Lo",Supplied:"S"};
+const lab=([now,prop])=>{const p=String(prop);return now===p?esc(now):`${esc(now)} → ${esc(p)}`};
+const pas=p=>`<div class="pas"><div class="ref">${esc(p.ref)}</div>
+ <div class="gr">${p.greek.map(([l,h])=>`<div><i>${esc(l)}</i>${h.map(([m,s])=>m?`<span class="m">${esc(s)}</span>`:esc(s)).join("")}</div>`).join("")}</div>
+ <div class="en">${p.pre?"… ":""}${p.eng.map(([w,mk])=>mk?`<span class="w${mk[0]!==String(mk[1])?" ch":""}"><span class="m">${esc(w)}</span><span class="lab">${lab(mk)}</span></span>`:esc(w)).join(" ")}${p.post?" …":""}</div></div>`;
+let html="",last="";
+D.forEach((d,k)=>{
+  if(d.g!==last){last=d.g;html+=`<h2 id="g${d.g}">${d.g}. ${esc(GROUPS[d.g][0])}</h2><p>${esc(GROUPS[d.g][1])}</p>`;
+    if(d.g==="A")html+=`<div class="bulk"><button id="all-a" type="button">Follow the grammar on all of A not yet answered</button></div>`}
+  html+=`<section class="card" id="${d.id}"><div class="hd"><span class="num">${k+1}</span><h3>${esc(d.t)}</h3><span class="tid">${esc(d.table)}</span></div>
+   ${d.p.map(pas).join("")}${d.ex?`<div class="pas"><div class="ref">Grammar's example (none in our passages)</div><div class="ex">${esc(d.ex)}</div></div>`:""}
+   <dl><dt>Now</dt><dd>${esc(d.now)}</dd><dt>The grammar</dt><dd>${esc(d.gram)}</dd><dt>What changes</dt><dd>${esc(d.change)}</dd><dt>I recommend</dt><dd class="rec">${esc(d.rec)}</dd></dl>
+   <div class="ans"><div class="opts" role="group" aria-label="Your answer to ${k+1}">${d.opts.map((o,i)=>`<button type="button" id="${d.id}-o${i}" data-d="${d.id}" data-o="${esc(o)}" aria-pressed="false">${esc(o)}</button>`).join("")}</div>
+   <textarea id="${d.id}-note" data-d="${d.id}" rows="1" placeholder="Note (optional)"></textarea><div class="st" id="${d.id}-st"></div></div></section>`;
+});
+document.getElementById("main").innerHTML=html;
+document.getElementById("nav").innerHTML=D.map((d,k)=>`<a href="#${d.id}" id="n-${d.id}">${k+1}</a>`).join("")+`<span class="count" id="count"></span>`;
+
+const state={};   // id -> {choice, note}
+const paint=id=>{const s=state[id]||{};
+  document.querySelectorAll(`button[data-d="${id}"]`).forEach(b=>b.setAttribute("aria-pressed",b.dataset.o===s.choice));
+  const ta=document.getElementById(id+"-note");if(document.activeElement!==ta)ta.value=s.note||"";
+  document.getElementById("n-"+id).classList.toggle("done",!!s.choice);
+  document.getElementById("count").textContent=`${D.filter(d=>state[d.id]?.choice).length} of ${D.length} answered`};
+D.forEach(d=>paint(d.id));
+
+let db=null;
+const status=(id,t,ok)=>{const el=document.getElementById(id+"-st");el.textContent=t;el.classList.toggle("saved",!!ok)};
+const busy={},queued={};
+async function save(id){
+  const s=state[id];if(!s)return;
+  if(!db){status(id,"Not saved: this view can't store answers.");return}
+  if(busy[id]){queued[id]=true;return}
+  busy[id]=true;status(id,"Saving…");
+  try{await db.doc("answers/"+id).set({choice:s.choice||"",note:s.note||"",at:new Date().toISOString()});status(id,"Saved",true)}
+  catch(e){status(id,"Not saved: "+(e&&e.message||"error"))}
+  busy[id]=false;if(queued[id]){queued[id]=false;save(id)}
+}
+document.getElementById("main").addEventListener("click",e=>{
+  const b=e.target.closest("button[data-d]");
+  if(b){const id=b.dataset.d;state[id]={...state[id],choice:b.dataset.o};paint(id);save(id);return}
+  if(e.target.id==="all-a"){D.filter(d=>d.g==="A"&&!state[d.id]?.choice).forEach(d=>{state[d.id]={...state[d.id],choice:d.opts[0]};paint(d.id);save(d.id)})}
+});
+const timers={};
+document.getElementById("main").addEventListener("input",e=>{const ta=e.target.closest("textarea[data-d]");if(!ta)return;
+  const id=ta.dataset.d;state[id]={...state[id],note:ta.value};clearTimeout(timers[id]);timers[id]=setTimeout(()=>save(id),800);status(id,"")});
+document.getElementById("main").addEventListener("focusout",e=>{const ta=e.target.closest("textarea[data-d]");if(!ta)return;
+  clearTimeout(timers[ta.dataset.d]);if(state[ta.dataset.d])save(ta.dataset.d)});
+
+(async()=>{
+  const warn=document.getElementById("warn");
+  const t=setTimeout(()=>{warn.hidden=false;warn.textContent="Still connecting to the answer store…"},10000);
+  try{db=window.claude?await window.claude.use("db"):null}catch(e){db=null}
+  clearTimeout(t);
+  if(!db){warn.hidden=false;warn.textContent="Answers can't be saved in this view. Open the page on claude.ai, signed in.";return}
+  warn.hidden=true;
+  db.collection("answers").onSnapshot(snap=>{
+    snap.docs.forEach(s=>{const v=s.data();const id=s.id;if(!D.some(d=>d.id===id))return;
+      const cur=state[id]||{};const ta=document.getElementById(id+"-note");
+      state[id]={choice:v.choice||cur.choice,note:document.activeElement===ta?cur.note:(v.note??cur.note)};paint(id)});
+  },err=>{warn.hidden=false;warn.textContent="Could not read saved answers: "+(err&&err.message||"error")});
+})();
+}
+</script>
