@@ -162,11 +162,10 @@
 "10a2.7"
 ],
 "lit": [
+13,
 18
 ],
-"loose": [
-13
-],
+"loose": [],
 "sup": [],
 "why": "",
 "src": "john"
@@ -502,7 +501,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "",
+"why": "καί 'and' separates the pairs; English separates them with a comma.",
 "src": "john"
 },
 {
@@ -621,11 +620,9 @@
 "10a8.0"
 ],
 "lit": [
-87
+86
 ],
-"loose": [
-83
-],
+"loose": [],
 "sup": [],
 "why": "",
 "src": "john"
@@ -635,13 +632,12 @@
 "10a8.1"
 ],
 "lit": [
+87,
 88,
 89,
 90
 ],
-"loose": [
-87
-],
+"loose": [],
 "sup": [],
 "why": "",
 "src": "john"
@@ -651,16 +647,15 @@
 "10a8.2"
 ],
 "lit": [],
-"loose": [
+"loose": [],
+"sup": [
 83,
 84,
 85,
-86,
 91,
 92
 ],
-"sup": [],
-"why": "",
+"why": "ἕτερα … ἐστί 'are different'; Fowler says this with \"differ\", linked to ἕτερα. The Greek has no subject and does not say in what respect: Fowler adds \"the two parts\" and \"in meaning\".",
 "src": "john"
 },
 {
@@ -1299,11 +1294,10 @@
 176
 ],
 "loose": [
+173,
 177
 ],
-"sup": [
-173
-],
+"sup": [],
 "why": "",
 "src": "john"
 },
@@ -1364,7 +1358,16 @@
 {
 "g": [
 "10b8.5",
-"10b8.6",
+"10b8.6"
+],
+"lit": [],
+"loose": [],
+"sup": [],
+"why": "διὰ τοῦτο 'for this reason' takes up the διότι clause: 'because it is seen, for this reason it is a seen thing'. English says this with \"because\" alone.",
+"src": "john"
+},
+{
+"g": [
 "10b8.7"
 ],
 "lit": [
@@ -1442,7 +1445,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "",
+"why": "διὰ τοῦτο 'for this reason' takes up the διότι clause: 'nor because it is a led thing, for this reason is it led'. English says this with \"because\" alone.",
 "src": "john"
 },
 {
@@ -1581,11 +1584,10 @@
 222
 ],
 "loose": [
+219,
 223
 ],
-"sup": [
-219
-],
+"sup": [],
 "why": "",
 "src": "john"
 },
@@ -1701,12 +1703,11 @@
 "10c1.0"
 ],
 "lit": [
-245
-],
-"loose": [
+245,
 246,
 247
 ],
+"loose": [],
 "sup": [],
 "why": "",
 "src": "john"
@@ -1729,12 +1730,11 @@
 "10c1.2"
 ],
 "lit": [
-250
-],
-"loose": [
+250,
 251,
 252
 ],
+"loose": [],
 "sup": [
 253,
 254
@@ -2250,12 +2250,10 @@
 "g": [
 "10c6.6"
 ],
-"lit": [
-330
-],
+"lit": [],
 "loose": [],
 "sup": [],
-"why": "",
+"why": "τι 'something' goes with γιγνόμενον, 'becoming something', parallel to πάσχον τι 'undergoing something'. Fowler's one \"something\" serves both and is linked to the second.",
 "src": "john"
 },
 {
@@ -2266,9 +2264,12 @@
 316
 ],
 "loose": [],
-"sup": [],
-"why": "",
-"src": "base"
+"sup": [
+322,
+323
+],
+"why": "Fowler adds \"a thing\" as the noun that \"becoming\" and \"undergoing\" describe.",
+"src": "john"
 },
 {
 "g": [
