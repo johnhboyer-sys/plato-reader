@@ -62,8 +62,10 @@
 10
 ],
 "loose": [],
-"sup": [],
-"why": "",
+"sup": [
+9
+],
+"why": "Fowler adds \"Just\" to soften the command.",
 "src": "john"
 },
 {
@@ -71,11 +73,9 @@
 "10a1.5"
 ],
 "lit": [],
-"loose": [
-9
-],
+"loose": [],
 "sup": [],
-"why": "",
+"why": "γάρ 'now' introduces the question that follows (Smyth 2808); English leaves it untranslated.",
 "src": "john"
 },
 {
@@ -1653,12 +1653,9 @@
 "10b11.3"
 ],
 "lit": [],
-"loose": [
-240,
-241
-],
+"loose": [],
 "sup": [],
-"why": "",
+"why": "ἆρα marks a question (Smyth 2650); English shows it by word order, \"Is it clear\".",
 "src": "john"
 },
 {
@@ -1669,8 +1666,11 @@
 242
 ],
 "loose": [],
-"sup": [],
-"why": "",
+"sup": [
+240,
+241
+],
+"why": "The Greek has no verb: sc. ἐστί 'it is', which Fowler supplies as \"Is it\".",
 "src": "john"
 },
 {
