@@ -18,6 +18,36 @@ This is the rule the guide is built on. It replaces case-by-case reasoning about
 
 His example: a participle with the article can be "that which is running", "the thing running" or "the one who is running". All are standard renderings, so the article, the generic noun or pronoun, and the relative clause are all Literal.
 
+**What the categories are for.** Loose and Supplied exist for the reader who has no Greek. A word rendered by a whole phrase, such as an infinitive or a participle, should not lead that reader to think the Greek word means the phrase. The categories serve that purpose, and they can change if a better scheme serves it better.
+
+## John's rulings are not the authority
+
+John is a philosopher who reads Greek, not a classicist (his words, 2026-12-15). Some of his calls may be wrong: a rendering he ruled Loose may be standard, or one he ruled Literal may not be. Where Smyth, the Cambridge Grammar or another grammar disagrees with a ruling, set out the evidence and ask him. Do not defer to the ruling, and do not overrule it silently.
+
+## Step 0: research before building
+
+Do this first and report to John before drafting the table, since the answers may change everything after them.
+
+1. **Prior work.** Find existing projects that align Greek (or Latin, or Hebrew) with a translation word by word, and see how they categorize the links. For each, find out:
+   - what the categories are;
+   - how they mark words with no counterpart and renderings that are not literal;
+   - who uses it;
+   - how well it works for a reader.
+
+   Leads to check, not facts:
+   - the Ugarit / iAligner translation-alignment work on ancient languages and any guidelines it published;
+   - the Alpheios alignment editor and Perseids;
+   - New Testament interlinears and reverse interlinears, including how they mark untranslated and supplied words;
+   - Clear Bible's Macula data and STEPBible;
+   - the King James convention of italics for supplied words.
+2. **The categories.** Using what the research finds, judge whether Literal / Loose / Supplied is enough. Possible changes:
+   - more categories;
+   - a different axis, such as marking how a word is rendered (a phrase for one word, a change of voice, an idiom) instead of how far it strays;
+   - leaving categories to the notes.
+
+   Propose; John decides.
+3. **Grammars.** Smyth, plus the Cambridge Grammar of Classical Greek (2019) if John supplies it, and Goodwin's *Moods and Tenses* for participles and infinitives.
+
 ## The plan we agreed on
 
 Test each step and report to John at milestones.
@@ -26,7 +56,8 @@ Test each step and report to John at milestones.
    - Two agents can draft it, splitting Smyth's syntax:
      - nouns, article, adjectives, pronouns, cases and prepositions;
      - verbs, participles, infinitives, moods, particles and clauses.
-   - John's rulings go in as entries (list below). Where Smyth and a ruling disagree, ask John; do not decide.
+   - John's rulings go in as entries (list below). Where a grammar and a ruling disagree, ask John with the evidence; do not decide.
+   - Write each entry as a self-contained unit with a stable id, so it can later become a page on Grammata. John is thinking of a short translator's grammar there, built from these entries, at the level of the Middle Liddell or Little Liddell beside Smyth. That site's design belongs in a Grammata session.
    - Include the unit rules that are not about Literal and Loose: joins, correlatives, idioms, omitted clauses, one English word in one unit, and note style. These are in `prompt_v6p.py`, changes 1–14.
 2. **Smyth as a lookup.** The aligner gets the table in its prompt. For a hard case it runs `python3 -I smyth.py N` and reads only that section. The table tells it which sections to read. This works for session runs only: a Batch run has no tools, so there the table must stand alone.
 3. **Checker in code.** No model cost. It should flag:
