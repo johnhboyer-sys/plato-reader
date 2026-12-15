@@ -5,7 +5,7 @@
 /* Layout: the live reader's Both view (Greek lines left, English prose right, Bekker gutters), plus a flip bar. */
 :root {
   --bg: #ebeae4; --paper: #f1f0eb; --ink: #141413; --mid: #5d5c57; --faint: #6a6964;
-  --line: #d9d8d2; --soft: #dcdbd4; --red-ink: #b42419; --hl: #f3e2a4; --hl-soft: #f1ead0; --grp: #c9a227; --sel-ink: #fff;
+  --line: #d9d8d2; --soft: #dcdbd4; --red-ink: #b42419; --hl: #f3e2a4; --hl-soft: #f1ead0; --grp: #c9a227; --sel-ink: #fff; --phr: #3c61b6;
   --dim: #14141340;
   --sans: "Sofia Sans", system-ui, sans-serif;
   --text: "Gentium Book Plus", Georgia, serif;
@@ -13,11 +13,11 @@
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #121211; --paper: #171716; --ink: #e0dfd9; --mid: #a7a59e; --faint: #8d8b85;
-  --line: #2d2c29; --soft: #2c2b27; --red-ink: #ff7b70; --hl: #5a4917; --hl-soft: #2f2a1a; --grp: #b38a1e; --sel-ink: #121211;
+  --line: #2d2c29; --soft: #2c2b27; --red-ink: #ff7b70; --hl: #5a4917; --hl-soft: #2f2a1a; --grp: #b38a1e; --sel-ink: #121211; --phr: #8eaaf0;
   --dim: #e0dfd940; color-scheme: dark; } }
 :root[data-theme="dark"] {
   --bg: #121211; --paper: #171716; --ink: #e0dfd9; --mid: #a7a59e; --faint: #8d8b85;
-  --line: #2d2c29; --soft: #2c2b27; --red-ink: #ff7b70; --hl: #5a4917; --hl-soft: #2f2a1a; --grp: #b38a1e; --sel-ink: #121211;
+  --line: #2d2c29; --soft: #2c2b27; --red-ink: #ff7b70; --hl: #5a4917; --hl-soft: #2f2a1a; --grp: #b38a1e; --sel-ink: #121211; --phr: #8eaaf0;
   --dim: #e0dfd940; color-scheme: dark; }
 
 body { background: var(--bg); color: var(--ink); font-family: var(--text); }
@@ -139,6 +139,15 @@ body.side .mpanel { left: 268px; }
 .panel .brush .sup-k { text-decoration: underline dashed var(--grp) 2px; text-underline-offset: 4px; }
 /* Supplied: the translator's own words, hung on the unit they serve */
 .text.on .w.grp.sup { box-shadow: none; text-decoration: underline dashed var(--grp) 2px; text-underline-offset: 4px; }
+/* Phrases (two levels, John 2026-12-15): the whole phrase underlined below the line, both sides */
+.text.on .phr { box-shadow: 0 3px 0 var(--phr); }
+.text.on .grp.phr { box-shadow: inset 0 -3px 0 var(--grp), 0 3px 0 var(--phr); }
+.text.on .src.phr { box-shadow: inset 0 -2px 0 var(--red-ink), 0 3px 0 var(--phr); }
+.panel .phbox { margin-top: 14px; padding: 10px; border: 1px solid var(--line); border-radius: 8px; display: flex; flex-direction: column; gap: 6px; }
+.panel .phbox .phg { font-family: var(--text); font-size: 17px; box-shadow: 0 2px 0 var(--phr); align-self: flex-start; }
+.panel .phbox .fhelp { color: var(--faint); font-size: 12px; }
+.panel .phbox textarea { font: 15px/1.4 var(--sans); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 6px; }
+.panel .phbox .btns { display: flex; flex-wrap: wrap; gap: 6px; }
 .panel .alts { display: flex; flex-wrap: wrap; gap: 6px; }
 .panel .alts button { font-family: var(--text); font-size: 16px; }
 .panel .alts .ext { box-shadow: inset 0 -3px 0 var(--grp); }
@@ -254,6 +263,16 @@ body.side .mpanel { left: 268px; }
       <textarea id="p-note" rows="2"></textarea>
       <div class="btns"><button id="p-note-save">Save note</button><button id="p-note-use">Use model’s note</button><button id="p-note-del">Delete note</button></div>
     </div>
+  <div class="phbox" id="ph-box">
+    <div class="fhelp" id="ph-head">Phrase</div>
+    <div class="phg" id="ph-greek"></div>
+    <div class="fhelp" id="ph-eng"></div>
+    <div class="btns"><button id="ph-group" aria-pressed="false">Group with…</button><button id="ph-out">Take out of phrase</button><button id="ph-paint" aria-pressed="false">Paint phrase English</button></div>
+    <div class="fhelp" id="ph-model"></div>
+    <label class="fhelp" for="ph-note">Phrase note: its literal sense, or what it does</label>
+    <textarea id="ph-note" rows="2"></textarea>
+    <div class="btns"><button id="ph-note-save">Save phrase note</button></div>
+  </div>
   <div class="hint2">Or click English that renders no Greek to mark it as supplied by the construction.</div>
   <div class="freebox" id="p-free">
     <div class="fwords" id="f-words"></div>
@@ -407,7 +426,7 @@ for (const l of D.greek) l.toks.forEach(([t, o, idx], i) => {
 let pinned = null;
 const mpanel = document.getElementById('mpanel'), mpad = document.getElementById('mpad');
 function clear() {
-  document.querySelectorAll('.lit,.src,.ctx,.grp,.sup').forEach(x => x.classList.remove('lit', 'src', 'ctx', 'grp', 'sup'));
+  document.querySelectorAll('.lit,.src,.ctx,.grp,.sup,.phr').forEach(x => x.classList.remove('lit', 'src', 'ctx', 'grp', 'sup', 'phr'));
   text.classList.remove('on');
 }
 function lightFromGreek(keys, srcEl, lines) {
@@ -427,7 +446,16 @@ function lightFromGreek(keys, srcEl, lines) {
   }
   document.querySelectorAll('.grp.lit,.grp.src').forEach(x => x.classList.remove('grp'));
   for (const k of keys) for (const i of SUP[k] || []) if (wordEls[i].classList.contains('grp')) wordEls[i].classList.add('sup');
-  const allKeys = [...new Set([...keys, ...hits.flatMap(h => h[0])])];
+  // the phrase(s) the word belongs to: every member, every English word they carry, the phrase's own English
+  const phs = PH.filter(p => keys.some(k => p.g.includes(k)) || phOwn(p).includes(wi));
+  for (const p of phs) {
+    for (const k of p.g) {
+      tokEls[k].classList.add('phr');
+      for (const i of [...(A[k] || []), ...loosesOf(k), ...(SUP[k] || [])]) wordEls[i].classList.add('phr');
+    }
+    for (const i of phOwn(p)) wordEls[i].classList.add('phr', 'ctx');
+  }
+  const allKeys = [...new Set([...keys, ...hits.flatMap(h => h[0]), ...phs.flatMap(p => p.g)])];
   // context: the Greek sentence(s) or line(s), and every English word they render
   let ctxKeys;
   if (text.classList.contains('m-sent')) {
@@ -467,7 +495,7 @@ function lightFromGreek(keys, srcEl, lines) {
   for (const sp of spaces) {
     const a = nb(sp, 'previousSibling'), b = nb(sp, 'nextSibling');
     if (!isWord(a) || !isWord(b)) continue;
-    for (const c of ['lit', 'src', 'ctx'])
+    for (const c of ['lit', 'src', 'ctx', 'phr'])
       if (a.classList.contains(c) && b.classList.contains(c)) sp.classList.add(c);
     const hot = x => ['lit', 'src', 'grp'].some(c => x.classList.contains(c));
     if (hot(a) && hot(b) && (a.classList.contains('grp') || b.classList.contains('grp'))) sp.classList.add('grp');
@@ -489,6 +517,12 @@ const units = keys => [...new Set(keys.flatMap(unitOf))];
 function lightEl(el) {
   if (el.classList.contains('tok')) { const u = unitOf(el.dataset.k); lightFromGreek(u, el, [...new Set(u.map(lineOf))]); }
   else if (el.classList.contains('w')) {
+    const own = PH.find(p => phOwn(p).includes(+el.dataset.i));
+    if (own && !(e2g[el.dataset.i] || []).length) {
+      const bare = own.g.filter(k => !(A[k] || []).length && !loosesOf(k).length && !(SUP[k] || []).length);
+      const keys = bare.length ? bare : own.g;
+      lightFromGreek(keys, el, [...new Set(own.g.map(lineOf))]); return;
+    }
     const keys = units(e2g[el.dataset.i] || []);
     const gk = GR.filter(([, e]) => e.includes(+el.dataset.i)).flatMap(([g]) => g);
     lightFromGreek(keys, el, [...new Set([...keys, ...gk].map(lineOf))]);
@@ -546,6 +580,17 @@ document.querySelectorAll('[data-gaps]').forEach(b => b.addEventListener('click'
 // translator's phrase for that word. Kept in the page's store when it has one.
 const FIX = {};                       // token -> {lit:[], loose:[], sup:[]}
 const NOTE = {};                      // token -> John's own note for the reader (his note wins)
+let PH = [];                          // phrases of the shown alignment: {id, g, lit, loose, sup, why, kind}
+const PHJ = {};                       // id -> John's phrase doc ({removed: true} hides a model phrase)
+const phOwn = p => [...(p.lit || []), ...(p.loose || []), ...(p.sup || [])];
+const phraseOf = k => PH.find(p => p.g.includes(k));
+function phrasesFor(name) {
+  const src = name === 'Yours' ? D.base : name;
+  const m = {};
+  for (const p of (D.phrases || {})[src] || []) m[p.id] = p;
+  if (name === 'Yours') for (const [id, p] of Object.entries(PHJ)) { if (p.removed) delete m[id]; else m[id] = {id, ...p}; }
+  return Object.values(m);
+}
 const FREEJ = {};                     // id -> {e: [word numbers], why}: John's English supplied by the construction
 let selF = null;                      // the free stretch being edited: {id, e: [], why, saved}
 let store = null, current = null;
@@ -576,9 +621,10 @@ function setAlign(name, keep) {
   if (name === 'Yours') for (const [k, v] of Object.entries(NOTE)) WHY[k] = v;
   for (const [e, why] of (D.free || {})[src] || []) for (const i of e) FREE[i] = why;
   if (name === 'Yours') for (const f of Object.values(FREEJ)) for (const i of f.e) FREE[i] = f.why;
+  PH = phrasesFor(name);
   e2g = {};
   for (const [k, ws] of Object.entries(A)) for (const i of ws) (e2g[i] ||= []).push(k);
-  const inG = new Set(GR.flatMap(([g]) => g)), inE = new Set(GR.flatMap(([, e]) => e));
+  const inG = new Set(GR.flatMap(([g]) => g)), inE = new Set([...GR.flatMap(([, e]) => e), ...PH.flatMap(phOwn)]);
   for (const [k, el] of Object.entries(tokEls)) el.classList.toggle('gap', !A[k] && !inG.has(k));
   wordEls.forEach((w, i) => { w.classList.toggle('gap', !e2g[i] && !inE.has(i)); w.classList.toggle('free', i in FREE && !e2g[i] && !inE.has(i)); });
   for (const [k, el] of Object.entries(tokEls)) el.classList.toggle('fixed', !!FIX[k]);
@@ -597,7 +643,7 @@ if (names.length > 1) {
 setAlign(D.correct ? (D.base || 'Reference') : names[0]);
 
 // ---- Correct mode -------------------------------------------------------
-let correcting = false, selK = null, brush = 'lit', joining = false;
+let correcting = false, selK = null, brush = 'lit', joining = false, grouping = false, painting = false;
 const panel = document.getElementById('panel'), pStatus = document.getElementById('p-status');
 const TODO = new Set((D.correct || {}).todo || []);
 function markTodo() {
@@ -723,7 +769,8 @@ function showSel() {
   r.textContent = bek(U[0]) + (U.some(k => FIX[k]) ? ' · corrected' : U.some(k => TODO.has(k)) ? ' · to check' : '');
   w.append(r);
   const bw = (D.whys || {})[D.base] || {}, notes = [...new Set(U.map(k => bw[k]).filter(Boolean))];
-  document.getElementById('p-why').textContent = notes.length ? D.base + ' note: ' + notes.join('; ') : '';
+  const jd = U.map(k => (D.judged || {})[k]).find(Boolean);
+  document.getElementById('p-why').textContent = (notes.length ? D.base + ' note: ' + notes.join('; ') : '') + (jd === 'unsure' ? (notes.length ? ' · ' : '') + 'Judge: not sure' : '');
   const mine = U.map(k => NOTE[k]).find(Boolean) || '', ta = document.getElementById('p-note');
   if (document.activeElement !== ta || ta.dataset.k !== U.join('+')) ta.value = mine;
   ta.dataset.k = U.join('+'); ta.dataset.saved = mine;
@@ -731,6 +778,7 @@ function showSel() {
   document.getElementById('p-note-del').hidden = !mine;
   document.getElementById('p-split').hidden = U.length < 2;
   document.getElementById('p-join').setAttribute('aria-pressed', joining);
+  showPhrase(U);
   const box = document.getElementById('p-alts'); box.replaceChildren();
   alts(U).forEach(([c, e, s]) => {
     const b = document.createElement('button'); b.append(phraseEl(c, e, s));
@@ -740,6 +788,69 @@ function showSel() {
   lightFromGreek(U, tokEls[selK], [...new Set(U.map(lineOf))]);
   moveEng(tokEls[selK]);
 }
+function phWords(p) {
+  const lab = {lit: 'Literal', loose: 'Loose', sup: 'Supplied'};
+  const parts = ['lit', 'loose', 'sup'].filter(x => (p[x] || []).length).map(x => lab[x] + ' “' + p[x].map(i => wordEls[i].textContent).join(' ') + '”');
+  return parts.length ? 'Its own English: ' + parts.join('; ') : 'No English of its own; each word keeps its own.';
+}
+function showPhrase(U) {
+  const p = phraseOf(U[0]);
+  document.getElementById('ph-head').textContent = p ? 'Phrase' + (p.kind ? ' · ' + p.kind : '') : 'Not in a phrase';
+  document.getElementById('ph-greek').textContent = p ? p.g.map(k => tokEls[k].textContent).join(' ') : '';
+  document.getElementById('ph-eng').textContent = p ? phWords(p) : 'Group this word with others to make a phrase.';
+  document.getElementById('ph-out').hidden = !p;
+  document.getElementById('ph-paint').hidden = !p;
+  document.getElementById('ph-group').setAttribute('aria-pressed', grouping);
+  document.getElementById('ph-paint').setAttribute('aria-pressed', painting && !!p);
+  const model = p && ((D.phrases || {})[D.base] || []).find(m => m.id === p.id);
+  document.getElementById('ph-model').textContent = model && model.why && !PHJ[p.id] ? D.base + ' note: ' + model.why : '';
+  const ta = document.getElementById('ph-note');
+  if (document.activeElement !== ta) ta.value = p ? (p.why || '') : '';
+  ta.disabled = !p; document.getElementById('ph-note-save').disabled = !p;
+  ta.dataset.id = p ? p.id : '';
+}
+function savePhrase(old, p) {         // old: the phrase as it was (or null); p: as it is now (or null to remove)
+  const ORD = Object.keys(tokEls), at = new Date().toISOString();
+  const writes = []; let orphan = null;
+  if (p) {
+    p.g = [...new Set(p.g)].sort((a, b) => ORD.indexOf(a) - ORD.indexOf(b));
+    const unitsIn = new Set(p.g.map(k => unitOf(k).join('+')));
+    if (unitsIn.size < 2) { if (phOwn(p).length) orphan = phOwn(p); p = null; }   // a phrase groups two units or more
+  }
+  const id = p ? p.g[0] : null;
+  if (old && old.id !== id) { PHJ[old.id] = {g: old.g, removed: true}; writes.push([old.id, {g: old.g, removed: true, at}]); }
+  if (p) { const doc = {g: p.g, lit: p.lit || [], loose: p.loose || [], sup: p.sup || [], why: p.why || '', kind: p.kind || '', removed: false, at};
+    PHJ[id] = doc; writes.push([id, doc]); }
+  setAlign('Yours', true); showSel();
+  if (!store) { say(orphan ? 'Not saved in this view; the phrase is gone and its own English has no Greek' : 'Not saved in this view', true); return; }
+  say('Saving…');
+  const done = orphan ? 'Saved. The phrase is gone; its own English (' + orphan.map(i => wordEls[i].textContent).join(' ') + ') now has no Greek: give it to a word' : 'Saved';
+  for (const [k, doc] of writes) write('ph:' + k, () => store.collection('phrases').doc(k).set(doc), done);
+}
+document.getElementById('ph-group').addEventListener('click', () => {
+  if (!selK) return;
+  grouping = !grouping; painting = false; joining = false; showSel();
+  say(grouping ? 'Click a Greek word to put in this phrase' : '');
+});
+document.getElementById('ph-out').addEventListener('click', () => {
+  const U = selU(), p = phraseOf(U[0]); if (!p) return;
+  grouping = false; painting = false;
+  savePhrase(p, {...p, g: p.g.filter(k => !U.includes(k))});
+});
+document.getElementById('ph-paint').addEventListener('click', () => {
+  if (!selK || !phraseOf(selK)) return;
+  painting = !painting; grouping = false; showSel();
+  say(painting ? 'Click English words for the phrase as a whole, with the brush above' : '');
+});
+const phTA = document.getElementById('ph-note');
+function savePhraseNote() {
+  const p = PH.find(x => x.id === phTA.dataset.id); if (!p) return;
+  if ((p.why || '') === phTA.value.trim()) return;
+  savePhrase(p, {...p, why: phTA.value.trim()});
+}
+document.getElementById('ph-note-save').addEventListener('click', savePhraseNote);
+phTA.addEventListener('keydown', ev => { if (ev.key === 'Enter' && !ev.shiftKey) { ev.preventDefault(); savePhraseNote(); } ev.stopPropagation(); });
+phTA.addEventListener('blur', savePhraseNote);
 const queue = {};
 function write(k, fn, ok) {
   queue[k] = (queue[k] || Promise.resolve()).then(fn).then(() => say(ok), err => say('Not saved: ' + (err && err.code || 'error'), true));
@@ -869,6 +980,15 @@ if (D.correct) {
     const el = target(ev); if (!el) return;
     if (el.classList.contains('tok')) {
       const k = el.dataset.k;
+      if (grouping && selK && !selU().includes(k)) {
+        const mine = phraseOf(selK), theirs = phraseOf(k);
+        grouping = false;
+        if (mine && theirs && mine.id !== theirs.id) { savePhrase(theirs, null); savePhrase(mine, {...mine, g: [...mine.g, ...theirs.g]}); }
+        else if (mine) savePhrase(mine, {...mine, g: [...mine.g, ...unitOf(k)]});
+        else if (theirs) savePhrase(theirs, {...theirs, g: [...theirs.g, ...selU()]});
+        else savePhrase(null, {g: [...selU(), ...unitOf(k)], lit: [], loose: [], sup: [], why: '', kind: ''});
+        return;
+      }
       if (joining && selK && !selU().includes(k)) {
         const U = [...new Set([...selU(), ...unitOf(k)])].sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b));
         const [lit, loose, sup] = ruling(U);
@@ -876,11 +996,21 @@ if (D.correct) {
         setUnits([U]); commit(U, lit, loose, sup);
         return;
       }
-      joining = false; selF = null;
+      joining = false; grouping = false; painting = false; selF = null;
       selK = selU().includes(k) ? null : k; showSel(); return;
     }
     const i = +el.dataset.i;
-    const rendersGreek = !!(e2g[i] || GR.some(([, e]) => e.includes(i)) || Object.values(SUP).some(s => s.includes(i)));
+    const rendersGreek = !!(e2g[i] || GR.some(([, e]) => e.includes(i)) || Object.values(SUP).some(s => s.includes(i)) || PH.some(p => phOwn(p).includes(i)));
+    if (painting && selK && phraseOf(selK)) {   // the phrase's own English, with the current brush
+      const p = phraseOf(selK), q = {...p, lit: [...(p.lit || [])], loose: [...(p.loose || [])], sup: [...(p.sup || [])]};
+      const had = phOwn(p).includes(i);
+      const elsewhere = rendersGreek && !had || PH.some(x => x.id !== p.id && phOwn(x).includes(i));
+      if (elsewhere) { say('That word already belongs to a Greek word: take it off there first', true); return; }
+      for (const x of ['lit', 'loose', 'sup']) q[x] = q[x].filter(j => j !== i);
+      if (!(had && (p[brush] || []).includes(i))) q[brush].push(i);
+      for (const x of ['lit', 'loose', 'sup']) q[x].sort((a, b) => a - b);
+      savePhrase(p, q); return;
+    }
     if (selF) {                        // editing a stretch supplied by the construction: add or remove the word
       if (selF.e.includes(i)) selF.e = selF.e.filter(x => x !== i);
       else if (rendersGreek && !(i in FREE)) { say('That word already belongs to a Greek word', true); return; }
@@ -907,7 +1037,7 @@ if (D.correct) {
   }, true);
   text.addEventListener('pointerover', ev => { if (correcting) ev.stopImmediatePropagation(); }, true);
   text.addEventListener('pointerleave', ev => { if (correcting) ev.stopImmediatePropagation(); }, true);
-  document.addEventListener('keydown', ev => { if (correcting && ev.key === 'Escape') { if (joining) joining = false; else { selK = null; selF = null; } showSel(); } });
+  document.addEventListener('keydown', ev => { if (correcting && ev.key === 'Escape') { if (joining || grouping || painting) { joining = grouping = painting = false; } else { selK = null; selF = null; } showSel(); } });
 
   (async () => {
     store = window.claude && window.claude.use ? await window.claude.use('db') : null;
@@ -933,6 +1063,15 @@ if (D.correct) {
       if (current === 'Yours') setAlign('Yours', true);
       if (correcting) showSel();
     }, err => say('Saved notes cannot be read: ' + err.code, true));
+    store.collection('phrases').onSnapshot(snap => {
+      for (const k of Object.keys(PHJ)) delete PHJ[k];
+      for (const d of snap.docs) { const v = d.data(); const g = (v.g || []).filter(k => tokEls[k]);
+        if (!g.length) continue;
+        const ok = a => (a || []).filter(i => Number.isInteger(i) && wordEls[i]);
+        PHJ[d.id] = v.removed ? {g, removed: true} : {g, lit: ok(v.lit), loose: ok(v.loose), sup: ok(v.sup), why: String(v.why || ''), kind: String(v.kind || '')}; }
+      if (current === 'Yours') setAlign('Yours', true);
+      if (correcting) showSel();
+    }, err => say('Saved phrases cannot be read: ' + err.code, true));
     store.collection('free').onSnapshot(snap => {
       for (const k of Object.keys(FREEJ)) delete FREEJ[k];
       for (const d of snap.docs) { const v = d.data(); const e = (v.e || []).filter(i => Number.isInteger(i) && wordEls[i]); if (e.length) FREEJ[d.id] = {e, why: String(v.why || '')}; }

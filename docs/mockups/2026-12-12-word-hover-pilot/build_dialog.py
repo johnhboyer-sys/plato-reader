@@ -6,6 +6,7 @@ or words.
   python3 -I build_dialog.py cr43    # Crito 43a-44b: writes page-cr43/index.html (gitignored)
   python3 -I build_dialog.py eu10    # Euthyphro 10a-e: page-eu10/
   python3 -I build_dialog.py io530   # Ion 530a-531b: page-io530/
+  python3 -I build_dialog.py cr43 v7 # prompt v7: Opus with the judge's fixes as the base, Sonnet v7, Opus v7; phrases shown
 
 Every unit starts at BASE's reading. Dotted units are those where BASE and
 OTHER disagree.
@@ -31,13 +32,17 @@ CUTS = {
 }
 
 
+V7 = lambda cut: {"Opus v7 + judge": f"out7j-{cut}.json", "Sonnet v7": f"out7-{cut}-claude-sonnet-5-5.json",
+                  "Opus v7": f"out7-{cut}-claude-opus-5-5.json"}
+
+
 def build(cut, files=None):
     C = CUTS[cut]
     HEAD = {k: v for k, v in C.items() if k not in ("page", "desc")}
     files = files or {"Opus v6": f"out6-{cut}-claude-opus-5-5.json", "Sonnet v6": f"out6-{cut}-claude-sonnet-5-5.json"}
     d = json.loads((HERE / f"{cut}.json").read_text())
     form = dict(d["greek"])
-    got, sups, whys, free = {}, {}, {}, {}
+    got, sups, whys, free, phrases, judged = {}, {}, {}, {}, {}, {}
     for label, f in files.items():
         r = clean_notes(cut, label, json.loads((HERE / f).read_text()))
         lit, loose, sup, why, units = {}, {}, {}, {}, []
@@ -55,11 +60,20 @@ def build(cut, files=None):
         sups[label] = {k: v for k, v in sup.items() if v}
         whys[label] = why
         free[label] = [[sorted(set(f["e"])), f.get("why", "")] for f in r.get("free") or [] if f.get("e")]
+        pos = {g: i for i, (g, _) in enumerate(d["greek"])}
+        phrases[label] = []
+        for x in r.get("phrases") or []:   # prompt v7: two levels; a phrase's id is its first token
+            g = sorted({k for k in x.get("g", []) if k in form}, key=pos.get)
+            if g:
+                phrases[label].append({"id": g[0], "g": g, "lit": sorted(set(x.get("lit") or [])), "loose": sorted(set(x.get("loose") or [])),
+                                       "sup": sorted(set(x.get("sup") or [])), "why": x.get("why", ""), "kind": x.get("kind", "")})
+        judged[label] = {k: x["judged"] for x in r.get("units") or [] if x.get("judged") for k in x["g"] if k in form}
     aligns = {label: {k: v for k, v in lit.items() if v} for label, (lit, _, _) in got.items()}
     groups = {label: [[[k], sorted(set(lit[k]) | set(loose[k]) | set(sups[label].get(k, [])))] for k in loose if loose[k] or sups[label].get(k)]
               for label, (lit, loose, _) in got.items()}
-    base = BASE if BASE in got else next(iter(got))
-    other = OTHER if OTHER in got else base
+    labels = list(got)
+    base = BASE if BASE in got else labels[0]
+    other = OTHER if OTHER in got else (labels[1] if len(labels) > 1 else base)
     bl, bo, bunits = got[base]
     ol, oo, _ = got[other]
     unit_of = {k: u for u in bunits for k in u}
@@ -68,7 +82,7 @@ def build(cut, files=None):
         u = unit_of.get(g, (g,))
         if u in seen: continue
         seen.add(u)
-        if not all(bl.get(k) == ol.get(k) and bo.get(k) == oo.get(k) for k in u):
+        if not all(bl.get(k) == ol.get(k) and bo.get(k) == oo.get(k) for k in u) or any(judged[base].get(k) == "unsure" for k in u):
             todo.extend(u)
     rows = greek_rows(d)
     sps = {}
@@ -84,9 +98,10 @@ def build(cut, files=None):
     data = {"head": HEAD, "greek": rows, "english": d["english"], "paras": [], "eturns": d["eturns"],
             "ticks": d["ticks"], "aligns": {l: aligns[l] for l in order}, "groups": {l: groups[l] for l in order},
             "units": [list(u) for u in bunits], "base": base, "sups": sups, "whys": whys, "free": free,
-            "correct": {"todo": todo}, "morph": json.loads((HERE / f"morph-{cut}.json").read_text())}
-    out = HERE / f"page-{cut}"; out.mkdir(exist_ok=True)
-    html = (HERE / "template.html").read_text().replace("<title>Word Hover, NE I.1</title>", f"<title>Alignment Review, {C['page']}</title>\n<meta name=\"claude:search\" content=\"A word-by-word alignment review page for {C['desc']}, a dialogue in short speaker turns: Greek on the left, an English translation on the right. Pointing at a word lights its partners in the other language; a correction mode lets the editor mark English words as literal, loose or supplied for each Greek word and saves each click.\">")
+            "correct": {"todo": todo}, "morph": json.loads((HERE / f"morph-{cut}.json").read_text()),
+            "phrases": {l: phrases[l] for l in order}, "judged": judged[base]}
+    out = HERE / (f"page-{cut}" + ("-v7" if "Opus v7 + judge" in got else "")); out.mkdir(exist_ok=True)
+    html = (HERE / "template.html").read_text().replace("<title>Word Hover, NE I.1</title>", f"<title>Alignment Review, {C['page']}</title>\n<meta name=\"claude:search\" content=\"A word-by-word alignment review page for {C['desc']}, a dialogue in short speaker turns: Greek on the left, an English translation on the right. Pointing at a word lights its partners in the other language; a correction mode lets the editor mark English words as literal, loose or supplied for each Greek word, group words into phrases, and saves each click.\">")
     (out / "index.html").write_text(html.replace("__DATA__", json.dumps(data, ensure_ascii=False)))
     for l in order:
         print(l, 'units with Supplied:', len({unit_of.get(k, (k,)) for k in sups[l]}), '· free entries:', len(free[l]))
@@ -94,4 +109,4 @@ def build(cut, files=None):
 
 
 if __name__ == "__main__":
-    build(sys.argv[1])
+    build(sys.argv[1], V7(sys.argv[1]) if sys.argv[2:] == ["v7"] else None)
