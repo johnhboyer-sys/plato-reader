@@ -76,7 +76,7 @@ All paths are in `docs/mockups/2026-12-12-word-hover-pilot/` unless noted.
 
 - **Grammar.**
   - `smyth.py` reads Smyth from John's grammata site (grammata.pages.dev) and caches pages in `$SMYTH_CACHE` (default `./smyth-cache`, gitignored). Use `--toc` for the contents and `--find "phrase"` to search cached chapters.
-  - John may supply a newer grammar, such as the Cambridge Grammar of Classical Greek (2019). It is under copyright and this repo is public: use it to shape the rules and cite its sections, but never copy its text into the repo.
+  - John may supply a newer grammar, such as the Cambridge Grammar of Classical Greek (2019). Use it the way scholarship does: draw on it, summarize it, quote short passages, and cite its sections (John, 2026-12-15). Do not commit the book itself or long runs of its text; keep a local copy outside git or gitignored.
 - **Passages (cuts):**
   - `ap17.json` (Apology 17a1–18a6);
   - `eu10.json` (Euthyphro 10a–e);
