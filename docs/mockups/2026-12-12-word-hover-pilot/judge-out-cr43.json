@@ -1,0 +1,1634 @@
+{
+ "verdicts": [
+  {
+   "g": [
+    "43a1.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    9
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὐ 'not' and ἐστίν 'is' are both in \"isn't\"; the word is given to οὐ.",
+   "reason": "neg-ou-me: -n't is linked to the negative (Smyth 2688)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    14
+   ],
+   "loose": [],
+   "sup": [
+    15
+   ],
+   "why": "πάνυ 'very'; \"early\" is carried over from the question.",
+   "reason": "unit-supplied; πάνυ 'very' (Smyth 2901)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a3.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    16
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "μάλιστα 'most', with a word of time or number 'about'.",
+   "reason": "μάλιστα 'about' with words of time or number (LSJ s.v. μάλα III)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a4.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    21
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὄρθρος 'dawn, the time about daybreak', \"dawn\"; \"before\" moved to βαθύς.",
+   "reason": "LSJ s.v. ὄρθρος; unit-one-word",
+   "sure": false
+  },
+  {
+   "g": [
+    "43a4.1"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    19,
+    20
+   ],
+   "sup": [],
+   "why": "βαθύς 'deep': 'deep dawn' is its earliest part; the translator gives \"Just before\" (\"before\" moved from ὄρθρος).",
+   "reason": "LSJ s.v. βαθύς; unit-one-word",
+   "sure": false
+  },
+  {
+   "g": [
+    "43a5.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    25
+   ],
+   "sup": [],
+   "why": "ὅπως 'how' introduces what he wonders at; the translator gives \"that\".",
+   "reason": "cl-indirect-question: ὅπως 'how'; \"that\" outside its range (Smyth 2663)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a6.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    33
+   ],
+   "loose": [
+    34,
+    36
+   ],
+   "sup": [],
+   "why": "ὑπακοῦσαι 'to answer (the door)'; the translator gives \"let you in\".",
+   "reason": "inf-complementary: \"to\" with the infinitive (Smyth 1989)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a7.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    39
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "συνήθης 'accustomed', \"used\"; \"to\" moved to μοι.",
+   "reason": "case-dat-to: \"to\" goes to the dative word (Smyth 1474)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a7.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    42,
+    43,
+    44
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ἤδη 'already, by this time' (LSJ s.v. ἤδη)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a7.2"
+   ],
+   "verdict": "fix",
+   "lit": [
+    40,
+    41
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "μοι 'to me', dative with συνήθης, \"to me\" (\"to\" moved from συνήθης).",
+   "reason": "case-dat-to (Smyth 1474)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a7.8"
+   ],
+   "verdict": "fix",
+   "lit": [
+    51
+   ],
+   "loose": [],
+   "sup": [
+    50
+   ],
+   "why": "πολλάκις 'often'; \"so\" has no Greek word behind it and stresses how often.",
+   "reason": "unit-supplied: no Greek word for \"so\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a8.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    47,
+    48
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-subject: pronoun subject for an infinitive with no Greek word (Smyth 1972)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a8.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    53
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-kai: adverbial καί 'also' (Smyth 2881)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a8.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    55,
+    56,
+    58,
+    59
+   ],
+   "sup": [],
+   "why": "εὐεργέτηται 'he has been benefited' is passive; the translator makes it active, \"I have done something for him\".",
+   "reason": "verb-voice: passive made active is Loose (Smyth 1713)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a8.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    54
+   ],
+   "sup": [],
+   "why": "ἐμοῦ 'me', the agent, becomes the subject \"I\".",
+   "reason": "prep-phrase / verb-voice: ὑπό agent as active subject is Loose (Smyth 1698)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a9.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    65,
+    66,
+    67
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "πάλαι 'some time ago' of recent past (LSJ s.v. πάλαι)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43a10.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    68,
+    69
+   ],
+   "sup": [],
+   "why": "ἐπιεικῶς 'fairly, quite'; the translator gives \"Some little\".",
+   "reason": "ἐπιεικῶς 'fairly, quite' (LSJ s.v. ἐπιεικής)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b1.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    84
+   ],
+   "loose": [
+    83
+   ],
+   "sup": [
+    85
+   ],
+   "why": "παρακάθησαι 'you are sitting beside', made a gerund after \"instead of\"; \"me\" is supplied as its object.",
+   "reason": "prep-compound: παρα- \"by\" Literal; gerund for finite verb Loose; pron-oblique S (Smyth 1384)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b3.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    99
+   ],
+   "sup": [],
+   "why": "οὐδ' 'nor' negates the wish; the translator puts \"not\" in the wished thing, \"were not\".",
+   "reason": "neg-ou-me (Smyth 2688); the negative moved into the wished clause",
+   "sure": false
+  },
+  {
+   "g": [
+    "43b3.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the imperfect ἤθελον 'I would wish' makes an unreal wish (Smyth 1789); \"I only wish\" carries it.",
+   "reason": "an-unreal: ἐβουλόμην ἄν unattainable wish (Smyth 1789)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b3.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    96,
+    97
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-autos: nominative αὐτός 'myself' with its subject (Smyth 1206)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b3.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    93,
+    95
+   ],
+   "loose": [
+    94
+   ],
+   "sup": [],
+   "why": "ἤθελον 'I was wishing'; \"only\" stresses the wish.",
+   "reason": "an-unreal / verb-person-ending (Smyth 1789); \"only\" may be the wish idiom",
+   "sure": false
+  },
+  {
+   "g": [
+    "43b4.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    98
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-will: finite verb for the object infinitive after a verb of wishing (Smyth 1991)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b5.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    114
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial; αἰσθάνομαι 'perceive, see' (Smyth 2054)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b6.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    122,
+    123
+   ],
+   "sup": [],
+   "why": "οὐκ ἤγειρον 'I was not waking'; the translator gives \"refrained from waking\".",
+   "reason": "neg-ou-me: \"refrained from\" is outside the listed renderings (Smyth 2688)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b6.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    120
+   ],
+   "loose": [
+    124
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending; gerund for the finite verb is Loose (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b6.5"
+   ],
+   "verdict": "fix",
+   "lit": [
+    127,
+    128,
+    129
+   ],
+   "loose": [],
+   "sup": [
+    130,
+    131
+   ],
+   "why": "διάγῃς 'you may pass (your time)'; \"the time\" is its understood object, sc. τὸν χρόνον.",
+   "reason": "unit-supplied: an understood word is Supplied with sc.; cl-purpose (Smyth 2196)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b6.10"
+   ],
+   "verdict": "fix",
+   "lit": [
+    145
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "σε 'you', object of ηὐδαιμόνισα; \"you\" is still the person counted happy, now subject of \"that you were\".",
+   "reason": "pron-oblique: pronoun → pronoun (Smyth 1212)",
+   "sure": false
+  },
+  {
+   "g": [
+    "43b7.2",
+    "43b7.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    140
+   ],
+   "sup": [],
+   "why": "ἐν παντί 'in all (your life)': the translator gives \"throughout\".",
+   "reason": "prep-phrase: ἐν παντί 'in all' as \"throughout\" (Smyth 1637)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b7.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    141
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-possessive: article → \"your\" (Smyth 1121)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b7.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    136,
+    137
+   ],
+   "loose": [
+    139,
+    144,
+    146,
+    149
+   ],
+   "sup": [],
+   "why": "ηὐδαιμόνισα 'I counted (you) happy'; the translator gives \"thought that you were of a happy\".",
+   "reason": "verb-tense: \"have\" for the aorist (Smyth 1940); εὐδαιμονίζω 'count happy'",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b7.8"
+   ],
+   "verdict": "fix",
+   "lit": [
+    148,
+    150
+   ],
+   "loose": [
+    147
+   ],
+   "sup": [],
+   "why": "τρόπου 'character', genitive of cause with ηὐδαιμόνισα 'for your character'; \"a disposition\" renders it, and \"of\" turns the cause into a quality.",
+   "reason": "case-gen-verb: cause takes \"for\" (Smyth 1405); noun-a",
+   "sure": false
+  },
+  {
+   "g": [
+    "43b8.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τῇ, the article, has no English; νῦν gives \"this\".",
+   "reason": "art-the; \"this\" given to νῦν (Smyth 1118)",
+   "sure": false
+  },
+  {
+   "g": [
+    "43b8.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    159
+   ],
+   "sup": [],
+   "why": "νῦν 'now' in attributive position; the translator gives \"this\".",
+   "reason": "art-subst-other: νῦν attributive (Smyth 1153)",
+   "sure": false
+  },
+  {
+   "g": [
+    "43b8.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    160
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive: attributive participle \"present\" (Smyth 2049)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b8.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    167
+   ],
+   "loose": [
+    166
+   ],
+   "sup": [],
+   "why": "ῥᾳδίως 'easily'; \"so\" adds stress.",
+   "reason": "unit-supplied / cl-hoti: \"so\" may belong to ὡς 'how' (Smyth 2682)",
+   "sure": false
+  },
+  {
+   "g": [
+    "43b10.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    173
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: ἄν takes \"would\" (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b10.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    175
+   ],
+   "sup": [],
+   "why": "πλημμελές 'out of tune, unfitting'; the translator gives \"absurd\".",
+   "reason": "πλημμελής 'out of tune, faulty' (LSJ s.v.)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b10.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    180
+   ],
+   "loose": [
+    176,
+    181,
+    182
+   ],
+   "sup": [],
+   "why": "ἀγανακτεῖν 'to be vexed' is the subject of εἴη; the translator makes it a clause \"if … I were disturbed\".",
+   "reason": "inf-articular / ptc-inf-subject: infinitive subject made an if-clause (Smyth 1984)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b11.0",
+    "43b11.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    177,
+    178,
+    179
+   ],
+   "sup": [],
+   "why": "τηλικοῦτον ὄντα 'being so old'; the translator gives \"at my age\".",
+   "reason": "ptc-circumstantial: 'being so old' as \"at my age\" (Smyth 2054)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b11.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    185
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "δεῖ 'must' (Smyth 1985)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43b11.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    184,
+    186
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-inf-subject: \"I\" to the infinitive with no Greek subject (Smyth 1972)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c1.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    190,
+    191
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "τηλικοῦτος 'so old, as old' (LSJ s.v.)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c2.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    201
+   ],
+   "loose": [
+    206
+   ],
+   "sup": [],
+   "why": "ἐπιλύεται 'frees (them)'; with the negatives the sense is 'does not save them from'; the translator gives \"does not … prevent\".",
+   "reason": "verb-person-ending: \"does\" do-support; \"prevent\" Loose (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c2.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    199
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-possessive: article → \"their\" (Smyth 1121)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c3.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    208
+   ],
+   "sup": [],
+   "why": "τό makes the infinitive a noun; the translator gives \"from\".",
+   "reason": "art-subst-inf: \"from\" is not a preposition its case gives (Smyth 2749)",
+   "sure": false
+  },
+  {
+   "g": [
+    "43c3.1",
+    "43c3.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μὴ οὐχί, the double negative after a negated verb of hindering (Smyth 2749), has no English.",
+   "reason": "neg-ou-me: μὴ οὐ after a negatived verb of hindering (Smyth 2749)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    209,
+    210
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-articular: gerund \"being disturbed\" (Smyth 2025)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c3.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "παρούσῃ 'present' has no English here.",
+   "reason": "ptc-substantive; unit-note-style",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c4.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    215
+   ],
+   "loose": [
+    216
+   ],
+   "sup": [],
+   "why": "ἔστι ταῦτα 'these things are (so)'; the translator gives \"is true\".",
+   "reason": "verb-person-ending; ἔστι 'is so' as \"is true\" (Smyth 1768)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c5.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    225
+   ],
+   "loose": [
+    224
+   ],
+   "sup": [],
+   "why": "φέρων 'bringing'; the translator gives \"To bring\".",
+   "reason": "ptc-circumstantial: \"To\" purpose for a present participle is outside the range (Smyth 2065)",
+   "sure": false
+  },
+  {
+   "g": [
+    "43c5.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    232
+   ],
+   "loose": [],
+   "sup": [
+    233
+   ],
+   "why": "οὐ 'not'; \"sad\" is carried over from χαλεπήν.",
+   "reason": "neg-ou-me; unit-supplied for the repeated \"sad\" (Smyth 2688)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c5.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    234,
+    235
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "case-dat-to: \"to\" with the dative (Smyth 1474)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c5.7",
+    "43c6.0",
+    "43c6.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    231
+   ],
+   "sup": [],
+   "why": "ὡς ἐμοὶ φαίνεται 'as it seems to me'; the translator gives \"apparently\".",
+   "reason": "cl-comparison: parenthetic ὡς ἐμοὶ φαίνεται as \"apparently\" (Smyth 2462)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c7.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    245
+   ],
+   "sup": [],
+   "why": "ἥν 'which' (the news) is recast; the translator gives \"and\".",
+   "reason": "pron-rel: relative recast as \"and\" (Smyth 2493)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c7.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    255,
+    256
+   ],
+   "sup": [],
+   "why": "ἐγώ 'I' becomes \"to me\" in the recast clause.",
+   "reason": "pron-subject: ἐγώ recast as \"to me\" (Smyth 1190)",
+   "sure": false
+  },
+  {
+   "g": [
+    "43c7.5",
+    "43c7.6",
+    "43c7.7"
+   ],
+   "verdict": "fix",
+   "lit": [
+    250,
+    251
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὡς ἐμοὶ δοκῶ 'as I think', a parenthesis; ἐμοὶ δοκῶ gives \"I think\", and ὡς 'as' has no English.",
+   "reason": "case-dat-to: \"I think\" for μοι with δοκεῖ (Smyth 1474)",
+   "sure": false
+  },
+  {
+   "g": [
+    "43c7.8",
+    "43c7.9"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    246,
+    247,
+    248,
+    249
+   ],
+   "sup": [],
+   "why": "ἐν τοῖς 'among (all)' with the superlative; the translator gives \"to few of them\".",
+   "reason": "adj-superl: ἐν τοῖς with a superlative (Smyth 1089)",
+   "sure": false
+  },
+  {
+   "g": [
+    "43c7.10"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    252,
+    253,
+    254
+   ],
+   "sup": [],
+   "why": "βαρύτατ' 'most heavily'; the translator gives \"so grievous as\".",
+   "reason": "adj-superl: superlative recast as \"so grievous as\" (Smyth 1085)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c8.0",
+    "43c8.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἂν ἐνέγκαιμι 'I would bear (it)': the translator recasts the clause and drops the verb.",
+   "reason": "an-potential: the verb with ἄν dropped in the recast (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c9.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    270,
+    271
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "case-gen-of: \"of\" goes to the genitive word (Smyth 1290)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43c9.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    273,
+    274
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "δεῖ 'must'; \"am to\" as an English modal of necessity (Smyth 1985)",
+   "sure": false
+  },
+  {
+   "g": [
+    "43d1.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    267,
+    268,
+    269
+   ],
+   "sup": [],
+   "why": "ἀφικομένου 'having arrived' becomes the noun \"at the arrival\".",
+   "reason": "ptc-gen-abs: participle made the noun \"arrival\" (Smyth 2070)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43d1.1"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    275
+   ],
+   "sup": [],
+   "why": "τεθνάναι 'to be dead', the perfect of the state; the translator gives \"die\" (Smyth 1946).",
+   "reason": "Smyth 1946: τέθνηκα 'am dead'",
+   "sure": false
+  },
+  {
+   "g": [
+    "43d2.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    279
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "δή 'indeed, exactly' stresses οὔτοι 'certainly not'; \"not exactly\".",
+   "reason": "prt-connective: δή 'just, quite' (Smyth 2840)",
+   "sure": false
+  },
+  {
+   "g": [
+    "43d2.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    283
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit: absolute δοκεῖν μοι 'as I think' (Smyth 2012)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43d3.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    290,
+    291
+   ],
+   "sup": [],
+   "why": "ἀπαγγέλλουσιν 'they report' becomes the noun \"reports of\".",
+   "reason": "verb made a noun \"reports of\" is Loose (unit-supplied)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43d3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    294,
+    295,
+    296
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive: \"who have come\"; ἥκω 'have come' (Smyth 1886)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43d3.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    292,
+    293
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adj-subst-noart / pron-indef: \"some men\" (Smyth 1267)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43d4.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    300
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial: participle as a separate finite verb (Smyth 2054)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43d5.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    322
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: ἀνάγκη 'necessity' as \"must\" (Smyth 1985)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43d6.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    323
+   ],
+   "sup": [],
+   "why": "τελευτᾶν τὸν βίον 'to end your life'; the translator makes \"life\" the subject, \"your life must end\".",
+   "reason": "inf-indirect; object made subject is Loose (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43d7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    327,
+    329
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "case-dat-instr: \"with\" to the dative word (Smyth 1527)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43d7.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    332
+   ],
+   "sup": [],
+   "why": "ταύτῃ 'in this way'; the translator gives \"this\".",
+   "reason": "pron-dem-alone: ταύτῃ 'in this way' as \"this\" (Smyth 1238)",
+   "sure": true
+  },
+  {
+   "g": [
+    "43d7.8"
+   ],
+   "verdict": "fix",
+   "lit": [
+    338
+   ],
+   "loose": [
+    336
+   ],
+   "sup": [],
+   "why": "θεοῖς 'to the gods', dative with φίλον; \"gods\" renders it, and \"of\" fits the noun \"the will\" the translator makes of φίλον.",
+   "reason": "case-dat-to: dative takes \"to\" (Smyth 1474)",
+   "sure": false
+  },
+  {
+   "g": [
+    "43d8.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    334,
+    335
+   ],
+   "sup": [
+    333
+   ],
+   "why": "φίλον 'dear'; the translator gives \"the will\"; \"is\" is supplied, sc. ἐστί.",
+   "reason": "unit-supplied: \"is\" sc. ἐστί",
+   "sure": true
+  },
+  {
+   "g": [
+    "43d8.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    348,
+    349
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: finite verb with no \"that\"; verb-tense \"will\" (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a1.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    351,
+    352,
+    354,
+    355
+   ],
+   "sup": [],
+   "why": "πόθεν 'from what (evidence)'; the translator gives \"What is your reason for\".",
+   "reason": "pron-interrog: πόθεν recast as \"What is … reason for\" (Smyth 1263)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a1.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    358
+   ],
+   "sup": [
+    356
+   ],
+   "why": "τοῦτο 'this'; the translator gives \"so\", and adds \"not\" from what was just said.",
+   "reason": "pron-dem-alone; unit-supplied \"not\" (Smyth 1238)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a1.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    353,
+    357
+   ],
+   "sup": [],
+   "why": "τεκμαίρῃ 'do you infer'; the translator gives \"your … thinking\".",
+   "reason": "verb-person-ending: person ending as \"your\" is Loose (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a2.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    374,
+    375,
+    376
+   ],
+   "sup": [],
+   "why": "που 'I suppose'; the translator turns it into a tag question \"must I not?\".",
+   "reason": "που 'I suppose' (Smyth 2848)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a2.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    365
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary after δεῖ (Smyth 1985)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a3.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the subjunctive ἔλθῃ 'whenever it comes'; English uses the present \"comes\".",
+   "reason": "cl-temporal: English present for the subjunctive with ἄν (Smyth 2383)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    372,
+    373
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-temporal; \"come in\" of a ship arriving (Smyth 2383)",
+   "sure": false
+  },
+  {
+   "g": [
+    "44a4.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    378,
+    380
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-gen / art-subst-adj: article → \"those … who\" (Smyth 1153)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a5.3"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐπιούσης 'coming', with ἡμέρας 'the coming day'; the translator gives the phrase as \"today\", which goes to ἡμέρας.",
+   "reason": "unit-note-style; ptc-substantive (Smyth 2049)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a5.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    394
+   ],
+   "sup": [],
+   "why": "ἡμέρας 'day'; with τῆς ἐπιούσης 'the coming' the translator gives \"today\".",
+   "reason": "τῆς ἐπιούσης ἡμέρας 'the coming day' as \"today\" (Smyth 1444)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a5.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    390,
+    392,
+    393
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect / verb-tense: \"will … come in\" (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a6.3"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    398,
+    399,
+    400,
+    402
+   ],
+   "sup": [
+    401
+   ],
+   "why": "τεκμαίρομαι 'I infer'; the translator recasts it as \"my reason for … is\"; \"this\", its understood object, is supplied, sc. τοῦτο.",
+   "reason": "unit-supplied: an understood object is Supplied with sc.",
+   "sure": false
+  },
+  {
+   "g": [
+    "44a6.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐκ 'from': in the recast \"is a dream\" it has no English.",
+   "reason": "prep-phrase: ἐκ with no English in the recast (Smyth 1688)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a6.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    406
+   ],
+   "loose": [
+    407
+   ],
+   "sup": [],
+   "why": "ἑώρακα 'I have seen'; the translator gives \"had\".",
+   "reason": "verb-person-ending; \"had\" for the perfect 'have seen' Loose (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    408,
+    409,
+    410
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adj-subst-noart: \"while\" the noun English needs (Smyth 1023)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a7.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    411
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "πρότερον 'before, earlier' as \"ago\" (LSJ s.v. πρότερος B)",
+   "sure": false
+  },
+  {
+   "g": [
+    "44a7.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    412,
+    413,
+    414,
+    415,
+    417
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "νυκτός, genitive of time within which, \"in the course of\".",
+   "reason": "genitive of time within which 'during' (Smyth 1444)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a7.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    420
+   ],
+   "loose": [
+    419
+   ],
+   "sup": [],
+   "why": "κινδυνεύεις 'you are likely to'; the translator gives \"perhaps\".",
+   "reason": "κινδυνεύω 'be likely' as \"perhaps\" (LSJ s.v. κινδυνεύω II)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a8.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    427,
+    428
+   ],
+   "loose": [
+    426
+   ],
+   "sup": [],
+   "why": "καιρῷ 'at the due time', \"right time\"; \"the\" is Loose because καιρῷ τινι is indefinite, 'at a certain due time'.",
+   "reason": "art-the-no-greek: Lo \"the\" for an indefinite noun (Smyth 1126)",
+   "sure": false
+  },
+  {
+   "g": [
+    "44a8.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    424
+   ],
+   "sup": [],
+   "why": "τινι 'a certain'; the translator gives \"just\".",
+   "reason": "pron-indef: τινι 'a certain' as \"just\" (Smyth 1267)",
+   "sure": false
+  },
+  {
+   "g": [
+    "44a8.2",
+    "44a8.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    421,
+    423
+   ],
+   "sup": [],
+   "why": "οὐκ ἐγεῖραι 'not to wake'; the translator gives \"let … sleep\".",
+   "reason": "neg-ou-me / inf-complementary: 'not to wake' as \"let … sleep\" (Smyth 2688)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a10.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    434
+   ],
+   "sup": [],
+   "why": "ἐδόκει 'seemed'; the translator gives \"dreamed\".",
+   "reason": "case-dat-to: ἐδόκει μοι 'it seemed to me' as \"I dreamed\" (Smyth 1474)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44a10.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    444,
+    445,
+    447
+   ],
+   "loose": [],
+   "sup": [
+    446
+   ],
+   "why": "προσελθοῦσα 'having come to' becomes \"came to … and\"; \"me\" is supplied.",
+   "reason": "ptc-circumstantial: participle as a finite verb with \"and\"; pron-oblique S (Smyth 2054)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44b1.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    440,
+    441
+   ],
+   "sup": [],
+   "why": "ἔχουσα 'having (on)'; the translator gives \"clothed in\".",
+   "reason": "ptc-circumstantial: ἔχων 'with'; \"clothed in\" Loose (Smyth 2068)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44b1.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    435,
+    448
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: \"that\" and the finite verb go to the infinitive (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44b1.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    451
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: finite verb for the infinitive (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44b2.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    453,
+    454,
+    456
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἤματι 'on the day', dative of time; \"the\" goes with the noun (moved from τριτάτῳ) (Smyth 1540).",
+   "reason": "art-the-no-greek: \"the\" goes to the noun's unit (Smyth 1540)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44b2.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    458
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: κεν (= ἄν) takes \"wouldst\" (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44b2.2"
+   ],
+   "verdict": "fix",
+   "lit": [
+    455
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τριτάτῳ 'third', \"third\"; \"the\" moved to ἤματι.",
+   "reason": "art-the-no-greek (Smyth 1126)",
+   "sure": true
+  },
+  {
+   "g": [
+    "44b3.1"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    463
+   ],
+   "sup": [],
+   "why": "τό 'the'; the Greek says 'the dream is strange', and the translator makes it \"A strange dream\", so the article becomes \"A\".",
+   "reason": "art-the: the article's English goes to the article (Smyth 1118)",
+   "sure": false
+  },
+  {
+   "g": [
+    "44b3.2"
+   ],
+   "verdict": "fix",
+   "lit": [
+    465
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἐνύπνιον 'dream', \"dream\"; \"A\" moved to the article τό.",
+   "reason": "art-the (Smyth 1118)",
+   "sure": false
+  }
+ ]
+}
