@@ -88,9 +88,9 @@ body { background: var(--bg); color: var(--ink); font-family: var(--text); }
 /* flip G (m-sent): the same, by Greek sentence instead of Bekker line */
 :is(.m-line, .m-sent).on :where(.tok, .w, .sp, .greek .ln, .eng p) { color: var(--dim); }
 :is(.m-line, .m-sent).on .ctx, .m-line.on .ln.ctx * { color: var(--ink); }
-.m-line[data-src="eng"] .ln.ctx { text-decoration: underline 1px var(--ink); text-underline-offset: 6px; }
-.m-sent[data-src="eng"] .greek .ctx { text-decoration: underline 1px var(--ink); text-underline-offset: 6px; }
-:is(.m-line, .m-sent)[data-src="greek"] .eng .ctx { text-decoration: underline 1px var(--ink); text-underline-offset: 5px; }
+/* (2026-12-15) the sentence is shown by dimming the rest; no underline, so Loose, Supplied and phrase marks stay clear */
+/* (2026-12-15) the sentence is shown by dimming the rest; no underline, so Loose, Supplied and phrase marks stay clear */
+/* (2026-12-15) the sentence is shown by dimming the rest; no underline, so Loose, Supplied and phrase marks stay clear */
 :is(.m-line, .m-sent).on .lit { background: var(--hl); color: var(--ink); }
 :is(.m-line, .m-sent).on .src { background: none; box-shadow: inset 0 -2px 0 var(--red-ink); color: var(--red-ink); }
 /* flip C: dim the rest */
@@ -143,6 +143,7 @@ body.side .mpanel { left: 268px; }
 .text.on .phr { box-shadow: 0 3px 0 var(--phr); }
 .text.on .grp.phr { box-shadow: inset 0 -3px 0 var(--grp), 0 3px 0 var(--phr); }
 .text.on .src.phr { box-shadow: inset 0 -2px 0 var(--red-ink), 0 3px 0 var(--phr); }
+.text.on .w.grp.sup.phr { box-shadow: 0 3px 0 var(--phr); }   /* Supplied keeps its dashed mark and its phrase line */
 .panel .phbox { margin-top: 14px; padding: 10px; border: 1px solid var(--line); border-radius: 8px; display: flex; flex-direction: column; gap: 6px; }
 .panel .phbox .phg { font-family: var(--text); font-size: 17px; box-shadow: 0 2px 0 var(--phr); align-self: flex-start; }
 .panel .phbox .fhelp { color: var(--faint); font-size: 12px; }
