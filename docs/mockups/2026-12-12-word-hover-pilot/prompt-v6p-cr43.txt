@@ -1,0 +1,483 @@
+You are aligning Plato's Greek with one English translation, for a bilingual reader. When a reader points at a Greek word, the page shows how this translator rendered it: the English words that translate it, and the English the translator built around it to carry it.
+
+Every Greek token has an id (Stephanus page and section, line, token number). Every English word has a number.
+
+WORK IN UNITS. A unit is usually one Greek token. These units join tokens:
+1. An article with the noun, adjective or participle it goes with: τῶν πρακτῶν, τὸ ἄριστον, ἡ … μέθοδος. Words standing between them (particles, a genitive) stay units of their own.
+2. A pair whose meaning belongs to the pair, such as concessive εἰ … καί "although" (Smyth 2369, 2375).
+3. A preposition with its whole object phrase: ὑπ' ἐμοῦ, ἐν ἀγορᾷ, ὑπὸ τῶν ἐμῶν κατηγόρων "by my accusers". Where τε καί joins two objects of one preposition, τε καί stays a unit of its own.
+4. Correlatives: μέν … δέ, τε … καί, ἤ … ἤ, μήτε … μήτε, οὔτε … οὔτε and εἴτε … εἴτε are one unit, and the unit takes the English of the connective ("but", "and", "or", "neither … nor", "whether … or"). A μέν with no δέ is a unit of its own. A demonstrative adverb and the relative it answers are one unit the same way: οὕτως … ὥσπερ 'thus … as', in English often "like" (Smyth 2463). A verb that stands between them is a unit of its own.
+5. ὦ with its vocative: ὦ ἄνδρες "men".
+6. An idiom, a phrase whose sense belongs to the phrase: ὀλίγου (sc. δεῖν) "almost", ἤ τι ἢ οὐδέν, καὶ δὴ καί, ὡς ἔπος εἰπεῖν. A word in it that has its own English stays a unit of its own: in "hardly a word" for ὡς ἔπος εἰπεῖν οὐδέν, ἔπος is "word", and ὡς … εἰπεῖν is the idiom unit.
+7. A particle combination Smyth treats as one expression: καίτοι … γε "and yet" (Smyth 2893), καὶ μέντοι καί "and what is more" (2880), καὶ δὴ καί. Where a combination's last καί goes with the next word in English, as in καὶ πάνυ "urgently", decide by the combination first: καὶ μέντοι καί is one unit and πάνυ stands alone. Particles Smyth gives separate force stay separate: μὲν οὖν (2901), δ' οὖν after μέν … δέ, where οὖν gets a note (2959).
+Put every Greek token in exactly one unit, including tokens the translation does not render (give those empty lists). Do not stop before the last token.
+
+FOR EACH UNIT give three lists of English word numbers, and a note:
+- "lit" (Literal): English words that themselves mean what the Greek means, word for word.
+- "loose" (Loose): English words that render the unit only as part of a construction or frame the translator built around it.
+- "sup" (Supplied): only English words with no Greek word behind them that the translator added from context to carry this unit: a noun the Greek leaves implied ("thing", "men"), a word or phrase carried over from an earlier clause, a frame such as "it achieves" or "some people".
+- "why": a note for the reader, in a few words, in three cases. When "sup" is not empty, say what the supplied English does, such as "noun the Greek implies", "verb carried over from the previous clause", "frame for the comparison". For an idiom, always give its literal sense, even when the unit has English: "ὀλίγου (sc. δεῖν) 'by a little', that is, 'almost'". A resumptive construction is an idiom too: in ὅτι νέος ἐστί, διὰ τοῦτο συγγνώμης τυγχάνει, rendered "he is pardoned because he is young", ὅτι keeps "because" and διὰ τοῦτο has no English, so the note on διὰ τοῦτο gives the literal sense of the whole: "'because he is young, for this reason he gets pardon': διὰ τοῦτο resumes the ὅτι clause; the English drops it". Saying what the word does is not enough; give the literal sense. Write every note in this style: Greek without quotation marks; its meaning in single quotation marks right after it, with no comma (διὰ τοῦτο 'for this reason'); the translator's own English in double quotation marks (the English has only "And"); a word the Greek leaves understood with sc. (ὀλίγου (sc. δεῖν)); Smyth as (Smyth 2650). Write each note as a short plain sentence that names the English word and says what it does ("ταῦτα 'these things' has no noun; the translator adds "deeds""), not as a bare tag ("noun the Greek implies", "agent supplied", "emphasis not expressed"). The page already shows when a word has no English, so "not expressed" or "left out" alone tells the reader nothing: give the word's meaning and what it does in the sentence. When the unit has no English at all, say why the translation leaves it out, such as "contrast with the δέ clause not expressed in English", "connective; the English runs the sentences together", "emphasis carried only by word order". Otherwise "".
+An idiom's standard English equivalent is Literal: ὀλίγου "almost", καὶ αὐτός "for my part", ἤ τι ἢ οὐδέν "little or nothing" (Smyth 2856). English that carries the idiom only by recasting it together with neighbouring words is Loose: ὡς … εἰπεῖν "hardly", ἔχει … οὑτωσί "the fact is that".
+English that spells out the sense of a Greek word that is there is Loose for that word, not Supplied: "my own identity" for ἐμαυτοῦ → "my own" Literal, "identity" Loose. When a particle has no English, its note gives the particle's sense ("but at any rate", "and moreover"; γε "at least", "at any rate"), not a label such as "connective" or "emphasis not expressed".
+A word is in at most one of a unit's three lists, and in one unit only. When one English word serves two Greek words, link it once. A subject the English supplies for two verbs is Supplied for the first verb only: in "people say and believe it" for λέγεται καὶ πιστεύεται, "people" is Supplied for λέγεται and πιστεύεται has no Supplied. When the Greek repeats a word the English gives once, the English word goes to the Greek word it stands beside in the English, and the other gets no English and a note: in "if anyone speaks or hears" for ἐάν τις λέγῃ ἤ τις ἀκούῃ, "anyone" is Literal for the first τις, and the second τις notes that the English has "anyone" once.
+A clause the translation leaves out entirely is one unit with one note: ὡς ἔοικε 'as it seems', dropped from the English, is one unit, not two. If any word of the clause has English, its words are units as usual. One omitted clause is one unit; a longer omission is split at its clauses.
+When the translator paraphrases two clauses with one word, the Greek words that word stands for are one unit, and the word is Loose for it: for 'A is not B, nor B A' rendered "A and B are not identical", the two predicates are one unit with Loose "identical", and the note gives the two clauses.
+
+RULES
+1. Article as possessive: when the translator renders the article as "our", "its" and so on, that word is Literal for the unit (τῶν πρακτῶν → "our actions"). An English "the" with no Greek article behind it is Loose for the unit it goes with: ἀναισχυντότατον "the most shameless" → "most shameless" Literal, "the" Loose; ἐν ἀγορᾷ "in the market place" → "the" Loose.
+2. A verb's person ending: an English pronoun subject is Literal for the verb (βουλόμεθα → "we will"). When the translator names the implied subject instead of using a pronoun, the named subject is Loose for the verb (ἐστιν → Literal "is", Loose "the Good" in "the Good is the same"). Only a finite verb's person ending makes an English pronoun Literal. A participle or infinitive has none: the subject English gives it is Loose (ὄντος "I was" → "was" Literal, "I" Loose).
+2a. Grammar is Literal. English that spells out the Greek word's own grammar is Literal for that word, together with the word itself: auxiliaries for tense, mood and voice ("will", "would", "shall", "may", "do not", "is being"); the modal that renders ἄν ("would", "must", "will"), which is Literal for ἄν; "we must" or "one ought to" for a verbal adjective in -τέος/-τέον; "it is" with an impersonal adjective or verb; a preposition or "of" that renders a case ending; and the conjunction a translator uses to turn a participle into a clause ("as", "since", "while", "inasmuch as"), with the auxiliaries of that clause. Examples (invented): πρακτέον "we must act" → all Literal; φανερόν "it is evident" → all Literal; ἂν γένοιτο "would come about" → ἄν Literal "would", γένοιτο Literal "come about"; χρώμενοι "since they use" → all Literal; τοῦ σώματος "of the body" → Literal "of the body". The same holds for the "that" English puts before an infinitive after a verb of saying or thinking, where the infinitive stands for the finite verb of the statement: it is Literal for the infinitive (πιστεύω δίκαια εἶναι "I trust that what I say is just" → "that" and "is" Literal for εἶναι; the verb of saying or thinking takes no part of the clause).
+3. An English infinitive's "to" belongs to the Greek infinitive (εἶναι → "to exist").
+4. Words the Greek leaves understood: where the English spells out or repeats something the Greek states only once or leaves unstated (a noun, a phrase carried over from the previous clause), that English is Supplied for the Greek word it restates or serves. A named subject the Greek leaves unstated stays Loose for its verb (rule 2). This is about content, not grammar: rule 2a still makes auxiliaries, "it is" and the like Literal.
+5. A Greek word the translator renders only through an English construction, with no word of its own, gets Loose only and an empty Literal. Example: χρεὼν ("it is needful") in "which of the sciences are to exist … what … the citizens are to learn" → Loose "are" … "are"; "to exist" belongs to εἶναι and "to learn" to μανθάνειν.
+6. A Greek word with no counterpart in the English (often μέν, δέ, γάρ, τε, οὖν, δή) gets three empty lists.
+7. Account for every English word, as you account for every Greek token. Each English word must be Literal, Loose or Supplied for at least one unit, or appear in the top-level "free" list. Use "free" only for English the translator supplied that serves no single unit, such as a connective of his own between clauses or a frame around a whole sentence; give each entry its own "why". Do not force a word into a unit it does not serve.
+8. Follow meaning, not position: translators reorder freely, and may turn a main verb into a phrase or a participle into a main verb.
+9. Shared frames: when the translator supplies or repeats one piece of English for several Greek words, it is Supplied for each of them. Examples (invented): καλὸν καὶ ἡδύ "a fine and pleasant thing" → "thing" is Supplied for καλὸν and for ἡδύ; φίλῳ καὶ πολίτῃ "to help a friend and a citizen", where "to help" is carried over from an earlier verb → "to help" is Supplied for φίλῳ and for πολίτῃ; γράφειν καὶ ἀναγιγνώσκειν "men write and read", with "men" supplied → "men" is Supplied for both infinitives. Literal words are shared only when one English word really renders two Greek words.
+10. Keep Loose to the unit itself. Loose is English that carries this unit, not the clause it governs or sits in: for "he says that the soul is immortal", φησί gets Literal "he says" and nothing of the "that" clause; a noun does not take the verb of its clause; a main verb does not take its object clause. When unsure whether framing English belongs to a unit, leave it out.
+
+WORKED EXAMPLES (from Aristotle, NE I.2, Rackham, as ruled by the editor before Supplied was a separate mark; for illustration):
+- "If therefore among the ends at which our actions aim …": τέλος → lit "ends", loose "among the … at which … aim"; τῶν πρακτῶν → lit "our actions".
+- "for it is this that ordains": αὕτη → lit "this", loose "it is … that"; διατάσσει → lit "ordains".
+- "For even though it be the case that the Good is the same": εἰ … καί (one unit) → lit "even though", loose "it be the case that"; γὰρ → lit "For"; ἐστιν → lit "is", loose "the Good".
+- "This then being its aim, our investigation is in a sense the study of Politics" (ἡ μὲν οὖν μέθοδος τούτων ἐφίεται, πολιτική τις οὖσα): ἡ … μέθοδος → lit "our investigation"; μὲν → nothing; οὖν → lit "then"; τούτων → lit "This"; ἐφίεται → lit "aim", loose "being its"; οὖσα → lit "is"; τις → lit "in a sense"; πολιτική → lit "Politics", loose "the study of".
+
+Return JSON: {"units": [{"g": ["<greek id>", ...], "lit": [<english word numbers>], "loose": [<english word numbers>], "sup": [<english word numbers>], "why": "<note or empty>"}], "free": [{"e": [<english word numbers>], "why": "<note>"}]}, one entry per unit, every Greek token in exactly one entry, and every English word in some unit or in "free".
+
+This passage is a dialogue. In <greek_lines> and <english_text> each speaker's turn starts with a label in brackets, such as [ΣΩ.] and [Socrates.]. The labels are not tokens or words: align nothing to them.
+
+<greek_lines>
+43a1: [ΣΩ.] Τί τηνικάδε ἀφῖξαι, ὦ Κρίτων; ἢ οὐ πρῲ ἔτι ἐστίν;
+43a2: [ΚΡ.] Πάνυ μὲν οὖν.
+43a3: [ΣΩ.] Πηνίκα μάλιστα;
+43a4: [ΚΡ.] Ὄρθρος βαθύς.
+43a5: [ΣΩ.] Θαυμάζω ὅπως ἠθέλησέ σοι ὁ τοῦ δεσμωτηρίου
+43a6: φύλαξ ὑπακοῦσαι.
+43a7: [ΚΡ.] Συνήθης ἤδη μοί ἐστιν, ὦ Σώκρατες, διὰ τὸ πολλάκις
+43a8: δεῦρο φοιτᾶν, καί τι καὶ εὐεργέτηται ὑπ' ἐμοῦ.
+43a9: [ΣΩ.] Ἄρτι δὲ ἥκεις ἢ πάλαι;
+43a10: [ΚΡ.] Ἐπιεικῶς πάλαι.
+43b1: [ΣΩ.] Εἶτα πῶς οὐκ εὐθὺς ἐπήγειράς με, ἀλλὰ σιγῇ παρακάθησαι;
+43b2: 
+43b3: [ΚΡ.] Οὐ μὰ τὸν Δία, ὦ Σώκρατες, οὐδ' ἂν αὐτὸς ἤθελον
+43b4: ἐν τοσαύτῃ τε ἀγρυπνίᾳ καὶ λύπῃ εἶναι, ἀλλὰ καὶ σοῦ πάλαι
+43b5: θαυμάζω αἰσθανόμενος ὡς ἡδέως καθεύδεις· καὶ ἐπίτηδές σε
+43b6: οὐκ ἤγειρον ἵνα ὡς ἥδιστα διάγῃς. καὶ πολλάκις μὲν δή σε
+43b7: καὶ πρότερον ἐν παντὶ τῷ βίῳ ηὐδαιμόνισα τοῦ τρόπου, πολὺ
+43b8: δὲ μάλιστα ἐν τῇ νῦν παρεστώσῃ συμφορᾷ, ὡς ῥᾳδίως αὐτὴν
+43b9: καὶ πρᾴως φέρεις.
+43b10: [ΣΩ.] Καὶ γὰρ ἄν, ὦ Κρίτων, πλημμελὲς εἴη ἀγανακτεῖν
+43b11: τηλικοῦτον ὄντα εἰ δεῖ ἤδη τελευτᾶν.
+43c1: [ΚΡ.] Καὶ ἄλλοι, ὦ Σώκρατες, τηλικοῦτοι ἐν τοιαύταις
+43c2: συμφοραῖς ἁλίσκονται, ἀλλ' οὐδὲν αὐτοὺς ἐπιλύεται ἡ ἡλικία
+43c3: τὸ μὴ οὐχὶ ἀγανακτεῖν τῇ παρούσῃ τύχῃ.
+43c4: [ΣΩ.] Ἔστι ταῦτα. ἀλλὰ τί δὴ οὕτω πρῲ ἀφῖξαι;
+43c5: [ΚΡ.] Ἀγγελίαν, ὦ Σώκρατες, φέρων χαλεπήν, οὐ σοί, ὡς
+43c6: ἐμοὶ φαίνεται, ἀλλ' ἐμοὶ καὶ τοῖς σοῖς ἐπιτηδείοις πᾶσιν καὶ
+43c7: χαλεπὴν καὶ βαρεῖαν, ἣν ἐγώ, ὡς ἐμοὶ δοκῶ, ἐν τοῖς βαρύτατ'
+43c8: ἂν ἐνέγκαιμι.
+43c9: [ΣΩ.] Τίνα ταύτην; ἢ τὸ πλοῖον ἀφῖκται ἐκ Δήλου, οὗ δεῖ
+43d1: ἀφικομένου τεθνάναι με;
+43d2: [ΚΡ.] Οὔτοι δὴ ἀφῖκται, ἀλλὰ δοκεῖν μέν μοι ἥξει τήμερον
+43d3: ἐξ ὧν ἀπαγγέλλουσιν ἥκοντές τινες ἀπὸ Σουνίου καὶ
+43d4: καταλιπόντες ἐκεῖ αὐτό. δῆλον οὖν ἐκ τούτων [τῶν ἀγγέλων]
+43d5: ὅτι ἥξει τήμερον, καὶ ἀνάγκη δὴ εἰς αὔριον ἔσται, ὦ
+43d6: Σώκρατες, τὸν βίον σε τελευτᾶν.
+43d7: [ΣΩ.] Ἀλλ', ὦ Κρίτων, τύχῃ ἀγαθῇ, εἰ ταύτῃ τοῖς θεοῖς
+43d8: φίλον, ταύτῃ ἔστω· οὐ μέντοι οἶμαι ἥξειν αὐτὸ τήμερον.
+44a1: [ΚΡ.] Πόθεν τοῦτο τεκμαίρῃ;
+44a2: [ΣΩ.] Ἐγώ σοι ἐρῶ. τῇ γάρ που ὑστεραίᾳ δεῖ με ἀποθνῄσκειν
+44a3: ἢ ᾗ ἂν ἔλθῃ τὸ πλοῖον.
+44a4: [ΚΡ.] Φασί γέ τοι δὴ οἱ τούτων κύριοι.
+44a5: [ΣΩ.] Οὐ τοίνυν τῆς ἐπιούσης ἡμέρας οἶμαι αὐτὸ ἥξειν
+44a6: ἀλλὰ τῆς ἑτέρας. τεκμαίρομαι δὲ ἔκ τινος ἐνυπνίου ὃ ἑώρακα
+44a7: ὀλίγον πρότερον ταύτης τῆς νυκτός· καὶ κινδυνεύεις ἐν
+44a8: καιρῷ τινι οὐκ ἐγεῖραί με.
+44a9: [ΚΡ.] Ἦν δὲ δὴ τί τὸ ἐνύπνιον;
+44a10: [ΣΩ.] Ἐδόκει τίς μοι γυνὴ προσελθοῦσα καλὴ καὶ εὐειδής,
+44b1: λευκὰ ἱμάτια ἔχουσα, καλέσαι με καὶ εἰπεῖν· "Ὦ Σώκρατες,
+44b2: ἤματί κεν τριτάτῳ Φθίην ἐρίβωλον ἵκοιο."
+44b3: [ΚΡ.] Ἄτοπον τὸ ἐνύπνιον, ὦ Σώκρατες.
+44b4: [ΣΩ.] Ἐναργὲς μὲν οὖν, ὥς γέ μοι δοκεῖ, ὦ Κρίτων.
+</greek_lines>
+
+Align these Greek tokens (Plato, Crito 43a1–44b4); there are 369, and every one must appear in a unit:
+<greek_tokens>
+43a1.0 Τί
+43a1.1 τηνικάδε
+43a1.2 ἀφῖξαι
+43a1.3 ὦ
+43a1.4 Κρίτων
+43a1.5 ἢ
+43a1.6 οὐ
+43a1.7 πρῲ
+43a1.8 ἔτι
+43a1.9 ἐστίν
+43a2.0 Πάνυ
+43a2.1 μὲν
+43a2.2 οὖν
+43a3.0 Πηνίκα
+43a3.1 μάλιστα
+43a4.0 Ὄρθρος
+43a4.1 βαθύς
+43a5.0 Θαυμάζω
+43a5.1 ὅπως
+43a5.2 ἠθέλησέ
+43a5.3 σοι
+43a5.4 ὁ
+43a5.5 τοῦ
+43a5.6 δεσμωτηρίου
+43a6.0 φύλαξ
+43a6.1 ὑπακοῦσαι
+43a7.0 Συνήθης
+43a7.1 ἤδη
+43a7.2 μοί
+43a7.3 ἐστιν
+43a7.4 ὦ
+43a7.5 Σώκρατες
+43a7.6 διὰ
+43a7.7 τὸ
+43a7.8 πολλάκις
+43a8.0 δεῦρο
+43a8.1 φοιτᾶν
+43a8.2 καί
+43a8.3 τι
+43a8.4 καὶ
+43a8.5 εὐεργέτηται
+43a8.6 ὑπ'
+43a8.7 ἐμοῦ
+43a9.0 Ἄρτι
+43a9.1 δὲ
+43a9.2 ἥκεις
+43a9.3 ἢ
+43a9.4 πάλαι
+43a10.0 Ἐπιεικῶς
+43a10.1 πάλαι
+43b1.0 Εἶτα
+43b1.1 πῶς
+43b1.2 οὐκ
+43b1.3 εὐθὺς
+43b1.4 ἐπήγειράς
+43b1.5 με
+43b1.6 ἀλλὰ
+43b1.7 σιγῇ
+43b1.8 παρακάθησαι
+43b3.0 Οὐ
+43b3.1 μὰ
+43b3.2 τὸν
+43b3.3 Δία
+43b3.4 ὦ
+43b3.5 Σώκρατες
+43b3.6 οὐδ'
+43b3.7 ἂν
+43b3.8 αὐτὸς
+43b3.9 ἤθελον
+43b4.0 ἐν
+43b4.1 τοσαύτῃ
+43b4.2 τε
+43b4.3 ἀγρυπνίᾳ
+43b4.4 καὶ
+43b4.5 λύπῃ
+43b4.6 εἶναι
+43b4.7 ἀλλὰ
+43b4.8 καὶ
+43b4.9 σοῦ
+43b4.10 πάλαι
+43b5.0 θαυμάζω
+43b5.1 αἰσθανόμενος
+43b5.2 ὡς
+43b5.3 ἡδέως
+43b5.4 καθεύδεις
+43b5.5 καὶ
+43b5.6 ἐπίτηδές
+43b5.7 σε
+43b6.0 οὐκ
+43b6.1 ἤγειρον
+43b6.2 ἵνα
+43b6.3 ὡς
+43b6.4 ἥδιστα
+43b6.5 διάγῃς
+43b6.6 καὶ
+43b6.7 πολλάκις
+43b6.8 μὲν
+43b6.9 δή
+43b6.10 σε
+43b7.0 καὶ
+43b7.1 πρότερον
+43b7.2 ἐν
+43b7.3 παντὶ
+43b7.4 τῷ
+43b7.5 βίῳ
+43b7.6 ηὐδαιμόνισα
+43b7.7 τοῦ
+43b7.8 τρόπου
+43b7.9 πολὺ
+43b8.0 δὲ
+43b8.1 μάλιστα
+43b8.2 ἐν
+43b8.3 τῇ
+43b8.4 νῦν
+43b8.5 παρεστώσῃ
+43b8.6 συμφορᾷ
+43b8.7 ὡς
+43b8.8 ῥᾳδίως
+43b8.9 αὐτὴν
+43b9.0 καὶ
+43b9.1 πρᾴως
+43b9.2 φέρεις
+43b10.0 Καὶ
+43b10.1 γὰρ
+43b10.2 ἄν
+43b10.3 ὦ
+43b10.4 Κρίτων
+43b10.5 πλημμελὲς
+43b10.6 εἴη
+43b10.7 ἀγανακτεῖν
+43b11.0 τηλικοῦτον
+43b11.1 ὄντα
+43b11.2 εἰ
+43b11.3 δεῖ
+43b11.4 ἤδη
+43b11.5 τελευτᾶν
+43c1.0 Καὶ
+43c1.1 ἄλλοι
+43c1.2 ὦ
+43c1.3 Σώκρατες
+43c1.4 τηλικοῦτοι
+43c1.5 ἐν
+43c1.6 τοιαύταις
+43c2.0 συμφοραῖς
+43c2.1 ἁλίσκονται
+43c2.2 ἀλλ'
+43c2.3 οὐδὲν
+43c2.4 αὐτοὺς
+43c2.5 ἐπιλύεται
+43c2.6 ἡ
+43c2.7 ἡλικία
+43c3.0 τὸ
+43c3.1 μὴ
+43c3.2 οὐχὶ
+43c3.3 ἀγανακτεῖν
+43c3.4 τῇ
+43c3.5 παρούσῃ
+43c3.6 τύχῃ
+43c4.0 Ἔστι
+43c4.1 ταῦτα
+43c4.2 ἀλλὰ
+43c4.3 τί
+43c4.4 δὴ
+43c4.5 οὕτω
+43c4.6 πρῲ
+43c4.7 ἀφῖξαι
+43c5.0 Ἀγγελίαν
+43c5.1 ὦ
+43c5.2 Σώκρατες
+43c5.3 φέρων
+43c5.4 χαλεπήν
+43c5.5 οὐ
+43c5.6 σοί
+43c5.7 ὡς
+43c6.0 ἐμοὶ
+43c6.1 φαίνεται
+43c6.2 ἀλλ'
+43c6.3 ἐμοὶ
+43c6.4 καὶ
+43c6.5 τοῖς
+43c6.6 σοῖς
+43c6.7 ἐπιτηδείοις
+43c6.8 πᾶσιν
+43c6.9 καὶ
+43c7.0 χαλεπὴν
+43c7.1 καὶ
+43c7.2 βαρεῖαν
+43c7.3 ἣν
+43c7.4 ἐγώ
+43c7.5 ὡς
+43c7.6 ἐμοὶ
+43c7.7 δοκῶ
+43c7.8 ἐν
+43c7.9 τοῖς
+43c7.10 βαρύτατ'
+43c8.0 ἂν
+43c8.1 ἐνέγκαιμι
+43c9.0 Τίνα
+43c9.1 ταύτην
+43c9.2 ἢ
+43c9.3 τὸ
+43c9.4 πλοῖον
+43c9.5 ἀφῖκται
+43c9.6 ἐκ
+43c9.7 Δήλου
+43c9.8 οὗ
+43c9.9 δεῖ
+43d1.0 ἀφικομένου
+43d1.1 τεθνάναι
+43d1.2 με
+43d2.0 Οὔτοι
+43d2.1 δὴ
+43d2.2 ἀφῖκται
+43d2.3 ἀλλὰ
+43d2.4 δοκεῖν
+43d2.5 μέν
+43d2.6 μοι
+43d2.7 ἥξει
+43d2.8 τήμερον
+43d3.0 ἐξ
+43d3.1 ὧν
+43d3.2 ἀπαγγέλλουσιν
+43d3.3 ἥκοντές
+43d3.4 τινες
+43d3.5 ἀπὸ
+43d3.6 Σουνίου
+43d3.7 καὶ
+43d4.0 καταλιπόντες
+43d4.1 ἐκεῖ
+43d4.2 αὐτό
+43d4.3 δῆλον
+43d4.4 οὖν
+43d4.5 ἐκ
+43d4.6 τούτων
+43d4.7 τῶν
+43d4.8 ἀγγέλων
+43d5.0 ὅτι
+43d5.1 ἥξει
+43d5.2 τήμερον
+43d5.3 καὶ
+43d5.4 ἀνάγκη
+43d5.5 δὴ
+43d5.6 εἰς
+43d5.7 αὔριον
+43d5.8 ἔσται
+43d5.9 ὦ
+43d6.0 Σώκρατες
+43d6.1 τὸν
+43d6.2 βίον
+43d6.3 σε
+43d6.4 τελευτᾶν
+43d7.0 Ἀλλ'
+43d7.1 ὦ
+43d7.2 Κρίτων
+43d7.3 τύχῃ
+43d7.4 ἀγαθῇ
+43d7.5 εἰ
+43d7.6 ταύτῃ
+43d7.7 τοῖς
+43d7.8 θεοῖς
+43d8.0 φίλον
+43d8.1 ταύτῃ
+43d8.2 ἔστω
+43d8.3 οὐ
+43d8.4 μέντοι
+43d8.5 οἶμαι
+43d8.6 ἥξειν
+43d8.7 αὐτὸ
+43d8.8 τήμερον
+44a1.0 Πόθεν
+44a1.1 τοῦτο
+44a1.2 τεκμαίρῃ
+44a2.0 Ἐγώ
+44a2.1 σοι
+44a2.2 ἐρῶ
+44a2.3 τῇ
+44a2.4 γάρ
+44a2.5 που
+44a2.6 ὑστεραίᾳ
+44a2.7 δεῖ
+44a2.8 με
+44a2.9 ἀποθνῄσκειν
+44a3.0 ἢ
+44a3.1 ᾗ
+44a3.2 ἂν
+44a3.3 ἔλθῃ
+44a3.4 τὸ
+44a3.5 πλοῖον
+44a4.0 Φασί
+44a4.1 γέ
+44a4.2 τοι
+44a4.3 δὴ
+44a4.4 οἱ
+44a4.5 τούτων
+44a4.6 κύριοι
+44a5.0 Οὐ
+44a5.1 τοίνυν
+44a5.2 τῆς
+44a5.3 ἐπιούσης
+44a5.4 ἡμέρας
+44a5.5 οἶμαι
+44a5.6 αὐτὸ
+44a5.7 ἥξειν
+44a6.0 ἀλλὰ
+44a6.1 τῆς
+44a6.2 ἑτέρας
+44a6.3 τεκμαίρομαι
+44a6.4 δὲ
+44a6.5 ἔκ
+44a6.6 τινος
+44a6.7 ἐνυπνίου
+44a6.8 ὃ
+44a6.9 ἑώρακα
+44a7.0 ὀλίγον
+44a7.1 πρότερον
+44a7.2 ταύτης
+44a7.3 τῆς
+44a7.4 νυκτός
+44a7.5 καὶ
+44a7.6 κινδυνεύεις
+44a7.7 ἐν
+44a8.0 καιρῷ
+44a8.1 τινι
+44a8.2 οὐκ
+44a8.3 ἐγεῖραί
+44a8.4 με
+44a9.0 Ἦν
+44a9.1 δὲ
+44a9.2 δὴ
+44a9.3 τί
+44a9.4 τὸ
+44a9.5 ἐνύπνιον
+44a10.0 Ἐδόκει
+44a10.1 τίς
+44a10.2 μοι
+44a10.3 γυνὴ
+44a10.4 προσελθοῦσα
+44a10.5 καλὴ
+44a10.6 καὶ
+44a10.7 εὐειδής
+44b1.0 λευκὰ
+44b1.1 ἱμάτια
+44b1.2 ἔχουσα
+44b1.3 καλέσαι
+44b1.4 με
+44b1.5 καὶ
+44b1.6 εἰπεῖν
+44b1.7 Ὦ
+44b1.8 Σώκρατες
+44b2.0 ἤματί
+44b2.1 κεν
+44b2.2 τριτάτῳ
+44b2.3 Φθίην
+44b2.4 ἐρίβωλον
+44b2.5 ἵκοιο
+44b3.0 Ἄτοπον
+44b3.1 τὸ
+44b3.2 ἐνύπνιον
+44b3.3 ὦ
+44b3.4 Σώκρατες
+44b4.0 Ἐναργὲς
+44b4.1 μὲν
+44b4.2 οὖν
+44b4.3 ὥς
+44b4.4 γέ
+44b4.5 μοι
+44b4.6 δοκεῖ
+44b4.7 ὦ
+44b4.8 Κρίτων
+</greek_tokens>
+
+<english_text>
+[Socrates.] Why have you come at this time, Crito? Or isn’t it still early? [Crito.] Yes, very early. [Socrates.] About what time? [Crito.] Just before dawn. [Socrates.] I am surprised that the watchman of the prison was willing to let you in. [Crito.] He is used to me by this time, Socrates, because I come here so often, and besides I have done something for him. [Socrates.] Have you just come, or some time ago? [Crito.] Some little time ago. [Socrates.] Then why did you not wake me at once, instead of sitting by me in silence? [Crito.] No, no, by Zeus, Socrates, I only wish I myself were not so sleepless and sorrowful. But I have been wondering at you for some time, seeing how sweetly you sleep; and I purposely refrained from waking you, that you might pass the time as pleasantly as possible. I have often thought throughout your life hitherto that you were of a happy disposition, and I think so more than ever in this present misfortune, since you bear it so easily and calmly. [Socrates.] Well, Crito, it would be absurd if at my age I were disturbed because I must die now. [Crito.] Other men as old, Socrates, become involved in similar misfortunes, but their age does not in the least prevent them from being disturbed by their fate. [Socrates.] That is true. But why have you come so early? [Crito.] To bring news, Socrates, sad news, though apparently not sad to you, but sad and grievous me and all your friends, and to few of them, I think, so grievous as to me. [Socrates.] What is this news? Has the ship come from Delos, at the arrival of which I am to die? [Crito.] It has not exactly come, but I think it will come today from the reports of some men who have come from Sunium and left it there. Now it is clear from what they say that it will come today, and so tomorrow, Socrates, your life must end. [Socrates.] Well, Crito, good luck be with us! If this is the will of the gods, so be it. However, I do not think it will come today. [Crito.] What is your reason for not thinking so? [Socrates.] I will tell you. I must die on the day after the ship comes in, must I not? [Crito.] So those say who have charge of these matters. [Socrates.] Well, I think it will not come in today, but tomorrow. And my reason for this is a dream which I had a little while ago in the course of this night. And perhaps you let me sleep just at the right time. [Crito.] What was the dream? [Socrates.] I dreamed that a beautiful, fair woman, clothed in white raiment, came to me and called me and said, Socrates, on the third day thou wouldst come to fertile Phthia. [Crito.] A strange dream, Socrates. [Socrates.] No, a clear one, at any rate, I think, Crito.
+</english_text>
+
+<english_words>
+0:Why 1:have 2:you 3:come 4:at 5:this 6:time 7:Crito 8:Or 9:isn’t 10:it 11:still 12:early 13:Yes 14:very 15:early 16:About 17:what 18:time 19:Just 20:before 21:dawn 22:I 23:am 24:surprised 25:that 26:the 27:watchman 28:of 29:the 30:prison 31:was 32:willing 33:to 34:let 35:you 36:in 37:He 38:is 39:used 40:to 41:me 42:by 43:this 44:time 45:Socrates 46:because 47:I 48:come 49:here 50:so 51:often 52:and 53:besides 54:I 55:have 56:done 57:something 58:for 59:him 60:Have 61:you 62:just 63:come 64:or 65:some 66:time 67:ago 68:Some 69:little 70:time 71:ago 72:Then 73:why 74:did 75:you 76:not 77:wake 78:me 79:at 80:once 81:instead 82:of 83:sitting 84:by 85:me 86:in 87:silence 88:No 89:no 90:by 91:Zeus 92:Socrates 93:I 94:only 95:wish 96:I 97:myself 98:were 99:not 100:so 101:sleepless 102:and 103:sorrowful 104:But 105:I 106:have 107:been 108:wondering 109:at 110:you 111:for 112:some 113:time 114:seeing 115:how 116:sweetly 117:you 118:sleep 119:and 120:I 121:purposely 122:refrained 123:from 124:waking 125:you 126:that 127:you 128:might 129:pass 130:the 131:time 132:as 133:pleasantly 134:as 135:possible 136:I 137:have 138:often 139:thought 140:throughout 141:your 142:life 143:hitherto 144:that 145:you 146:were 147:of 148:a 149:happy 150:disposition 151:and 152:I 153:think 154:so 155:more 156:than 157:ever 158:in 159:this 160:present 161:misfortune 162:since 163:you 164:bear 165:it 166:so 167:easily 168:and 169:calmly 170:Well 171:Crito 172:it 173:would 174:be 175:absurd 176:if 177:at 178:my 179:age 180:I 181:were 182:disturbed 183:because 184:I 185:must 186:die 187:now 188:Other 189:men 190:as 191:old 192:Socrates 193:become 194:involved 195:in 196:similar 197:misfortunes 198:but 199:their 200:age 201:does 202:not 203:in 204:the 205:least 206:prevent 207:them 208:from 209:being 210:disturbed 211:by 212:their 213:fate 214:That 215:is 216:true 217:But 218:why 219:have 220:you 221:come 222:so 223:early 224:To 225:bring 226:news 227:Socrates 228:sad 229:news 230:though 231:apparently 232:not 233:sad 234:to 235:you 236:but 237:sad 238:and 239:grievous 240:me 241:and 242:all 243:your 244:friends 245:and 246:to 247:few 248:of 249:them 250:I 251:think 252:so 253:grievous 254:as 255:to 256:me 257:What 258:is 259:this 260:news 261:Has 262:the 263:ship 264:come 265:from 266:Delos 267:at 268:the 269:arrival 270:of 271:which 272:I 273:am 274:to 275:die 276:It 277:has 278:not 279:exactly 280:come 281:but 282:I 283:think 284:it 285:will 286:come 287:today 288:from 289:the 290:reports 291:of 292:some 293:men 294:who 295:have 296:come 297:from 298:Sunium 299:and 300:left 301:it 302:there 303:Now 304:it 305:is 306:clear 307:from 308:what 309:they 310:say 311:that 312:it 313:will 314:come 315:today 316:and 317:so 318:tomorrow 319:Socrates 320:your 321:life 322:must 323:end 324:Well 325:Crito 326:good 327:luck 328:be 329:with 330:us 331:If 332:this 333:is 334:the 335:will 336:of 337:the 338:gods 339:so 340:be 341:it 342:However 343:I 344:do 345:not 346:think 347:it 348:will 349:come 350:today 351:What 352:is 353:your 354:reason 355:for 356:not 357:thinking 358:so 359:I 360:will 361:tell 362:you 363:I 364:must 365:die 366:on 367:the 368:day 369:after 370:the 371:ship 372:comes 373:in 374:must 375:I 376:not 377:So 378:those 379:say 380:who 381:have 382:charge 383:of 384:these 385:matters 386:Well 387:I 388:think 389:it 390:will 391:not 392:come 393:in 394:today 395:but 396:tomorrow 397:And 398:my 399:reason 400:for 401:this 402:is 403:a 404:dream 405:which 406:I 407:had 408:a 409:little 410:while 411:ago 412:in 413:the 414:course 415:of 416:this 417:night 418:And 419:perhaps 420:you 421:let 422:me 423:sleep 424:just 425:at 426:the 427:right 428:time 429:What 430:was 431:the 432:dream 433:I 434:dreamed 435:that 436:a 437:beautiful 438:fair 439:woman 440:clothed 441:in 442:white 443:raiment 444:came 445:to 446:me 447:and 448:called 449:me 450:and 451:said 452:Socrates 453:on 454:the 455:third 456:day 457:thou 458:wouldst 459:come 460:to 461:fertile 462:Phthia 463:A 464:strange 465:dream 466:Socrates 467:No 468:a 469:clear 470:one 471:at 472:any 473:rate 474:I 475:think 476:Crito
+</english_words>
