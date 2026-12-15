@@ -51,6 +51,20 @@ cases = {
     "note-tag": lambda a: a["units"][1].update(why="question particle"),
 }
 
+PH = copy.deepcopy(CLEAN)   # the ὦ ἄνδρες unit split into two units grouped by a phrase
+PH["units"][0] = {"g": ["1a1.0"], "lit": [], "loose": [], "sup": [], "why": ""}
+PH["units"].append({"g": ["1a1.1"], "lit": [0], "loose": [], "sup": [], "why": ""})
+PH["phrases"] = [{"g": ["1a1.0", "1a1.1"], "kind": "voc-o", "lit": [], "loose": [], "sup": [], "why": "ὦ marks the address."}]
+cases.update({
+    "phrase-unknown": lambda a: a.setdefault("phrases", []).append({"g": ["9z9.9", "1a1.3"], "lit": [], "why": "a b c d"}),
+    "phrase-split": lambda a: a.setdefault("phrases", []).append({"g": ["1a1.0", "1a1.3"], "lit": [], "why": "a b c d"}),
+    "phrase-small": lambda a: a.setdefault("phrases", []).append({"g": ["1a1.3"], "lit": [], "why": "a b c d"}),
+})
+assert codes(PH) == [], ("clean two-level case", codes(PH))
+ph_twice = copy.deepcopy(PH); ph_twice["phrases"][0]["lit"] = [0]
+assert "eng-twice" in codes(ph_twice), "phrase English counted with unit English"
+ph_silent = copy.deepcopy(PH); ph_silent["phrases"][0]["why"] = ""
+assert "silent" in codes(ph_silent), "a wordless unit is silent when its phrase has no note"
 assert codes(CLEAN) == [], codes(CLEAN)
 for code, fn in cases.items():
     got = codes(broken(fn))
@@ -61,4 +75,4 @@ al = broken(cases["ara-english"])
 assert "ara-english" not in codes(al, CUT2), "ἄρα with English must not be flagged"
 assert raises({"units": [], "free": []}), "empty alignment must stop"
 assert raises(CLEAN, {"greek": [], "words": []}), "empty cut must stop"
-print(f"all {len(cases)} checks fail on their broken case; the clean case passes; empty input stops")
+print(f"all {len(cases)} checks (and 3 two-level cases) fail on their broken case; the clean case passes; empty input stops")

@@ -13,6 +13,9 @@ No model cost. Each flag is (code, where, message). Codes:
   silent          a unit with no English and no note
   sup-no-note     a unit with Supplied English and no note (Supplied always gets a note: Step 0)
   free-no-note    a "free" stretch with no note
+  phrase-unknown  a phrase names a token not in the cut
+  phrase-split    a phrase takes part of a unit (it must group whole units)
+  phrase-small    a phrase of one unit with no English of its own (it groups nothing)
   ara-english     ἆρα with English of its own (John 2026-12-15: a note, no English)
   o-english       ὦ with English of its own (it goes with its vocative; Fowler has no "O")
   note-greek-quoted   Greek inside quotes in a note (house style: Greek bare)
@@ -52,7 +55,8 @@ def note_flags(where, why):
 def check(cut, al):
     toks = dict(cut["greek"])
     nwords = len(cut["words"])
-    units, free = al.get("units") or [], al.get("free") or []
+    units, free, phrases = al.get("units") or [], al.get("free") or [], al.get("phrases") or []
+    noted = {t for ph in phrases if (ph.get("why") or "").strip() for t in ph.get("g", [])}  # a wordless unit in a phrase with a note is explained
     if not toks or not nwords:
         raise SystemExit("check_align: the cut has no Greek tokens or no English words; nothing examined")
     if not units:
@@ -76,7 +80,7 @@ def check(cut, al):
             else:
                 eseen[i] = where
         why = (u.get("why") or "").strip()
-        if not eng and not why:
+        if not eng and not why and not set(u["g"]) <= noted:
             flags.append(("silent", where, f"{' '.join(toks.get(t, t) for t in u['g'])}: no English and no note"))
         if u.get("sup") and not why:
             flags.append(("sup-no-note", where, "Supplied " + " ".join(f"\"{cut['words'][i]}\"" for i in u["sup"] if 0 <= i < nwords)))
@@ -88,6 +92,29 @@ def check(cut, al):
         if own and u["g"] and all(f == "ω" for f in forms):
             flags.append(("o-english", where, "ὦ alone has English"))
         flags += note_flags(where, why)
+    unit_of = {t: n for n, u in enumerate(units) for t in u["g"]}
+    for ph in phrases:
+        where = "phrase:" + "+".join(ph.get("g", []))
+        g = ph.get("g", [])
+        for t in g:
+            if t not in toks:
+                flags.append(("phrase-unknown", where, f"{t} is not in the cut"))
+        us = {unit_of[t] for t in g if t in unit_of}
+        if any(set(units[n]["g"]) - set(g) for n in us):
+            flags.append(("phrase-split", where, "takes part of a unit"))
+        peng = ph.get("lit", []) + ph.get("loose", []) + ph.get("sup", [])
+        if len(us) < 2 and not peng:
+            flags.append(("phrase-small", where, "one unit and no English of its own"))
+        for i in peng:
+            if not 0 <= i < nwords:
+                flags.append(("eng-unknown", where, f"English index {i}"))
+            elif i in eseen:
+                flags.append(("eng-twice", f"word {i}", f"\"{cut['words'][i]}\" in {eseen[i]} and {where}"))
+            else:
+                eseen[i] = where
+        if ph.get("sup") and not (ph.get("why") or "").strip():
+            flags.append(("sup-no-note", where, "Supplied with no note"))
+        flags += note_flags(where, (ph.get("why") or "").strip())
     for f in free:
         where = "free:" + "+".join(map(str, f.get("e", [])))
         for i in f.get("e", []):
