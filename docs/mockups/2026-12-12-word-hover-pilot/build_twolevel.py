@@ -83,9 +83,12 @@ for m in ms:
     etoks.append(text[pos:m.start()]); etoks.append(m.group()); pos = m.end()
 etoks.append(".")
 
+for t, w in greek:  # each token sits at its offset in the line text
+    l = t.split(".")[0]
+    assert cut["lines"][l][cut["offs"][t]:cut["offs"][t] + len(w)] == w, (t, w)
 morph = json.loads((HERE / "morph.json").read_text())
 data = dict(
-    lines=[[l, [[t, w] for t, w in greek if t.startswith(l + ".")]] for l in LINES],
+    lines=[[l, cut["lines"][l], [[t, w, cut["offs"][t]] for t, w in greek if t.startswith(l + ".")]] for l in LINES],
     eng=etoks, units=units, morph={t: morph[t] for t, _ in greek if t in morph})
 html = (HERE / "twolevel.template.html").read_text().replace("/*DATA*/null", json.dumps(data, ensure_ascii=False))
 (HERE / "twolevel.html").write_text(html)

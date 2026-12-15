@@ -60,6 +60,8 @@ body[data-s=e][data-em=line] .wd{text-decoration:underline 4px var(--wc);text-un
 #en{line-height:1.85}
 .w{cursor:pointer;border-radius:3px;padding:1px 1px;transition:background .12s,color .12s}
 .w.on-none{opacity:1}
+.sp{padding:1px 0}
+.w.wd,.sp.wd{border-radius:0}
 /* Style a: red phrase, highlighted word */
 body[data-s=a] .ph{color:var(--red)}
 body[data-s=a] .wd{background:var(--hl);color:var(--ink)}
@@ -105,7 +107,7 @@ body[data-s=d] .wd{background:var(--hl)}
 const D=/*DATA*/null;
 const STY=[["f","Highlighted word, underlined phrase (chosen)"],["e","Red word, underlined phrase"],["a","Red phrase, highlighted word"],["b","Highlighted phrase, red word"],["c","Underlined phrase, highlighted word"],["d","Two shades"]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const gtext={};D.lines.forEach(([,ts])=>ts.forEach(([t,w])=>gtext[t]=w));
+const gtext={};D.lines.forEach(([,,ts])=>ts.forEach(([t,w])=>gtext[t]=w));
 const order=Object.keys(gtext);
 const gU={},gW={},eU={},eW={};
 D.units.forEach((u,ui)=>{
@@ -117,10 +119,13 @@ const eng=i=>D.eng[2*i+1];
 const cat=(w,i)=>w.lit.includes(i)?"Literal":w.loose.includes(i)?"Loose":"Supplied";
 
 // Greek
-document.getElementById("gr").innerHTML=D.lines.map(([l,ts])=>
-  `<div class="ln"><i>${esc(l)}</i><div>${ts.map(([t,w])=>`<span class="w" data-g="${esc(t)}">${esc(w)}</span>`).join(" ")}</div></div>`).join("");
+// Greek lines from the line text: words at their offsets, the text between them (spaces, punctuation) in .sp spans
+const sp=x=>x?`<span class="sp">${esc(x)}</span>`:"";
+document.getElementById("gr").innerHTML=D.lines.map(([l,txt,ts])=>{let pos=0,h="";
+  ts.forEach(([t,w,o])=>{h+=sp(txt.slice(pos,o))+`<span class="w" data-g="${esc(t)}">${esc(w)}</span>`;pos=o+w.length});
+  return `<div class="ln"><i>${esc(l)}</i><div>${h+sp(txt.slice(pos))}</div></div>`}).join("");
 // English
-document.getElementById("en").innerHTML=D.eng.map((s,k)=>k%2?`<span class="w" data-e="${(k-1)/2}">${esc(s)}</span>`:esc(s)).join("");
+document.getElementById("en").innerHTML=D.eng.map((s,k)=>k%2?`<span class="w" data-e="${(k-1)/2}">${esc(s)}</span>`:sp(s)).join("");
 
 // Style buttons
 const sty=document.getElementById("sty");
@@ -149,6 +154,9 @@ let pinned=false;
 const pan=document.getElementById("pin");
 const idle=()=>{pan.innerHTML=`<div class="hint">Hover or tap a word. Tap again, or tap the margin, to clear.</div>`};
 function clear(){document.querySelectorAll(".ph,.wd,.none").forEach(x=>x.classList.remove("ph","wd","none"))}
+// A gap between two lit words takes their marks, so the underline and highlight run on unbroken
+function bridge(){document.querySelectorAll(".sp").forEach(g=>{const a=g.previousElementSibling,b=g.nextElementSibling;if(!a||!b)return;
+  for(const c of ["ph","wd"])if(a.classList.contains(c)&&b.classList.contains(c))g.classList.add(c)})}
 let actTok=null;
 function setAct(t){document.querySelectorAll(".act").forEach(x=>x.classList.remove("act"));actTok=t;
   if(t)document.querySelector(`[data-g="${t}"]`).classList.add("act")}
@@ -165,6 +173,7 @@ function sel(ui,wi,pin){
   if(!u.single){u.g.forEach(t=>document.querySelector(`[data-g="${t}"]`).classList.add("ph"));uE.forEach(i=>document.querySelector(`[data-e="${i}"]`).classList.add("ph"))}
   if(w){w.g.forEach(t=>document.querySelector(`[data-g="${t}"]`).classList.add("wd"));wE.forEach(i=>document.querySelector(`[data-e="${i}"]`).classList.add("wd"));
     if(!wE.length)w.g.forEach(t=>document.querySelector(`[data-g="${t}"]`).classList.add("none"))}
+  bridge();
   // Panel
   const rows=[];
   if(pin&&actTok)rows.push(parseRow(actTok));
