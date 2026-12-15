@@ -39,6 +39,9 @@ Changes from v5p:
    the first verb only; a Greek word repeated where the English has it once
    gives the English word to the Greek word it stands beside, and the other
    gets a note.
+13. Correlative adverbs (John, 2026-12-15, on Euthyphro 10c9 οὕτως ἔχει
+   ὥσπερ): οὕτως … ὥσπερ is one unit (Smyth 2463); the verb between them is
+   its own unit.
 
 Many examples come from Apology 17a1–18a6 itself, since the rulings were made
 there. A run on that passage is no longer a fair test: test v6p on a passage
@@ -63,7 +66,7 @@ SWAPS = [
     ("""2. A pair whose meaning belongs to the pair, such as concessive εἰ … καί "although" (Smyth 2369, 2375).""",
      """2. A pair whose meaning belongs to the pair, such as concessive εἰ … καί "although" (Smyth 2369, 2375).
 3. A preposition with its whole object phrase: ὑπ' ἐμοῦ, ἐν ἀγορᾷ, ὑπὸ τῶν ἐμῶν κατηγόρων "by my accusers". Where τε καί joins two objects of one preposition, τε καί stays a unit of its own.
-4. Correlatives: μέν … δέ, τε … καί, ἤ … ἤ, μήτε … μήτε, οὔτε … οὔτε and εἴτε … εἴτε are one unit, and the unit takes the English of the connective ("but", "and", "or", "neither … nor", "whether … or"). A μέν with no δέ is a unit of its own.
+4. Correlatives: μέν … δέ, τε … καί, ἤ … ἤ, μήτε … μήτε, οὔτε … οὔτε and εἴτε … εἴτε are one unit, and the unit takes the English of the connective ("but", "and", "or", "neither … nor", "whether … or"). A μέν with no δέ is a unit of its own. A demonstrative adverb and the relative it answers are one unit the same way: οὕτως … ὥσπερ 'thus … as', in English often "like" (Smyth 2463). A verb that stands between them is a unit of its own.
 5. ὦ with its vocative: ὦ ἄνδρες "men".
 6. An idiom, a phrase whose sense belongs to the phrase: ὀλίγου (sc. δεῖν) "almost", ἤ τι ἢ οὐδέν, καὶ δὴ καί, ὡς ἔπος εἰπεῖν. A word in it that has its own English stays a unit of its own: in "hardly a word" for ὡς ἔπος εἰπεῖν οὐδέν, ἔπος is "word", and ὡς … εἰπεῖν is the idiom unit.
 7. A particle combination Smyth treats as one expression: καίτοι … γε "and yet" (Smyth 2893), καὶ μέντοι καί "and what is more" (2880), καὶ δὴ καί. Where a combination's last καί goes with the next word in English, as in καὶ πάνυ "urgently", decide by the combination first: καὶ μέντοι καί is one unit and πάνυ stands alone. Particles Smyth gives separate force stay separate: μὲν οὖν (2901), δ' οὖν after μέν … δέ, where οὖν gets a note (2959)."""),

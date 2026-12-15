@@ -1,0 +1,134 @@
+[
+ {
+  "data": {
+   "at": "2026-12-14T23:32:50.762Z",
+   "unit": "10a2.1",
+   "why": "Used to mark a yes/no question; English marks questions by word order.",
+   "word": "ἆρα"
+  },
+  "id": "10a2.1",
+  "updatedAt": "2026-12-14T23:32:51.08108Z",
+  "version": 2
+ },
+ {
+  "data": {
+   "at": "2026-12-14T22:53:19.459Z",
+   "unit": "10a6.0",
+   "why": "The Greek literally says \"Something being carried\" ; τι is implicit for the whole list of participles.",
+   "word": "τι"
+  },
+  "id": "10a6.0",
+  "updatedAt": "2026-12-14T22:53:19.733378Z",
+  "version": 2
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:34:02.358Z",
+   "unit": "10a6.4",
+   "why": "καί ('and') functions to separate the pairs; English separates them with a comma.",
+   "word": "καὶ"
+  },
+  "id": "10a6.4",
+  "updatedAt": "2026-12-14T23:34:02.492344Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-14T22:54:11.012Z",
+   "unit": "10a7.7",
+   "why": "\"Do you not\" is implied by this being a question.",
+   "word": "μανθάνεις"
+  },
+  "id": "10a7.7",
+  "updatedAt": "2026-12-14T22:54:11.547653Z",
+  "version": 2
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:27:30.720Z",
+   "unit": "10b10.0+10b10.1",
+   "why": "διὰ τοῦτο 'for this reason': resumes the because-clause; English leaves it out",
+   "word": "διὰ"
+  },
+  "id": "10b10.0",
+  "updatedAt": "2026-12-14T23:27:30.846468Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:27:30.720Z",
+   "unit": "10b10.0+10b10.1",
+   "why": "διὰ τοῦτο 'for this reason': resumes the because-clause; English leaves it out",
+   "word": "τοῦτο"
+  },
+  "id": "10b10.1",
+  "updatedAt": "2026-12-14T23:27:30.852988Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:18:48.281Z",
+   "unit": "10b3.1",
+   "why": "Here, οὔκ directly answers the second option; ἀλλά is a contrastive pointing back to the first option.",
+   "word": "ἀλλὰ"
+  },
+  "id": "10b3.1",
+  "updatedAt": "2026-12-14T23:18:48.53273Z",
+  "version": 2
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:23:59.591Z",
+   "unit": "10b7.6+10b7.7",
+   "why": "Literally, \"It is not because it is something seen, because of this that one sees it.\"",
+   "word": "διὰ"
+  },
+  "id": "10b7.6",
+  "updatedAt": "2026-12-14T23:23:59.77196Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:23:59.591Z",
+   "unit": "10b7.6+10b7.7",
+   "why": "Literally, \"It is not because it is something seen, because of this that one sees it.\"",
+   "word": "τοῦτο"
+  },
+  "id": "10b7.7",
+  "updatedAt": "2026-12-14T23:23:59.779578Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:39:28.522Z",
+   "unit": "10c1.10",
+   "why": "τι 'anything': Fowler uses one 'anything' to serve as subject of both verbs in English",
+   "word": "τι"
+  },
+  "id": "10c1.10",
+  "updatedAt": "2026-12-14T23:39:29.275766Z",
+  "version": 2
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:36:12.240Z",
+   "unit": "10c7.2+10c7.3",
+   "why": "ὑπό του 'by someone': whoever loves it or acts on it.",
+   "word": "ὑπό"
+  },
+  "id": "10c7.2",
+  "updatedAt": "2026-12-15T03:36:12.405011Z",
+  "version": 4
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:36:12.240Z",
+   "unit": "10c7.2+10c7.3",
+   "why": "ὑπό του 'by someone': whoever loves it or acts on it.",
+   "word": "του"
+  },
+  "id": "10c7.3",
+  "updatedAt": "2026-12-15T03:36:12.413971Z",
+  "version": 4
+ }
+]
