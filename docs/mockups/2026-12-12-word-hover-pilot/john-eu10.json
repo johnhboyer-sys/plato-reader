@@ -100,7 +100,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "Used to mark a yes/no question; English marks questions by word order.",
+"why": "ἆρα marks a yes/no question; English marks questions by word order.",
 "src": "john"
 },
 {
@@ -399,7 +399,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "The Greek literally says \"Something being carried\" ; τι is implicit for the whole list of participles.",
+"why": "The Greek says 'something being carried'; τι goes with the whole list of participles.",
 "src": "john"
 },
 {
@@ -450,7 +450,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "καί ('and') functions to separate the pairs; English separates them with a comma.",
+"why": "καί 'and' separates the pairs; English separates them with a comma.",
 "src": "john"
 },
 {
@@ -1039,7 +1039,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "Here, οὔκ directly answers the second option; ἀλλά is a contrastive pointing back to the first option.",
+"why": "Οὔκ 'no' answers the second option; ἀλλά 'but' points back to the first: 'no, but for this reason'.",
 "src": "john"
 },
 {
@@ -1282,7 +1282,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "Literally, \"It is not because it is something seen, because of this that one sees it.\"",
+"why": "διὰ τοῦτο 'for this reason' takes up the διότι clause: 'not because it is a seen thing, for this reason is it seen'. English says this with \"because\" alone.",
 "src": "john"
 },
 {
@@ -1511,7 +1511,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "διὰ τοῦτο 'for this reason': resumes the because-clause; English leaves it out",
+"why": "διὰ τοῦτο 'for this reason' takes up the διότι clause: 'but because it is led, for this reason it is a led thing'. English says this with \"because\" alone.",
 "src": "john"
 },
 {
@@ -1831,7 +1831,7 @@
 "lit": [],
 "loose": [],
 "sup": [],
-"why": "τι 'anything': Fowler uses one 'anything' to serve as subject of both verbs in English",
+"why": "τι 'anything': Fowler's one \"anything\" serves as subject of both verbs and is linked to the first τι.",
 "src": "john"
 },
 {
