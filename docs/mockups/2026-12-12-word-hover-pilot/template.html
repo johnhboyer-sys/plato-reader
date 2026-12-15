@@ -114,6 +114,10 @@ body { background: var(--bg); color: var(--ink); font-family: var(--text); }
 /* Correct mode: words still to check are dotted, words you have corrected are underlined in red */
 .correcting .tok.todo { text-decoration: underline dotted var(--faint); text-underline-offset: 5px; }
 .correcting .tok.fixed { text-decoration: underline solid var(--red-ink) 1.5px; text-underline-offset: 5px; }
+/* An English word linked from more than one place (two units, a unit and a phrase, a construction mark): an outline, clear of fills and underlines */
+.panel .dupwarn { color: var(--red-ink); font-size: 13px; font-weight: 600; width: 100%; }
+.w.dbl { outline: 1.5px dashed var(--red-ink); outline-offset: 1px; border-radius: 2px; }
+#dbl { color: var(--red-ink); }
 .correcting .w { cursor: cell; }
 .text.correcting .eng .ctx { text-decoration: none; }
 .panel { position: fixed; left: 0; top: 0; bottom: 0; width: 268px; box-sizing: border-box; z-index: 5; overflow-y: auto; background: var(--paper);
@@ -223,6 +227,7 @@ body.side .mpanel { left: 268px; }
         <span>Correct</span>
         <button id="c-off" data-correct="0" aria-pressed="true">Off</button>
         <button id="c-on" data-correct="1" aria-pressed="false">On</button>
+        <button id="dbl" hidden title="English words linked from more than one place; click for the next">Linked twice: 0</button>
       </div>
     </div>
   </div>
@@ -246,6 +251,7 @@ body.side .mpanel { left: 268px; }
   <div class="row">
     <div class="word" id="p-word"></div>
     <div class="why" id="p-why"></div>
+    <div class="dupwarn" id="p-dup" hidden></div>
     <div class="brush" role="group" aria-label="Mark English words as">
       <button id="b-lit" aria-pressed="true"><span class="lit-k">Literal</span></button>
       <button id="b-loose" aria-pressed="false"><span class="loose-k">Loose</span></button>
@@ -584,6 +590,25 @@ const NOTE = {};                      // token -> John's own note for the reader
 let PH = [];                          // phrases of the shown alignment: {id, g, lit, loose, sup, why, kind}
 const PHJ = {};                       // id -> John's phrase doc ({removed: true} hides a model phrase)
 const phOwn = p => [...(p.lit || []), ...(p.loose || []), ...(p.sup || [])];
+// Who claims each English word in the shown alignment: units (by their tokens), phrases, construction marks.
+let OWN = {};
+function owners() {
+  const o = {}, add = (i, key, label) => { (o[i] ||= new Map()).set(key, label); };
+  const uname = k => { const U = unitOf(k); return [U.join('+'), U.map(x => tokEls[x].textContent).join(' ')]; };
+  for (const [k, ws] of Object.entries(A)) for (const i of ws) add(i, ...uname(k));
+  for (const [g, e] of GR) for (const i of e) for (const k of g) add(i, ...uname(k));
+  for (const [k, ws] of Object.entries(SUP)) for (const i of ws) add(i, ...uname(k));
+  for (const p of PH) for (const i of phOwn(p)) add(i, 'ph:' + p.id, 'the phrase ' + p.g.map(x => tokEls[x].textContent).join(' '));
+  for (const i of Object.keys(FREE)) if (o[i]) add(+i, 'free', 'a construction mark');
+  return o;
+}
+function markDouble() {
+  OWN = owners();
+  const dbl = Object.keys(OWN).filter(i => OWN[i].size > 1).map(Number).sort((a, b) => a - b);
+  wordEls.forEach((w, i) => w.classList.toggle('dbl', !!(OWN[i] && OWN[i].size > 1)));
+  const b = document.getElementById('dbl');
+  if (b) { b.textContent = 'Linked twice: ' + dbl.length; b.hidden = !dbl.length; b.dataset.list = dbl.join(','); }
+}
 const phraseOf = k => PH.find(p => p.g.includes(k));
 function phrasesFor(name) {
   const src = name === 'Yours' ? D.base : name;
@@ -629,6 +654,7 @@ function setAlign(name, keep) {
   for (const [k, el] of Object.entries(tokEls)) el.classList.toggle('gap', !A[k] && !inG.has(k));
   wordEls.forEach((w, i) => { w.classList.toggle('gap', !e2g[i] && !inE.has(i)); w.classList.toggle('free', i in FREE && !e2g[i] && !inE.has(i)); });
   for (const [k, el] of Object.entries(tokEls)) el.classList.toggle('fixed', !!FIX[k]);
+  markDouble();
   if (!keep) { pinned = null; clear(); showMorph(null); }
   document.querySelectorAll('[data-align]').forEach(x => x.setAttribute('aria-pressed', x.dataset.align === name));
 }
@@ -780,6 +806,12 @@ function showSel() {
   document.getElementById('p-split').hidden = U.length < 2;
   document.getElementById('p-join').setAttribute('aria-pressed', joining);
   showPhrase(U);
+  const me = U.join('+'), dup = [...new Set([...U.flatMap(k => A[k] || []), ...U.flatMap(loosesOf), ...U.flatMap(k => SUP[k] || [])])]
+    .filter(i => OWN[i] && OWN[i].size > 1)
+    .map(i => '“' + wordEls[i].textContent + '” is also linked to ' + [...OWN[i]].filter(([k]) => k !== me).map(([, l]) => l).join(', '));
+  const dEl = document.getElementById('p-dup');
+  dEl.textContent = dup.length ? dup.join('; ') + '. One English word goes in one place: take it off one of them.' : '';
+  dEl.hidden = !dup.length;
   const box = document.getElementById('p-alts'); box.replaceChildren();
   alts(U).forEach(([c, e, s]) => {
     const b = document.createElement('button'); b.append(phraseEl(c, e, s));
@@ -971,6 +1003,16 @@ function setCorrect(on) {
   if (on) { document.getElementById('m-sent').click(); setAlign('Yours'); }
   showSel();
 }
+document.getElementById('dbl').addEventListener('click', () => {
+  const list = (document.getElementById('dbl').dataset.list || '').split(',').filter(Boolean).map(Number);
+  if (!list.length) return;
+  const cur = +(document.getElementById('dbl').dataset.at ?? -1), i = list.find(x => x > cur) ?? list[0];
+  document.getElementById('dbl').dataset.at = i;
+  wordEls[i].scrollIntoView({block: 'center', behavior: 'smooth'});
+  const first = [...OWN[i].keys()].find(k => !k.startsWith('ph:') && k !== 'free');
+  if (correcting && first) { selK = first.split('+')[0]; showSel(); }
+  else lightEl(wordEls[i]);
+});
 if (D.correct) {
   document.getElementById('correct').hidden = false;
   document.querySelectorAll('[data-correct]').forEach(b => b.addEventListener('click', () => setCorrect(b.dataset.correct === '1')));
