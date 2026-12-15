@@ -183,3 +183,18 @@ English next falls short. No English text changes.
 +
 +<said who="#Socrates"><p>[Fowler does not translate this line and the reply that follows in the Greek: Socrates’ <foreign xml:lang="grc">Οὐκοῦν ἄλλο τι τὸ γιγνόμενον, ἄλλο δὲ τὸ ποιοῦν;</foreign> and Hippias’ <foreign xml:lang="grc">Ναί.</foreign>]</p></said>
 ```
+
+## Crito — `43c` (a dropped word)
+
+- Perseus reads "sad and grievous me and all your friends". Fowler, Plato I
+  (Loeb, 1914), prints "sad and grievous to me and all your friends"
+  (archive.org `30081001351083`, OCR text layer, checked 2026-12-15).
+  John spotted it while reviewing the word-hover pilot.
+- The word-hover pilot cut `docs/mockups/2026-12-12-word-hover-pilot/cr43.json`
+  keeps the old text on purpose: its alignments point at English word numbers,
+  and inserting "to" would shift them.
+
+```diff
+-… but sad and grievous me and all your friends, …
++… but sad and grievous to me and all your friends, …
+```

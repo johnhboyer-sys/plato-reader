@@ -127,7 +127,7 @@
 
 <p><said who="#Socrates"><label>Socrates.</label> That is true.  But why have you come so early?</said></p>
 
-<p><said who="#Crito"><label>Crito.</label> To bring news, Socrates, sad news, though apparently not sad to you, but sad and grievous me and all your friends, and to few of them, I think, so grievous as to me.</said></p>
+<p><said who="#Crito"><label>Crito.</label> To bring news, Socrates, sad news, though apparently not sad to you, but sad and grievous to me and all your friends, and to few of them, I think, so grievous as to me.</said></p>
 
 <p><said who="#Socrates"><label>Socrates.</label> What is this news?  Has the ship come from <placeName key="perseus,Delos">Delos</placeName>,
 <milestone n="43d" unit="section" resp="Stephanus"/>at the arrival of which I am to die?</said></p>
