@@ -56,12 +56,15 @@ Considered and not proposed:
 ## 3. Grammars
 
 - **Smyth** and **Goodwin, *Moods and Tenses*** are in the `grammars` repo as section files (`data/smyth/sections.jsonl`, `data/goodwin-gmt/sections.jsonl`), with a construction-to-Smyth table from the Perseus treebank guidelines (`data/smyth/constructions.json`, CC BY-SA). Faster than `smyth.py`, which reads the website.
-- **Cambridge Grammar** (2019): text extracted to `/home/user/cgcg/` in this container, outside git. The English reads cleanly, but the Greek came out garbled (the PDF uses an old font), so cite it by section and use its English renderings. It lists the range of renderings John's test needs, for example:
+- **Cambridge Grammar** (2019): John's copy is a scan with an English-only OCR layer, so the Greek in that layer is garbage. Re-OCR'd with Tesseract (`grc+eng`, 300 dpi) to `/home/user/cgcg/ocr/pNNN.txt`, in this container and outside git. The Greek comes through with accents and breathings; the article τῇ sometimes reads as "TH". Cite it by section. It lists the range of renderings John's test needs, for example:
   - 52.46: οἱ ἀπόντες "the absent ones, absentees, those who are/were absent".
   - 28.24 and note 1: τὸ ἀγαθόν "the good thing, goodness"; τὰ ἀγαθά "the things that are good"; "a relative clause often conveys such senses well". This supports making "which is" and "thing" Literal in the rows the brief lists.
 
+## Decided
+
+- **John, 2026-12-15:** keep Literal / Loose / Supplied, with the three changes in section 2.
+
 ## Questions for John
 
-1. Keep Literal / Loose / Supplied, with the three changes above?
-2. Prepositional phrases: Ugarit splits them; you joined them. Keep your ruling?
-3. Use the Ugarit Crito as an outside check on links in the fair test?
+1. Prepositional phrases: Ugarit splits them; you joined them. Keep your ruling?
+2. Use the Ugarit Crito as an outside check on links in the fair test?
