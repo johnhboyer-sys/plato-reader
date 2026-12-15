@@ -107,7 +107,7 @@ def lookup(word, cite=None, short=False):
     if not d or d.get("error") or not d.get("token"):
         print("Ast: no entry" + (f" ({d.get('error')})" if d and d.get("error") else ""))
         return
-    print(f"Ast (Lexicon Platonicum, via Lexeis): {d['token']} — {d.get('shortDef', '')}; {d.get('frequency', {}).get('all', '?')} occurrences in Plato")
+    print(f"Ast (Lexicon Platonicum, via Lexeis): {d['token']} — {d.get('shortDef', '')}; {(d.get('frequency') or {}).get('all', '?') if isinstance(d.get('frequency'), dict) else '?'} occurrences in Plato")
     lines, hits = ast_outline(d, f"{abbr}.{page[:-1]}.{page[-1]}" if cite else None)
     for l in lines:
         print("  " + l)
