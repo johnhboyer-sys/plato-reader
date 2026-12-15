@@ -83,9 +83,10 @@ for m in ms:
     etoks.append(text[pos:m.start()]); etoks.append(m.group()); pos = m.end()
 etoks.append(".")
 
+morph = json.loads((HERE / "morph.json").read_text())
 data = dict(
     lines=[[l, [[t, w] for t, w in greek if t.startswith(l + ".")]] for l in LINES],
-    eng=etoks, units=units)
+    eng=etoks, units=units, morph={t: morph[t] for t, _ in greek if t in morph})
 html = (HERE / "twolevel.template.html").read_text().replace("/*DATA*/null", json.dumps(data, ensure_ascii=False))
 (HERE / "twolevel.html").write_text(html)
 print(f"twolevel.html: {len(units)} units, {len(PHRASES)} phrases, {len(greek)} Greek tokens, {NWORDS} English words")

@@ -1,7 +1,7 @@
 <title>Phrase and word hover</title>
 <meta name="claude:search" content="A mockup for a Greek and English parallel reader: Plato's Apology 17a, with the Greek beside Fowler's translation. Hovering or tapping a Greek or English word lights the phrase it belongs to and the word's own English, in one of four styles a reader can switch between. A panel below names the phrase, the word, its rendering and a note.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Sofia+Sans:wght@400;500;600;700&family=Oswald:wght@700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Cardo:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Geologica:wght@400;500;600&family=Sofia+Sans:wght@400;500;600;700&family=Oswald:wght@700&display=swap">
 <style>
 :root{color-scheme:light dark;
  --bg:light-dark(#ebeae4,#121211);--paper:light-dark(#f6f5f0,#191917);--ink:light-dark(#141413,#e0dfd9);
@@ -10,7 +10,17 @@
  --sans:"Sofia Sans",system-ui,sans-serif;--text:"Gentium Book Plus",Georgia,serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip}
+/* The two readers' own colours and fonts (shared/styles/global.css on each repo's main). */
+body[data-site=plato]{--bg:light-dark(#e4e7ea,#14181e);--paper:light-dark(#f3f4f6,#1a1f26);--ink:light-dark(#12161c,#e6e9ee);
+ --mid:light-dark(#59616c,#98a1ad);--line:light-dark(#c8ced6,#2d343d);--fill:light-dark(#d9e2f4,#26355a);
+ --acc:light-dark(#23479b,#8eaaf0);--comp:light-dark(#8a3a22,#e0947a);
+ --gkf:"Gentium Book Plus",Georgia,serif;--enf:"Gentium Book Plus",Georgia,serif;--sans:Geologica,system-ui,sans-serif}
+body[data-site=aristotle]{--bg:light-dark(#f3efe6,#181511);--paper:light-dark(#faf8f3,#211d18);--ink:light-dark(#1a1814,#e9e2d4);
+ --mid:light-dark(#5a5550,#b6ac9b);--line:light-dark(#d8d0c4,#3a332a);--fill:light-dark(#ffe0b2,#4a3c22);
+ --acc:light-dark(#7a4e2d,#cf9d68);--comp:light-dark(#23479b,#8eaaf0);
+ --gkf:Cardo,Georgia,serif;--enf:"EB Garamond",Georgia,serif;--sans:system-ui,sans-serif}
+body[data-wc=acc]{--wc:var(--acc)}body[data-wc=comp]{--wc:var(--comp)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--enf);overflow-x:clip}
 .band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 header{padding-block:28px 8px;max-width:1240px;margin:auto}
 h1{font:700 clamp(30px,5vw,44px)/1.05 Oswald,var(--sans);margin:0 0 8px}
@@ -29,7 +39,13 @@ main{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1f
 .col h2{font:600 13px var(--sans);color:var(--mid);margin:0 0 10px}
 .ln{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px}
 .ln i{font:13px/2.1 var(--sans);font-style:normal;color:var(--mid)}
-#gr{font-size:19px;line-height:1.85}
+#gr{font-family:var(--gkf);font-size:19px;line-height:1.85}
+/* Click to parse, as on the live readers: the word gets the site's fill */
+#gr .w:hover{background:var(--fill)}
+#gr .w.act{background:var(--fill);box-shadow:0 0 0 2px var(--fill)}
+/* Style e: coloured word, phrase underlined in the same colour; no fill, so it cannot be mistaken for the parse */
+body[data-s=e] .ph{text-decoration:underline 2px var(--wc);text-underline-offset:5px;text-decoration-skip-ink:none}
+body[data-s=e] .wd{color:var(--wc)}
 #en{line-height:1.85}
 .w{cursor:pointer;border-radius:3px;padding:1px 1px;transition:background .12s,color .12s}
 .w.on-none{opacity:1}
@@ -60,8 +76,10 @@ body[data-s=d] .wd{background:var(--hl)}
 
 <header class="band">
  <h1>Phrase and word</h1>
- <p>Apology 17a, Fowler. Hover or tap a word, Greek or English. The phrase it belongs to and the word's own English light up in two different ways. Try the four styles.</p>
+ <p>Apology 17a, Fowler. Hover or tap a word, Greek or English. The phrase it belongs to and the word's own English light up in two different ways. Tapping a Greek word also opens its parse, with the site's own fill on the word.</p>
+ <div class="bar" id="site"><b>Site</b><button id="site-plato" data-v="plato">Plato</button><button id="site-aristotle" data-v="aristotle">Aristotle</button></div>
  <div class="bar" id="sty"><b>Style</b></div>
+ <div class="bar" id="wcol"><b>Word colour</b><button id="wc-acc" data-v="acc">Site accent</button><button id="wc-comp" data-v="comp">Complement</button></div>
  <div class="bar" id="try"><b>Try</b></div>
 </header>
 <main class="band">
@@ -73,7 +91,7 @@ body[data-s=d] .wd{background:var(--hl)}
 <script>
 {
 const D=/*DATA*/null;
-const STY=[["a","Red phrase, highlighted word"],["b","Highlighted phrase, red word"],["c","Underlined phrase, highlighted word"],["d","Two shades"]];
+const STY=[["e","Coloured word, underlined phrase"],["a","Red phrase, highlighted word"],["b","Highlighted phrase, red word"],["c","Underlined phrase, highlighted word"],["d","Two shades"]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const gtext={};D.lines.forEach(([,ts])=>ts.forEach(([t,w])=>gtext[t]=w));
 const order=Object.keys(gtext);
@@ -94,11 +112,16 @@ document.getElementById("en").innerHTML=D.eng.map((s,k)=>k%2?`<span class="w" da
 
 // Style buttons
 const sty=document.getElementById("sty");
-let cur="a";try{cur=localStorage.getItem("tl-style")||"a"}catch(e){}
-sty.insertAdjacentHTML("beforeend",STY.map(([k,n])=>`<button id="s-${k}" data-s="${k}">${esc(n)}</button>`).join(""));
-const setS=k=>{cur=k;document.body.dataset.s=k;sty.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s===k));try{localStorage.setItem("tl-style",k)}catch(e){}};
-sty.addEventListener("click",e=>{const b=e.target.closest("button");if(b)setS(b.dataset.s)});
-setS(cur);
+const get=(k,d)=>{try{return localStorage.getItem(k)||d}catch(e){return d}};
+const put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+sty.insertAdjacentHTML("beforeend",STY.map(([k,n])=>`<button id="s-${k}" data-v="${k}">${esc(n)}</button>`).join(""));
+const wcBar=document.getElementById("wcol");
+const toggle=(bar,attr,key,def)=>{const set=v=>{document.body.dataset[attr]=v;bar.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));put(key,v);
+    if(attr==="s")wcBar.hidden=v!=="e"};
+  bar.addEventListener("click",e=>{const b=e.target.closest("button");if(b)set(b.dataset.v)});set(get(key,def))};
+toggle(document.getElementById("site"),"site","tl-site","plato");
+toggle(wcBar,"wc","tl-wc","comp");
+toggle(sty,"s","tl-style2","e");
 
 // Try chips: the phrases, selecting their first word with English
 const span=g=>{const ix=g.map(t=>order.indexOf(t)).sort((a,b)=>a-b);let out=[];ix.forEach((x,k)=>{if(k&&x>ix[k-1]+1)out.push("…");out.push(gtext[order[x]])});return out.join(" ")};
@@ -113,6 +136,14 @@ let pinned=false;
 const pan=document.getElementById("pin");
 const idle=()=>{pan.innerHTML=`<div class="hint">Hover or tap a word. Tap again, or tap the margin, to clear.</div>`};
 function clear(){document.querySelectorAll(".ph,.wd,.none").forEach(x=>x.classList.remove("ph","wd","none"))}
+let actTok=null;
+function setAct(t){document.querySelectorAll(".act").forEach(x=>x.classList.remove("act"));actTok=t;
+  if(t)document.querySelector(`[data-g="${t}"]`).classList.add("act")}
+function parseRow(t){
+  const cards=(D.morph||{})[t]||[];
+  const body=cards.length?cards.map((c,i)=>(c.u&&(i===0||!cards[i-1].u)?`<span class="c">Less likely:</span> `:"")+
+    `<span class="g">${esc(c.h)}</span> <i>${esc(c.c||"")}</i> ${esc(c.g||"")}${c.p.length?" · "+esc(c.p.join("; ")):""}`).join(" &nbsp; "):"no analysis";
+  return `<div class="row"><span class="k">Parse</span><span><span class="g" style="color:var(--acc)">${esc(gtext[t])}</span> &nbsp; ${body}</span></div>`}
 function sel(ui,wi,pin){
   clear();pinned=!!pin;
   const u=D.units[ui],w=wi==null?null:u.words[wi];
@@ -123,6 +154,7 @@ function sel(ui,wi,pin){
     if(!wE.length)w.g.forEach(t=>document.querySelector(`[data-g="${t}"]`).classList.add("none"))}
   // Panel
   const rows=[];
+  if(pin&&actTok)rows.push(parseRow(actTok));
   const cats=(ws,ix)=>{const c=[...new Set(ix.map(i=>ws?cat(ws,i):u.ploose.includes(i)?"Loose":"Literal"))];return c.length?`<span class="c">${c.join(", ")}</span>`:""};
   if(!u.single){
     rows.push(`<div class="row"><span class="k">Phrase</span><span><span class="g">${esc(span(u.g))}</span> → ${uE.length?"“"+esc(espan(uE))+"”":"no English"}<span class="c">${esc(u.kind)}</span></span></div>`);
@@ -141,9 +173,9 @@ const pick=t=>{const g=t.dataset.g,e=t.dataset.e;
 const hover=matchMedia("(hover:hover)").matches;
 document.addEventListener("click",e=>{
   const t=e.target.closest(".w");
-  if(!t){if(!e.target.closest("button,#pan")){clear();pinned=false;last=null;idle()}return}
-  if(last===t&&pinned){clear();pinned=false;last=null;idle();return}
-  last=t;const[ui,wi]=pick(t);sel(ui,wi,true)});
+  if(!t){if(!e.target.closest("button,#pan")){clear();setAct(null);pinned=false;last=null;idle()}return}
+  if(last===t&&pinned){clear();setAct(null);pinned=false;last=null;idle();return}
+  last=t;setAct(t.dataset.g??null);const[ui,wi]=pick(t);sel(ui,wi,true)});
 if(hover){
   document.addEventListener("mouseover",e=>{const t=e.target.closest(".w");if(!t||pinned)return;const[ui,wi]=pick(t);sel(ui,wi,false)});
   document.addEventListener("mouseout",e=>{if(pinned)return;if(e.target.closest(".w")&&!e.relatedTarget?.closest?.(".w")){clear();idle()}});
