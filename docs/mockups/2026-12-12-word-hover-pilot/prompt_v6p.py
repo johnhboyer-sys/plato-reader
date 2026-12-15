@@ -34,6 +34,11 @@ Changes from v5p:
    notes"): plain sentences that name the English word and say what it does,
    not bare tags such as "noun the Greek implies" or "emphasis not expressed".
    The v6 runs' notes were rewritten by hand in notes-<cut>.txt.
+12. One English word, one unit (John, 2026-12-15, "it gets messy
+   otherwise"): a subject the English supplies for two verbs is Supplied for
+   the first verb only; a Greek word repeated where the English has it once
+   gives the English word to the Greek word it stands beside, and the other
+   gets a note.
 
 Many examples come from Apology 17a1–18a6 itself, since the rulings were made
 there. A run on that passage is no longer a fair test: test v6p on a passage
@@ -70,7 +75,7 @@ SWAPS = [
     ("""A word is in at most one of a unit's three lists.""",
      """An idiom's standard English equivalent is Literal: ὀλίγου "almost", καὶ αὐτός "for my part", ἤ τι ἢ οὐδέν "little or nothing" (Smyth 2856). English that carries the idiom only by recasting it together with neighbouring words is Loose: ὡς … εἰπεῖν "hardly", ἔχει … οὑτωσί "the fact is that".
 English that spells out the sense of a Greek word that is there is Loose for that word, not Supplied: "my own identity" for ἐμαυτοῦ → "my own" Literal, "identity" Loose. When a particle has no English, its note gives the particle's sense ("but at any rate", "and moreover"; γε "at least", "at any rate"), not a label such as "connective" or "emphasis not expressed".
-A word is in at most one of a unit's three lists."""),
+A word is in at most one of a unit's three lists, and in one unit only. When one English word serves two Greek words, link it once. A subject the English supplies for two verbs is Supplied for the first verb only: in "people say and believe it" for λέγεται καὶ πιστεύεται, "people" is Supplied for λέγεται and πιστεύεται has no Supplied. When the Greek repeats a word the English gives once, the English word goes to the Greek word it stands beside in the English, and the other gets no English and a note: in "if anyone speaks or hears" for ἐάν τις λέγῃ ἤ τις ἀκούῃ, "anyone" is Literal for the first τις, and the second τις notes that the English has "anyone" once."""),
     ("""the named subject is Loose for the verb (ἐστιν → Literal "is", Loose "the Good" in "the Good is the same").""",
      """the named subject is Loose for the verb (ἐστιν → Literal "is", Loose "the Good" in "the Good is the same"). Only a finite verb's person ending makes an English pronoun Literal. A participle or infinitive has none: the subject English gives it is Loose (ὄντος "I was" → "was" Literal, "I" Loose)."""),
     ("""1. Article as possessive: when the translator renders the article as "our", "its" and so on, that word is Literal for the unit (τῶν πρακτῶν → "our actions").""",
