@@ -42,6 +42,10 @@ Changes from v5p:
 13. Correlative adverbs (John, 2026-12-15, on Euthyphro 10c9 οὕτως ἔχει
    ὥσπερ): οὕτως … ὥσπερ is one unit (Smyth 2463); the verb between them is
    its own unit.
+14. Omitted clauses and two-clause paraphrases (John, 2026-12-15, Euthyphro
+   10d12-13): a clause the English leaves out entirely is one unit with one
+   note; when one English word paraphrases two clauses, the Greek words it
+   stands for are one unit, Loose.
 
 Many examples come from Apology 17a1–18a6 itself, since the rulings were made
 there. A run on that passage is no longer a fair test: test v6p on a passage
@@ -78,7 +82,9 @@ SWAPS = [
     ("""A word is in at most one of a unit's three lists.""",
      """An idiom's standard English equivalent is Literal: ὀλίγου "almost", καὶ αὐτός "for my part", ἤ τι ἢ οὐδέν "little or nothing" (Smyth 2856). English that carries the idiom only by recasting it together with neighbouring words is Loose: ὡς … εἰπεῖν "hardly", ἔχει … οὑτωσί "the fact is that".
 English that spells out the sense of a Greek word that is there is Loose for that word, not Supplied: "my own identity" for ἐμαυτοῦ → "my own" Literal, "identity" Loose. When a particle has no English, its note gives the particle's sense ("but at any rate", "and moreover"; γε "at least", "at any rate"), not a label such as "connective" or "emphasis not expressed".
-A word is in at most one of a unit's three lists, and in one unit only. When one English word serves two Greek words, link it once. A subject the English supplies for two verbs is Supplied for the first verb only: in "people say and believe it" for λέγεται καὶ πιστεύεται, "people" is Supplied for λέγεται and πιστεύεται has no Supplied. When the Greek repeats a word the English gives once, the English word goes to the Greek word it stands beside in the English, and the other gets no English and a note: in "if anyone speaks or hears" for ἐάν τις λέγῃ ἤ τις ἀκούῃ, "anyone" is Literal for the first τις, and the second τις notes that the English has "anyone" once."""),
+A word is in at most one of a unit's three lists, and in one unit only. When one English word serves two Greek words, link it once. A subject the English supplies for two verbs is Supplied for the first verb only: in "people say and believe it" for λέγεται καὶ πιστεύεται, "people" is Supplied for λέγεται and πιστεύεται has no Supplied. When the Greek repeats a word the English gives once, the English word goes to the Greek word it stands beside in the English, and the other gets no English and a note: in "if anyone speaks or hears" for ἐάν τις λέγῃ ἤ τις ἀκούῃ, "anyone" is Literal for the first τις, and the second τις notes that the English has "anyone" once.
+A clause the translation leaves out entirely is one unit with one note: ὡς ἔοικε 'as it seems', dropped from the English, is one unit, not two. If any word of the clause has English, its words are units as usual. One omitted clause is one unit; a longer omission is split at its clauses.
+When the translator paraphrases two clauses with one word, the Greek words that word stands for are one unit, and the word is Loose for it: for 'A is not B, nor B A' rendered "A and B are not identical", the two predicates are one unit with Loose "identical", and the note gives the two clauses."""),
     ("""the named subject is Loose for the verb (ἐστιν → Literal "is", Loose "the Good" in "the Good is the same").""",
      """the named subject is Loose for the verb (ἐστιν → Literal "is", Loose "the Good" in "the Good is the same"). Only a finite verb's person ending makes an English pronoun Literal. A participle or infinitive has none: the subject English gives it is Loose (ὄντος "I was" → "was" Literal, "I" Loose)."""),
     ("""1. Article as possessive: when the translator renders the article as "our", "its" and so on, that word is Literal for the unit (τῶν πρακτῶν → "our actions").""",

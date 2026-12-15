@@ -1,0 +1,420 @@
+[
+ {
+  "data": {
+   "at": "2026-12-14T23:32:50.762Z",
+   "unit": "10a2.1",
+   "why": "Used to mark a yes/no question; English marks questions by word order.",
+   "word": "ἆρα"
+  },
+  "id": "10a2.1",
+  "updatedAt": "2026-12-14T23:32:51.08108Z",
+  "version": 2
+ },
+ {
+  "data": {
+   "at": "2026-12-14T22:53:19.459Z",
+   "unit": "10a6.0",
+   "why": "The Greek literally says \"Something being carried\" ; τι is implicit for the whole list of participles.",
+   "word": "τι"
+  },
+  "id": "10a6.0",
+  "updatedAt": "2026-12-14T22:53:19.733378Z",
+  "version": 2
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:34:02.358Z",
+   "unit": "10a6.4",
+   "why": "καί ('and') functions to separate the pairs; English separates them with a comma.",
+   "word": "καὶ"
+  },
+  "id": "10a6.4",
+  "updatedAt": "2026-12-14T23:34:02.492344Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-14T22:54:11.012Z",
+   "unit": "10a7.7",
+   "why": "\"Do you not\" is implied by this being a question.",
+   "word": "μανθάνεις"
+  },
+  "id": "10a7.7",
+  "updatedAt": "2026-12-14T22:54:11.547653Z",
+  "version": 2
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:27:30.720Z",
+   "unit": "10b10.0+10b10.1",
+   "why": "διὰ τοῦτο 'for this reason': resumes the because-clause; English leaves it out",
+   "word": "διὰ"
+  },
+  "id": "10b10.0",
+  "updatedAt": "2026-12-14T23:27:30.846468Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:27:30.720Z",
+   "unit": "10b10.0+10b10.1",
+   "why": "διὰ τοῦτο 'for this reason': resumes the because-clause; English leaves it out",
+   "word": "τοῦτο"
+  },
+  "id": "10b10.1",
+  "updatedAt": "2026-12-14T23:27:30.852988Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:18:48.281Z",
+   "unit": "10b3.1",
+   "why": "Here, οὔκ directly answers the second option; ἀλλά is a contrastive pointing back to the first option.",
+   "word": "ἀλλὰ"
+  },
+  "id": "10b3.1",
+  "updatedAt": "2026-12-14T23:18:48.53273Z",
+  "version": 2
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:23:59.591Z",
+   "unit": "10b7.6+10b7.7",
+   "why": "Literally, \"It is not because it is something seen, because of this that one sees it.\"",
+   "word": "διὰ"
+  },
+  "id": "10b7.6",
+  "updatedAt": "2026-12-14T23:23:59.77196Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:23:59.591Z",
+   "unit": "10b7.6+10b7.7",
+   "why": "Literally, \"It is not because it is something seen, because of this that one sees it.\"",
+   "word": "τοῦτο"
+  },
+  "id": "10b7.7",
+  "updatedAt": "2026-12-14T23:23:59.779578Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-14T23:39:28.522Z",
+   "unit": "10c1.10",
+   "why": "τι 'anything': Fowler uses one 'anything' to serve as subject of both verbs in English",
+   "word": "τι"
+  },
+  "id": "10c1.10",
+  "updatedAt": "2026-12-14T23:39:29.275766Z",
+  "version": 2
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:36:12.240Z",
+   "unit": "10c7.2+10c7.3",
+   "why": "ὑπό του 'by someone': whoever loves it or acts on it.",
+   "word": "ὑπό"
+  },
+  "id": "10c7.2",
+  "updatedAt": "2026-12-15T03:36:12.405011Z",
+  "version": 4
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:36:12.240Z",
+   "unit": "10c7.2+10c7.3",
+   "why": "ὑπό του 'by someone': whoever loves it or acts on it.",
+   "word": "του"
+  },
+  "id": "10c7.3",
+  "updatedAt": "2026-12-15T03:36:12.413971Z",
+  "version": 4
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:38:18.000Z",
+   "unit": "10c9.3+10c9.5",
+   "why": "οὕτως … ὥσπερ 'thus … as' (Smyth 2463); with ἔχει, 'holds thus, as', that is, \"is like\".",
+   "word": "οὕτως"
+  },
+  "id": "10c9.3",
+  "updatedAt": "2026-12-15T03:38:26.271732Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:38:18.000Z",
+   "unit": "10c9.4",
+   "why": "ἔχει with an adverb stands for εἰμί with an adjective (Smyth 1438): οὕτως ἔχει 'holds thus', so \"is\".",
+   "word": "ἔχει"
+  },
+  "id": "10c9.4",
+  "updatedAt": "2026-12-15T03:38:26.284271Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:38:18.000Z",
+   "unit": "10c9.3+10c9.5",
+   "why": "οὕτως … ὥσπερ 'thus … as' (Smyth 2463); with ἔχει, 'holds thus, as', that is, \"is like\".",
+   "word": "ὥσπερ"
+  },
+  "id": "10c9.5",
+  "updatedAt": "2026-12-15T03:38:26.278135Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:38:38.646Z",
+   "unit": "10d1.1",
+   "why": "τί δή 'what then?': δή presses the question.",
+   "word": "δὴ"
+  },
+  "id": "10d1.1",
+  "updatedAt": "2026-12-15T03:38:38.770549Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T04:05:00.000Z",
+   "unit": "10d10.0",
+   "why": "The Greek has no subject: 'because it is loved by gods, it is a loved thing and god-loved'. Fowler puts θεοφιλές up front as the subject, \"that which is dear to the gods\", and says it again as \"dear to them\".",
+   "word": "ἐστι"
+  },
+  "id": "10d10.0",
+  "updatedAt": "2026-12-15T04:03:23.835769Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T04:05:00.000Z",
+   "unit": "10d10.2",
+   "why": "θεοφιλές 'dear to the gods': \"to them\" renders θεο-.",
+   "word": "θεοφιλές"
+  },
+  "id": "10d10.2",
+  "updatedAt": "2026-12-15T04:03:23.842157Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T11:40:08.840Z",
+   "unit": "10d12.6+10d12.7",
+   "why": "ὦ Εὐθύφρων 'O Euthyphro': Fowler leaves out the address.",
+   "word": "ὦ"
+  },
+  "id": "10d12.6",
+  "updatedAt": "2026-12-15T11:40:08.990268Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T11:40:08.840Z",
+   "unit": "10d12.6+10d12.7",
+   "why": "ὦ Εὐθύφρων 'O Euthyphro': Fowler leaves out the address.",
+   "word": "Εὐθύφρων"
+  },
+  "id": "10d12.7",
+  "updatedAt": "2026-12-15T11:40:08.99883Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T11:47:17.506Z",
+   "unit": "10d13.3+10d13.4+10d13.5",
+   "why": "ὡς σὺ λέγεις 'as you say': Fowler leaves out the clause.",
+   "word": "ὡς"
+  },
+  "id": "10d13.3",
+  "updatedAt": "2026-12-15T11:47:17.651704Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T11:47:17.506Z",
+   "unit": "10d13.3+10d13.4+10d13.5",
+   "why": "ὡς σὺ λέγεις 'as you say': Fowler leaves out the clause.",
+   "word": "σὺ"
+  },
+  "id": "10d13.4",
+  "updatedAt": "2026-12-15T11:47:17.658405Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T11:47:17.506Z",
+   "unit": "10d13.3+10d13.4+10d13.5",
+   "why": "ὡς σὺ λέγεις 'as you say': Fowler leaves out the clause.",
+   "word": "λέγεις"
+  },
+  "id": "10d13.5",
+  "updatedAt": "2026-12-15T11:47:17.667039Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:39:53.361Z",
+   "unit": "10d2.0+10d2.1",
+   "why": "ἄλλο τι (sc. ἤ) 'is it anything other than that …?' asks for a yes: \"is it not\" (Smyth 2652).",
+   "word": "ἄλλο"
+  },
+  "id": "10d2.0",
+  "updatedAt": "2026-12-15T03:39:53.53201Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:39:53.361Z",
+   "unit": "10d2.0+10d2.1",
+   "why": "ἄλλο τι (sc. ἤ) 'is it anything other than that …?' asks for a yes: \"is it not\" (Smyth 2652).",
+   "word": "τι"
+  },
+  "id": "10d2.1",
+  "updatedAt": "2026-12-15T03:39:53.540297Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:43:18.678Z",
+   "unit": "10d4.0",
+   "why": "ἆρα marks a question (Smyth 2650); Fowler shows it with the question mark.",
+   "word": "Ἆρα"
+  },
+  "id": "10d4.0",
+  "updatedAt": "2026-12-15T03:43:18.794366Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:43:53.309Z",
+   "unit": "10d5.1",
+   "why": "ἀλλά 'but': Οὔκ, ἀλλὰ διὰ τοῦτο 'no, but because of this'. Fowler has \"No, for this reason\".",
+   "word": "ἀλλὰ"
+  },
+  "id": "10d5.1",
+  "updatedAt": "2026-12-15T03:43:53.414022Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:44:05.817Z",
+   "unit": "10d6.1",
+   "why": "ἄρα 'then' draws the conclusion from what Euthyphro has granted.",
+   "word": "ἄρα"
+  },
+  "id": "10d6.1",
+  "updatedAt": "2026-12-15T03:44:05.914703Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:44:26.665Z",
+   "unit": "10d6.5",
+   "why": "ἀλλ' οὐχ 'but not'; Fowler has only \"not\".",
+   "word": "ἀλλ'"
+  },
+  "id": "10d6.5",
+  "updatedAt": "2026-12-15T03:44:26.775733Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:44:46.557Z",
+   "unit": "10d7.1+10d7.2",
+   "why": "διὰ τοῦτο 'for this reason' takes up the ὅτι clause: 'but not because it is loved, for this reason is it holy'. English says this with \"because\" alone.",
+   "word": "διὰ"
+  },
+  "id": "10d7.1",
+  "updatedAt": "2026-12-15T03:44:46.684556Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:44:46.557Z",
+   "unit": "10d7.1+10d7.2",
+   "why": "διὰ τοῦτο 'for this reason' takes up the ὅτι clause: 'but not because it is loved, for this reason is it holy'. English says this with \"because\" alone.",
+   "word": "τοῦτο"
+  },
+  "id": "10d7.2",
+  "updatedAt": "2026-12-15T03:44:46.693393Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:45:32.910Z",
+   "unit": "10d7.3+10d7.4",
+   "why": "Fowler drops \"it is\" in the short second clause: \"not holy because it is loved\".",
+   "word": "ὅσιόν"
+  },
+  "id": "10d7.3",
+  "updatedAt": "2026-12-15T03:45:33.059388Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:45:32.910Z",
+   "unit": "10d7.3+10d7.4",
+   "why": "Fowler drops \"it is\" in the short second clause: \"not holy because it is loved\".",
+   "word": "ἐστιν"
+  },
+  "id": "10d7.4",
+  "updatedAt": "2026-12-15T03:45:33.067806Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T04:05:00.000Z",
+   "unit": "10d9.0+10d9.1+10d9.2",
+   "why": "ἀλλὰ μὲν δή 'but surely', here simply 'but'.",
+   "word": "Ἀλλὰ"
+  },
+  "id": "10d9.0",
+  "updatedAt": "2026-12-15T04:03:23.810671Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T04:05:00.000Z",
+   "unit": "10d9.0+10d9.1+10d9.2",
+   "why": "ἀλλὰ μὲν δή 'but surely', here simply 'but'.",
+   "word": "μὲν"
+  },
+  "id": "10d9.1",
+  "updatedAt": "2026-12-15T04:03:23.817183Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T04:05:00.000Z",
+   "unit": "10d9.0+10d9.1+10d9.2",
+   "why": "ἀλλὰ μὲν δή 'but surely', here simply 'but'.",
+   "word": "δὴ"
+  },
+  "id": "10d9.2",
+  "updatedAt": "2026-12-15T04:03:23.822991Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T03:46:04.578Z",
+   "unit": "10d9.4",
+   "why": "γε 'at least' stresses the διότι clause: 'because it is loved, at least'.",
+   "word": "γε"
+  },
+  "id": "10d9.4",
+  "updatedAt": "2026-12-15T03:46:04.683691Z",
+  "version": 1
+ },
+ {
+  "data": {
+   "at": "2026-12-15T04:05:00.000Z",
+   "unit": "10d9.8",
+   "why": "Fowler names the gods again as \"by them\"; ὑπὸ θεῶν already has \"they\".",
+   "word": "φιλούμενόν"
+  },
+  "id": "10d9.8",
+  "updatedAt": "2026-12-15T04:03:23.828792Z",
+  "version": 1
+ }
+]
