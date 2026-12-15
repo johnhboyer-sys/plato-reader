@@ -56,6 +56,8 @@ textarea{font:16px/1.45 var(--ui);color:var(--ink);background:var(--bg);border:1
 .st.saved{color:var(--ok)}
 .bulk{margin:4px 0 0}
 #warn{margin:10px 0 0;font-size:14px;color:var(--red)}
+.reply{border-left:3px solid var(--acc);padding:8px 12px;background:var(--bg);border-radius:0 8px 8px 0;font-size:15px}
+.reply b{display:block;font-size:13px;color:var(--acc);margin-bottom:2px}
 footer{padding-block:24px 48px;color:var(--mid);font-size:14px}
 </style>
 
@@ -90,16 +92,17 @@ D.forEach((d,k)=>{
    ${d.p.map(pas).join("")}${d.ex?`<div class="pas"><div class="ref">Grammar's example (none in our passages)</div><div class="ex">${esc(d.ex)}</div></div>`:""}
    <dl><dt>Now</dt><dd>${esc(d.now)}</dd><dt>The grammar</dt><dd>${esc(d.gram)}</dd><dt>What changes</dt><dd>${esc(d.change)}</dd><dt>I recommend</dt><dd class="rec">${esc(d.rec)}</dd></dl>
    <div class="ans"><div class="opts" role="group" aria-label="Your answer to ${k+1}">${d.opts.map((o,i)=>`<button type="button" id="${d.id}-o${i}" data-d="${d.id}" data-o="${esc(o)}" aria-pressed="false">${esc(o)}</button>`).join("")}</div>
-   <textarea id="${d.id}-note" data-d="${d.id}" rows="1" placeholder="Note (optional)"></textarea><div class="st" id="${d.id}-st"></div></div></section>`;
+   <textarea id="${d.id}-note" data-d="${d.id}" rows="1" placeholder="Note (optional)"></textarea><div class="st" id="${d.id}-st"></div><div class="reply" id="${d.id}-reply" hidden><b>Claude's reply</b><span></span></div></div></section>`;
 });
 document.getElementById("main").innerHTML=html;
 document.getElementById("nav").innerHTML=D.map((d,k)=>`<a href="#${d.id}" id="n-${d.id}">${k+1}</a>`).join("")+`<span class="count" id="count"></span>`;
 
-const state={};   // id -> {choice, note}
+const state={};   // id -> {choice, note, reply}
 const paint=id=>{const s=state[id]||{};
   document.querySelectorAll(`button[data-d="${id}"]`).forEach(b=>b.setAttribute("aria-pressed",b.dataset.o===s.choice));
   const ta=document.getElementById(id+"-note");if(document.activeElement!==ta)ta.value=s.note||"";
   document.getElementById("n-"+id).classList.toggle("done",!!s.choice);
+  const r=document.getElementById(id+"-reply");r.hidden=!s.reply;r.querySelector("span").textContent=s.reply||"";
   document.getElementById("count").textContent=`${D.filter(d=>state[d.id]?.choice).length} of ${D.length} answered`};
 D.forEach(d=>paint(d.id));
 
@@ -111,7 +114,7 @@ async function save(id){
   if(!db){status(id,"Not saved: this view can't store answers.");return}
   if(busy[id]){queued[id]=true;return}
   busy[id]=true;status(id,"Saving…");
-  try{await db.doc("answers/"+id).set({choice:s.choice||"",note:s.note||"",at:new Date().toISOString()});status(id,"Saved",true)}
+  try{await db.doc("answers/"+id).set({choice:s.choice||"",note:s.note||"",reply:s.reply||"",at:new Date().toISOString()});status(id,"Saved",true)}
   catch(e){status(id,"Not saved: "+(e&&e.message||"error"))}
   busy[id]=false;if(queued[id]){queued[id]=false;save(id)}
 }
@@ -136,7 +139,7 @@ document.getElementById("main").addEventListener("focusout",e=>{const ta=e.targe
   db.collection("answers").onSnapshot(snap=>{
     snap.docs.forEach(s=>{const v=s.data();const id=s.id;if(!D.some(d=>d.id===id))return;
       const cur=state[id]||{};const ta=document.getElementById(id+"-note");
-      state[id]={choice:v.choice||cur.choice,note:document.activeElement===ta?cur.note:(v.note??cur.note)};paint(id)});
+      state[id]={choice:v.choice||cur.choice,note:document.activeElement===ta?cur.note:(v.note??cur.note),reply:v.reply||""};paint(id)});
   },err=>{warn.hidden=false;warn.textContent="Could not read saved answers: "+(err&&err.message||"error")});
 })();
 }

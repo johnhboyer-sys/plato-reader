@@ -1,5 +1,13 @@
 # Construction table: decisions for John
 
+**Answered 2026-12-15** on the decisions page (https://claude.ai/artifact/7hQC6k29kmkAH8nj9ni7uY; answers copied to `john-decisions-2026-12-15/`). Applied to the table (`table-*.json`, each entry's `john` field). He followed the grammar on 1–7 and 10–12 and took the recommendation on 13–22, with three exceptions:
+- **8** kept Loose: at Euthyphro 10c10 Fowler made the passive active, so "those" is the agent turned subject, not an omitted antecedent; "who" for ὧν 'by whom' is Loose too.
+- **9** kept Supplied: no Greek form marks the object; who is heard comes from context. Note (sc. μου).
+- **20** confirmed after an explanation (answers: words from the question Supplied with sc.; "Yes" for a repeated verb Literal).
+- **22** done: his Apology rows fixed (snapshot `john-db/*-2026-12-15.json` before, `*-2026-12-15b.json` after; "with" stays on ῥήμασι, "would" on the first ἄν, "this" on τοῦτο, notes on the others).
+
+The questions as put to him follow.
+
 2026-12-15. From the draft table (`CONSTRUCTION-TABLE.md`, 85 entries). Each item gives the table entry, your ruling or row, and the grammar. Nothing here has changed your rows.
 
 ## A. The grammar lists the rendering; your rows have it Loose or Supplied

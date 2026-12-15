@@ -1,0 +1,6 @@
+{
+  "at": "2026-12-15T18:48:24.103Z",
+  "choice": "Keep as it is",
+  "note": "I think it's loose insofar as φιλεῖται is middle-passive, so it's the translator inverting this? \"It is loved by those who love it because it is 'being-loved'\" would be the literal rendering of ὅτι φιλούμενόν ἐστιν φιλεῖται ὑπὸ ὧν φιλεῖται, no? If that's wrong of me, say so.",
+  "reply": "You're right, and I filed this under the wrong rule. Fowler turned the whole sentence active: 'it is loved by those by whom it is loved' became \"those who love it love it\". In the passive, \"those\" would be the missing antecedent and Literal (Smyth 2509). Here it is the agent made into the subject, the same case as \"one\" in item 14, so Loose. The same goes for \"who\" (ὧν is 'by whom', made a subject), and, by your answer to 14, for both verbs \"love\". I'll mark \"those\" and \"who\" Loose and the verbs Loose, with a note giving the literal sense. One small point on your rendering: the relative clause is passive too, so word for word it is 'it is not because it is a beloved thing that it is loved by those by whom it is loved'."
+}

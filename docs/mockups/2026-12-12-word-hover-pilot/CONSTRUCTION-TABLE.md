@@ -36,29 +36,23 @@ Check: An article followed by μέν or δέ and no noun, adjective or participl
 τὸ ὅσιον "that which is holy" (Euthyphro 10a2): “the holy” L; “holiness” L; “the holy thing” L; “that which is holy” L; “what is holy” L. (S 1021, 1023, 1153; CGCG 28.23, 28.24, 28.25)  
 Links: Article → "the", "that which", "what", "the thing", "the man", or nothing (abstract noun "holiness"); adjective → the adjective or abstract noun, with the "is" of the relative clause.
   
-John: 2026-12-15 (his item 10 withdrawn): "which is" Loose with an adjective (τὸ ὅσιον "that which is holy"), Literal with a participle.
+John: 2026-12-15, decisions page item 1: "which is" with article + adjective is Literal, as with a participle (CGCG 28.24 n.1).
   
 Check: If John agrees: "which"/"that"/"who" + "is"/"are" in an article + adjective phrase is never Loose.
-  
-**For John:** Ruling: "which is" Loose with an adjective. Grammar: CGCG 28.24 n.1, 'In translation, a relative clause often conveys such senses well: e.g. τὰ ἀγαθά the things that are good, οἱ σοφοί men who are wise'; CGCG 28.24 also gives τὸ ἀγαθόν 'the good thing, goodness'. Under the Literal test "that which is holy" is a listed rendering, so "which is" is Literal, as with the participle. Question: make it Literal? It would change Euthyphro 10a2.2+3, 10d1.4–6, 10d12.2+3, 10d13.0+1, and "is" at 10e5.0+3.
 
 **Article + participle as a noun (the article's rendering; the participle itself is in the verb table)** `art-subst-ptcp` · phrase · hard  
 τὸ φερόμενον "a thing which is carried" (Euthyphro 10b1); τὸν τἀληθῆ λέγοντα "him who speaks the truth" (Apology 17b4): “that which is carried” L; “the thing carried” L; “a thing which is carried” L; “him who speaks” L; “the speaker / the victors (a noun for the whole)” L. (S 1124, 1153, 2050, 2052; CGCG 28.25, 52.46)  
 Links: Article → "that which", "the one who", "him who", "those who", "the thing", "a thing which" or "the"; participle → its verb with its auxiliaries ("is carried"). A single English noun for the whole ("the victors", "the audience") is Literal for the phrase.
   
-John: 2026-12-15: "which is" Literal with a participle (τὸ φερόμενον "which is carried"). His Euthyphro rows have "a thing" Loose: 10a11.0+1, 10b1.4+5, 10b4.1+2, 10b4.7+8.
+John: 2026-12-15, decisions page item 2: "a thing (which)" for a neuter participle is Literal (Smyth 2050a).
   
 Check: In an article + participle phrase, "that which", "the one who", "he/him who", "those who", "what" and "thing(s)" are never Supplied.
-  
-**For John:** Ruling (rows): "a thing" Loose. Grammar: Smyth 2050a, 'Substantives or relative clauses must often be used to translate such participles'; Smyth 1023, the neuter is used 'when the substantive idea is thing in general'; CGCG 28.24 τὸ ἀγαθόν 'the good thing'; CGCG 28.25 τὰ γενόμενα 'the things which have happened'. "a thing which is carried" is a listed rendering, so "a thing" is Literal for the article. Question: make it Literal in these rows?
 
 **Articular infinitive (the article's rendering)** `art-subst-inf` · phrase · hard  
 αὐτῷ τούτῳ τῷ φιλεῖσθαι "by reason of this love" (Euthyphro 10e6); τὸ … μὴ αἰσχυνθῆναι "that they are not ashamed" (Apology 17b1): “being loved / to be loved” L; “by being loved (τῷ)” L; “of doing (τοῦ)” L; “the fact that … / that …” L. (S 1153, 2025, 2026, 2031, 2034; CGCG 28.25, 51.38)  
 Links: Article → nothing, the preposition its case gives (τοῦ "of", τῷ "by"/"for"), or "the fact that"/"that" when the English makes a clause; infinitive → its verb. A preposition before the article (διὰ τό …) makes a preposition phrase.
   
-John: 2026-12-14 (HANDOFF): the articular τὸ … αἰσχυνθῆναι at Apology 17b1 is outside the infinitive-"that" ruling and keeps "that" Loose until he rules; his row has "that they" Loose.
-  
-**For John:** Ruling pending; row has "that" Loose. Grammar: Smyth 2031 renders the articular infinitive τὸ Πελοποννησίους αὐτοῖς μὴ βοηθῆσαι 'the fact that the Peloponnesians did not come to their assistance'; Smyth 2026 τὸ ποιεῖν 'making or to make', τῷ ποιεῖν 'for making, by making'; CGCG 51.38 n.1 'often best translated … by a gerund', with other renderings in its examples. A "that" clause is in the range, so "that" is Literal for the article; the subject "they" stays Loose (v6p rule 2). Question: make "that" Literal at 17b1?
+John: 2026-12-15, decisions page item 4: "that" and its subject with an articular infinitive are Literal (Smyth 2031).
 
 **Article + adverb or preposition phrase as a noun or adjective** `art-subst-other` · phrase  
 τὰ νῦν "now" (Ion 530a1); τὸ ἐναντίον "on the contrary" (Euthyphro 10b8); τῆς ἐνθάδε λέξεως "the manner of speech here" (Apology 17d3); οἱ ἐπὶ τῶν πραγμάτων "those in power" (Smyth 1153c): “now” L; “on the contrary” L; “here” L; “those in power / the government” L. (S 1153, 1611; CGCG 28.25)  
@@ -84,11 +78,9 @@ Check: A token with the article in crasis (τἀ-, ταὐ-, τοὐ-, τἆ-, �
 ἐν ἀγορᾷ "in the market place" (Apology 17c8); ἀναισχυντότατον "the most shameless" (Apology 17b3): “the, where the Greek noun is definite without the article (preposition phrases, ἀγορά, θεοί, a predicate noun, a superlative with a genitive)” L; “the, where the Greek noun is indefinite or generic” Lo. (S 1085, 1126, 1128, 1129, 1141, 1150; CGCG 28.1, 28.2)  
 Links: "the" goes to the noun's unit, or to the preposition phrase it stands in.
   
-John: 2026-12-14 (v6p rule 1): an English "the" with no Greek article behind it is Loose (ἀναισχυντότατον "the most shameless"; ἐν ἀγορᾷ "in the market place").
+John: 2026-12-15, decisions page item 13: "the" with no Greek article is Literal where the Greek noun is definite without one: after a preposition, on a predicate noun, with a superlative (Smyth 1128, 1150, 1085); Loose elsewhere.
   
 Check: "the" in a Literal list on a unit with no article and no crasis goes to the judge.
-  
-**For John:** Ruling: always Loose. Grammar: Smyth 1128, 'The article is very often omitted in phrases containing a preposition: ἐν ἀρχῇ τοῦ λόγου in the beginning of the speech'; 1141 lists ἀγορά 'market-place' among words used of definite places without the article; 1129 θεός; 1150 'A predicate noun has no article'; 1085 a superlative with a genitive of the class (αὐτῶν at 17b3) is the relative superlative, 'the wisest'. There the Greek noun is definite and "the" is a listed rendering, so Literal. CGCG 28.2: in prose the lack of an article is 'normally significant', so elsewhere the ruling stands. His own row ὑπὸ θεῶν πάντων "by all the gods" (Euthyphro 10d2) has "the" Literal. Question: keep "the" Loose everywhere, or Literal where the grammar says Greek drops the article on a definite noun?
 
 ## Adjectives
 
@@ -96,11 +88,9 @@ Check: "the" in a Literal list on a unit with no article and no crasis goes to t
 εἰκῇ λεγόμενα "things said at random" (Apology 17c2); δίκαιον "a fair one" (Apology 18a2); φερόμενόν ἐστιν "it is a carried thing" (Euthyphro 10b10); τὰ πρότερα "the former ones" (Euthyphro 10c9): “things (said)” L; “a (carried) thing” L; “a (fair) one” L; “(the former) ones” L; “a specific noun from context: "case", "reason", "expressions", "conduct"” S. (S 1021, 1023, 1048, 1130, 2052; CGCG 28.24, 52.46)  
 Links: A generic noun English needs to make the form a noun ("thing(s)", "one(s)", "something", "man", "men", "people") goes to the adjective or participle (or its article, if it has one). A specific noun taken from context is Supplied, with a note naming what it stands for.
   
-John: Rows: Apology 17c2.1 λεγόμενα "things" Supplied; 18a2.1 δίκαιον "a one" Supplied; Euthyphro 10c9.6 τὰ πρότερα "ones" Supplied; "a thing" Loose on anarthrous participles 10b2.0, 10b7.3, 10b8.7, 10b9.1, 10b10.2, 10b10.5, 10b11.2, 10c3.4, 10c4.1, 10c10.1, 10c11.1; 10c6.7 "a thing" Supplied for ἐστιν. Context nouns Supplied: "case" 10c9.1, "reason" 10b2.3, "expressions" 10a7.5, "conduct" Apology 17b3.
+John: 2026-12-15, decisions page item 3: a generic noun ("thing", "one", "ones") for an adjective or participle used as a noun is Literal; a specific noun from context stays Supplied with a note.
   
 Check: "thing(s)", "one(s)", "something" linked to an adjective, participle or neuter pronoun are never Supplied; any other English noun with no Greek noun behind it is Supplied and has a note.
-  
-**For John:** Ruling: generic nouns Supplied or Loose. Grammar: Smyth 1130, 'Adjectives and participles used substantively have no article when the reference is general'; 1048 καλὸν εἰρήνη 'peace is a fine thing'; 2052a 'any one who injures us'; CGCG 28.24 τὰ ἀγαθά 'good things'; CGCG 52.46 οἱ ἀπόντες 'the absent ones'. "things", "a thing" and "ones" are listed renderings, so Literal; context nouns are not listed and stay Supplied. At 10c6 "a thing" would then go to γιγνόμενον (as at 10c3.4), not to ἐστιν. Question: make the generic nouns Literal?
 
 **Attributive and predicate position: πᾶς, μέσος, μόνος, a predicate adjective** `adj-position` · phrase · hard  
 πᾶσαν τὴν ἀλήθειαν "nothing but the truth" (Apology 17b8); πάντα τὰ τοιαῦτα "all such expressions" (Euthyphro 10a7): “all the truth / the whole truth (predicate position)” L; “the whole, in all (attributive position)” L; “every (singular, no article)” L; “nothing but the truth (πᾶς with the article)” Lo; “the middle of the market (ἐν μέσῃ τῇ ἀγορᾷ)” L; “with his head bare / when it was cold (predicate adjective)” L. (S 1168, 1173, 1174; CGCG 28.11, 28.12, 28.20, 28.22, 29.45)  
@@ -115,22 +105,18 @@ Links: Superlative → "-est"/"most"/"very". ὡς or ὅτι + superlative is o
 ## Pronouns
 
 **Subject pronoun: from the verb ending, or written out (ἐγώ, σύ, ἡμεῖς, ὑμεῖς)** `pron-subject` · hard  
-οὐκ οἶδα "I do not know" (Apology 17a2); ἐγὼ … ἐπελαθόμην "I … forgot" (Apology 17a2–3): “I, we, you, he, it, they (finite verb, no pronoun written)” L; “a named subject for the ending ("the Good is")” Lo; “a pronoun subject for a participle or infinitive” Lo. (S 1190, 1191; CGCG 29.1, 29.5)  
+οὐκ οἶδα "I do not know" (Apology 17a2); ἐγὼ … ἐπελαθόμην "I … forgot" (Apology 17a2–3): “I, we, you, he, it, they (finite verb, no pronoun written)” L; “a named subject for the ending ("the Good is")” Lo; “a pronoun subject for a participle or infinitive” L. (S 1190, 1191; CGCG 29.1, 29.5)  
 Links: With no Greek pronoun, the English pronoun goes to the finite verb. With ἐγώ/σύ/ἡμεῖς/ὑμεῖς (or αὐτός) written, it goes to that word, and the verb takes only its own English. The emphasis of a written pronoun has no English and needs no note. One English subject for two verbs goes to the first (change 12).
   
-John: v6p rule 2 (2026-12-14, ὄντος "I was" at Apology 17b1: "I" Loose): only a finite verb's ending makes a pronoun Literal; a named subject is Loose. Change 12 (2026-12-15): one subject for two verbs, first verb only.
+John: 2026-12-15, decisions page item 6: the English subject of a participle or infinitive rendered as a clause is Literal (Smyth 2054a, GMT 833); replaces v6p rule 2.
   
 Check: A subject pronoun in a participle's or infinitive's Literal list goes to the judge; a pronoun on a verb whose clause has ἐγώ/σύ/ἡμεῖς/ὑμεῖς is flagged.
-  
-**For John:** Inside the prompt, not with a grammar: v6p rule 2a's example χρώμενοι "since they use" → all Literal makes "they" Literal for a participle; rule 2 makes "I" Loose for ὄντος. Smyth 2054a says a circumstantial participle 'may often be rendered by … a separate finite verb', which needs an English subject. Question (shared with the verb table): is a participle's English subject Loose, or Literal when the participle is rendered as a clause?
 
 **Unemphatic personal pronoun: μου, μοι, με, σε; αὐτοῦ, αὐτῷ, αὐτόν 'him, it, them'; an object the Greek leaves out** `pron-oblique` · hard  
 συνεγιγνώσκετε … ἄν μοι "you would pardon me" (Apology 17d4–5); ἀκηκόασι "have heard me" (Apology 17c9): “me, him, it, them” L; “an object pronoun with no Greek word ("heard me")” S. (S 1212, 1214; CGCG 29.1, 29.7)  
-Links: Pronoun → pronoun, with the preposition its case needs ("to me", "from me"). An object pronoun the Greek leaves out goes to the verb.
+Links: Pronoun → pronoun, with the preposition its case needs ("to me", "from me"). An object pronoun the Greek leaves out goes to the verb. It is Supplied, with an sc. note naming the Greek pronoun left out.
   
-John: Row: Apology 17c9 ἀκηκόασι "have heard", "me" Supplied.
-  
-**For John:** Ruling (row): an object pronoun with no Greek word is Supplied. Grammar: Smyth 1214, 'an oblique case of αὐτός is often suppressed where English employs the pronoun of the third person' (ἀπέπεμπε 'he dismissed them'). That lists the pronoun as a standard rendering, which would make it Literal for the verb, like the subject from the ending. But step 0 defines Supplied as content added from context, and who is heard comes from context. Question: is an object pronoun the Greek leaves understood Literal for the verb, or Supplied?
+John: 2026-12-15, decisions page item 9: kept Supplied: no Greek form marks the object; who is heard comes from context. Goes to the verb with a note (sc. μου).
 
 **Reflexive (ἐμαυτοῦ, σεαυτοῦ, ἑαυτοῦ) and reciprocal (ἀλλήλων)** `pron-reflexive`  
 ἐμαυτοῦ ἐπελαθόμην "forgot my own identity" (Apology 17a3); ἕτερα ἀλλήλων "differ one from the other" (Euthyphro 10a8): “myself, my own” L; “identity (a noun English adds)” Lo; “each other, one another, one … the other” L. (S 1199, 1218, 1228, 1277; CGCG 29.14, 29.20, 29.26)  
@@ -145,14 +131,12 @@ Links: Possessive → "my"/"your"; the article before it has no English and need
 John: Rows: Apology 17a1 "by my accusers"; Euthyphro 10d2 ὁ λόγος "what … said" Loose, σός "you" Loose.
 
 **Demonstrative with article and noun (οὗτος, ὅδε, ἐκεῖνος)** `pron-dem-attr` · phrase · hard  
-ἐν ἐκείνῃ τῇ φωνῇ "in that dialect" (Apology 17d5); τῇδε τῇ ἡλικίᾳ "for one of my age" (Apology 17c4): “this, that, these, those” L; “my (for ὅδε of the speaker)” L. (S 1176, 1178, 1240, 1241, 1242; CGCG 28.17, 29.27, 29.30)  
+ἐν ἐκείνῃ τῇ φωνῇ "in that dialect" (Apology 17d5); τῇδε τῇ ἡλικίᾳ "for one of my age" (Apology 17c4): “this, that, these, those” L; “my (for ὅδε of the speaker)” Lo. (S 1176, 1178, 1240, 1241, 1242; CGCG 28.17, 29.27, 29.30)  
 Links: Demonstrative → "this"/"that"; article → nothing; noun → noun. A second "that" English repeats for a second noun ("that dialect and that manner") is Supplied with a note.
   
-John: Rows: Apology 17c4 τῇδε τῇ ἡλικίᾳ "for my age" Literal, "one of" Loose; 17d5 the second "that" Supplied (2026-12-14).
+John: 2026-12-15, decisions page item 16: "my" for ὅδε of the speaker is Loose (poetic only, Smyth 1242), with a note: τῇδε 'this here', i.e. the speaker's own.
   
 Check: A demonstrative's own English is "this", "that", "these", "those", "such", "so", or a pronoun; the article in its phrase has none.
-  
-**For John:** Ruling (row): "my" Literal for τῇδε. Grammar: Smyth 1242 gives ὅδε for ἐγώ and for the first-person possessive ('these my words') only 'in poetry'; Smyth 1241, ὅδε points to what is near the speaker. In prose the sense is 'this age (of mine)', so "my" may be outside the listed range. Question: "my" Literal or Loose?
 
 **Demonstrative standing alone: 'this', 'these things', 'as follows', or subject with a predicate noun** `pron-dem-alone`  
 βούλομαι δὲ τόδε "I am trying to say this" (Euthyphro 10c1); αὕτη ἀρετή "that is the virtue" (Apology 18a5); καὶ τοῦτο "this case" (Euthyphro 10c9): “this, that” L; “these things” L; “as follows (τάδε)” L; “he, she, they (οὗτος of a person)” L; “case (a noun from context)” S. (S 1178, 1238, 1247, 1253; CGCG 28.17, 29.32, 29.34)  
@@ -164,19 +148,15 @@ John: Rows: Apology 18a5 αὕτη "that" Literal, ἀρετή "virtue" with "th
 διὰ τῶν αὐτῶν λόγων "with the same words" (Apology 17c7); αὐτὸ δὲ τοῦτο σκοπεῖν "observe merely this" (Apology 18a3); αὐτῷ τούτῳ τῷ φιλεῖσθαι 'by this very being loved' (Euthyphro 10e5): “the same (after the article)” L; “himself, itself (predicate position, or nominative alone)” L; “very, just, merely, by itself, alone” L; “him, her, it, them (oblique, alone)” L. (S 1173, 1206, 1209, 1210, 1212; CGCG 28.19, 29.7, 29.9)  
 Links: After the article (ὁ αὐτός) → "same", the article → "the". In predicate position or alone in the nominative → "-self", "very", "just", "merely". καὶ αὐτός is an idiom ("for my part"). Oblique αὐτοῦ etc. → "him"/"it"/"them".
   
-John: Rows: Apology 18a3 αὐτό "merely" Loose; 17a2 καὶ αὐτός "for my part" Literal (idiom, 2026-12-14).
+John: 2026-12-15, decisions page item 10: αὐτό "merely" is Literal (Smyth 1209b).
   
 Check: αὐτός directly after an article is "same"; "same" on an αὐτός with no article directly before it is flagged.
-  
-**For John:** Ruling (row): "merely" Loose. Grammar: Smyth 1209b lists 'Just, merely: αὐτὸ τὸ δέον just what we want, αὐτὰ τάδε merely this'. That is this form, so "merely" is Literal. Question: make it Literal?
 
 **Relative pronoun, with or without antecedent; attraction** `pron-rel` · hard  
-ἃ λέγω "what I say" (Apology 17c3); τῶν πολλῶν ὧν ἐψεύσαντο "of the many lies that they told" (Apology 17a5); ὑπὸ ὧν φιλεῖται "those who love it" (Euthyphro 10c10): “who, which, that” L; “what (no antecedent)” L; “those who, the one who, he who (no antecedent)” L; “when (for ἐν ᾧ 'in which')” Lo. (S 2493, 2509, 2522, 2531; CGCG 50.1, 50.7, 50.8)  
+ἃ λέγω "what I say" (Apology 17c3); τῶν πολλῶν ὧν ἐψεύσαντο "of the many lies that they told" (Apology 17a5); ὑπὸ ὧν φιλεῖται "those who love it" (Euthyphro 10c10): “who, which, that” L; “what (no antecedent)” L; “those who, the one who, he who (no antecedent)” L; “when (for ἐν ᾧ 'in which')” Lo; “those who, for ὑπὸ ὧν 'by those by whom' when the English makes the passive active (Euthyphro 10c10)” Lo. (S 2493, 2509, 2522, 2531; CGCG 50.1, 50.7, 50.8)  
 Links: Relative → "who"/"which"/"that"/"what". With no antecedent, the English antecedent ("those", "the one", "that") goes to the relative. An attracted relative (ὧν for ἅ) takes the English its own clause needs. A preposition + relative is a phrase (prep-phrase).
   
-John: Rows: Euthyphro 10c10 ὑπὸ ὧν "who" Literal, "those" Loose; Apology 17a5 ἐν ᾧ "when" Loose; 17c3 ἅ "what" Literal.
-  
-**For John:** Ruling (row): "those" Loose at Euthyphro 10c10. Grammar: Smyth 2509 renders an omitted antecedent ('ἐγὼ δὲ καὶ ὧν κρατῶ … but I and those whom I command'); CGCG 50.7 n.1, 'an antecedent … often needs to be supplied' in translation. So "those" is a listed rendering, Literal. At 10c10 the English also turns ὑπὸ ὧν φιλεῖται 'by whom it is loved' active, which may be why it is Loose. Question: is the English antecedent of a relative without one Literal?
+John: 2026-12-15, decisions page item 8: kept Loose at 10c10: Fowler made the passive active, so "those" is the agent turned subject (as "one" in item 14), not an omitted antecedent; "who" for ὧν 'by whom' is Loose too. An omitted antecedent in a clause rendered in its own voice stays Literal (Smyth 2509).
 
 **Indefinite τις** `pron-indef`  
 εἴ τι γίγνεται "if anything becomes" (Euthyphro 10c1); φιλούμενόν τί ἐστιν "a thing being loved" (Euthyphro 10a10); δι' ἄλλο τι "for some other reason" (Euthyphro 10b2): “some, any, a, a certain” L; “someone, anyone, something, anything, a thing” L; “a sort of (with a noun or adjective)” L; “about (with numbers)” L; “reason (a noun from context after "some")” S. (S 1118, 1267, 1268; CGCG 29.38, 29.39, 29.40)  
@@ -311,12 +291,10 @@ Links: Auxiliaries go to the verb's unit with the main verb.
 Check: will/shall/have/has/had linked to a finite verb are Literal.
 
 **Passive and middle voice; passive rendered active** `verb-voice` · hard  
-φιλεῖται ὑπὸ τῶν θεῶν "is loved by the gods" (Euthyphro 10a2); διότι φέρεται "because one carries it" (10b1); ἠνεγκάμεθα "we carried off" (Ion 530b1); ποιήσομαι σχολήν "find myself leisure" (Ion 530d9): “is / are / was / been / being + -ed” L; “carries (active English for φέρεται)” L; “one, it (subject and object added when a passive is made active)” Lo; “myself / for himself (indirect middle)” L; “plain active English where the middle is the verb's ordinary sense ("carried off")” L. (S 1713, 1719, 1722, 1735; CGCG 35.1)  
-Links: Auxiliaries go to the verb. The agent phrase (ὑπό + genitive) is the other half's entry. When the English makes a passive active, the verb's English stays with the verb; the subject it adds and the object pronoun standing for the Greek subject are Loose.
+φιλεῖται ὑπὸ τῶν θεῶν "is loved by the gods" (Euthyphro 10a2); διότι φέρεται "because one carries it" (10b1); ἠνεγκάμεθα "we carried off" (Ion 530b1); ποιήσομαι σχολήν "find myself leisure" (Ion 530d9): “is / are / was / been / being + -ed” L; “carries (active English for φέρεται)” Lo; “one, it (subject and object added when a passive is made active)” Lo; “myself / for himself (indirect middle)” L; “plain active English where the middle is the verb's ordinary sense ("carried off")” L. (S 1713, 1719, 1722, 1735; CGCG 35.1)  
+Links: Auxiliaries go to the verb. The agent phrase (ὑπό + genitive) is the other half's entry. When the English makes a passive active, the verb's English stays with the verb but is Loose, with a note giving the passive sense (φέρεται 'is carried'); the subject it adds and the object pronoun standing for the Greek subject are Loose.
   
-John: "one" and "it" Loose for a passive made active (Euthyphro 10b7.8, 10b10.6, 2026-12-15); GUIDE-BRIEF: likely to stay.
-  
-**For John:** Partial. Smyth 1735 and CGCG 35.1 give only passive renderings ('they were pushed', 'he is made ready'), so the active voice is outside the range. John's rows agree for "one" and "it" but make the active verb itself ("carries" for φέρεται) Literal. By the test the verb would be Loose too. Question: is the lexical meaning enough to keep the verb Literal when its voice changes?
+John: 2026-12-15, decisions page item 14: a passive rendered active: the verb is Loose too, with a note giving the passive sense; the added subject and object stay Loose.
 
 **Imperative, hortatory subjunctive, ὅπως + future in exhortation** `verb-imperative`  
 ἐννόησον "Just consider" (Euthyphro 10a1); μηδεὶς ὑμῶν προσδοκησάτω "let none of you expect" (17c3); λάβωμεν "let us take" (Apology 24b, CGCG 52.43); ἄγε δὴ ὅπως … νικήσομεν "so now, mind that we win" (Ion 530b2): “consider (imperative)” L; “let … expect (third person)” L; “let us take (hortatory)” L; “come for ἄγε” L; “see that / mind that for ὅπως + future” L; “Just, please (softeners)” S. (S 1797, 1835, 1920, 2213)  
@@ -327,12 +305,10 @@ John: "Just" Supplied for ἐννόησον, with a note (10a1, 2026-12-15).
 Check: "let" in the unit of a third-person imperative or first-plural subjunctive is Literal.
 
 **Periphrastic tense: participle + εἰμί** `verb-periphrastic` · hard  
-γιγνόμενόν ἐστι "it is in a state of becoming" (Euthyphro 10c2); φερόμενόν ἐστιν "is a carried thing" (10b2): “is becoming / is being carried” L; “in a state of” Lo; “carried (in "a carried thing")” L; “a … thing (with a predicate participle)” Lo. (S 1961, 1962, 2050)  
+γιγνόμενόν ἐστι "it is in a state of becoming" (Euthyphro 10c2); φερόμενόν ἐστιν "is a carried thing" (10b2): “is becoming / is being carried” L; “in a state of” Lo; “carried (in "a carried thing")” L; “a … thing (with a predicate participle)” L. (S 1961, 1962, 2050)  
 Links: εἰμί takes is/are; the participle takes its own English, and any noun the English makes of it (see ptc-substantive).
   
-John: "in a state of" Loose (10c2.3, 10c3.0); "a thing" Loose (10b2.0, 10b7.3 and others). GUIDE-BRIEF: "in a state of" likely to stay.
-  
-**For John:** On "a thing" only. Here the participle is a predicate without the article, so Smyth 2050a ('substantives … must often be used to translate such participles') applies less directly than in ptc-substantive. Smyth 1961 says the periphrasis is used 'especially when the participle has an adjectival character'. Question: when Plato treats the participle as a class ('a carried thing'), is "a thing" Literal as with the article, or Loose?
+John: 2026-12-15, decisions page item 21: "a … thing" with a neuter predicate participle is Literal (Smyth 1048: "peace is a fine thing").
 
 ## Participles
 
@@ -345,14 +321,12 @@ John: Concessive γεγονώς "although" Literal (17d2.7, 2026-12-14; Smyth 20
 Check: A conjunction (when, while, because, since, if, although, though) in the Supplied list of a participle's unit is flagged.
 
 **Subject the English gives a participle or infinitive** `ptc-inf-subject` · hard  
-ὡς δεινοῦ ὄντος λέγειν "because I was a clever speaker" (17b1); ὁμολογοίην ἂν ἔγωγε … εἶναι ῥήτωρ "I would agree that I am an orator" (17b5–6): “I in "I was" for ὄντος” Lo; “I in "that I am" for εἶναι” Lo; “you for ὑμᾶς, the subject accusative (χρῆν ὑμᾶς εὐλαβεῖσθαι, 17a6)” L. (S 1972, 1973, 2016, 2054; CGCG 51.19, 52.30; GMT 833)  
+ὡς δεινοῦ ὄντος λέγειν "because I was a clever speaker" (17b1); ὁμολογοίην ἂν ἔγωγε … εἶναι ῥήτωρ "I would agree that I am an orator" (17b5–6): “I in "I was" for ὄντος” L; “I in "that I am" for εἶναι” L; “you for ὑμᾶς, the subject accusative (χρῆν ὑμᾶς εὐλαβεῖσθαι, 17a6)” L. (S 1972, 1973, 2016, 2054; CGCG 51.19, 52.30; GMT 833)  
 Links: If the subject is a Greek word (a subject accusative, the noun of a genitive absolute), its English goes to that word. If not, the pronoun goes to the participle or infinitive, Loose under the current ruling.
   
-John: v6p rule 2 (2026-12-14): a participle or infinitive has no person ending, so the subject English gives it is Loose (ὄντος "I", 17b1; εἶναι "I", 17b6; γεγονώς "I", 17d2).
+John: 2026-12-15, decisions page item 6: the English subject of a participle or infinitive rendered as a clause is Literal (Smyth 2054a, GMT 833); replaces v6p rule 2.
   
 Check: Under the current ruling, an English personal pronoun in the Literal list of a participle's or infinitive's unit is flagged.
-  
-**For John:** The grammars render these as clauses with a subject: Smyth 2054a ('the force of subordinate clauses'), GMT 833 ('when he had said this'), Smyth 2016a (the infinitive 'becomes' the finite verb of the statement: Κῦρον νῑκᾶν from Κῦρος νῑκᾷ). The pronoun spells out the subject given by the participle's agreement or the infinitive's case (Smyth 1972–3). John made the infinitive's "that" and "am" Literal because they spell out that finite verb, and the pronoun spells out the same verb's subject. Question: make the pronoun Literal when the clause is the grammar's own rendering?
 
 **Circumstantial participle with ὡς, ἅτε, καίπερ, ὥσπερ** `ptc-with-particle`  
 ὡς δεινοῦ ὄντος λέγειν "because I was a clever speaker" (17b1); ὥσπερ μειρακίῳ πλάττοντι λόγους "like a youngster making up speeches" (17c5); καίπερ νεώτερος ὤν "though I am your junior" (Smyth 2083): “as if / on the ground that / in the belief that (ὡς)” L; “because (ὡς, its 'as they claim' unsaid)” L; “inasmuch as / since (ἅτε, οἷα)” L; “although / though (καίπερ)” L; “like / as if (ὥσπερ)” L. (S 2083, 2085, 2086; CGCG 52.38, 52.43)  
@@ -367,28 +341,24 @@ Check: When ὡς, ἅτε, καίπερ or ὥσπερ stands with a participle
 Links: Phrase: the genitive noun or pronoun and its participle. The noun takes the subject; the participle takes its verb and the conjunction (when, while, since, if, although). With ὥσπερ or καίπερ the particle takes the conjunction (ptc-with-particle). A participle alone in the genitive: the pronoun as in ptc-inf-subject.
 
 **Supplementary participle with τυγχάνω, λανθάνω, φθάνω** `ptc-supp-tynchano` · phrase · hard  
-εἰ τῷ ὄντι ξένος ἐτύγχανον ὤν "if I were really a foreigner" (17d4); Ἔτυχεν ἡμῶν ἡ φυλὴ πρυτανεύουσα "our tribe happened to hold the prytany" (Apology 32b, GMT 887): “happened to be / was by chance / as it happens” L; “were (τυγχάνω left unsaid)” L; “unnoticed / secretly / without being noticed (λανθάνω)” L; “before / first (φθάνω)” L. (S 2096; CGCG 52.11; GMT 887)  
+εἰ τῷ ὄντι ξένος ἐτύγχανον ὤν "if I were really a foreigner" (17d4); Ἔτυχεν ἡμῶν ἡ φυλὴ πρυτανεύουσα "our tribe happened to hold the prytany" (Apology 32b, GMT 887): “happened to be / was by chance / as it happens” L; “were, on the participle ὤν, when the English leaves τυγχάνω unsaid (ἐτύγχανον gets a note)” L; “unnoticed / secretly / without being noticed (λανθάνω)” L; “before / first (φθάνω)” L. (S 2096; CGCG 52.11; GMT 887)  
 Links: Phrase: the finite verb and its participle. The participle takes the main verb; τυγχάνω takes "happen to" or "by chance", λανθάνω "unnoticed", φθάνω "before". If the English gives the finite verb nothing, it gets a note ('happened').
   
-John: ἐτύγχανον ὤν one unit, Literal "I were", note 'happened to be', here simply 'were' (17d4, 2026-12-14).
-  
-**For John:** Smyth 2096a: the participle 'is often represented in translation by the finite verb with an adverbial phrase' ('he happened to be there, or he was there by chance'); CGCG 52.11 'as it happens'; every GMT 887 example keeps 'happened'. None gives the bare verb. Question: keep "were" Literal for the joined unit, or, with phrase and word levels, give "were" to ὤν (Literal) and leave ἐτύγχανον with a note ('happened')?
+John: 2026-12-15, decisions page item 15: split: ἐτύγχανον ὤν is a phrase; the participle takes the main verb ("were"), ἐτύγχανον takes "I" from its ending and a note ('happened to be').
 
 **Supplementary participle after verbs of perceiving, knowing, showing, appearing** `ptc-supp-discourse`  
 ἐὰν … ἀκούητέ μου ἀπολογουμένου "if you hear me making my defence" (17c7); οἶδα αὐτὸν τοῦτο ποιήσοντα "I know that he will do this" (GMT 153); φαίνεται τἀληθῆ λέγων "he is evidently speaking the truth" (Smyth 2143): “making (-ing after a verb of perception)” L; “that he will do” L; “is evidently / plainly (φαίνομαι + participle)” L; “seems to / appears to (φαίνομαι + infinitive)” L. (S 2106, 2112, 2143; CGCG 52.8; GMT 153, 904)  
 Links: In indirect discourse the participle stands for a finite verb: "that" and the auxiliaries go to the participle, as with the infinitive (inf-indirect).
   
-**For John:** Not a conflict, an extension. John's "that" ruling (2026-12-14) covers the infinitive after verbs of saying and thinking. Smyth 2106 gives this participle 'the same force as the corresponding tense of the indicative or optative with ὅτι or ὡς', so the same reasoning makes its "that" Literal. Question: extend the ruling?
+John: 2026-12-15, decisions page item 7: "that" and its subject with a participle of indirect statement are Literal (Smyth 2106).
 
 **Attributive and substantive participle: the participle's own English** `ptc-substantive` · phrase · hard  
 τὸ φερόμενον "a thing which is carried" (Euthyphro 10b1); τὸν τἀληθῆ λέγοντα "him who speaks the truth" (17b4); τὸ φιλούμενον "that which is beloved" (10c6); λέγομέν τι φερόμενον "we speak of being carried" (10a5–6): “which is carried / who speaks” L; “a thing which … / the thing …” L; “the one who / those who” L; “a noun ("the victors", "the future")” L; “-ing / -ed as adjective ("the standing laws")” L; “being carried (gerund)” L; “of before that gerund ("speak of")” Lo. (S 2049, 2050, 2052; CGCG 52.46, 28.24)  
 Links: The article is the other half's entry. The participle takes the relative and its verb ("which is carried") and the generic noun or pronoun the English needs ("thing", "one", "those"); the article and participle form a phrase. "of" that the English verb needs ("speak of") has no Greek behind it; with a genitive (τοῦ + infinitive) "of" is Literal.
   
-John: "which is" Literal with a participle, Loose with an adjective (2026-12-15). "a thing" Loose in his rows (Euthyphro 10a11.0, 10b1.4, 10b2.0, 10b4.1, 10b4.7, 10b7.3, 10b8.7, 10b9.1, 10b10.2, 10b10.5, 10b11.2, 10c3.4, 10c4.1, 10c10.1, 10c11.1). "of" Loose before the gerund (10a6).
+John: 2026-12-15, decisions page item 2: "a thing (which)" for a neuter participle is Literal (Smyth 2050a).
   
 Check: "which is" / "who is" in a participle's unit is Literal.
-  
-**For John:** Smyth 2050a: 'Substantives or relative clauses must often be used to translate such participles' (τὸ μέλλον 'the future', ὁ σωθείς 'the man who has been saved'). CGCG 52.46: οἱ ἀπόντες 'the absent ones, absentees, those who are/were absent'. CGCG 28.24 n.1: 'the good thing'. So "a thing which is carried" is a standard rendering and "a thing" would be Literal. Question: reverse the 15 rows? ("of" stays Loose: no grammar lists it.)
 
 ## Infinitives
 
@@ -409,20 +379,16 @@ John: "that" Literal for the infinitive after a verb of saying or thinking (2026
 Check: A "that" directly after the English of a verb of saying or thinking is not in that verb's unit.
 
 **Object infinitive after verbs of will, asking, commanding** `inf-will` · hard  
-τοῦτο ὑμῶν δέομαι … ἐᾶν "I make this request of you … that you disregard" (18a1–3); ἀξιοῖ σὲ ἀποπλεῖν "asks that you sail away" (Smyth 1991): “to disregard” L; “disregard” L; “that ("that you disregard")” Lo. (S 1991, 1992)  
+τοῦτο ὑμῶν δέομαι … ἐᾶν "I make this request of you … that you disregard" (18a1–3); ἀξιοῖ σὲ ἀποπλεῖν "asks that you sail away" (Smyth 1991): “to disregard” L; “disregard” L; “that ("that you disregard")” L. (S 1991, 1992)  
 Links: The infinitive takes "to", or "that" + (should, may) + verb. For "you" see ptc-inf-subject.
   
-John: "that" Loose for ἐᾶν after δέομαι until he rules (18a3, 2026-12-14).
-  
-**For John:** Smyth 1991: the infinitive 'denotes that something should (may) be or be done'; his translations use "that" ('the king asks that you sail away', 'he entreated that they should not put him to death'); 1991a: these verbs form 'substantive clauses introduced in English by that'. So "that" is within the range, Literal. Question: extend the "that" ruling to infinitives after verbs of will and asking?
+John: 2026-12-15, decisions page item 5: "that" and its subject after verbs of asking, ordering, wishing are Literal (Smyth 1991).
 
 **Articular infinitive: the infinitive's own English** `inf-articular` · phrase · hard  
-τὸ γὰρ μὴ αἰσχυνθῆναι "that they are not ashamed" (17b1); τὸ … τὸ σῶμα κεκοσμῆσθαι … ζηλωτόν ἐστιν "that your person should be adorned … is a matter for envy" (Ion 530b6–c1); αὐτῷ τούτῳ τῷ φιλεῖσθαι "by reason of this love" (Euthyphro 10e5–6): “being ashamed (gerund)” L; “to be ashamed” L; “that they are not ashamed” Lo; “of / by for τοῦ / τῷ + infinitive” L. (S 2025, 2026, 2034; CGCG 51.38)  
+τὸ γὰρ μὴ αἰσχυνθῆναι "that they are not ashamed" (17b1); τὸ … τὸ σῶμα κεκοσμῆσθαι … ζηλωτόν ἐστιν "that your person should be adorned … is a matter for envy" (Ion 530b6–c1); αὐτῷ τούτῳ τῷ φιλεῖσθαι "by reason of this love" (Euthyphro 10e5–6): “being ashamed (gerund)” L; “to be ashamed” L; “that they are not ashamed” L; “of / by for τοῦ / τῷ + infinitive” L. (S 2025, 2026, 2034; CGCG 51.38)  
 Links: The article is the other half's entry; τό and the infinitive form a phrase. The infinitive takes its verb, gerund or "to". "of" and "by" spell out the article's case. The "that" of a that-clause goes to the phrase.
   
-John: "that" Loose for τὸ … αἰσχυνθῆναι until he rules (17b1, 2026-12-14).
-  
-**For John:** CGCG 51.38 n.1 gives the gerund as the usual English but points to its examples for others, and these render an articular infinitive with a subject as a that-clause: τοῦ τοῦτον συκοφαντεῖν 'proofs that this man is committing slander' (Dem. 36.12); τὸ Ἀρκάδας μὴ προσδεῖσθαι 'that the Arcadians should not require' (Xen. Hell. 7.4.2); τὸ πόλιν εὔνομον γίγνεσθαι 'that it is difficult for a city to become well-governed' (Pl. Leg. 712a). So "that" is within the range, Literal. Question: make it Literal here too?
+John: 2026-12-15, decisions page item 4: "that" and its subject with an articular infinitive are Literal (Smyth 2031).
 
 **ὥστε with the infinitive or a finite verb (result)** `inf-hoste`  
 ὥστε οἶμαι … ἄξιος εἶναι … στεφανωθῆναι "so that I think I deserve to be crowned" (Ion 530d7–8): “so as to / as to (+ infinitive)” L; “so that (+ finite verb)” L; “and so (with an imperative or question)” L. (S 2250, 2258, 2260, 2274, 2275)  
@@ -442,11 +408,9 @@ Check: ἄν is never in one unit with its verb; its English, if any, is a modal
 Εἰ δὲ σὺ ἦσθα μάντις, οὐκ … ἠπίστω ἂν ἐξηγεῖσθαι; "And if you were a seer, would you not … know how to expound" (Ion 531b7–9); ὥσπερ οὖν ἄν, εἰ … ἐτύγχανον ὤν, συνεγιγνώσκετε δήπου ἄν μοι "just as you would, of course, if I were really a foreigner, pardon me" (17d4–5): “would / would have / could have” L; “were (imperfect in the εἰ clause)” L; “had + participle (aorist in the εἰ clause)” L. (S 1765, 1784, 2302; CGCG 34.16, 49.10)  
 Links: ἄν takes "would"; the verb its own English; εἰ takes "if". When ἄν is repeated (Smyth 1765a, placed early to mark the construction) and the English has one "would", it goes to the ἄν it stands beside in the English; the other ἄν gets a note.
   
-John: One English word, one unit (2026-12-15, v6p change 12).
+John: 2026-12-15, decisions page item 22: the Apology row giving "would" to both ἄν is fixed: "would" to the first, a note on the second.
   
 Check: No English word is linked to two ἄν units.
-  
-**For John:** Not grammar against ruling: John's Apology rows (john-ap17.json) link "would" (word 348) to both 17d4.2 and 17d5.1, made before the one-word rule. By that rule it goes to 17d4.2 ('just as you would'); 17d5.1 gets a note. Question: move it?
 
 ## Negatives
 
@@ -510,31 +474,25 @@ John: καὶ αὐτός "for my part" Literal (17a2, idiom ruling 2026-12-14);
 ἀτεχνῶς οὖν ξένως ἔχω "I am therefore an utter foreigner" (17d3); Οὐκ ἄρα "Then … not" (Euthyphro 10b7); Λέγε δή μοι "Now tell me" (10b1); οὐ μέντοι "Not, however" (17b8); ἀλλ' οὐ διότι φιλεῖται "and that it is not holy because it is loved" (10e3): “but / well / no, but (ἀλλά)” L; “and / not (ἀλλ' οὐ after an affirmative)” L; “therefore / then / so / accordingly (οὖν)” L; “then / so / it seems (ἄρα)” L; “now / then / indeed / just / quite (δή)” L; “well then / further / now (τοίνυν)” L; “however / yet / of course / certainly (μέντοι)” L. (S 2775, 2781, 2787, 2840, 2843, 2846, 2917, 2956, 2964, 2987)  
 Links: Its own unit. With no English, a note gives its sense. In an answer, ἀλλά after Οὔκ notes 'no, but …'.
   
-John: ἀλλά in Οὔκ, ἀλλά gets a note (10b3.1, 10d5.1); ἄρα 'then' note (10c9.2); ἀλλ' "and" Loose (10e3.3).
+John: 2026-12-15, decisions page item 11: ἀλλ' "and" after an affirmative, with a negative, is Literal (Smyth 2781b).
   
 Check: A particle with no English has a note.
-  
-**For John:** Smyth 2781b: 'ἀλλ᾽ οὐ (μή) after an affirmative statement often has the force of and not … (or simply not)'. So "and" for ἀλλ' at 10e3.3 is a listed rendering, Literal; John's "not" for ἀλλ' οὐχ at 10d6.5 fits the same section. Question: reverse 10e3.3 to Literal?
 
 **Question particles: ἆρα, ἦ γάρ, ἄλλο τι, οὐκοῦν, μῶν, πότερον** `prt-question` · hard  
-ἆρα κατάδηλον "Is it clear" (Euthyphro 10b11); ἦ γάρ; "are we not?" (10e3); ἄλλο τι φιλεῖται "It is loved …, is it not" (10d2); Μῶν καὶ … τιθέασιν "Do you mean to say that … honor" (Ion 530a5): “Is it (for κατάδηλον, sc. ἐστί)” S; “is it not so? / isn't it? (ἦ γάρ)” L; “are we not? (ἦ γάρ, 10e3)” Lo; “is it not? (ἄλλο τι)” L; “then / not … then? (οὐκοῦν)” L; “surely not? / can it be that (μῶν)” L; “Do you mean to say that (μῶν)” Lo. (S 2650, 2651, 2652, 2656, 2865)  
-Links: ἆρα is its own unit, with no English and a note; the English word order is not its English. πότερον belongs to πότερον … ἤ (prt-correlative). ἦ γάρ and ἄλλο τι are phrases.
+ἆρα κατάδηλον "Is it clear" (Euthyphro 10b11); ἦ γάρ; "are we not?" (10e3); ἄλλο τι φιλεῖται "It is loved …, is it not" (10d2); Μῶν καὶ … τιθέασιν "Do you mean to say that … honor" (Ion 530a5): “Is it (for κατάδηλον, sc. ἐστί)” S; “is it not so? / isn't it? (ἦ γάρ)” L; “are we not? (ἦ γάρ, 10e3)” L; “is it not? (ἄλλο τι)” L; “then / not … then? (οὐκοῦν)” L; “surely not? / can it be that (μῶν)” L; “Do you mean to say that (μῶν)” Lo; “can it be that (ἆρα, where the translator writes it)” L. (S 2650, 2651, 2652, 2656, 2865)  
+Links: ἆρα is its own unit, with no English and a note; the English word order is not its English. Exception: a phrase the grammar lists for it ("can it be that") is its Literal English. πότερον belongs to πότερον … ἤ (prt-correlative). ἦ γάρ and ἄλλο τι are phrases.
   
-John: ἆρα always a note and no English; at 10b11 "Is it" Supplied for κατάδηλον, sc. ἐστί (2026-12-15). ἦ γάρ "are we not" Loose (10e3.9). ἄλλο τι "is it not" Literal (10d2.0).
+John: 2026-12-15, decisions page item 12: ἦ γάρ as a tag question is Literal (Smyth 2865). Item 17: ἆρα has no English and a note, unless the translator writes a phrase the grammar lists ("can it be that", Smyth 2650), which is then Literal.
   
-Check: ἆρα has no English and has a note.
-  
-**For John:** (1) ἆρα: Smyth 2650 mostly gives it no English ('am I a prophet?') but also renders ἆρ᾽ Ὀδυσσέως κλύω; 'can it be that I am listening to …?'. Question: if a translator writes "can it be that", is it Literal for ἆρα, or does 'never English' hold? (2) ἦ γάρ: Smyth 2865, 'when used alone in dialogue = is it not so?' (n'est-ce pas). A tag question fitted to the verb ("are we not?") is that rendering in English form, so Literal by the test. Question: reverse 10e3.9?
+Check: ἆρα has a note; ἆρα with English goes to the judge (allowed only for a listed phrase).
 
 ## Clauses
 
 **Relative clauses; antecedent unexpressed; attraction** `cl-relative` · hard  
-δίκαια εἶναι ἃ λέγω "that what I say is just" (17c3); φιλεῖται ὑπὸ ὧν φιλεῖται "those who love it … love it" (Euthyphro 10c10); τῶν πολλῶν ὧν ἐψεύσαντο "of the many lies that they told" (17a5): “who / which / that” L; “what (relative with its antecedent left out: 'that which')” L; “those who / he who (antecedent left out)” L; “those (ὑπὸ ὧν, 10c10)” Lo; “when for ἐν ᾧ” Lo. (S 2509, 2510, 2522)  
+δίκαια εἶναι ἃ λέγω "that what I say is just" (17c3); φιλεῖται ὑπὸ ὧν φιλεῖται "those who love it … love it" (Euthyphro 10c10); τῶν πολλῶν ὧν ἐψεύσαντο "of the many lies that they told" (17a5): “who / which / that” L; “what (relative with its antecedent left out: 'that which')” L; “those who / he who (antecedent left out)” L; “those (ὑπὸ ὧν, 10c10)” Lo; “when for ἐν ᾧ” Lo; “who, for ὧν 'by whom' made the subject of an active verb (10c10)” Lo. (S 2509, 2510, 2522)  
 Links: The relative takes the relative English, and an antecedent the Greek leaves out ("those", "he", "the thing") goes with it. A preposition with its relative (ἐν ᾧ, δι' ὧνπερ) is a phrase (the other half's preposition entry). An attracted relative (ὧν for ἅ) is rendered by its sense, not its case.
   
-John: ὑπὸ ὧν "who" Literal, "those" Loose (10c10.4); ἐν ᾧ "when" Loose (17a5.8).
-  
-**For John:** Smyth 2509 translates the omitted antecedent: (οὗτοι) ὧν κρατῶ 'those whom I command'. "those" spells out a construction the Greek has, within the range: Literal. Question: reverse 10c10.4?
+John: 2026-12-15, decisions page item 8: kept Loose at 10c10: Fowler made the passive active, so "those" is the agent turned subject (as "one" in item 14), not an omitted antecedent; "who" for ὧν 'by whom' is Loose too. An omitted antecedent in a clause rendered in its own voice stays Literal (Smyth 2509).
 
 **Conditional clauses** `cl-conditional` · hard  
 εἰ μὲν γὰρ τοῦτο λέγουσιν "for if this is what they mean" (17b5); εἰ μὴ ἄρα "unless indeed" (17b4); ἐὰν … ἀκούητε "if you hear" (17c7); εἰ μὴ συνείη "without understanding" (Ion 530c2); ἐὰν θεὸς ἐθέλῃ "God willing" (Ion 530b4): “if” L; “unless / if not / except (εἰ μή)” L; “should (less vivid protasis: 'if you should do this')” L; “if ever / whenever (ἐάν, general)” L; “if indeed / if really (εἴπερ)” L; “without understanding (εἰ μὴ συνείη)” Lo; “willing (ἐθέλῃ in "God willing"; ἐάν with a note)” Lo. (S 2067, 2280, 2297, 2323, 2329, 2337; CGCG 49.10; GMT 841)  
@@ -550,15 +508,13 @@ Links: The conjunction takes "when" etc.; ἄν fused in it (ἐπειδάν, �
 ἔλεγον ὡς χρῆν "they said that you must" (17a6); ὅτι ὅσιόν ἐστιν "because it is holy" (Euthyphro 10a2); Οὐκ οἶδ' ὅτι λέγεις "I don't know what you mean" (10a4): “that (dependent statement)” L; “because / since” L; “what / how (ὅ τι in an indirect question)” L. (S 2240, 2577, 2578, 2663, 2668)  
 Links: Its own unit. Where English drops "that", ὅτι gets a short note ('that').
 
-**Resumptive or anticipatory demonstrative: διότι … διὰ τοῦτο, διὰ τοῦτο … ὅτι** `cl-resumptive` · phrase · hard  
+**Resumptive or anticipatory demonstrative: διότι … διὰ τοῦτο, διὰ τοῦτο … ὅτι (correlative)** `cl-resumptive` · phrase · hard  
 οὐκ ἄρα διότι ὁρώμενόν γέ ἐστιν, διὰ τοῦτο ὁρᾶται "Then one does not see it because it's a seen thing" (Euthyphro 10b7); τὸ μὲν ὅσιον διὰ τοῦτο φιλεῖσθαι, ὅτι ὅσιόν ἐστιν "that the holy is loved because it is holy" (10e2–3): “because (διότι, ὅτι)” L; “for this reason (διὰ τοῦτο, when the English has it)” L. (S 2240, 2533, 2578)  
 Links: Phrase: the clause conjunction and the διὰ τοῦτο that resumes or anticipates it. ὅτι or διότι keeps "because"; a dropped διὰ τοῦτο gets a note giving the literal sense of the whole ('because it is seen, for this reason it is a seen thing').
   
-John: Resumptive constructions fall under the idiom rule; the note gives the literal sense of the whole (2026-12-14, v6p change 9).
+John: 2026-12-15, decisions page item 19: a correlative phrase, not an idiom (Smyth 2240, 2578b): διότι "because" Literal; a dropped διὰ τοῦτο has no English and a note with the literal sense of the whole.
   
 Check: A διὰ τοῦτο with no English, in a sentence with διότι or ὅτι, has a note with a single-quoted literal sense.
-  
-**For John:** Label, not result. Smyth treats this as ordinary syntax: 'ὅτι often follows διὰ τοῦτο … διότι stands for διὰ τοῦτο, ὅτι' (2240; 2578b); a resumptive demonstrative after a relative clause (2533a). That makes it a correlative like οὕτως … ὥσπερ (2463), and John's handling (one phrase, a note with the literal sense) fits a correlative as well. Question: file it with the correlatives and keep 'idiom' for phrases whose sense is not the sum of their words?
 
 **Indirect questions** `cl-indirect-question`  
 εἰ δίκαια λέγω ἢ μή "whether what I say is just or not" (18a4–5); καὶ ᾗ ἕτερα "and how they differ" (Euthyphro 10a8); Ὅτι … πεπόνθατε … οὐκ οἶδα "How you … have been affected …, I do not know" (17a1–2): “whether (εἰ)” L; “whether … or (πότερον … ἤ, εἰ … ἤ)” L; “what / how / who (interrogative or indefinite relative)” L. (S 2663, 2668, 2671, 2675)  
@@ -591,20 +547,16 @@ John: Idiom rule, all four parts (2026-12-14, v6p change 7).
 Check: Every idiom unit has a note with a single-quoted literal sense.
 
 **Answers in dialogue** `idiom-answer` · phrase · hard  
-Πάνυ γε. "Certainly." (Euthyphro 10b6); Πῶς γὰρ οὔ; "Of course." (10a12); Ἔγωγε. "I agree." (10c5); Ἔοικεν. "I think so." (10d8); Οἶμαι ἔγωγε καὶ πολλά. "Yes, I think there are many such cases." (Ion 531a6): “Certainly / Yes / Yes, by all means (πάνυ γε, πάνυ μὲν οὖν)” L; “Yes (ναί)” L; “Of course / Why not? (πῶς γὰρ οὔ)” L; “I do / I (ἔγωγε)” L; “agree in "I agree" (from the question's συγχωρεῖς)” S; “So it seems (ἔοικεν)” L; “I think so (ἔοικεν)” Lo; “Obviously / Necessarily (ἀνάγκη)” L. (S 2680, 2901)  
+Πάνυ γε. "Certainly." (Euthyphro 10b6); Πῶς γὰρ οὔ; "Of course." (10a12); Ἔγωγε. "I agree." (10c5); Ἔοικεν. "I think so." (10d8); Οἶμαι ἔγωγε καὶ πολλά. "Yes, I think there are many such cases." (Ion 531a6): “Certainly / Yes / Yes, by all means (πάνυ γε, πάνυ μὲν οὖν)” L; “Yes (ναί)” L; “Of course / Why not? (πῶς γὰρ οὔ)” L; “I do / I (ἔγωγε)” L; “agree in "I agree" (from the question's συγχωρεῖς)” S; “So it seems (ἔοικεν)” L; “I think so (ἔοικεν)” Lo; “Obviously / Necessarily (ἀνάγκη)” L; “Yes (for a repeated verb of the question, φημί 'I say so')” L. (S 2680, 2901)  
 Links: A fixed formula (πάνυ γε, πάνυ μὲν οὖν, πῶς γὰρ οὔ, ἀληθῆ λέγεις) is one phrase with phrase-level English. English that repeats a word of the question is Supplied on the answer word, with an sc. note.
   
-John: Πάνυ γε "Certainly", Πῶς γὰρ οὔ "Of course" one unit; Ἔγωγε "I" Literal, "agree" Supplied (10c5); Ἔοικεν "I think so" Loose (10d8). Answers carrying words over from the question: open, John unsure (2026-12-14).
-  
-**For John:** Open question, no ruling. Smyth 2680a–c counts a repeated verb, or ἔγωγε alone, as the answer 'yes' ('I do say so'). Two readings: (a) words taken from the question are Supplied with sc., as "Is it" for κατάδηλον; (b) the English answer is the standard rendering of the formula, so Literal at phrase level. "Yes" before a repeated verb (Ion 531a6) is the same question.
+John: 2026-12-15, decisions page item 20: words an answer carries over from the question are Supplied, with an sc. note naming the question's word ("agree": sc. συγχωρῶ); "Yes" for a repeated verb or an emphatic pronoun is Literal (Smyth 2680).
 
-**ὃ βούλομαι λέγειν 'what I mean'** `idiom-boulomai` · hard  
+**ὃ βούλομαι λέγειν 'what I mean'** `idiom-boulomai` · phrase · hard  
 ἆρα κατάδηλον … ὃ βούλομαι λέγειν; "Is it clear … what I am trying to say?" (Euthyphro 10b11–c1): “what I mean” L; “what I wish / want to say” L; “am trying (βούλομαι)” L. (S 1992)  
-Links: John's rows keep ὅ, βούλομαι and λέγειν as word units: "what", "I am trying", "to say".
+Links: Phrase: ὅ, βούλομαι, λέγειν. Word level: ὅ "what", λέγειν "to say", βούλομαι "I am trying" (Literal within the idiom). The phrase note gives the literal sense.
   
-John: "am trying" Literal, the standard English for 'what I mean' (2026-12-14; GUIDE-BRIEF 2026-12-15).
-  
-**For John:** No grammar lists 'try' for βούλομαι (Smyth 1992a: 'wish, will'). If ὃ βούλομαι λέγειν is an idiom ('what I mean'), "what I am trying to say" is a standard English equivalent and Literal at phrase level (v6p rule 6). Word by word, "am trying" is outside βούλομαι's range and would be Loose. Question: make it a phrase with "am trying to say" Literal for the phrase, or keep word units with "am trying" Literal?
+John: 2026-12-15, decisions page item 18: ὃ βούλομαι λέγειν is an idiom phrase; "what I am trying to say" is its standard English, Literal, with a note: βούλομαι 'I wish', 'what I wish to say', i.e. 'what I mean'.
 
 ## Unit rules
 

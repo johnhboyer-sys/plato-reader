@@ -98,7 +98,7 @@
    },
    {
     "en": "carries (active English for φέρεται)",
-    "call": "Literal"
+    "call": "Loose"
    },
    {
     "en": "one, it (subject and object added when a passive is made active)",
@@ -114,7 +114,7 @@
    }
   ],
   "level": "word",
-  "links": "Auxiliaries go to the verb. The agent phrase (ὑπό + genitive) is the other half's entry. When the English makes a passive active, the verb's English stays with the verb; the subject it adds and the object pronoun standing for the Greek subject are Loose.",
+  "links": "Auxiliaries go to the verb. The agent phrase (ὑπό + genitive) is the other half's entry. When the English makes a passive active, the verb's English stays with the verb but is Loose, with a note giving the passive sense (φέρεται 'is carried'); the subject it adds and the object pronoun standing for the Greek subject are Loose.",
   "smyth": [
    1713,
    1719,
@@ -126,8 +126,8 @@
   ],
   "gmt": [],
   "hard": true,
-  "john": "\"one\" and \"it\" Loose for a passive made active (Euthyphro 10b7.8, 10b10.6, 2026-12-15); GUIDE-BRIEF: likely to stay.",
-  "conflict": "Partial. Smyth 1735 and CGCG 35.1 give only passive renderings ('they were pushed', 'he is made ready'), so the active voice is outside the range. John's rows agree for \"one\" and \"it\" but make the active verb itself (\"carries\" for φέρεται) Literal. By the test the verb would be Loose too. Question: is the lexical meaning enough to keep the verb Literal when its voice changes?",
+  "john": "2026-12-15, decisions page item 14: a passive rendered active: the verb is Loose too, with a note giving the passive sense; the added subject and object stay Loose.",
+  "conflict": null,
   "check": null
  },
  {
@@ -194,7 +194,7 @@
    },
    {
     "en": "a … thing (with a predicate participle)",
-    "call": "Loose"
+    "call": "Literal"
    }
   ],
   "level": "word",
@@ -207,8 +207,8 @@
   "cgcg": [],
   "gmt": [],
   "hard": true,
-  "john": "\"in a state of\" Loose (10c2.3, 10c3.0); \"a thing\" Loose (10b2.0, 10b7.3 and others). GUIDE-BRIEF: \"in a state of\" likely to stay.",
-  "conflict": "On \"a thing\" only. Here the participle is a predicate without the article, so Smyth 2050a ('substantives … must often be used to translate such participles') applies less directly than in ptc-substantive. Smyth 1961 says the periphrasis is used 'especially when the participle has an adjectival character'. Question: when Plato treats the participle as a class ('a carried thing'), is \"a thing\" Literal as with the article, or Loose?",
+  "john": "2026-12-15, decisions page item 21: \"a … thing\" with a neuter predicate participle is Literal (Smyth 1048: \"peace is a fine thing\").",
+  "conflict": null,
   "check": null
  },
  {
@@ -295,11 +295,11 @@
   "renderings": [
    {
     "en": "I in \"I was\" for ὄντος",
-    "call": "Loose"
+    "call": "Literal"
    },
    {
     "en": "I in \"that I am\" for εἶναι",
-    "call": "Loose"
+    "call": "Literal"
    },
    {
     "en": "you for ὑμᾶς, the subject accusative (χρῆν ὑμᾶς εὐλαβεῖσθαι, 17a6)",
@@ -322,8 +322,8 @@
    833
   ],
   "hard": true,
-  "john": "v6p rule 2 (2026-12-14): a participle or infinitive has no person ending, so the subject English gives it is Loose (ὄντος \"I\", 17b1; εἶναι \"I\", 17b6; γεγονώς \"I\", 17d2).",
-  "conflict": "The grammars render these as clauses with a subject: Smyth 2054a ('the force of subordinate clauses'), GMT 833 ('when he had said this'), Smyth 2016a (the infinitive 'becomes' the finite verb of the statement: Κῦρον νῑκᾶν from Κῦρος νῑκᾷ). The pronoun spells out the subject given by the participle's agreement or the infinitive's case (Smyth 1972–3). John made the infinitive's \"that\" and \"am\" Literal because they spell out that finite verb, and the pronoun spells out the same verb's subject. Question: make the pronoun Literal when the clause is the grammar's own rendering?",
+  "john": "2026-12-15, decisions page item 6: the English subject of a participle or infinitive rendered as a clause is Literal (Smyth 2054a, GMT 833); replaces v6p rule 2.",
+  "conflict": null,
   "check": "Under the current ruling, an English personal pronoun in the Literal list of a participle's or infinitive's unit is flagged."
  },
  {
@@ -419,7 +419,7 @@
     "call": "Literal"
    },
    {
-    "en": "were (τυγχάνω left unsaid)",
+    "en": "were, on the participle ὤν, when the English leaves τυγχάνω unsaid (ἐτύγχανον gets a note)",
     "call": "Literal"
    },
    {
@@ -443,8 +443,8 @@
    887
   ],
   "hard": true,
-  "john": "ἐτύγχανον ὤν one unit, Literal \"I were\", note 'happened to be', here simply 'were' (17d4, 2026-12-14).",
-  "conflict": "Smyth 2096a: the participle 'is often represented in translation by the finite verb with an adverbial phrase' ('he happened to be there, or he was there by chance'); CGCG 52.11 'as it happens'; every GMT 887 example keeps 'happened'. None gives the bare verb. Question: keep \"were\" Literal for the joined unit, or, with phrase and word levels, give \"were\" to ὤν (Literal) and leave ἐτύγχανον with a note ('happened')?",
+  "john": "2026-12-15, decisions page item 15: split: ἐτύγχανον ὤν is a phrase; the participle takes the main verb (\"were\"), ἐτύγχανον takes \"I\" from its ending and a note ('happened to be').",
+  "conflict": null,
   "check": null
  },
  {
@@ -484,8 +484,8 @@
    904
   ],
   "hard": false,
-  "john": null,
-  "conflict": "Not a conflict, an extension. John's \"that\" ruling (2026-12-14) covers the infinitive after verbs of saying and thinking. Smyth 2106 gives this participle 'the same force as the corresponding tense of the indicative or optative with ὅτι or ὡς', so the same reasoning makes its \"that\" Literal. Question: extend the ruling?",
+  "john": "2026-12-15, decisions page item 7: \"that\" and its subject with a participle of indirect statement are Literal (Smyth 2106).",
+  "conflict": null,
   "check": null
  },
  {
@@ -535,8 +535,8 @@
   ],
   "gmt": [],
   "hard": true,
-  "john": "\"which is\" Literal with a participle, Loose with an adjective (2026-12-15). \"a thing\" Loose in his rows (Euthyphro 10a11.0, 10b1.4, 10b2.0, 10b4.1, 10b4.7, 10b7.3, 10b8.7, 10b9.1, 10b10.2, 10b10.5, 10b11.2, 10c3.4, 10c4.1, 10c10.1, 10c11.1). \"of\" Loose before the gerund (10a6).",
-  "conflict": "Smyth 2050a: 'Substantives or relative clauses must often be used to translate such participles' (τὸ μέλλον 'the future', ὁ σωθείς 'the man who has been saved'). CGCG 52.46: οἱ ἀπόντες 'the absent ones, absentees, those who are/were absent'. CGCG 28.24 n.1: 'the good thing'. So \"a thing which is carried\" is a standard rendering and \"a thing\" would be Literal. Question: reverse the 15 rows? (\"of\" stays Loose: no grammar lists it.)",
+  "john": "2026-12-15, decisions page item 2: \"a thing (which)\" for a neuter participle is Literal (Smyth 2050a).",
+  "conflict": null,
   "check": "\"which is\" / \"who is\" in a participle's unit is Literal."
  },
  {
@@ -618,7 +618,7 @@
    },
    {
     "en": "that (\"that you disregard\")",
-    "call": "Loose"
+    "call": "Literal"
    }
   ],
   "level": "word",
@@ -630,8 +630,8 @@
   "cgcg": [],
   "gmt": [],
   "hard": true,
-  "john": "\"that\" Loose for ἐᾶν after δέομαι until he rules (18a3, 2026-12-14).",
-  "conflict": "Smyth 1991: the infinitive 'denotes that something should (may) be or be done'; his translations use \"that\" ('the king asks that you sail away', 'he entreated that they should not put him to death'); 1991a: these verbs form 'substantive clauses introduced in English by that'. So \"that\" is within the range, Literal. Question: extend the \"that\" ruling to infinitives after verbs of will and asking?",
+  "john": "2026-12-15, decisions page item 5: \"that\" and its subject after verbs of asking, ordering, wishing are Literal (Smyth 1991).",
+  "conflict": null,
   "check": null
  },
  {
@@ -649,7 +649,7 @@
    },
    {
     "en": "that they are not ashamed",
-    "call": "Loose"
+    "call": "Literal"
    },
    {
     "en": "of / by for τοῦ / τῷ + infinitive",
@@ -668,8 +668,8 @@
   ],
   "gmt": [],
   "hard": true,
-  "john": "\"that\" Loose for τὸ … αἰσχυνθῆναι until he rules (17b1, 2026-12-14).",
-  "conflict": "CGCG 51.38 n.1 gives the gerund as the usual English but points to its examples for others, and these render an articular infinitive with a subject as a that-clause: τοῦ τοῦτον συκοφαντεῖν 'proofs that this man is committing slander' (Dem. 36.12); τὸ Ἀρκάδας μὴ προσδεῖσθαι 'that the Arcadians should not require' (Xen. Hell. 7.4.2); τὸ πόλιν εὔνομον γίγνεσθαι 'that it is difficult for a city to become well-governed' (Pl. Leg. 712a). So \"that\" is within the range, Literal. Question: make it Literal here too?",
+  "john": "2026-12-15, decisions page item 4: \"that\" and its subject with an articular infinitive are Literal (Smyth 2031).",
+  "conflict": null,
   "check": null
  },
  {
@@ -767,8 +767,8 @@
   ],
   "gmt": [],
   "hard": true,
-  "john": "One English word, one unit (2026-12-15, v6p change 12).",
-  "conflict": "Not grammar against ruling: John's Apology rows (john-ap17.json) link \"would\" (word 348) to both 17d4.2 and 17d5.1, made before the one-word rule. By that rule it goes to 17d4.2 ('just as you would'); 17d5.1 gets a note. Question: move it?",
+  "john": "2026-12-15, decisions page item 22: the Apology row giving \"would\" to both ἄν is fixed: \"would\" to the first, a note on the second.",
+  "conflict": null,
   "check": "No English word is linked to two ἄν units."
  },
  {
@@ -1067,8 +1067,8 @@
   "cgcg": [],
   "gmt": [],
   "hard": false,
-  "john": "ἀλλά in Οὔκ, ἀλλά gets a note (10b3.1, 10d5.1); ἄρα 'then' note (10c9.2); ἀλλ' \"and\" Loose (10e3.3).",
-  "conflict": "Smyth 2781b: 'ἀλλ᾽ οὐ (μή) after an affirmative statement often has the force of and not … (or simply not)'. So \"and\" for ἀλλ' at 10e3.3 is a listed rendering, Literal; John's \"not\" for ἀλλ' οὐχ at 10d6.5 fits the same section. Question: reverse 10e3.3 to Literal?",
+  "john": "2026-12-15, decisions page item 11: ἀλλ' \"and\" after an affirmative, with a negative, is Literal (Smyth 2781b).",
+  "conflict": null,
   "check": "A particle with no English has a note."
  },
  {
@@ -1086,7 +1086,7 @@
    },
    {
     "en": "are we not? (ἦ γάρ, 10e3)",
-    "call": "Loose"
+    "call": "Literal"
    },
    {
     "en": "is it not? (ἄλλο τι)",
@@ -1103,10 +1103,14 @@
    {
     "en": "Do you mean to say that (μῶν)",
     "call": "Loose"
+   },
+   {
+    "en": "can it be that (ἆρα, where the translator writes it)",
+    "call": "Literal"
    }
   ],
   "level": "word",
-  "links": "ἆρα is its own unit, with no English and a note; the English word order is not its English. πότερον belongs to πότερον … ἤ (prt-correlative). ἦ γάρ and ἄλλο τι are phrases.",
+  "links": "ἆρα is its own unit, with no English and a note; the English word order is not its English. Exception: a phrase the grammar lists for it (\"can it be that\") is its Literal English. πότερον belongs to πότερον … ἤ (prt-correlative). ἦ γάρ and ἄλλο τι are phrases.",
   "smyth": [
    2650,
    2651,
@@ -1117,9 +1121,9 @@
   "cgcg": [],
   "gmt": [],
   "hard": true,
-  "john": "ἆρα always a note and no English; at 10b11 \"Is it\" Supplied for κατάδηλον, sc. ἐστί (2026-12-15). ἦ γάρ \"are we not\" Loose (10e3.9). ἄλλο τι \"is it not\" Literal (10d2.0).",
-  "conflict": "(1) ἆρα: Smyth 2650 mostly gives it no English ('am I a prophet?') but also renders ἆρ᾽ Ὀδυσσέως κλύω; 'can it be that I am listening to …?'. Question: if a translator writes \"can it be that\", is it Literal for ἆρα, or does 'never English' hold? (2) ἦ γάρ: Smyth 2865, 'when used alone in dialogue = is it not so?' (n'est-ce pas). A tag question fitted to the verb (\"are we not?\") is that rendering in English form, so Literal by the test. Question: reverse 10e3.9?",
-  "check": "ἆρα has no English and has a note."
+  "john": "2026-12-15, decisions page item 12: ἦ γάρ as a tag question is Literal (Smyth 2865). Item 17: ἆρα has no English and a note, unless the translator writes a phrase the grammar lists (\"can it be that\", Smyth 2650), which is then Literal.",
+  "conflict": null,
+  "check": "ἆρα has a note; ἆρα with English goes to the judge (allowed only for a listed phrase)."
  },
  {
   "id": "cl-relative",
@@ -1145,6 +1149,10 @@
    {
     "en": "when for ἐν ᾧ",
     "call": "Loose"
+   },
+   {
+    "en": "who, for ὧν 'by whom' made the subject of an active verb (10c10)",
+    "call": "Loose"
    }
   ],
   "level": "word",
@@ -1157,8 +1165,8 @@
   "cgcg": [],
   "gmt": [],
   "hard": true,
-  "john": "ὑπὸ ὧν \"who\" Literal, \"those\" Loose (10c10.4); ἐν ᾧ \"when\" Loose (17a5.8).",
-  "conflict": "Smyth 2509 translates the omitted antecedent: (οὗτοι) ὧν κρατῶ 'those whom I command'. \"those\" spells out a construction the Greek has, within the range: Literal. Question: reverse 10c10.4?",
+  "john": "2026-12-15, decisions page item 8: kept Loose at 10c10: Fowler made the passive active, so \"those\" is the agent turned subject (as \"one\" in item 14), not an omitted antecedent; \"who\" for ὧν 'by whom' is Loose too. An omitted antecedent in a clause rendered in its own voice stays Literal (Smyth 2509).",
+  "conflict": null,
   "check": null
  },
  {
@@ -1294,7 +1302,7 @@
  },
  {
   "id": "cl-resumptive",
-  "construction": "Resumptive or anticipatory demonstrative: διότι … διὰ τοῦτο, διὰ τοῦτο … ὅτι",
+  "construction": "Resumptive or anticipatory demonstrative: διότι … διὰ τοῦτο, διὰ τοῦτο … ὅτι (correlative)",
   "example": "οὐκ ἄρα διότι ὁρώμενόν γέ ἐστιν, διὰ τοῦτο ὁρᾶται \"Then one does not see it because it's a seen thing\" (Euthyphro 10b7); τὸ μὲν ὅσιον διὰ τοῦτο φιλεῖσθαι, ὅτι ὅσιόν ἐστιν \"that the holy is loved because it is holy\" (10e2–3)",
   "renderings": [
    {
@@ -1316,8 +1324,8 @@
   "cgcg": [],
   "gmt": [],
   "hard": true,
-  "john": "Resumptive constructions fall under the idiom rule; the note gives the literal sense of the whole (2026-12-14, v6p change 9).",
-  "conflict": "Label, not result. Smyth treats this as ordinary syntax: 'ὅτι often follows διὰ τοῦτο … διότι stands for διὰ τοῦτο, ὅτι' (2240; 2578b); a resumptive demonstrative after a relative clause (2533a). That makes it a correlative like οὕτως … ὥσπερ (2463), and John's handling (one phrase, a note with the literal sense) fits a correlative as well. Question: file it with the correlatives and keep 'idiom' for phrases whose sense is not the sum of their words?",
+  "john": "2026-12-15, decisions page item 19: a correlative phrase, not an idiom (Smyth 2240, 2578b): διότι \"because\" Literal; a dropped διὰ τοῦτο has no English and a note with the literal sense of the whole.",
+  "conflict": null,
   "check": "A διὰ τοῦτο with no English, in a sentence with διότι or ὅτι, has a note with a single-quoted literal sense."
  },
  {
@@ -1507,6 +1515,10 @@
    {
     "en": "Obviously / Necessarily (ἀνάγκη)",
     "call": "Literal"
+   },
+   {
+    "en": "Yes (for a repeated verb of the question, φημί 'I say so')",
+    "call": "Literal"
    }
   ],
   "level": "phrase",
@@ -1518,8 +1530,8 @@
   "cgcg": [],
   "gmt": [],
   "hard": true,
-  "john": "Πάνυ γε \"Certainly\", Πῶς γὰρ οὔ \"Of course\" one unit; Ἔγωγε \"I\" Literal, \"agree\" Supplied (10c5); Ἔοικεν \"I think so\" Loose (10d8). Answers carrying words over from the question: open, John unsure (2026-12-14).",
-  "conflict": "Open question, no ruling. Smyth 2680a–c counts a repeated verb, or ἔγωγε alone, as the answer 'yes' ('I do say so'). Two readings: (a) words taken from the question are Supplied with sc., as \"Is it\" for κατάδηλον; (b) the English answer is the standard rendering of the formula, so Literal at phrase level. \"Yes\" before a repeated verb (Ion 531a6) is the same question.",
+  "john": "2026-12-15, decisions page item 20: words an answer carries over from the question are Supplied, with an sc. note naming the question's word (\"agree\": sc. συγχωρῶ); \"Yes\" for a repeated verb or an emphatic pronoun is Literal (Smyth 2680).",
+  "conflict": null,
   "check": null
  },
  {
@@ -1540,16 +1552,16 @@
     "call": "Literal"
    }
   ],
-  "level": "word",
-  "links": "John's rows keep ὅ, βούλομαι and λέγειν as word units: \"what\", \"I am trying\", \"to say\".",
+  "level": "phrase",
+  "links": "Phrase: ὅ, βούλομαι, λέγειν. Word level: ὅ \"what\", λέγειν \"to say\", βούλομαι \"I am trying\" (Literal within the idiom). The phrase note gives the literal sense.",
   "smyth": [
    1992
   ],
   "cgcg": [],
   "gmt": [],
   "hard": true,
-  "john": "\"am trying\" Literal, the standard English for 'what I mean' (2026-12-14; GUIDE-BRIEF 2026-12-15).",
-  "conflict": "No grammar lists 'try' for βούλομαι (Smyth 1992a: 'wish, will'). If ὃ βούλομαι λέγειν is an idiom ('what I mean'), \"what I am trying to say\" is a standard English equivalent and Literal at phrase level (v6p rule 6). Word by word, \"am trying\" is outside βούλομαι's range and would be Loose. Question: make it a phrase with \"am trying to say\" Literal for the phrase, or keep word units with \"am trying\" Literal?",
+  "john": "2026-12-15, decisions page item 18: ὃ βούλομαι λέγειν is an idiom phrase; \"what I am trying to say\" is its standard English, Literal, with a note: βούλομαι 'I wish', 'what I wish to say', i.e. 'what I mean'.",
+  "conflict": null,
   "check": null
  },
  {

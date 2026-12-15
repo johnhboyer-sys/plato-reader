@@ -1,0 +1,281 @@
+[
+ {
+  "id": "17a2.10",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "17a2.9+17a2.10",
+   "why": "ὑπ' αὐτῶν 'by them', under their influence; left out, \"did they talk\" names them",
+   "word": "αὐτῶν"
+  }
+ },
+ {
+  "id": "17a2.9",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "17a2.9+17a2.10",
+   "why": "ὑπ' αὐτῶν 'by them', under their influence; left out, \"did they talk\" names them",
+   "word": "ὑπ'"
+  }
+ },
+ {
+  "id": "17a3.0",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "17a3.0",
+   "why": "ὀλίγου (sc. δεῖν) 'by a little': 'almost'",
+   "word": "ὀλίγου"
+  }
+ },
+ {
+  "id": "17a3.6",
+  "data": {
+   "at": "2026-12-14T23:30:00.000Z",
+   "unit": "17a3.6+17a4.1",
+   "why": "καίτοι … γε 'and yet' (Smyth 2893); γε stresses ἀληθές, 'true, at least'; the English has only \"and yet\"",
+   "word": "καίτοι"
+  }
+ },
+ {
+  "id": "17b2.6",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "17b2.6",
+   "why": "ὁπωστιοῦν 'in any way whatever'; with μηδ', 'not in the least'",
+   "word": "ὁπωστιοῦν"
+  }
+ },
+ {
+  "id": "17b4.0",
+  "data": {
+   "at": "2026-12-14T23:30:00.000Z",
+   "unit": "17b4.0",
+   "why": "εἶναι 'to be': implied in \"thought it … the most shameless part\"; not rendered",
+   "word": "εἶναι"
+  }
+ },
+ {
+  "id": "17b7.3",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "17b7.3",
+   "why": "τι 'something': ἤ τι ἢ οὐδέν, 'either something or nothing', in English \"little or nothing\"",
+   "word": "τι"
+  }
+ },
+ {
+  "id": "17b8.5",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "17b8.5+17b8.6",
+   "why": "Oath 'no, by Zeus' (μά is negative), strengthening the οὐ; omitted from the translation.",
+   "word": "μὰ"
+  }
+ },
+ {
+  "id": "17b8.6",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "17b8.5+17b8.6",
+   "why": "Oath 'no, by Zeus' (μά is negative), strengthening the οὐ; omitted from the translation.",
+   "word": "Δία"
+  }
+ },
+ {
+  "id": "17b9.2",
+  "data": {
+   "at": "2026-12-14T23:30:00.000Z",
+   "unit": "17b9.2",
+   "why": "γε 'at any rate' (Smyth 2821): the truth, but not in speeches tricked out like theirs; not rendered",
+   "word": "γε"
+  }
+ },
+ {
+  "id": "17c2.3",
+  "data": {
+   "at": "2026-12-14T23:30:00.000Z",
+   "unit": "17c2.3",
+   "why": "τοῖς ἐπιτυχοῦσιν 'the chance (words)', those that happen along; \"to me\" names whom they occur to",
+   "word": "ἐπιτυχοῦσιν"
+  }
+ },
+ {
+  "id": "17c4.6",
+  "data": {
+   "at": "2026-12-14T19:10:42.701Z",
+   "unit": "17c4.6+17c4.7",
+   "why": "\"O men\" omitted from translation.",
+   "word": "ὦ"
+  }
+ },
+ {
+  "id": "17c4.7",
+  "data": {
+   "at": "2026-12-14T19:10:42.701Z",
+   "unit": "17c4.6+17c4.7",
+   "why": "\"O men\" omitted from translation.",
+   "word": "ἄνδρες"
+  }
+ },
+ {
+  "id": "17c6.0",
+  "data": {
+   "at": "2026-12-14T23:30:00.000Z",
+   "unit": "17c6.0+17c6.1+17c6.2",
+   "why": "καὶ μέντοι καί 'and what is more' (Smyth 2880); the English has only \"And\"",
+   "word": "καὶ"
+  }
+ },
+ {
+  "id": "17c6.3",
+  "data": {
+   "at": "2026-12-14T23:30:00.000Z",
+   "unit": "17c6.3",
+   "why": "πάνυ 'very much'; the English puts its force into \"urgently\"",
+   "word": "πάνυ"
+  }
+ },
+ {
+  "id": "17c8.7",
+  "data": {
+   "at": "2026-12-14T23:30:00.000Z",
+   "unit": "17c8.7+17c8.8+17c9.0",
+   "why": "τράπεζαι 'tables': the money-changers' tables in the agora; \"bankers\" spells this out",
+   "word": "ἐπὶ"
+  }
+ },
+ {
+  "id": "17d1.5",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "17d1.5+17d1.7",
+   "why": "ἔχει οὑτωσί 'it stands thus', οὑτωσί pointing ahead: in English \"the fact is that\"",
+   "word": "ἔχει"
+  }
+ },
+ {
+  "id": "17d1.7",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "17d1.5+17d1.7",
+   "why": "ἔχει οὑτωσί 'it stands thus', οὑτωσί pointing ahead: in English \"the fact is that\"",
+   "word": "οὑτωσί"
+  }
+ },
+ {
+  "id": "17d2.7",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "17d2.7",
+   "why": "ἔτη γεγονώς 'having been born … years': \"… years old\"",
+   "word": "γεγονὼς"
+  }
+ },
+ {
+  "id": "17d3.3",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "17d3.3",
+   "why": "ξένως ἔχω 'I am in a stranger's state': adverb with ἔχω for an adjective with εἰμί",
+   "word": "ξένως"
+  }
+ },
+ {
+  "id": "17d4.7",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "17d4.7+17d4.8",
+   "why": "ἐτύγχανον ὤν 'happened to be', here simply \"were\"",
+   "word": "ἐτύγχανον"
+  }
+ },
+ {
+  "id": "17d4.8",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "17d4.7+17d4.8",
+   "why": "ἐτύγχανον ὤν 'happened to be', here simply \"were\"",
+   "word": "ὤν"
+  }
+ },
+ {
+  "id": "17d5.4",
+  "data": {
+   "at": "2026-12-14T23:30:00.000Z",
+   "unit": "17d5.4+17d5.5+17d5.6+17d5.7+17d5.10+17d5.11",
+   "why": "\"that\" before \"manner\" repeated from \"that dialect\"",
+   "word": "ἐν"
+  }
+ },
+ {
+  "id": "18a1.4",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "18a1.4+18a1.5+18a1.6",
+   "why": "καὶ δὴ καί 'and in particular': applies the comparison to the present case; the English has \"so\"",
+   "word": "καὶ"
+  }
+ },
+ {
+  "id": "18a1.5",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "18a1.4+18a1.5+18a1.6",
+   "why": "καὶ δὴ καί 'and in particular': applies the comparison to the present case; the English has \"so\"",
+   "word": "δὴ"
+  }
+ },
+ {
+  "id": "18a1.6",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "18a1.4+18a1.5+18a1.6",
+   "why": "καὶ δὴ καί 'and in particular': applies the comparison to the present case; the English has \"so\"",
+   "word": "καὶ"
+  }
+ },
+ {
+  "id": "18a2.3",
+  "data": {
+   "at": "2026-12-14T23:30:00.000Z",
+   "unit": "18a2.3",
+   "why": "γε 'at least' (Smyth 2821): 'as it seems to me, at least'; not rendered",
+   "word": "γέ"
+  }
+ },
+ {
+  "id": "18a4.7",
+  "data": {
+   "at": "2026-12-14T21:57:56.000Z",
+   "unit": "18a4.7",
+   "why": "τὸν νοῦν προσέχειν 'to hold the mind to': \"pay attention\"",
+   "word": "προσέχειν"
+  }
+ },
+ {
+  "id": "17c1.3",
+  "data": {
+   "why": "ὀνόμασιν, dative 'with words'; Fowler gives \"with\" once, on ῥήμασι.",
+   "word": "ὀνόμασιν",
+   "unit": "17c1.3",
+   "at": "2026-12-15T18:56:00.000Z"
+  }
+ },
+ {
+  "id": "17d5.1",
+  "data": {
+   "why": "ἄν repeats the ἄν of 17d4 after the clause between them (Smyth 1765); Fowler gives \"would\" once, there.",
+   "word": "ἄν",
+   "unit": "17d5.1",
+   "at": "2026-12-15T18:56:00.000Z"
+  }
+ },
+ {
+  "id": "18a4.4",
+  "data": {
+   "why": "τούτῳ 'to this'; Fowler gives \"this\" once, on τοῦτο, and \"to\" here.",
+   "word": "τούτῳ",
+   "unit": "18a4.4",
+   "at": "2026-12-15T18:56:00.000Z"
+  }
+ }
+]
