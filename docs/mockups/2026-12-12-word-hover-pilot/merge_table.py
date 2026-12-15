@@ -18,7 +18,7 @@ AREAS = [("art", "Article"), ("adj", "Adjectives"), ("pron", "Pronouns"), ("noun
 
 
 def nums(work):
-    return {json.loads(l)["n"] for l in open(f"{G}/{work}/sections.jsonl")}
+    return {json.loads(l).get("n") for l in open(f"{G}/{work}/sections.jsonl")}
 
 
 def main():
@@ -47,7 +47,7 @@ def main():
         for r in e.get("renderings", []):
             if r.get("call") not in CALLS:
                 errs.append(f"{i}: call {r.get('call')} for {r.get('en')}")
-        if not e.get("smyth"):
+        if not e.get("smyth") and not i.startswith("unit-"):  # unit rules are John's rulings, not grammar
             errs.append(f"{i}: no Smyth section")
         for n in e.get("smyth", []):
             if n not in smyth:

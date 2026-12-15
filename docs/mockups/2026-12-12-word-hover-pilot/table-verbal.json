@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "verb-person-ending",
+  "construction": "Finite verb: pronoun subject from the person ending; English do-support",
+  "example": "οὐκ οἶδα \"I do not know\" (Apology 17a2); Οὐκ οἶδ' \"I don't know\" (Euthyphro 10a4)",
+  "renderings": [
+   {
+    "en": "I (from the ending of οἶδα)",
+    "call": "Literal"
+   },
+   {
+    "en": "do / does / did with the verb",
+    "call": "Literal"
+   },
+   {
+    "en": "don't (contracted, with the negative)",
+    "call": "Literal"
+   },
+   {
+    "en": "a noun subject the Greek does not name (\"the Good is\")",
+    "call": "Loose"
+   }
+  ],
+  "level": "word",
+  "links": "The pronoun and any do/does/did go to the verb. A contracted don't or isn't is one English word and goes to the negative. A noun subject the English names where the Greek has only the ending is Loose for the verb.",
+  "smyth": [
+   929
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "v6p rule 2 (2026-12-14): only a finite verb's person ending makes a pronoun Literal. His rows: οἶδα \"I do know\" (17a2), Οὐκ \"don't\" (10a4).",
+  "conflict": null,
+  "check": "An English I/you/he/she/it/we/they in the unit of a finite verb of matching person and number is Literal, not Loose or Supplied."
+ },
+ {
+  "id": "verb-tense",
+  "construction": "Tense and aspect spelled out by English auxiliaries",
+  "example": "ἀκούσεσθε \"you shall hear\" (17b7); εἰρήκασιν \"they have said\" (17b7); ἐτεθράμμην \"I had been brought up\" (18a1); ποιήσομαι σχολήν \"I must find myself leisure\" (Ion 530d9)",
+  "renderings": [
+   {
+    "en": "will / shall (future)",
+    "call": "Literal"
+   },
+   {
+    "en": "have / has + participle (perfect; aorist where English uses the perfect)",
+    "call": "Literal"
+   },
+   {
+    "en": "had (pluperfect)",
+    "call": "Literal"
+   },
+   {
+    "en": "was …ing (imperfect)",
+    "call": "Literal"
+   },
+   {
+    "en": "used to / would (customary imperfect)",
+    "call": "Literal"
+   },
+   {
+    "en": "tried to (conative imperfect)",
+    "call": "Literal"
+   },
+   {
+    "en": "must for a plain future (ποιήσομαι)",
+    "call": "Loose"
+   }
+  ],
+  "level": "word",
+  "links": "Auxiliaries go to the verb's unit with the main verb.",
+  "smyth": [
+   1889,
+   1893,
+   1895,
+   1910,
+   1940,
+   1945,
+   1952
+  ],
+  "cgcg": [
+   "33.12"
+  ],
+  "gmt": [],
+  "hard": false,
+  "john": null,
+  "conflict": null,
+  "check": "will/shall/have/has/had linked to a finite verb are Literal."
+ },
+ {
+  "id": "verb-voice",
+  "construction": "Passive and middle voice; passive rendered active",
+  "example": "φιλεῖται ὑπὸ τῶν θεῶν \"is loved by the gods\" (Euthyphro 10a2); διότι φέρεται \"because one carries it\" (10b1); ἠνεγκάμεθα \"we carried off\" (Ion 530b1); ποιήσομαι σχολήν \"find myself leisure\" (Ion 530d9)",
+  "renderings": [
+   {
+    "en": "is / are / was / been / being + -ed",
+    "call": "Literal"
+   },
+   {
+    "en": "carries (active English for φέρεται)",
+    "call": "Literal"
+   },
+   {
+    "en": "one, it (subject and object added when a passive is made active)",
+    "call": "Loose"
+   },
+   {
+    "en": "myself / for himself (indirect middle)",
+    "call": "Literal"
+   },
+   {
+    "en": "plain active English where the middle is the verb's ordinary sense (\"carried off\")",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "Auxiliaries go to the verb. The agent phrase (ὑπό + genitive) is the other half's entry. When the English makes a passive active, the verb's English stays with the verb; the subject it adds and the object pronoun standing for the Greek subject are Loose.",
+  "smyth": [
+   1713,
+   1719,
+   1722,
+   1735
+  ],
+  "cgcg": [
+   "35.1"
+  ],
+  "gmt": [],
+  "hard": true,
+  "john": "\"one\" and \"it\" Loose for a passive made active (Euthyphro 10b7.8, 10b10.6, 2026-12-15); GUIDE-BRIEF: likely to stay.",
+  "conflict": "Partial. Smyth 1735 and CGCG 35.1 give only passive renderings ('they were pushed', 'he is made ready'), so the active voice is outside the range. John's rows agree for \"one\" and \"it\" but make the active verb itself (\"carries\" for φέρεται) Literal. By the test the verb would be Loose too. Question: is the lexical meaning enough to keep the verb Literal when its voice changes?",
+  "check": null
+ },
+ {
+  "id": "verb-imperative",
+  "construction": "Imperative, hortatory subjunctive, ὅπως + future in exhortation",
+  "example": "ἐννόησον \"Just consider\" (Euthyphro 10a1); μηδεὶς ὑμῶν προσδοκησάτω \"let none of you expect\" (17c3); λάβωμεν \"let us take\" (Apology 24b, CGCG 52.43); ἄγε δὴ ὅπως … νικήσομεν \"so now, mind that we win\" (Ion 530b2)",
+  "renderings": [
+   {
+    "en": "consider (imperative)",
+    "call": "Literal"
+   },
+   {
+    "en": "let … expect (third person)",
+    "call": "Literal"
+   },
+   {
+    "en": "let us take (hortatory)",
+    "call": "Literal"
+   },
+   {
+    "en": "come for ἄγε",
+    "call": "Literal"
+   },
+   {
+    "en": "see that / mind that for ὅπως + future",
+    "call": "Literal"
+   },
+   {
+    "en": "Just, please (softeners)",
+    "call": "Supplied"
+   }
+  ],
+  "level": "word",
+  "links": "\"let\" and \"us\" go to the verb. ὅπως takes \"see that\" or \"mind that\" (the ὅπως clause once hung on σκόπει 'see to it'). A softener with no Greek is Supplied on the verb, with a note.",
+  "smyth": [
+   1797,
+   1835,
+   1920,
+   2213
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "\"Just\" Supplied for ἐννόησον, with a note (10a1, 2026-12-15).",
+  "conflict": null,
+  "check": "\"let\" in the unit of a third-person imperative or first-plural subjunctive is Literal."
+ },
+ {
+  "id": "verb-periphrastic",
+  "construction": "Periphrastic tense: participle + εἰμί",
+  "example": "γιγνόμενόν ἐστι \"it is in a state of becoming\" (Euthyphro 10c2); φερόμενόν ἐστιν \"is a carried thing\" (10b2)",
+  "renderings": [
+   {
+    "en": "is becoming / is being carried",
+    "call": "Literal"
+   },
+   {
+    "en": "in a state of",
+    "call": "Loose"
+   },
+   {
+    "en": "carried (in \"a carried thing\")",
+    "call": "Literal"
+   },
+   {
+    "en": "a … thing (with a predicate participle)",
+    "call": "Loose"
+   }
+  ],
+  "level": "word",
+  "links": "εἰμί takes is/are; the participle takes its own English, and any noun the English makes of it (see ptc-substantive).",
+  "smyth": [
+   1961,
+   1962,
+   2050
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": true,
+  "john": "\"in a state of\" Loose (10c2.3, 10c3.0); \"a thing\" Loose (10b2.0, 10b7.3 and others). GUIDE-BRIEF: \"in a state of\" likely to stay.",
+  "conflict": "On \"a thing\" only. Here the participle is a predicate without the article, so Smyth 2050a ('substantives … must often be used to translate such participles') applies less directly than in ptc-substantive. Smyth 1961 says the periphrasis is used 'especially when the participle has an adjectival character'. Question: when Plato treats the participle as a class ('a carried thing'), is \"a thing\" Literal as with the article, or Loose?",
+  "check": null
+ },
+ {
+  "id": "ptc-circumstantial",
+  "construction": "Circumstantial participle: time, cause, condition, concession, manner, means, purpose",
+  "example": "ἔτη γεγονὼς ἑβδομήκοντα \"although I am seventy years old\" (Apology 17d2); Ταῦτα εἰπὼν ἀπῄει \"when he had said this, he departed\" (GMT 833); λῃζόμενοι ζῶσι \"they live by pillaging\" (Smyth 2063)",
+  "renderings": [
+   {
+    "en": "when he had said / having said / on saying / after saying",
+    "call": "Literal"
+   },
+   {
+    "en": "because / since",
+    "call": "Literal"
+   },
+   {
+    "en": "if",
+    "call": "Literal"
+   },
+   {
+    "en": "although / though",
+    "call": "Literal"
+   },
+   {
+    "en": "by pillaging",
+    "call": "Literal"
+   },
+   {
+    "en": "with (ἔχων, φέρων, χρώμενος)",
+    "call": "Literal"
+   },
+   {
+    "en": "to ransom (future participle of purpose)",
+    "call": "Literal"
+   },
+   {
+    "en": "at last (τελευτῶν)",
+    "call": "Literal"
+   },
+   {
+    "en": "he said this and departed (separate finite verb)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "The conjunction the English adds (when, because, if, although, by, and) renders the participle's relation and goes to the participle. It is Literal although the relation comes from context (Smyth 2069): the grammars list these renderings, including a separate finite verb (Smyth 2054a). For the pronoun subject see ptc-inf-subject.",
+  "smyth": [
+   2054,
+   2060,
+   2061,
+   2062,
+   2063,
+   2064,
+   2065,
+   2066,
+   2067,
+   2069
+  ],
+  "cgcg": [
+   "52.29",
+   "52.34",
+   "52.42"
+  ],
+  "gmt": [
+   832,
+   833,
+   835,
+   836,
+   838,
+   840,
+   841,
+   842,
+   844
+  ],
+  "hard": true,
+  "john": "Concessive γεγονώς \"although\" Literal (17d2.7, 2026-12-14; Smyth 2066).",
+  "conflict": null,
+  "check": "A conjunction (when, while, because, since, if, although, though) in the Supplied list of a participle's unit is flagged."
+ },
+ {
+  "id": "ptc-inf-subject",
+  "construction": "Subject the English gives a participle or infinitive",
+  "example": "ὡς δεινοῦ ὄντος λέγειν \"because I was a clever speaker\" (17b1); ὁμολογοίην ἂν ἔγωγε … εἶναι ῥήτωρ \"I would agree that I am an orator\" (17b5–6)",
+  "renderings": [
+   {
+    "en": "I in \"I was\" for ὄντος",
+    "call": "Loose"
+   },
+   {
+    "en": "I in \"that I am\" for εἶναι",
+    "call": "Loose"
+   },
+   {
+    "en": "you for ὑμᾶς, the subject accusative (χρῆν ὑμᾶς εὐλαβεῖσθαι, 17a6)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "If the subject is a Greek word (a subject accusative, the noun of a genitive absolute), its English goes to that word. If not, the pronoun goes to the participle or infinitive, Loose under the current ruling.",
+  "smyth": [
+   1972,
+   1973,
+   2016,
+   2054
+  ],
+  "cgcg": [
+   "51.19",
+   "52.30"
+  ],
+  "gmt": [
+   833
+  ],
+  "hard": true,
+  "john": "v6p rule 2 (2026-12-14): a participle or infinitive has no person ending, so the subject English gives it is Loose (ὄντος \"I\", 17b1; εἶναι \"I\", 17b6; γεγονώς \"I\", 17d2).",
+  "conflict": "The grammars render these as clauses with a subject: Smyth 2054a ('the force of subordinate clauses'), GMT 833 ('when he had said this'), Smyth 2016a (the infinitive 'becomes' the finite verb of the statement: Κῦρον νῑκᾶν from Κῦρος νῑκᾷ). The pronoun spells out the subject given by the participle's agreement or the infinitive's case (Smyth 1972–3). John made the infinitive's \"that\" and \"am\" Literal because they spell out that finite verb, and the pronoun spells out the same verb's subject. Question: make the pronoun Literal when the clause is the grammar's own rendering?",
+  "check": "Under the current ruling, an English personal pronoun in the Literal list of a participle's or infinitive's unit is flagged."
+ },
+ {
+  "id": "ptc-with-particle",
+  "construction": "Circumstantial participle with ὡς, ἅτε, καίπερ, ὥσπερ",
+  "example": "ὡς δεινοῦ ὄντος λέγειν \"because I was a clever speaker\" (17b1); ὥσπερ μειρακίῳ πλάττοντι λόγους \"like a youngster making up speeches\" (17c5); καίπερ νεώτερος ὤν \"though I am your junior\" (Smyth 2083)",
+  "renderings": [
+   {
+    "en": "as if / on the ground that / in the belief that (ὡς)",
+    "call": "Literal"
+   },
+   {
+    "en": "because (ὡς, its 'as they claim' unsaid)",
+    "call": "Literal"
+   },
+   {
+    "en": "inasmuch as / since (ἅτε, οἷα)",
+    "call": "Literal"
+   },
+   {
+    "en": "although / though (καίπερ)",
+    "call": "Literal"
+   },
+   {
+    "en": "like / as if (ὥσπερ)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "The particle takes the conjunction; the participle keeps its verb. When the English drops ὡς's distance (the reason is someone's claim, not the speaker's), the note says so.",
+  "smyth": [
+   2083,
+   2085,
+   2086
+  ],
+  "cgcg": [
+   "52.38",
+   "52.43"
+  ],
+  "gmt": [],
+  "hard": false,
+  "john": "His rows: ὡς \"because\" Literal (17b1), ὥσπερ \"like\" Literal (17c5).",
+  "conflict": null,
+  "check": "When ὡς, ἅτε, καίπερ or ὥσπερ stands with a participle, the conjunction is in the particle's unit, not the participle's."
+ },
+ {
+  "id": "ptc-gen-abs",
+  "construction": "Genitive absolute",
+  "example": "Κόνωνος στρατηγοῦντος \"while Conon was in command\" (Smyth 2070a); ὥσπερ ἑτέρων τούτων ὄντων κατηγόρων \"as if they are other plaintiffs\" (Apology 24b, CGCG 52.43)",
+  "renderings": [
+   {
+    "en": "Conon (the genitive noun)",
+    "call": "Literal"
+   },
+   {
+    "en": "while … was in command",
+    "call": "Literal"
+   },
+   {
+    "en": "this said (τούτων λεχθέντων)",
+    "call": "Literal"
+   },
+   {
+    "en": "they, for a participle standing alone (GMT 848)",
+    "call": "Loose"
+   }
+  ],
+  "level": "phrase",
+  "links": "Phrase: the genitive noun or pronoun and its participle. The noun takes the subject; the participle takes its verb and the conjunction (when, while, since, if, although). With ὥσπερ or καίπερ the particle takes the conjunction (ptc-with-particle). A participle alone in the genitive: the pronoun as in ptc-inf-subject.",
+  "smyth": [
+   2070
+  ],
+  "cgcg": [
+   "52.32"
+  ],
+  "gmt": [
+   847,
+   848,
+   850
+  ],
+  "hard": false,
+  "john": null,
+  "conflict": null,
+  "check": null
+ },
+ {
+  "id": "ptc-supp-tynchano",
+  "construction": "Supplementary participle with τυγχάνω, λανθάνω, φθάνω",
+  "example": "εἰ τῷ ὄντι ξένος ἐτύγχανον ὤν \"if I were really a foreigner\" (17d4); Ἔτυχεν ἡμῶν ἡ φυλὴ πρυτανεύουσα \"our tribe happened to hold the prytany\" (Apology 32b, GMT 887)",
+  "renderings": [
+   {
+    "en": "happened to be / was by chance / as it happens",
+    "call": "Literal"
+   },
+   {
+    "en": "were (τυγχάνω left unsaid)",
+    "call": "Literal"
+   },
+   {
+    "en": "unnoticed / secretly / without being noticed (λανθάνω)",
+    "call": "Literal"
+   },
+   {
+    "en": "before / first (φθάνω)",
+    "call": "Literal"
+   }
+  ],
+  "level": "phrase",
+  "links": "Phrase: the finite verb and its participle. The participle takes the main verb; τυγχάνω takes \"happen to\" or \"by chance\", λανθάνω \"unnoticed\", φθάνω \"before\". If the English gives the finite verb nothing, it gets a note ('happened').",
+  "smyth": [
+   2096
+  ],
+  "cgcg": [
+   "52.11"
+  ],
+  "gmt": [
+   887
+  ],
+  "hard": true,
+  "john": "ἐτύγχανον ὤν one unit, Literal \"I were\", note 'happened to be', here simply 'were' (17d4, 2026-12-14).",
+  "conflict": "Smyth 2096a: the participle 'is often represented in translation by the finite verb with an adverbial phrase' ('he happened to be there, or he was there by chance'); CGCG 52.11 'as it happens'; every GMT 887 example keeps 'happened'. None gives the bare verb. Question: keep \"were\" Literal for the joined unit, or, with phrase and word levels, give \"were\" to ὤν (Literal) and leave ἐτύγχανον with a note ('happened')?",
+  "check": null
+ },
+ {
+  "id": "ptc-supp-discourse",
+  "construction": "Supplementary participle after verbs of perceiving, knowing, showing, appearing",
+  "example": "ἐὰν … ἀκούητέ μου ἀπολογουμένου \"if you hear me making my defence\" (17c7); οἶδα αὐτὸν τοῦτο ποιήσοντα \"I know that he will do this\" (GMT 153); φαίνεται τἀληθῆ λέγων \"he is evidently speaking the truth\" (Smyth 2143)",
+  "renderings": [
+   {
+    "en": "making (-ing after a verb of perception)",
+    "call": "Literal"
+   },
+   {
+    "en": "that he will do",
+    "call": "Literal"
+   },
+   {
+    "en": "is evidently / plainly (φαίνομαι + participle)",
+    "call": "Literal"
+   },
+   {
+    "en": "seems to / appears to (φαίνομαι + infinitive)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "In indirect discourse the participle stands for a finite verb: \"that\" and the auxiliaries go to the participle, as with the infinitive (inf-indirect).",
+  "smyth": [
+   2106,
+   2112,
+   2143
+  ],
+  "cgcg": [
+   "52.8"
+  ],
+  "gmt": [
+   153,
+   904
+  ],
+  "hard": false,
+  "john": null,
+  "conflict": "Not a conflict, an extension. John's \"that\" ruling (2026-12-14) covers the infinitive after verbs of saying and thinking. Smyth 2106 gives this participle 'the same force as the corresponding tense of the indicative or optative with ὅτι or ὡς', so the same reasoning makes its \"that\" Literal. Question: extend the ruling?",
+  "check": null
+ },
+ {
+  "id": "ptc-substantive",
+  "construction": "Attributive and substantive participle: the participle's own English",
+  "example": "τὸ φερόμενον \"a thing which is carried\" (Euthyphro 10b1); τὸν τἀληθῆ λέγοντα \"him who speaks the truth\" (17b4); τὸ φιλούμενον \"that which is beloved\" (10c6); λέγομέν τι φερόμενον \"we speak of being carried\" (10a5–6)",
+  "renderings": [
+   {
+    "en": "which is carried / who speaks",
+    "call": "Literal"
+   },
+   {
+    "en": "a thing which … / the thing …",
+    "call": "Literal"
+   },
+   {
+    "en": "the one who / those who",
+    "call": "Literal"
+   },
+   {
+    "en": "a noun (\"the victors\", \"the future\")",
+    "call": "Literal"
+   },
+   {
+    "en": "-ing / -ed as adjective (\"the standing laws\")",
+    "call": "Literal"
+   },
+   {
+    "en": "being carried (gerund)",
+    "call": "Literal"
+   },
+   {
+    "en": "of before that gerund (\"speak of\")",
+    "call": "Loose"
+   }
+  ],
+  "level": "phrase",
+  "links": "The article is the other half's entry. The participle takes the relative and its verb (\"which is carried\") and the generic noun or pronoun the English needs (\"thing\", \"one\", \"those\"); the article and participle form a phrase. \"of\" that the English verb needs (\"speak of\") has no Greek behind it; with a genitive (τοῦ + infinitive) \"of\" is Literal.",
+  "smyth": [
+   2049,
+   2050,
+   2052
+  ],
+  "cgcg": [
+   "52.46",
+   "28.24"
+  ],
+  "gmt": [],
+  "hard": true,
+  "john": "\"which is\" Literal with a participle, Loose with an adjective (2026-12-15). \"a thing\" Loose in his rows (Euthyphro 10a11.0, 10b1.4, 10b2.0, 10b4.1, 10b4.7, 10b7.3, 10b8.7, 10b9.1, 10b10.2, 10b10.5, 10b11.2, 10c3.4, 10c4.1, 10c10.1, 10c11.1). \"of\" Loose before the gerund (10a6).",
+  "conflict": "Smyth 2050a: 'Substantives or relative clauses must often be used to translate such participles' (τὸ μέλλον 'the future', ὁ σωθείς 'the man who has been saved'). CGCG 52.46: οἱ ἀπόντες 'the absent ones, absentees, those who are/were absent'. CGCG 28.24 n.1: 'the good thing'. So \"a thing which is carried\" is a standard rendering and \"a thing\" would be Literal. Question: reverse the 15 rows? (\"of\" stays Loose: no grammar lists it.)",
+  "check": "\"which is\" / \"who is\" in a participle's unit is Literal."
+ },
+ {
+  "id": "inf-complementary",
+  "construction": "Complementary infinitive; infinitive after adjectives",
+  "example": "εἴωθα λέγειν \"I have been accustomed to speak\" (17c8); πειράσομαι … φράσαι \"will try to speak\" (Euthyphro 10a5); ἄξιόν γε ἀκοῦσαι \"worth hearing\" (Ion 530d6); δεινὸς λέγειν \"a clever speaker\" (17b1)",
+  "renderings": [
+   {
+    "en": "to speak",
+    "call": "Literal"
+   },
+   {
+    "en": "speaking / hearing (gerund: \"skilled in speaking\")",
+    "call": "Literal"
+   },
+   {
+    "en": "speaker (noun made from λέγειν)",
+    "call": "Loose"
+   }
+  ],
+  "level": "word",
+  "links": "\"to\" goes with the infinitive. After an adjective a gerund (\"worth hearing\", \"clever at speaking\") is Literal; a noun made from the infinitive (\"speaker\") is Loose.",
+  "smyth": [
+   1989,
+   2001,
+   2002
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "δεινὸς … λέγειν: λέγειν \"speaker\" Loose (17b1, 17b3, 17b4).",
+  "conflict": null,
+  "check": "An English \"to\" directly before the infinitive's English verb is in the infinitive's unit."
+ },
+ {
+  "id": "inf-indirect",
+  "construction": "Infinitive in indirect statement, after verbs of saying and thinking",
+  "example": "πιστεύω γὰρ δίκαια εἶναι ἃ λέγω \"For I trust that what I say is just\" (17c2–3); ὁμολογοῦμεν τὸ μὲν ὅσιον … φιλεῖσθαι \"we are agreed that the holy is loved\" (Euthyphro 10e2)",
+  "renderings": [
+   {
+    "en": "that + finite verb (\"that … is\")",
+    "call": "Literal"
+   },
+   {
+    "en": "to be (\"I think it to be\")",
+    "call": "Literal"
+   },
+   {
+    "en": "finite verb with no \"that\" (\"I think I understand\")",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "\"that\" and the finite verb go to the infinitive. The verb of saying or thinking takes none of the clause.",
+  "smyth": [
+   2016
+  ],
+  "cgcg": [
+   "51.19"
+  ],
+  "gmt": [],
+  "hard": false,
+  "john": "\"that\" Literal for the infinitive after a verb of saying or thinking (2026-12-14; Smyth 2016a; v6p change 4).",
+  "conflict": null,
+  "check": "A \"that\" directly after the English of a verb of saying or thinking is not in that verb's unit."
+ },
+ {
+  "id": "inf-will",
+  "construction": "Object infinitive after verbs of will, asking, commanding",
+  "example": "τοῦτο ὑμῶν δέομαι … ἐᾶν \"I make this request of you … that you disregard\" (18a1–3); ἀξιοῖ σὲ ἀποπλεῖν \"asks that you sail away\" (Smyth 1991)",
+  "renderings": [
+   {
+    "en": "to disregard",
+    "call": "Literal"
+   },
+   {
+    "en": "disregard",
+    "call": "Literal"
+   },
+   {
+    "en": "that (\"that you disregard\")",
+    "call": "Loose"
+   }
+  ],
+  "level": "word",
+  "links": "The infinitive takes \"to\", or \"that\" + (should, may) + verb. For \"you\" see ptc-inf-subject.",
+  "smyth": [
+   1991,
+   1992
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": true,
+  "john": "\"that\" Loose for ἐᾶν after δέομαι until he rules (18a3, 2026-12-14).",
+  "conflict": "Smyth 1991: the infinitive 'denotes that something should (may) be or be done'; his translations use \"that\" ('the king asks that you sail away', 'he entreated that they should not put him to death'); 1991a: these verbs form 'substantive clauses introduced in English by that'. So \"that\" is within the range, Literal. Question: extend the \"that\" ruling to infinitives after verbs of will and asking?",
+  "check": null
+ },
+ {
+  "id": "inf-articular",
+  "construction": "Articular infinitive: the infinitive's own English",
+  "example": "τὸ γὰρ μὴ αἰσχυνθῆναι \"that they are not ashamed\" (17b1); τὸ … τὸ σῶμα κεκοσμῆσθαι … ζηλωτόν ἐστιν \"that your person should be adorned … is a matter for envy\" (Ion 530b6–c1); αὐτῷ τούτῳ τῷ φιλεῖσθαι \"by reason of this love\" (Euthyphro 10e5–6)",
+  "renderings": [
+   {
+    "en": "being ashamed (gerund)",
+    "call": "Literal"
+   },
+   {
+    "en": "to be ashamed",
+    "call": "Literal"
+   },
+   {
+    "en": "that they are not ashamed",
+    "call": "Loose"
+   },
+   {
+    "en": "of / by for τοῦ / τῷ + infinitive",
+    "call": "Literal"
+   }
+  ],
+  "level": "phrase",
+  "links": "The article is the other half's entry; τό and the infinitive form a phrase. The infinitive takes its verb, gerund or \"to\". \"of\" and \"by\" spell out the article's case. The \"that\" of a that-clause goes to the phrase.",
+  "smyth": [
+   2025,
+   2026,
+   2034
+  ],
+  "cgcg": [
+   "51.38"
+  ],
+  "gmt": [],
+  "hard": true,
+  "john": "\"that\" Loose for τὸ … αἰσχυνθῆναι until he rules (17b1, 2026-12-14).",
+  "conflict": "CGCG 51.38 n.1 gives the gerund as the usual English but points to its examples for others, and these render an articular infinitive with a subject as a that-clause: τοῦ τοῦτον συκοφαντεῖν 'proofs that this man is committing slander' (Dem. 36.12); τὸ Ἀρκάδας μὴ προσδεῖσθαι 'that the Arcadians should not require' (Xen. Hell. 7.4.2); τὸ πόλιν εὔνομον γίγνεσθαι 'that it is difficult for a city to become well-governed' (Pl. Leg. 712a). So \"that\" is within the range, Literal. Question: make it Literal here too?",
+  "check": null
+ },
+ {
+  "id": "inf-hoste",
+  "construction": "ὥστε with the infinitive or a finite verb (result)",
+  "example": "ὥστε οἶμαι … ἄξιος εἶναι … στεφανωθῆναι \"so that I think I deserve to be crowned\" (Ion 530d7–8)",
+  "renderings": [
+   {
+    "en": "so as to / as to (+ infinitive)",
+    "call": "Literal"
+   },
+   {
+    "en": "so that (+ finite verb)",
+    "call": "Literal"
+   },
+   {
+    "en": "and so (with an imperative or question)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "ὥστε takes \"so that\", \"so as to\" or \"and so\"; the verb keeps its own English. An οὕτως or τοσοῦτος that ὥστε answers takes \"so\" or \"such\"; whether the two form a phrase, as οὕτως … ὥσπερ does, is not ruled.",
+  "smyth": [
+   2250,
+   2258,
+   2260,
+   2274,
+   2275
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": null,
+  "conflict": null,
+  "check": null
+ },
+ {
+  "id": "an-potential",
+  "construction": "ἄν with the optative (potential)",
+  "example": "ὁμολογοίην ἂν \"I would agree\" (17b5); οὐδὲ γὰρ ἂν δήπου πρέποι \"For surely it would not be fitting\" (17c4); οὐ γὰρ ἂν γένοιτό ποτε \"a man can never be\" (Ion 530c2); Ὁμοίως ἂν \"I should do it equally well\" (Ion 531a8)",
+  "renderings": [
+   {
+    "en": "would / might / could / may / can / must / should",
+    "call": "Literal"
+   },
+   {
+    "en": "do it (verb understood from the question, sc. ἐξηγησαίμην)",
+    "call": "Supplied"
+   }
+  ],
+  "level": "word",
+  "links": "ἄν is a unit of its own and takes the modal; the optative takes the verb. Where ἄν stands without its verb, a verb the English supplies is Supplied, with an sc. note.",
+  "smyth": [
+   1764,
+   1824,
+   1826
+  ],
+  "cgcg": [
+   "34.13"
+  ],
+  "gmt": [],
+  "hard": false,
+  "john": "His rows: ἂν \"would\" (17b5, 17c4), ἂν \"might\" (18a3).",
+  "conflict": null,
+  "check": "ἄν is never in one unit with its verb; its English, if any, is a modal (would, might, could, may, can, should, must)."
+ },
+ {
+  "id": "an-unreal",
+  "construction": "ἄν with a past indicative (unreal, past potential); ἄν repeated",
+  "example": "Εἰ δὲ σὺ ἦσθα μάντις, οὐκ … ἠπίστω ἂν ἐξηγεῖσθαι; \"And if you were a seer, would you not … know how to expound\" (Ion 531b7–9); ὥσπερ οὖν ἄν, εἰ … ἐτύγχανον ὤν, συνεγιγνώσκετε δήπου ἄν μοι \"just as you would, of course, if I were really a foreigner, pardon me\" (17d4–5)",
+  "renderings": [
+   {
+    "en": "would / would have / could have",
+    "call": "Literal"
+   },
+   {
+    "en": "were (imperfect in the εἰ clause)",
+    "call": "Literal"
+   },
+   {
+    "en": "had + participle (aorist in the εἰ clause)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "ἄν takes \"would\"; the verb its own English; εἰ takes \"if\". When ἄν is repeated (Smyth 1765a, placed early to mark the construction) and the English has one \"would\", it goes to the ἄν it stands beside in the English; the other ἄν gets a note.",
+  "smyth": [
+   1765,
+   1784,
+   2302
+  ],
+  "cgcg": [
+   "34.16",
+   "49.10"
+  ],
+  "gmt": [],
+  "hard": true,
+  "john": "One English word, one unit (2026-12-15, v6p change 12).",
+  "conflict": "Not grammar against ruling: John's Apology rows (john-ap17.json) link \"would\" (word 348) to both 17d4.2 and 17d5.1, made before the one-word rule. By that rule it goes to 17d4.2 ('just as you would'); 17d5.1 gets a note. Question: move it?",
+  "check": "No English word is linked to two ἄν units."
+ },
+ {
+  "id": "neg-ou-me",
+  "construction": "Negatives οὐ and μή; compound and accumulated negatives",
+  "example": "οὐκ οἶδα \"I do not know\" (17a2); εὐλαβεῖσθαι μὴ … ἐξαπατηθῆτε \"be on your guard not to be deceived\" (17a6); μηδ' ὁπωστιοῦν \"not in the least\" (17b2); οὐ μέντοι μὰ Δία \"Not, however\" (17b8)",
+  "renderings": [
+   {
+    "en": "not / no / never / nor",
+    "call": "Literal"
+   },
+   {
+    "en": "-n't (contracted)",
+    "call": "Literal"
+   },
+   {
+    "en": "lest / that … not / not to (μή after verbs of caution and fear)",
+    "call": "Literal"
+   },
+   {
+    "en": "any / ever / anything (compound negative confirming a negative: οὐδεὶς οὐδέν 'no one … anything')",
+    "call": "Literal"
+   },
+   {
+    "en": "not … not (two negatives that cancel)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "Each negative is its own unit unless it belongs to a correlative (οὔτε … οὔτε), a combination (εἰ μή \"unless\") or an idiom. μηδ' \"not\" and ὁπωστιοῦν \"in the least\" stay two units. A confirming compound negative takes the any- word. μὰ Δία with οὐ gets a note ('no, by Zeus').",
+  "smyth": [
+   2688,
+   2220,
+   2221,
+   2760,
+   2761
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "μὰ Δία note 'no, by Zeus' (17b8); μηδ' \"not\" | ὁπωστιοῦν \"in the least\" with a note (17b2), 2026-12-14.",
+  "conflict": null,
+  "check": "A contracted -n't word is linked to the negative, not the verb."
+ },
+ {
+  "id": "prt-men-de",
+  "construction": "μέν … δέ",
+  "example": "Ὅτι μὲν ὑμεῖς … οὐκ οἶδα· ἐγὼ δ' οὖν \"How you … I do not know; but I\" (17a1–2)",
+  "renderings": [
+   {
+    "en": "but / and",
+    "call": "Literal"
+   },
+   {
+    "en": "while / whereas (concessive μέν clause)",
+    "call": "Literal"
+   },
+   {
+    "en": "on the one hand … on the other",
+    "call": "Literal"
+   }
+  ],
+  "level": "phrase",
+  "links": "Phrase: μέν and δέ grouped. Word level: δέ takes the connective (\"but\", \"and\"); μέν has no English of its own and the phrase note gives the contrast; where English has \"on the one hand … on the other\", each takes its half. A μέν with no δέ stands alone, with a note naming the unsaid contrast. With three or more clauses, the first μέν and every δέ (Smyth 2907). μὲν οὖν and δ' οὖν: prt-combination.",
+  "smyth": [
+   2904,
+   2907
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": true,
+  "john": "v6p rule 4 (2026-12-14): one unit taking the connective's English; μὲν … δ' \"but\" (17a1); lone μέν with a note (17b5).",
+  "conflict": null,
+  "check": "μέν and δέ in one sentence are one unit; a μέν with no δέ has a note."
+ },
+ {
+  "id": "prt-correlative",
+  "construction": "Correlatives: τε … καί, οὔτε … οὔτε, μήτε … μήτε, εἴτε … εἴτε, ἤ … ἤ, πότερον … ἤ",
+  "example": "ῥήμασί τε καὶ ὀνόμασιν \"with words and phrases\" (17c1); μήτε θαυμάζειν μήτε θορυβεῖν \"not to be surprised or to make a disturbance\" (17c9–d1); ἢ γιγνόμενόν τί ἐστιν ἢ πάσχον \"either becoming or undergoing\" (Euthyphro 10c6)",
+  "renderings": [
+   {
+    "en": "and / both … and",
+    "call": "Literal"
+   },
+   {
+    "en": "neither … nor / not … or",
+    "call": "Literal"
+   },
+   {
+    "en": "either … or",
+    "call": "Literal"
+   },
+   {
+    "en": "whether … or",
+    "call": "Literal"
+   },
+   {
+    "en": "or (πότερον … ἤ in a direct question; πότερον untranslated)",
+    "call": "Literal"
+   }
+  ],
+  "level": "phrase",
+  "links": "Phrase: the pair grouped. Word level: each member takes its own English (\"both\" … \"and\", \"neither\" … \"nor\", \"either\" … \"or\"); where English has one word (\"and\", \"or\"), the second member takes it and the first has none. Where τε καί joins two objects of one preposition, τε καί is its own phrase inside the preposition's phrase. καί … καί 'both … and' is not on the ruled list; John's 17c8 rows keep the two καί apart.",
+  "smyth": [
+   2656,
+   2675,
+   2856,
+   2974
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "v6p rules 4 and 8 (2026-12-14).",
+  "conflict": null,
+  "check": "τε … καί, οὔτε … οὔτε, μήτε … μήτε, εἴτε … εἴτε, ἤ … ἤ in one sentence are one unit."
+ },
+ {
+  "id": "prt-combination",
+  "construction": "Particle combinations Smyth treats as one expression",
+  "example": "καίτοι ἀληθές γε \"and yet … truth\" (17a3–4); καὶ μέντοι καὶ πάνυ \"And … urgently\" (17c6); καὶ δὴ καὶ νῦν \"so now\" (18a1); Ἀλλὰ μὲν δὴ \"But\" (Euthyphro 10d9)",
+  "renderings": [
+   {
+    "en": "and yet (καίτοι … γε)",
+    "call": "Literal"
+   },
+   {
+    "en": "and what is more / And (καὶ μέντοι καί)",
+    "call": "Literal"
+   },
+   {
+    "en": "and in particular (καὶ δὴ καί)",
+    "call": "Literal"
+   },
+   {
+    "en": "so (καὶ δὴ καί, 18a1)",
+    "call": "Loose"
+   },
+   {
+    "en": "but surely / but (ἀλλὰ μὲν δή)",
+    "call": "Literal"
+   },
+   {
+    "en": "yes, by all means (μὲν οὖν in replies)",
+    "call": "Literal"
+   }
+  ],
+  "level": "phrase",
+  "links": "The whole combination is one phrase. Where its last καί goes with the next word in English, decide by the combination first: καὶ μέντοι καί is one phrase and πάνυ stands alone. Particles Smyth gives separate force stay separate: μὲν οὖν (2901b), δ' οὖν after μέν … δέ, where οὖν gets a note (2959).",
+  "smyth": [
+   2880,
+   2893,
+   2900,
+   2901,
+   2959
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": true,
+  "john": "v6p rule 7; particle rulings of 2026-12-14 (καίτοι … γε \"and yet\"; καὶ μέντοι καί \"And\", πάνυ Loose \"urgently\"; δ' οὖν).",
+  "conflict": null,
+  "check": "καίτοι … γε, καὶ μέντοι καί, καὶ δὴ καί and ἀλλὰ μὲν δή are each one unit."
+ },
+ {
+  "id": "prt-gar",
+  "construction": "γάρ: causal and prefatory",
+  "example": "πιστεύω γὰρ \"For I trust\" (17c2–3); ἐννόησον γὰρ τὸ τοιόνδε \"Just consider this question\" (Euthyphro 10a1)",
+  "renderings": [
+   {
+    "en": "for (causal)",
+    "call": "Literal"
+   },
+   {
+    "en": "now / namely / that is (prefatory)",
+    "call": "Literal"
+   },
+   {
+    "en": "indeed / in fact (adverbial)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "Its own unit. Prefatory γάρ is usually left out (Smyth 2808) and then gets a note ('now', introducing what follows). ἦ γάρ: prt-question; πῶς γὰρ οὔ: idiom-answer.",
+  "smyth": [
+   2803,
+   2808,
+   2810
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "Prefatory γάρ gets a note (10a1.5, 2026-12-15).",
+  "conflict": null,
+  "check": "γάρ with no English has a note."
+ },
+ {
+  "id": "prt-ge",
+  "construction": "γε",
+  "example": "ὥς γέ μοι δοκῶ \"as it seems to me\" (18a2); κεκαλλιεπημένους γε λόγους \"speeches finely tricked out\" (17b9); διότι γε φιλεῖται \"because they love it\" (Euthyphro 10d9)",
+  "renderings": [
+   {
+    "en": "at least / at any rate / even / certainly / indeed",
+    "call": "Literal"
+   },
+   {
+    "en": "I (ἔγωγε, γε part of the word)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "Its own unit, unless part of a combination (καίτοι … γε) or an answer formula (πάνυ γε). Unrendered γε (often carried by intonation) gets a note giving its sense in context, not a label.",
+  "smyth": [
+   2821
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "v6p change 6: γε notes give the sense ('at any rate', 'at least'), 17b9 and 18a2 (2026-12-14).",
+  "conflict": null,
+  "check": "γε with no English has a note containing a single-quoted sense; a note that says only 'emphasis' or 'emphatic' is flagged."
+ },
+ {
+  "id": "prt-kai",
+  "construction": "Adverbial καί: also, too, even; καὶ αὐτός",
+  "example": "Οὐκοῦν καὶ φιλούμενόν τί ἐστιν \"Then, too, … a thing being loved\" (Euthyphro 10a10); ἐγὼ δ' οὖν καὶ αὐτὸς \"but I, for my part\" (17a2); Μῶν καὶ ῥαψῳδῶν ἀγῶνα \"a contest of rhapsodes also\" (Ion 530a5)",
+  "renderings": [
+   {
+    "en": "also / too / even",
+    "call": "Literal"
+   },
+   {
+    "en": "for my part (καὶ αὐτός)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "Its own unit; καὶ αὐτός is a phrase (idiom). Adverbial καί with no English gets a note ('also').",
+  "smyth": [
+   2881,
+   2882
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "καὶ αὐτός \"for my part\" Literal (17a2, idiom ruling 2026-12-14); καί note 'also' (10c6.1).",
+  "conflict": null,
+  "check": null
+ },
+ {
+  "id": "prt-connective",
+  "construction": "Connective particles: ἀλλά, οὖν, ἄρα, δή, τοίνυν, μέντοι",
+  "example": "ἀτεχνῶς οὖν ξένως ἔχω \"I am therefore an utter foreigner\" (17d3); Οὐκ ἄρα \"Then … not\" (Euthyphro 10b7); Λέγε δή μοι \"Now tell me\" (10b1); οὐ μέντοι \"Not, however\" (17b8); ἀλλ' οὐ διότι φιλεῖται \"and that it is not holy because it is loved\" (10e3)",
+  "renderings": [
+   {
+    "en": "but / well / no, but (ἀλλά)",
+    "call": "Literal"
+   },
+   {
+    "en": "and / not (ἀλλ' οὐ after an affirmative)",
+    "call": "Literal"
+   },
+   {
+    "en": "therefore / then / so / accordingly (οὖν)",
+    "call": "Literal"
+   },
+   {
+    "en": "then / so / it seems (ἄρα)",
+    "call": "Literal"
+   },
+   {
+    "en": "now / then / indeed / just / quite (δή)",
+    "call": "Literal"
+   },
+   {
+    "en": "well then / further / now (τοίνυν)",
+    "call": "Literal"
+   },
+   {
+    "en": "however / yet / of course / certainly (μέντοι)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "Its own unit. With no English, a note gives its sense. In an answer, ἀλλά after Οὔκ notes 'no, but …'.",
+  "smyth": [
+   2775,
+   2781,
+   2787,
+   2840,
+   2843,
+   2846,
+   2917,
+   2956,
+   2964,
+   2987
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "ἀλλά in Οὔκ, ἀλλά gets a note (10b3.1, 10d5.1); ἄρα 'then' note (10c9.2); ἀλλ' \"and\" Loose (10e3.3).",
+  "conflict": "Smyth 2781b: 'ἀλλ᾽ οὐ (μή) after an affirmative statement often has the force of and not … (or simply not)'. So \"and\" for ἀλλ' at 10e3.3 is a listed rendering, Literal; John's \"not\" for ἀλλ' οὐχ at 10d6.5 fits the same section. Question: reverse 10e3.3 to Literal?",
+  "check": "A particle with no English has a note."
+ },
+ {
+  "id": "prt-question",
+  "construction": "Question particles: ἆρα, ἦ γάρ, ἄλλο τι, οὐκοῦν, μῶν, πότερον",
+  "example": "ἆρα κατάδηλον \"Is it clear\" (Euthyphro 10b11); ἦ γάρ; \"are we not?\" (10e3); ἄλλο τι φιλεῖται \"It is loved …, is it not\" (10d2); Μῶν καὶ … τιθέασιν \"Do you mean to say that … honor\" (Ion 530a5)",
+  "renderings": [
+   {
+    "en": "Is it (for κατάδηλον, sc. ἐστί)",
+    "call": "Supplied"
+   },
+   {
+    "en": "is it not so? / isn't it? (ἦ γάρ)",
+    "call": "Literal"
+   },
+   {
+    "en": "are we not? (ἦ γάρ, 10e3)",
+    "call": "Loose"
+   },
+   {
+    "en": "is it not? (ἄλλο τι)",
+    "call": "Literal"
+   },
+   {
+    "en": "then / not … then? (οὐκοῦν)",
+    "call": "Literal"
+   },
+   {
+    "en": "surely not? / can it be that (μῶν)",
+    "call": "Literal"
+   },
+   {
+    "en": "Do you mean to say that (μῶν)",
+    "call": "Loose"
+   }
+  ],
+  "level": "word",
+  "links": "ἆρα is its own unit, with no English and a note; the English word order is not its English. πότερον belongs to πότερον … ἤ (prt-correlative). ἦ γάρ and ἄλλο τι are phrases.",
+  "smyth": [
+   2650,
+   2651,
+   2652,
+   2656,
+   2865
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": true,
+  "john": "ἆρα always a note and no English; at 10b11 \"Is it\" Supplied for κατάδηλον, sc. ἐστί (2026-12-15). ἦ γάρ \"are we not\" Loose (10e3.9). ἄλλο τι \"is it not\" Literal (10d2.0).",
+  "conflict": "(1) ἆρα: Smyth 2650 mostly gives it no English ('am I a prophet?') but also renders ἆρ᾽ Ὀδυσσέως κλύω; 'can it be that I am listening to …?'. Question: if a translator writes \"can it be that\", is it Literal for ἆρα, or does 'never English' hold? (2) ἦ γάρ: Smyth 2865, 'when used alone in dialogue = is it not so?' (n'est-ce pas). A tag question fitted to the verb (\"are we not?\") is that rendering in English form, so Literal by the test. Question: reverse 10e3.9?",
+  "check": "ἆρα has no English and has a note."
+ },
+ {
+  "id": "cl-relative",
+  "construction": "Relative clauses; antecedent unexpressed; attraction",
+  "example": "δίκαια εἶναι ἃ λέγω \"that what I say is just\" (17c3); φιλεῖται ὑπὸ ὧν φιλεῖται \"those who love it … love it\" (Euthyphro 10c10); τῶν πολλῶν ὧν ἐψεύσαντο \"of the many lies that they told\" (17a5)",
+  "renderings": [
+   {
+    "en": "who / which / that",
+    "call": "Literal"
+   },
+   {
+    "en": "what (relative with its antecedent left out: 'that which')",
+    "call": "Literal"
+   },
+   {
+    "en": "those who / he who (antecedent left out)",
+    "call": "Literal"
+   },
+   {
+    "en": "those (ὑπὸ ὧν, 10c10)",
+    "call": "Loose"
+   },
+   {
+    "en": "when for ἐν ᾧ",
+    "call": "Loose"
+   }
+  ],
+  "level": "word",
+  "links": "The relative takes the relative English, and an antecedent the Greek leaves out (\"those\", \"he\", \"the thing\") goes with it. A preposition with its relative (ἐν ᾧ, δι' ὧνπερ) is a phrase (the other half's preposition entry). An attracted relative (ὧν for ἅ) is rendered by its sense, not its case.",
+  "smyth": [
+   2509,
+   2510,
+   2522
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": true,
+  "john": "ὑπὸ ὧν \"who\" Literal, \"those\" Loose (10c10.4); ἐν ᾧ \"when\" Loose (17a5.8).",
+  "conflict": "Smyth 2509 translates the omitted antecedent: (οὗτοι) ὧν κρατῶ 'those whom I command'. \"those\" spells out a construction the Greek has, within the range: Literal. Question: reverse 10c10.4?",
+  "check": null
+ },
+ {
+  "id": "cl-conditional",
+  "construction": "Conditional clauses",
+  "example": "εἰ μὲν γὰρ τοῦτο λέγουσιν \"for if this is what they mean\" (17b5); εἰ μὴ ἄρα \"unless indeed\" (17b4); ἐὰν … ἀκούητε \"if you hear\" (17c7); εἰ μὴ συνείη \"without understanding\" (Ion 530c2); ἐὰν θεὸς ἐθέλῃ \"God willing\" (Ion 530b4)",
+  "renderings": [
+   {
+    "en": "if",
+    "call": "Literal"
+   },
+   {
+    "en": "unless / if not / except (εἰ μή)",
+    "call": "Literal"
+   },
+   {
+    "en": "should (less vivid protasis: 'if you should do this')",
+    "call": "Literal"
+   },
+   {
+    "en": "if ever / whenever (ἐάν, general)",
+    "call": "Literal"
+   },
+   {
+    "en": "if indeed / if really (εἴπερ)",
+    "call": "Literal"
+   },
+   {
+    "en": "without understanding (εἰ μὴ συνείη)",
+    "call": "Loose"
+   },
+   {
+    "en": "willing (ἐθέλῃ in \"God willing\"; ἐάν with a note)",
+    "call": "Loose"
+   }
+  ],
+  "level": "word",
+  "links": "εἰ or ἐάν takes \"if\"; εἰ μή \"unless\" is a phrase. The mood's English (should, were, had) goes to the verb. ἄν in the apodosis is its own unit (an-potential, an-unreal).",
+  "smyth": [
+   2067,
+   2280,
+   2297,
+   2323,
+   2329,
+   2337
+  ],
+  "cgcg": [
+   "49.10"
+  ],
+  "gmt": [
+   841
+  ],
+  "hard": true,
+  "john": "εἰ μή \"unless\" one unit (17b4.1).",
+  "conflict": null,
+  "check": null
+ },
+ {
+  "id": "cl-temporal",
+  "construction": "Temporal clauses; conjunctions with ἄν",
+  "example": "ἐπειδὰν μηδ' ὁπωστιοῦν φαίνωμαι \"when I show myself to be not in the least\" (17b2–3)",
+  "renderings": [
+   {
+    "en": "when / after / since (ἐπεί, ἐπειδή)",
+    "call": "Literal"
+   },
+   {
+    "en": "when / whenever (ἐπειδάν, ὅταν)",
+    "call": "Literal"
+   },
+   {
+    "en": "before / until (πρίν)",
+    "call": "Literal"
+   },
+   {
+    "en": "until / while (ἕως)",
+    "call": "Literal"
+   },
+   {
+    "en": "English present for the subjunctive with ἄν",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "The conjunction takes \"when\" etc.; ἄν fused in it (ἐπειδάν, ὅταν, ἐάν) has no English of its own, and \"-ever\" goes to the conjunction. The verb keeps its own English.",
+  "smyth": [
+   2383,
+   2386,
+   2390,
+   2399,
+   2431
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": null,
+  "conflict": null,
+  "check": null
+ },
+ {
+  "id": "cl-hoti",
+  "construction": "ὅτι and ὡς: 'that', 'because'; ὅ τι 'what'",
+  "example": "ἔλεγον ὡς χρῆν \"they said that you must\" (17a6); ὅτι ὅσιόν ἐστιν \"because it is holy\" (Euthyphro 10a2); Οὐκ οἶδ' ὅτι λέγεις \"I don't know what you mean\" (10a4)",
+  "renderings": [
+   {
+    "en": "that (dependent statement)",
+    "call": "Literal"
+   },
+   {
+    "en": "because / since",
+    "call": "Literal"
+   },
+   {
+    "en": "what / how (ὅ τι in an indirect question)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "Its own unit. Where English drops \"that\", ὅτι gets a short note ('that').",
+  "smyth": [
+   2240,
+   2577,
+   2578,
+   2663,
+   2668
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": null,
+  "conflict": null,
+  "check": null
+ },
+ {
+  "id": "cl-resumptive",
+  "construction": "Resumptive or anticipatory demonstrative: διότι … διὰ τοῦτο, διὰ τοῦτο … ὅτι",
+  "example": "οὐκ ἄρα διότι ὁρώμενόν γέ ἐστιν, διὰ τοῦτο ὁρᾶται \"Then one does not see it because it's a seen thing\" (Euthyphro 10b7); τὸ μὲν ὅσιον διὰ τοῦτο φιλεῖσθαι, ὅτι ὅσιόν ἐστιν \"that the holy is loved because it is holy\" (10e2–3)",
+  "renderings": [
+   {
+    "en": "because (διότι, ὅτι)",
+    "call": "Literal"
+   },
+   {
+    "en": "for this reason (διὰ τοῦτο, when the English has it)",
+    "call": "Literal"
+   }
+  ],
+  "level": "phrase",
+  "links": "Phrase: the clause conjunction and the διὰ τοῦτο that resumes or anticipates it. ὅτι or διότι keeps \"because\"; a dropped διὰ τοῦτο gets a note giving the literal sense of the whole ('because it is seen, for this reason it is a seen thing').",
+  "smyth": [
+   2240,
+   2533,
+   2578
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": true,
+  "john": "Resumptive constructions fall under the idiom rule; the note gives the literal sense of the whole (2026-12-14, v6p change 9).",
+  "conflict": "Label, not result. Smyth treats this as ordinary syntax: 'ὅτι often follows διὰ τοῦτο … διότι stands for διὰ τοῦτο, ὅτι' (2240; 2578b); a resumptive demonstrative after a relative clause (2533a). That makes it a correlative like οὕτως … ὥσπερ (2463), and John's handling (one phrase, a note with the literal sense) fits a correlative as well. Question: file it with the correlatives and keep 'idiom' for phrases whose sense is not the sum of their words?",
+  "check": "A διὰ τοῦτο with no English, in a sentence with διότι or ὅτι, has a note with a single-quoted literal sense."
+ },
+ {
+  "id": "cl-indirect-question",
+  "construction": "Indirect questions",
+  "example": "εἰ δίκαια λέγω ἢ μή \"whether what I say is just or not\" (18a4–5); καὶ ᾗ ἕτερα \"and how they differ\" (Euthyphro 10a8); Ὅτι … πεπόνθατε … οὐκ οἶδα \"How you … have been affected …, I do not know\" (17a1–2)",
+  "renderings": [
+   {
+    "en": "whether (εἰ)",
+    "call": "Literal"
+   },
+   {
+    "en": "whether … or (πότερον … ἤ, εἰ … ἤ)",
+    "call": "Literal"
+   },
+   {
+    "en": "what / how / who (interrogative or indefinite relative)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "The interrogative or εἰ takes its English; the verb keeps its own.",
+  "smyth": [
+   2663,
+   2668,
+   2671,
+   2675
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "Ὅτι \"How\" Literal (17a1.0).",
+  "conflict": null,
+  "check": null
+ },
+ {
+  "id": "cl-purpose",
+  "construction": "Purpose clauses; μή after verbs of fearing and caution",
+  "example": "γράφω ἵνα ἐκμάθῃς \"I write that you may learn\" (Smyth 2196); εὐλαβεῖσθαι μὴ ὑπ' ἐμοῦ ἐξαπατηθῆτε \"be on your guard not to be deceived by me\" (17a6)",
+  "renderings": [
+   {
+    "en": "in order that / so that / that (ἵνα, ὅπως)",
+    "call": "Literal"
+   },
+   {
+    "en": "may / might (subjunctive, optative)",
+    "call": "Literal"
+   },
+   {
+    "en": "to (\"to learn\" for ἵνα ἐκμάθῃς)",
+    "call": "Literal"
+   },
+   {
+    "en": "lest / that … not / not to (μή)",
+    "call": "Literal"
+   },
+   {
+    "en": "to be deceived (subjunctive as English infinitive)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "ἵνα or ὅπως takes the conjunction (or \"to\"); the verb takes may/might and its own English. ἵνα 'where' (17c9) is local, not purpose (Smyth 2201a).",
+  "smyth": [
+   2065,
+   2193,
+   2196,
+   2201,
+   2220,
+   2221
+  ],
+  "cgcg": [],
+  "gmt": [
+   840
+  ],
+  "hard": true,
+  "john": "μή \"not\", ἐξαπατηθῆτε \"to be deceived\" Literal (17a6).",
+  "conflict": null,
+  "check": null
+ },
+ {
+  "id": "cl-comparison",
+  "construction": "Comparative clauses: ὡς, ὥσπερ; οὕτως … ὥσπερ",
+  "example": "ὥσπερ ἐγὼ λέγω \"as I say\" (17b6–7); Καὶ τοῦτο ἄρα οὕτως ἔχει ὥσπερ τὰ πρότερα \"And is this case like the former ones\" (Euthyphro 10c9); ὥσπερ οὖν ἄν … καὶ δὴ καὶ νῦν \"just as … so now\" (17d4–18a1)",
+  "renderings": [
+   {
+    "en": "as / just as / like",
+    "call": "Literal"
+   },
+   {
+    "en": "like / so … as (οὕτως … ὥσπερ)",
+    "call": "Literal"
+   },
+   {
+    "en": "is (ἔχει with οὕτως: ἔχω + adverb for εἰμί + adjective)",
+    "call": "Literal"
+   }
+  ],
+  "level": "phrase",
+  "links": "Phrase: οὕτως … ὥσπερ grouped. Word level: ὥσπερ takes \"like\" or \"as\", οὕτως takes \"so\" where the English has it, else no English of its own; a verb between them (ἔχει \"is\") is its own word. ὥσπερ with a participle: ptc-with-particle.",
+  "smyth": [
+   1438,
+   2462,
+   2463
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "οὕτως … ὥσπερ one unit, Literal \"like\"; ἔχει alone \"is\" (10c9, 2026-12-15; v6p change 13).",
+  "conflict": null,
+  "check": "οὕτως and a following ὥσπερ in one sentence are one unit; a verb between them is not in it."
+ },
+ {
+  "id": "idiom-unit",
+  "construction": "Idioms",
+  "example": "ὀλίγου \"almost\" (17a3); ὡς ἔπος εἰπεῖν οὐδέν \"there is hardly a word\" (17a4); ἔχει … οὑτωσί \"the fact is that\" (17d1); δῆλον γὰρ ὅτι \"for obviously\" (Ion 530d4); Τὸν Ἴωνα χαίρειν \"Welcome, Ion\" (Ion 530a1)",
+  "renderings": [
+   {
+    "en": "almost (ὀλίγου), for my part (καὶ αὐτός), little or nothing (ἤ τι ἢ οὐδέν)",
+    "call": "Literal"
+   },
+   {
+    "en": "evidently / obviously / of course (δῆλον ὅτι)",
+    "call": "Literal"
+   },
+   {
+    "en": "hardly (ὡς … εἰπεῖν with οὐδέν)",
+    "call": "Loose"
+   },
+   {
+    "en": "the fact is that (ἔχει … οὑτωσί)",
+    "call": "Loose"
+   },
+   {
+    "en": "Welcome (χαίρειν, greeting infinitive)",
+    "call": "Literal"
+   }
+  ],
+  "level": "phrase",
+  "links": "One phrase. A word in it with its own English keeps it (ἔπος \"word\"). A standard English equivalent is Literal; English that recasts the idiom together with neighbouring words is Loose. Every idiom gets a note with its literal sense, even when it has English: ὀλίγου (sc. δεῖν) 'by a little', that is, 'almost'.",
+  "smyth": [
+   1942,
+   2013,
+   2585,
+   2856
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": true,
+  "john": "Idiom rule, all four parts (2026-12-14, v6p change 7).",
+  "conflict": null,
+  "check": "Every idiom unit has a note with a single-quoted literal sense."
+ },
+ {
+  "id": "idiom-answer",
+  "construction": "Answers in dialogue",
+  "example": "Πάνυ γε. \"Certainly.\" (Euthyphro 10b6); Πῶς γὰρ οὔ; \"Of course.\" (10a12); Ἔγωγε. \"I agree.\" (10c5); Ἔοικεν. \"I think so.\" (10d8); Οἶμαι ἔγωγε καὶ πολλά. \"Yes, I think there are many such cases.\" (Ion 531a6)",
+  "renderings": [
+   {
+    "en": "Certainly / Yes / Yes, by all means (πάνυ γε, πάνυ μὲν οὖν)",
+    "call": "Literal"
+   },
+   {
+    "en": "Yes (ναί)",
+    "call": "Literal"
+   },
+   {
+    "en": "Of course / Why not? (πῶς γὰρ οὔ)",
+    "call": "Literal"
+   },
+   {
+    "en": "I do / I (ἔγωγε)",
+    "call": "Literal"
+   },
+   {
+    "en": "agree in \"I agree\" (from the question's συγχωρεῖς)",
+    "call": "Supplied"
+   },
+   {
+    "en": "So it seems (ἔοικεν)",
+    "call": "Literal"
+   },
+   {
+    "en": "I think so (ἔοικεν)",
+    "call": "Loose"
+   },
+   {
+    "en": "Obviously / Necessarily (ἀνάγκη)",
+    "call": "Literal"
+   }
+  ],
+  "level": "phrase",
+  "links": "A fixed formula (πάνυ γε, πάνυ μὲν οὖν, πῶς γὰρ οὔ, ἀληθῆ λέγεις) is one phrase with phrase-level English. English that repeats a word of the question is Supplied on the answer word, with an sc. note.",
+  "smyth": [
+   2680,
+   2901
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": true,
+  "john": "Πάνυ γε \"Certainly\", Πῶς γὰρ οὔ \"Of course\" one unit; Ἔγωγε \"I\" Literal, \"agree\" Supplied (10c5); Ἔοικεν \"I think so\" Loose (10d8). Answers carrying words over from the question: open, John unsure (2026-12-14).",
+  "conflict": "Open question, no ruling. Smyth 2680a–c counts a repeated verb, or ἔγωγε alone, as the answer 'yes' ('I do say so'). Two readings: (a) words taken from the question are Supplied with sc., as \"Is it\" for κατάδηλον; (b) the English answer is the standard rendering of the formula, so Literal at phrase level. \"Yes\" before a repeated verb (Ion 531a6) is the same question.",
+  "check": null
+ },
+ {
+  "id": "idiom-boulomai",
+  "construction": "ὃ βούλομαι λέγειν 'what I mean'",
+  "example": "ἆρα κατάδηλον … ὃ βούλομαι λέγειν; \"Is it clear … what I am trying to say?\" (Euthyphro 10b11–c1)",
+  "renderings": [
+   {
+    "en": "what I mean",
+    "call": "Literal"
+   },
+   {
+    "en": "what I wish / want to say",
+    "call": "Literal"
+   },
+   {
+    "en": "am trying (βούλομαι)",
+    "call": "Literal"
+   }
+  ],
+  "level": "word",
+  "links": "John's rows keep ὅ, βούλομαι and λέγειν as word units: \"what\", \"I am trying\", \"to say\".",
+  "smyth": [
+   1992
+  ],
+  "cgcg": [],
+  "gmt": [],
+  "hard": true,
+  "john": "\"am trying\" Literal, the standard English for 'what I mean' (2026-12-14; GUIDE-BRIEF 2026-12-15).",
+  "conflict": "No grammar lists 'try' for βούλομαι (Smyth 1992a: 'wish, will'). If ὃ βούλομαι λέγειν is an idiom ('what I mean'), \"what I am trying to say\" is a standard English equivalent and Literal at phrase level (v6p rule 6). Word by word, \"am trying\" is outside βούλομαι's range and would be Loose. Question: make it a phrase with \"am trying to say\" Literal for the phrase, or keep word units with \"am trying\" Literal?",
+  "check": null
+ },
+ {
+  "id": "unit-phrase-word",
+  "construction": "Two levels: phrase and word",
+  "example": "ὑπὸ τῶν ἐμῶν κατηγόρων \"by my accusers\": ὑπό \"by\", ἐμῶν \"my\", κατηγόρων \"accusers\" (17a1–2); ὡς ἔπος εἰπεῖν οὐδέν \"there is hardly a word\": ἔπος \"word\", the phrase \"there is hardly a\" (17a4)",
+  "renderings": [
+   {
+    "en": "English that renders only the phrase as a whole (\"there is hardly a\")",
+    "call": "Loose"
+   }
+  ],
+  "level": "phrase",
+  "links": "A phrase (correlative pair, particle combination, idiom, preposition + object, vocative, genitive absolute, τυγχάνω + participle, answer formula, resumptive pair) groups its words. Each word keeps the English that renders it alone; English that renders only the phrase as a whole is the phrase's own, with its own call. A word with no English of its own needs no note when the phrase's note covers it.",
+  "smyth": [],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "Two-level alignment, phrase and word (2026-12-15; build_twolevel.py on Apology 17a1–6).",
+  "conflict": null,
+  "check": "No English word is both phrase-level and word-level; no Greek word is in two phrases."
+ },
+ {
+  "id": "unit-one-word",
+  "construction": "One English word, one unit; a Greek word repeated where the English has it once",
+  "example": "εἴ τι γίγνεται ἤ τι πάσχει \"if anything becomes or undergoes\" (Euthyphro 10c1); λέγεται καὶ πιστεύεται \"people say and believe it\"",
+  "renderings": [
+   {
+    "en": "anything (first τι)",
+    "call": "Literal"
+   },
+   {
+    "en": "people (first verb only)",
+    "call": "Supplied"
+   }
+  ],
+  "level": "word",
+  "links": "An English word is in one unit only. A subject the English supplies for two verbs goes to the first. When the Greek repeats a word the English gives once, the English goes to the Greek word it stands beside in the English; the other gets a note.",
+  "smyth": [],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "2026-12-15, v6p change 12 ('it gets messy otherwise').",
+  "conflict": null,
+  "check": "No English word index appears in two units' lists."
+ },
+ {
+  "id": "unit-every-word",
+  "construction": "Every Greek token and every English word accounted for",
+  "example": "[ΣΩ.] … [Socrates.] speaker labels are not tokens or words (prompt_v6p TURNS)",
+  "renderings": [
+   {
+    "en": "English that serves no single Greek word: the 'free' list, with a note",
+    "call": "Supplied"
+   }
+  ],
+  "level": "word",
+  "links": "Each Greek token is in one unit. Each English word is in one unit's Literal, Loose or Supplied list, or in 'free' with a note. A unit with no English has a note saying what the word means and does.",
+  "smyth": [],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "v5p aim (2026-12-13): a reader should see why English has no Greek and why Greek has no English.",
+  "conflict": null,
+  "check": "Every token in one unit; every English word in one list; a unit with no English and no note is flagged; the checker reports how many units it examined."
+ },
+ {
+  "id": "unit-supplied",
+  "construction": "Supplied against Loose; Supplied always with a note",
+  "example": "ἐμαυτοῦ \"my own identity\": \"identity\" Loose (17a3); εἰσόμεθα \"We shall know … about this\": \"about this\" Supplied (Euthyphro 10a1); κατάδηλον \"Is it clear\": \"Is it\" Supplied, sc. ἐστί (10b11)",
+  "renderings": [
+   {
+    "en": "English spelling out the Greek form (person ending, tense, case, the infinitive's \"that\")",
+    "call": "Literal"
+   },
+   {
+    "en": "English spelling out the sense of a Greek word that is there",
+    "call": "Loose"
+   },
+   {
+    "en": "content from context, or a word the Greek leaves understood",
+    "call": "Supplied"
+   }
+  ],
+  "level": "word",
+  "links": "Supplied is only for English with no Greek word behind it. A word the Greek leaves understood is Supplied, and the note names it with sc.",
+  "smyth": [],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "Step 0 changes 1–2 (2026-12-15); v6p change 5 (\"identity\", 2026-12-14).",
+  "conflict": null,
+  "check": "Every unit with a Supplied word has a note."
+ },
+ {
+  "id": "unit-omitted-clause",
+  "construction": "Omitted clauses; two clauses paraphrased by one word",
+  "example": "ὡς σὺ λέγεις, left out by Fowler (Euthyphro 10d13); οὐκ ἄρα τὸ θεοφιλὲς ὅσιόν ἐστιν … οὐδὲ τὸ ὅσιον θεοφιλές \"are not identical\" (10d12–13)",
+  "renderings": [
+   {
+    "en": "identical (for ὅσιόν … οὐδὲ … θεοφιλές)",
+    "call": "Loose"
+   }
+  ],
+  "level": "phrase",
+  "links": "A clause the English leaves out entirely is one unit with one note; if any of its words has English, its words are units as usual; a longer omission is split at its clauses. When one English word paraphrases two clauses, the Greek words it stands for are one unit, Loose for that word, and the note gives both clauses.",
+  "smyth": [],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "v6p change 14 (2026-12-15).",
+  "conflict": null,
+  "check": "Adjacent units with no English and the same note are flagged for joining."
+ },
+ {
+  "id": "unit-note-style",
+  "construction": "Note style",
+  "example": "ὀλίγου (sc. δεῖν) 'by a little', that is, 'almost'; τὰ τοιαῦτα 'such things' has no noun; Fowler adds \"expressions\"",
+  "renderings": [],
+  "level": "word",
+  "links": "Greek bare; its meaning in single quotes right after it, no comma; the translator's English in double quotes; sc. for an understood word; (Smyth N). A short plain sentence that names the English word and says what it does. No bare tags ('emphasis not expressed', 'noun the Greek implies'), and not just 'not rendered': give the word's meaning and job.",
+  "smyth": [],
+  "cgcg": [],
+  "gmt": [],
+  "hard": false,
+  "john": "v6p changes 10–11 (2026-12-14).",
+  "conflict": null,
+  "check": "No Greek inside quotation marks; Smyth cited as (Smyth N); notes containing 'not expressed', 'not rendered', 'left out' or 'emphasis' with no single-quoted gloss are flagged."
+ }
+]
