@@ -1,0 +1,153 @@
+<title>Phrase and word hover</title>
+<meta name="claude:search" content="A mockup for a Greek and English parallel reader: Plato's Apology 17a, with the Greek beside Fowler's translation. Hovering or tapping a Greek or English word lights the phrase it belongs to and the word's own English, in one of four styles a reader can switch between. A panel below names the phrase, the word, its rendering and a note.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Sofia+Sans:wght@400;500;600;700&family=Oswald:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ebeae4,#121211);--paper:light-dark(#f6f5f0,#191917);--ink:light-dark(#141413,#e0dfd9);
+ --mid:light-dark(#5d5c57,#a7a59e);--line:light-dark(#d9d8d2,#2d2c29);
+ --red:light-dark(#b42419,#ff7b70);--hl:light-dark(#f0d777,#6b5616);--tint:light-dark(#eee3bd,#2f2a1a);
+ --sans:"Sofia Sans",system-ui,sans-serif;--text:"Gentium Book Plus",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:28px 8px;max-width:1240px;margin:auto}
+h1{font:700 clamp(30px,5vw,44px)/1.05 Oswald,var(--sans);margin:0 0 8px}
+header p{font:16px/1.5 var(--sans);color:var(--mid);margin:0;max-width:64ch}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-family:var(--sans);margin-top:16px}
+.bar b{font-weight:600;font-size:14px;color:var(--mid);margin-right:4px}
+button{font:500 15px/1.2 var(--sans);color:var(--ink);background:var(--paper);border:1px solid var(--line);
+ border-radius:8px;padding:10px 12px;min-height:44px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+button.gk{font-family:var(--text);font-size:17px}
+main{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,4vw,48px);
+ padding-block:20px 190px}
+@media(max-width:700px){main{grid-template-columns:minmax(0,1fr)}}
+.col{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.col h2{font:600 13px var(--sans);color:var(--mid);margin:0 0 10px}
+.ln{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px}
+.ln i{font:13px/2.1 var(--sans);font-style:normal;color:var(--mid)}
+#gr{font-size:19px;line-height:1.85}
+#en{line-height:1.85}
+.w{cursor:pointer;border-radius:3px;padding:1px 1px;transition:background .12s,color .12s}
+.w.on-none{opacity:1}
+/* Style a: red phrase, highlighted word */
+body[data-s=a] .ph{color:var(--red)}
+body[data-s=a] .wd{background:var(--hl);color:var(--ink)}
+/* Style b: highlighted phrase, red word */
+body[data-s=b] .ph{background:var(--tint)}
+body[data-s=b] .wd{color:var(--red);font-weight:700;background:var(--tint)}
+/* Style c: underlined phrase, highlighted word */
+body[data-s=c] .ph{text-decoration:underline 2px var(--red);text-underline-offset:5px}
+body[data-s=c] .wd{background:var(--hl)}
+/* Style d: two shades */
+body[data-s=d] .ph{background:var(--tint)}
+body[data-s=d] .wd{background:var(--hl)}
+.none{outline:1px dashed var(--mid);outline-offset:1px}
+#pan{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--line);
+ font:15px/1.45 var(--sans);padding-block:12px calc(12px + env(safe-area-inset-bottom,0px));min-height:150px}
+#pan .in{max-width:1240px;margin:auto;display:grid;gap:4px}
+#pan .row{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:8px}
+#pan .k{color:var(--mid);font-weight:600}
+#pan .g{font-family:var(--text);font-size:17px}
+#pan .c{font-size:13px;font-weight:600;color:var(--mid);margin-left:6px}
+#pan .why{color:var(--mid)}
+#pan .hint{color:var(--mid)}
+@media(prefers-reduced-motion:reduce){.w{transition:none}}
+</style>
+
+<header class="band">
+ <h1>Phrase and word</h1>
+ <p>Apology 17a, Fowler. Hover or tap a word, Greek or English. The phrase it belongs to and the word's own English light up in two different ways. Try the four styles.</p>
+ <div class="bar" id="sty"><b>Style</b></div>
+ <div class="bar" id="try"><b>Try</b></div>
+</header>
+<main class="band">
+ <section class="col"><h2>Greek</h2><div id="gr"></div></section>
+ <section class="col"><h2>Fowler (1914)</h2><div id="en"></div></section>
+</main>
+<div id="pan" class="band"><div class="in" id="pin"></div></div>
+
+<script>
+{
+const D=/*DATA*/null;
+const STY=[["a","Red phrase, highlighted word"],["b","Highlighted phrase, red word"],["c","Underlined phrase, highlighted word"],["d","Two shades"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const gtext={};D.lines.forEach(([,ts])=>ts.forEach(([t,w])=>gtext[t]=w));
+const order=Object.keys(gtext);
+const gU={},gW={},eU={},eW={};
+D.units.forEach((u,ui)=>{
+  u.single=u.words.length===1&&!u.kind;
+  u.words.forEach((w,wi)=>{w.g.forEach(t=>{gU[t]=ui;gW[t]=wi});[...w.lit,...w.loose,...w.sup].forEach(i=>{eU[i]=ui;eW[i]=wi})});
+  [...u.plit,...u.ploose].forEach(i=>{eU[i]=ui;eW[i]=null});
+});
+const eng=i=>D.eng[2*i+1];
+const cat=(w,i)=>w.lit.includes(i)?"Literal":w.loose.includes(i)?"Loose":"Supplied";
+
+// Greek
+document.getElementById("gr").innerHTML=D.lines.map(([l,ts])=>
+  `<div class="ln"><i>${esc(l)}</i><div>${ts.map(([t,w])=>`<span class="w" data-g="${esc(t)}">${esc(w)}</span>`).join(" ")}</div></div>`).join("");
+// English
+document.getElementById("en").innerHTML=D.eng.map((s,k)=>k%2?`<span class="w" data-e="${(k-1)/2}">${esc(s)}</span>`:esc(s)).join("");
+
+// Style buttons
+const sty=document.getElementById("sty");
+let cur="a";try{cur=localStorage.getItem("tl-style")||"a"}catch(e){}
+sty.insertAdjacentHTML("beforeend",STY.map(([k,n])=>`<button id="s-${k}" data-s="${k}">${esc(n)}</button>`).join(""));
+const setS=k=>{cur=k;document.body.dataset.s=k;sty.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s===k));try{localStorage.setItem("tl-style",k)}catch(e){}};
+sty.addEventListener("click",e=>{const b=e.target.closest("button");if(b)setS(b.dataset.s)});
+setS(cur);
+
+// Try chips: the phrases, selecting their first word with English
+const span=g=>{const ix=g.map(t=>order.indexOf(t)).sort((a,b)=>a-b);let out=[];ix.forEach((x,k)=>{if(k&&x>ix[k-1]+1)out.push("…");out.push(gtext[order[x]])});return out.join(" ")};
+const espan=ix=>{ix=[...ix].sort((a,b)=>a-b);let out=[];ix.forEach((x,k)=>{if(k&&x>ix[k-1]+1)out.push("…");out.push(eng(x))});return out.join(" ")};
+const tr=document.getElementById("try");
+tr.insertAdjacentHTML("beforeend",D.units.map((u,ui)=>u.kind?`<button class="gk" id="t-${ui}" data-u="${ui}">${esc(span(u.g))}</button>`:"").join(""));
+tr.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const u=D.units[+b.dataset.u];
+  const wi=u.words.findIndex(w=>w.lit.length+w.loose.length+w.sup.length);sel(+b.dataset.u,wi<0?null:wi,true)});
+
+// Selection
+let pinned=false;
+const pan=document.getElementById("pin");
+const idle=()=>{pan.innerHTML=`<div class="hint">Hover or tap a word. Tap again, or tap the margin, to clear.</div>`};
+function clear(){document.querySelectorAll(".ph,.wd,.none").forEach(x=>x.classList.remove("ph","wd","none"))}
+function sel(ui,wi,pin){
+  clear();pinned=!!pin;
+  const u=D.units[ui],w=wi==null?null:u.words[wi];
+  const uE=[...u.plit,...u.ploose,...u.words.flatMap(x=>[...x.lit,...x.loose,...x.sup])];
+  const wE=w?[...w.lit,...w.loose,...w.sup]:[];
+  if(!u.single){u.g.forEach(t=>document.querySelector(`[data-g="${t}"]`).classList.add("ph"));uE.forEach(i=>document.querySelector(`[data-e="${i}"]`).classList.add("ph"))}
+  if(w){w.g.forEach(t=>document.querySelector(`[data-g="${t}"]`).classList.add("wd"));wE.forEach(i=>document.querySelector(`[data-e="${i}"]`).classList.add("wd"));
+    if(!wE.length)w.g.forEach(t=>document.querySelector(`[data-g="${t}"]`).classList.add("none"))}
+  // Panel
+  const rows=[];
+  const cats=(ws,ix)=>{const c=[...new Set(ix.map(i=>ws?cat(ws,i):u.ploose.includes(i)?"Loose":"Literal"))];return c.length?`<span class="c">${c.join(", ")}</span>`:""};
+  if(!u.single){
+    rows.push(`<div class="row"><span class="k">Phrase</span><span><span class="g">${esc(span(u.g))}</span> → ${uE.length?"“"+esc(espan(uE))+"”":"no English"}<span class="c">${esc(u.kind)}</span></span></div>`);
+    const pe=[...u.plit,...u.ploose];
+    if(pe.length)rows.push(`<div class="row"><span class="k"></span><span>The phrase as a whole: “${esc(espan(pe))}” ${cats(null,pe)}</span></div>`);
+  }
+  if(w)rows.push(`<div class="row"><span class="k">Word</span><span><span class="g">${esc(span(w.g))}</span> → ${wE.length?"“"+esc(espan(wE))+"” "+cats(w,wE):"no English of its own"}</span></div>`);
+  const why=w&&w.why?w.why:u.why;
+  if(why)rows.push(`<div class="row"><span class="k">Note</span><span class="why">${esc(why)}${w&&w.why&&u.why?" "+esc(u.why):""}</span></div>`);
+  pan.innerHTML=rows.join("");
+}
+let last=null;
+const pick=t=>{const g=t.dataset.g,e=t.dataset.e;
+  if(g!=null)return[gU[g],gW[g]];
+  return[eU[e],eW[e]]};
+const hover=matchMedia("(hover:hover)").matches;
+document.addEventListener("click",e=>{
+  const t=e.target.closest(".w");
+  if(!t){if(!e.target.closest("button,#pan")){clear();pinned=false;last=null;idle()}return}
+  if(last===t&&pinned){clear();pinned=false;last=null;idle();return}
+  last=t;const[ui,wi]=pick(t);sel(ui,wi,true)});
+if(hover){
+  document.addEventListener("mouseover",e=>{const t=e.target.closest(".w");if(!t||pinned)return;const[ui,wi]=pick(t);sel(ui,wi,false)});
+  document.addEventListener("mouseout",e=>{if(pinned)return;if(e.target.closest(".w")&&!e.relatedTarget?.closest?.(".w")){clear();idle()}});
+}
+idle();
+}
+</script>
