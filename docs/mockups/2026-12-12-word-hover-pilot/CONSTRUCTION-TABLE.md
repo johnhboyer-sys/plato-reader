@@ -4,25 +4,27 @@ For the word-hover aligners. Call: **L** Literal, **Lo** Loose, **S** Supplied. 
 
 ## Article
 
-**Article rendered "the"** `art-the` · phrase  
+**Article rendered "the"** `art-the`  
 τὸν τρόπον τῆς λέξεως "the manner of my speech" (Apology 18a2): “the” L. (S 1118, 1120; CGCG 28.1, 28.4)  
-Links: Article and noun are one phrase (v6p unit rule 1). Article → "the"; noun → its noun. Words standing between them (particles, a genitive) keep their own links.
+Links: Article and its word are one unit (John, 2026-12-15), taking the English of both ("the watchman"). An attributive between them keeps its own unit: in ὁ τοῦ δεσμωτηρίου φύλαξ "the watchman of the prison", ὁ … φύλαξ "the watchman" and τοῦ δεσμωτηρίου "of the prison" are two units, and the whole is one phrase (Smyth 1154). An article rendered as a possessive stays apart (art-possessive).
   
-John: v6p unit rule 1: an article is one unit with its noun, adjective or participle.
+John: 2026-12-15 (John, on ὁ τοῦ δεσμωτηρίου φύλαξ: "obviously φύλαξ goes with ὁ"): the article and its word are one unit; an attributive standing between them (a genitive, a prepositional phrase) is its own unit, and the whole noun phrase is a phrase. Exception, case by case: an article the translator renders as a possessive ("your", "their") stays a word of its own, in a phrase with its noun, so the reader sees where the possessive comes from.
   
 Check: An article's own English is only "the", "a", a possessive, a pronoun ("he", "this", "the one"), the head of a relative ("that which", "the one who", "those who", "what"), a generic noun ("thing", "men"), a case preposition, or nothing.
 
-**Article with no English: abstract nouns, classes, proper names; generic article** `art-no-english` · phrase  
+**Article with no English: abstract nouns, classes, proper names; generic article** `art-no-english`  
 τὸν νοῦν προσέχειν "pay attention" (Apology 18a4); τὸν Ὅμηρον "Homer" (Ion 530d7); τὸν ῥαψῳδόν "the rhapsode", generic (Ion 530c3): “attention (article unrendered)” L; “Homer (article unrendered)” L; “the rhapsode / a rhapsode (generic)” L. (S 1122, 1131, 1132, 1136; CGCG 28.6, 28.7)  
-Links: The article gets no English; the phrase's English rests on the noun. A generic article may take "the" or "a" (Smyth 1122 'the (a) soldier'; CGCG 28.6 'An informant').
+Links: Article and its word are one unit (art-the); within it: the article gets no English; the phrase's English rests on the noun. A generic article may take "the" or "a" (Smyth 1122 'the (a) soldier'; CGCG 28.6 'An informant').
+  
+John: Unit: article with its word (2026-12-15).
   
 Check: An article with no English needs no note when another word of its phrase has English.
 
 **Article rendered as a possessive ("my", "his", "your")** `art-possessive` · phrase  
 τὸν τρόπον τῆς λέξεως "the manner of my speech" (Apology 18a2): “my” L. (S 1121; CGCG 28.4, 29.24)  
-Links: Article → the possessive; noun → its noun; "of" → the genitive (case-gen-of).
+Links: Exception to art-the: the article stays a word of its own with the possessive ("your", "their"), in a phrase with its noun; noun → its noun; "of" → the genitive (case-gen-of). Case by case: keep it apart when the possessive points to someone named elsewhere and the reader would want to see where it comes from.
   
-John: v6p rule 1: an article rendered as a possessive is Literal (τῶν πρακτῶν "our actions").
+John: 2026-12-15 (John, on ὁ τοῦ δεσμωτηρίου φύλαξ: "obviously φύλαξ goes with ὁ"): the article and its word are one unit; an attributive standing between them (a genitive, a prepositional phrase) is its own unit, and the whole noun phrase is a phrase. Exception, case by case: an article the translator renders as a possessive ("your", "their") stays a word of its own, in a phrase with its noun, so the reader sees where the possessive comes from.
   
 Check: A possessive (my, his, her, its, our, your, their) in a Literal list needs an article, a possessive (ἐμός, σός, ἡμέτερος, ὑμέτερος), or a genitive pronoun (μου, σου, αὐτοῦ, ἑαυτοῦ, ἐμαυτοῦ) in its unit; otherwise flag.
 
@@ -32,39 +34,39 @@ Links: ὁ μὲν … ὁ δέ: each article → "the one" / "the other" (or "s
   
 Check: An article followed by μέν or δέ and no noun, adjective or participle of its own is a pronoun: its English is never "the".
 
-**Article + adjective as a noun** `art-subst-adj` · phrase · hard  
+**Article + adjective as a noun** `art-subst-adj` · hard  
 τὸ ὅσιον "that which is holy" (Euthyphro 10a2): “the holy” L; “holiness” L; “the holy thing” L; “that which is holy” L; “what is holy” L. (S 1021, 1023, 1153; CGCG 28.23, 28.24, 28.25)  
-Links: Article → "the", "that which", "what", "the thing", "the man", or nothing (abstract noun "holiness"); adjective → the adjective or abstract noun, with the "is" of the relative clause.
+Links: Article and its word are one unit (art-the); within it: article → "the", "that which", "what", "the thing", "the man", or nothing (abstract noun "holiness"); adjective → the adjective or abstract noun, with the "is" of the relative clause.
   
-John: 2026-12-15, decisions page item 1: "which is" with article + adjective is Literal, as with a participle (CGCG 28.24 n.1).
+John: 2026-12-15, decisions page item 1: "which is" with article + adjective is Literal, as with a participle (CGCG 28.24 n.1). Unit: article with its word (2026-12-15).
   
 Check: If John agrees: "which"/"that"/"who" + "is"/"are" in an article + adjective phrase is never Loose.
 
-**Article + participle as a noun (the article's rendering; the participle itself is in the verb table)** `art-subst-ptcp` · phrase · hard  
+**Article + participle as a noun (the article's rendering; the participle itself is in the verb table)** `art-subst-ptcp` · hard  
 τὸ φερόμενον "a thing which is carried" (Euthyphro 10b1); τὸν τἀληθῆ λέγοντα "him who speaks the truth" (Apology 17b4): “that which is carried” L; “the thing carried” L; “a thing which is carried” L; “him who speaks” L; “the speaker / the victors (a noun for the whole)” L. (S 1124, 1153, 2050, 2052; CGCG 28.25, 52.46)  
-Links: Article → "that which", "the one who", "him who", "those who", "the thing", "a thing which" or "the"; participle → its verb with its auxiliaries ("is carried"). A single English noun for the whole ("the victors", "the audience") is Literal for the phrase.
+Links: Article and its word are one unit (art-the); within it: article → "that which", "the one who", "him who", "those who", "the thing", "a thing which" or "the"; participle → its verb with its auxiliaries ("is carried"). A single English noun for the whole ("the victors", "the audience") is Literal for the phrase.
   
-John: 2026-12-15, decisions page item 2: "a thing (which)" for a neuter participle is Literal (Smyth 2050a).
+John: 2026-12-15, decisions page item 2: "a thing (which)" for a neuter participle is Literal (Smyth 2050a). Unit: article with its word (2026-12-15).
   
 Check: In an article + participle phrase, "that which", "the one who", "he/him who", "those who", "what" and "thing(s)" are never Supplied.
 
-**Articular infinitive (the article's rendering)** `art-subst-inf` · phrase · hard  
+**Articular infinitive (the article's rendering)** `art-subst-inf` · hard  
 αὐτῷ τούτῳ τῷ φιλεῖσθαι "by reason of this love" (Euthyphro 10e6); τὸ … μὴ αἰσχυνθῆναι "that they are not ashamed" (Apology 17b1): “being loved / to be loved” L; “by being loved (τῷ)” L; “of doing (τοῦ)” L; “the fact that … / that …” L. (S 1153, 2025, 2026, 2031, 2034; CGCG 28.25, 51.38)  
-Links: Article → nothing, the preposition its case gives (τοῦ "of", τῷ "by"/"for"), or "the fact that"/"that" when the English makes a clause; infinitive → its verb. A preposition before the article (διὰ τό …) makes a preposition phrase.
+Links: Article and its word are one unit (art-the); within it: article → nothing, the preposition its case gives (τοῦ "of", τῷ "by"/"for"), or "the fact that"/"that" when the English makes a clause; infinitive → its verb. A preposition before the article (διὰ τό …) makes a preposition phrase.
   
-John: 2026-12-15, decisions page item 4: "that" and its subject with an articular infinitive are Literal (Smyth 2031).
+John: 2026-12-15, decisions page item 4: "that" and its subject with an articular infinitive are Literal (Smyth 2031). Unit: article with its word (2026-12-15).
 
-**Article + adverb or preposition phrase as a noun or adjective** `art-subst-other` · phrase  
+**Article + adverb or preposition phrase as a noun or adjective** `art-subst-other`  
 τὰ νῦν "now" (Ion 530a1); τὸ ἐναντίον "on the contrary" (Euthyphro 10b8); τῆς ἐνθάδε λέξεως "the manner of speech here" (Apology 17d3); οἱ ἐπὶ τῶν πραγμάτων "those in power" (Smyth 1153c): “now” L; “on the contrary” L; “here” L; “those in power / the government” L. (S 1153, 1611; CGCG 28.25)  
-Links: Article → "the", "those", "the men", or nothing when the phrase works as an adverb (τὰ νῦν "now"); adverb or preposition phrase → its own English. In τὸ ἐναντίον "on the contrary", "on" renders the adverbial accusative and is Literal.
+Links: Article and its word are one unit (art-the); within it: article → "the", "those", "the men", or nothing when the phrase works as an adverb (τὰ νῦν "now"); adverb or preposition phrase → its own English. In τὸ ἐναντίον "on the contrary", "on" renders the adverbial accusative and is Literal.
   
-John: Rows: Euthyphro 10b8 τὸ ἐναντίον "on the contrary" Literal; Apology 17d3 ἐνθάδε "here" Literal.
+John: Rows: Euthyphro 10b8 τὸ ἐναντίον "on the contrary" Literal; Apology 17d3 ἐνθάδε "here" Literal. Unit: article with its word (2026-12-15).
 
-**Article + genitive as a noun (οἱ τούτων, τὰ τῆς πόλεως)** `art-subst-gen` · phrase  
+**Article + genitive as a noun (οἱ τούτων, τὰ τῆς πόλεως)** `art-subst-gen`  
 ὥσπερ οἱ τούτων "as theirs are" (Apology 17b9): “theirs” L; “those of these men” L; “the affairs of the city” L; “the condition of the soldiers (Smyth 1153d)” L. (S 1153, 1302; CGCG 28.25)  
-Links: Article → "those", "the men", "the affairs", or a possessive pronoun that takes both words ("theirs"); genitive → "of" + its noun. A verb English adds ("are") is Supplied with a note.
+Links: Article and its word are one unit (art-the); within it: article → "those", "the men", "the affairs", or a possessive pronoun that takes both words ("theirs"); genitive → "of" + its noun. A verb English adds ("are") is Supplied with a note.
   
-John: Row: Apology 17b9 οἱ τούτων "theirs" Literal, "are" Supplied.
+John: Row: Apology 17b9 οἱ τούτων "theirs" Literal, "are" Supplied. Unit: article with its word (2026-12-15).
 
 **Crasis of the article (or ὦ, καί) with the next word** `art-crasis`  
 τἀληθῆ "the truth" (Apology 17b5); ταὐτά "the same" (Ion 531a5); ὠγαθέ "my friend" (Euthyphro 10a1): “the truth” L; “the same” L; “my friend” L; “and I (κἀγώ)” L. (S 62, 68; CGCG 1.43, 1.45)  

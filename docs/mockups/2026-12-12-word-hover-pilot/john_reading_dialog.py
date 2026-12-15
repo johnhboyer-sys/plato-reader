@@ -27,7 +27,7 @@ ids = [g for g, _ in d["greek"]]
 pos = {g: i for i, g in enumerate(ids)}
 db = lambda c: {x["id"]: x["data"] for x in json.loads((HERE / f"john-db-{cut}/{c}-{tag}.json").read_text())}
 corr, notes, uov = db("corrections"), {k: v["why"] for k, v in db("notes").items()}, db("units")
-base = (json.loads((HERE / f"out7j-{cut}.json").read_text()) if v7
+base = (json.loads((HERE / f"out7ja-{cut}.json").read_text()) if v7
         else clean_notes(cut, "Opus v6", json.loads((HERE / f"out6-{cut}-claude-opus-5-5.json").read_text())))
 
 unit, bl = {}, {}

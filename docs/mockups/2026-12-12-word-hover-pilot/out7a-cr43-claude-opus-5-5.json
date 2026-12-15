@@ -1,0 +1,4840 @@
+{
+ "units": [
+  {
+   "g": [
+    "43a1.0"
+   ],
+   "lit": [
+    0
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a1.1"
+   ],
+   "lit": [
+    4,
+    5,
+    6
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a1.2"
+   ],
+   "lit": [
+    1,
+    2,
+    3
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a1.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a1.4"
+   ],
+   "lit": [
+    7
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a1.5"
+   ],
+   "lit": [
+    8
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a1.6"
+   ],
+   "lit": [
+    9
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὐ 'not' and ἐστίν 'is' are both in \"isn't\"; the word is given to οὐ.",
+   "check": true
+  },
+  {
+   "g": [
+    "43a1.7"
+   ],
+   "lit": [
+    12
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a1.8"
+   ],
+   "lit": [
+    11
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a1.9"
+   ],
+   "lit": [
+    10
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἐστίν 'is': its subject \"it\" is here; the verb itself is folded into \"isn't\", given to οὐ.",
+   "check": false
+  },
+  {
+   "g": [
+    "43a2.0"
+   ],
+   "lit": [
+    14
+   ],
+   "loose": [],
+   "sup": [
+    15
+   ],
+   "why": "πάνυ 'very'; \"early\" is carried over from the question.",
+   "check": false
+  },
+  {
+   "g": [
+    "43a2.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a2.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a3.0"
+   ],
+   "lit": [
+    17,
+    18
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a3.1"
+   ],
+   "lit": [
+    16
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "μάλιστα 'most', with a word of time or number 'about'.",
+   "check": false
+  },
+  {
+   "g": [
+    "43a4.0"
+   ],
+   "lit": [
+    20,
+    21
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὄρθρος is the dim time before daybreak, \"before dawn\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43a4.1"
+   ],
+   "lit": [],
+   "loose": [
+    19
+   ],
+   "sup": [],
+   "why": "βαθύς 'deep': 'deep dawn' is the very early part of it; the translator gives \"Just\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43a5.0"
+   ],
+   "lit": [
+    22,
+    23,
+    24
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a5.1"
+   ],
+   "lit": [],
+   "loose": [
+    25
+   ],
+   "sup": [],
+   "why": "ὅπως 'how' introduces what he wonders at; the translator gives \"that\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43a5.2"
+   ],
+   "lit": [
+    31,
+    32
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a5.3"
+   ],
+   "lit": [
+    35
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a5.5",
+    "43a5.6"
+   ],
+   "lit": [
+    28,
+    29,
+    30
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a5.4",
+    "43a6.0"
+   ],
+   "lit": [
+    26,
+    27
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a6.1"
+   ],
+   "lit": [
+    33
+   ],
+   "loose": [
+    34,
+    36
+   ],
+   "sup": [],
+   "why": "ὑπακοῦσαι 'to answer (the door)'; the translator gives \"let you in\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43a7.0"
+   ],
+   "lit": [
+    39,
+    40
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a7.1"
+   ],
+   "lit": [
+    42,
+    43,
+    44
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a7.2"
+   ],
+   "lit": [
+    41
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a7.3"
+   ],
+   "lit": [
+    37,
+    38
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a7.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a7.5"
+   ],
+   "lit": [
+    45
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a7.6"
+   ],
+   "lit": [
+    46
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a7.8"
+   ],
+   "lit": [
+    51
+   ],
+   "loose": [
+    50
+   ],
+   "sup": [],
+   "why": "πολλάκις 'often'; \"so\" adds stress.",
+   "check": false
+  },
+  {
+   "g": [
+    "43a8.0"
+   ],
+   "lit": [
+    49
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a7.7",
+    "43a8.1"
+   ],
+   "lit": [
+    47,
+    48
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τό makes φοιτᾶν a noun 'the coming'; the English makes a clause and the article has no word of its own.",
+   "check": false
+  },
+  {
+   "g": [
+    "43a8.2"
+   ],
+   "lit": [
+    52
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a8.3"
+   ],
+   "lit": [
+    57
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a8.4"
+   ],
+   "lit": [
+    53
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a8.5"
+   ],
+   "lit": [],
+   "loose": [
+    55,
+    56,
+    58,
+    59
+   ],
+   "sup": [],
+   "why": "εὐεργέτηται 'he has been benefited' is passive; the translator makes it active, \"I have done something for him\".",
+   "check": true
+  },
+  {
+   "g": [
+    "43a8.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὑπ' 'by' marks the agent; with the verb made active it has no English.",
+   "check": false
+  },
+  {
+   "g": [
+    "43a8.7"
+   ],
+   "lit": [],
+   "loose": [
+    54
+   ],
+   "sup": [],
+   "why": "ἐμοῦ 'me', the agent, becomes the subject \"I\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43a9.0"
+   ],
+   "lit": [
+    62
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a9.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δέ 'and' links the question to what was said; untranslated.",
+   "check": false
+  },
+  {
+   "g": [
+    "43a9.2"
+   ],
+   "lit": [
+    60,
+    61,
+    63
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a9.3"
+   ],
+   "lit": [
+    64
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a9.4"
+   ],
+   "lit": [
+    65,
+    66,
+    67
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43a10.0"
+   ],
+   "lit": [],
+   "loose": [
+    68,
+    69
+   ],
+   "sup": [],
+   "why": "ἐπιεικῶς 'fairly, quite'; the translator gives \"Some little\".",
+   "check": true
+  },
+  {
+   "g": [
+    "43a10.1"
+   ],
+   "lit": [
+    70,
+    71
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b1.0"
+   ],
+   "lit": [
+    72
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b1.1"
+   ],
+   "lit": [],
+   "loose": [
+    73
+   ],
+   "sup": [],
+   "why": "πῶς 'how (is it that)'; the translator gives \"why\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b1.2"
+   ],
+   "lit": [
+    76
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b1.3"
+   ],
+   "lit": [
+    79,
+    80
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b1.4"
+   ],
+   "lit": [
+    74,
+    75,
+    77
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b1.5"
+   ],
+   "lit": [
+    78
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b1.6"
+   ],
+   "lit": [],
+   "loose": [
+    81,
+    82
+   ],
+   "sup": [],
+   "why": "ἀλλά 'but' sets the second verb against the first; the translator gives \"instead of\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b1.7"
+   ],
+   "lit": [
+    86,
+    87
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b1.8"
+   ],
+   "lit": [
+    84
+   ],
+   "loose": [
+    83
+   ],
+   "sup": [
+    85
+   ],
+   "why": "παρακάθησαι 'you are sitting beside', made a gerund after \"instead of\"; \"me\" is supplied as its object.",
+   "check": false
+  },
+  {
+   "g": [
+    "43b3.0"
+   ],
+   "lit": [
+    88
+   ],
+   "loose": [
+    89
+   ],
+   "sup": [],
+   "why": "οὐ 'no'; the translator doubles it, \"No, no\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b3.1"
+   ],
+   "lit": [
+    90
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b3.2",
+    "43b3.3"
+   ],
+   "lit": [
+    91
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τόν, the article with a god's name, has no English.",
+   "check": false
+  },
+  {
+   "g": [
+    "43b3.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b3.5"
+   ],
+   "lit": [
+    92
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b3.6"
+   ],
+   "lit": [],
+   "loose": [
+    99
+   ],
+   "sup": [],
+   "why": "οὐδ' 'nor' negates the wish; the translator puts \"not\" in the wished thing, \"were not\".",
+   "check": true
+  },
+  {
+   "g": [
+    "43b3.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the imperfect ἤθελον 'I would wish' makes an unreal wish (Smyth 1789); \"I only wish\" carries it.",
+   "check": true
+  },
+  {
+   "g": [
+    "43b3.8"
+   ],
+   "lit": [
+    96,
+    97
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b3.9"
+   ],
+   "lit": [
+    93,
+    95
+   ],
+   "loose": [
+    94
+   ],
+   "sup": [],
+   "why": "ἤθελον 'I was wishing'; \"only\" stresses the wish.",
+   "check": false
+  },
+  {
+   "g": [
+    "43b4.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐν 'in': 'in such sleeplessness' becomes \"so sleepless\", and ἐν has no English.",
+   "check": false
+  },
+  {
+   "g": [
+    "43b4.1"
+   ],
+   "lit": [
+    100
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b4.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b4.3"
+   ],
+   "lit": [],
+   "loose": [
+    101
+   ],
+   "sup": [],
+   "why": "ἀγρυπνίᾳ 'sleeplessness', a noun, becomes the adjective \"sleepless\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b4.4"
+   ],
+   "lit": [
+    102
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b4.5"
+   ],
+   "lit": [],
+   "loose": [
+    103
+   ],
+   "sup": [],
+   "why": "λύπῃ 'grief', a noun, becomes the adjective \"sorrowful\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b4.6"
+   ],
+   "lit": [
+    98
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b4.7"
+   ],
+   "lit": [
+    104
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b4.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'also, even' stresses σοῦ; untranslated.",
+   "check": false
+  },
+  {
+   "g": [
+    "43b4.9"
+   ],
+   "lit": [
+    109,
+    110
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b4.10"
+   ],
+   "lit": [
+    111,
+    112,
+    113
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b5.0"
+   ],
+   "lit": [
+    105,
+    106,
+    107,
+    108
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b5.1"
+   ],
+   "lit": [
+    114
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b5.2"
+   ],
+   "lit": [
+    115
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b5.3"
+   ],
+   "lit": [
+    116
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b5.4"
+   ],
+   "lit": [
+    117,
+    118
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b5.5"
+   ],
+   "lit": [
+    119
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b5.6"
+   ],
+   "lit": [
+    121
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b5.7"
+   ],
+   "lit": [
+    125
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b6.0"
+   ],
+   "lit": [],
+   "loose": [
+    122,
+    123
+   ],
+   "sup": [],
+   "why": "οὐκ ἤγειρον 'I was not waking'; the translator gives \"refrained from waking\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b6.1"
+   ],
+   "lit": [
+    120
+   ],
+   "loose": [
+    124
+   ],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b6.2"
+   ],
+   "lit": [
+    126
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b6.3"
+   ],
+   "lit": [
+    132,
+    134,
+    135
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b6.4"
+   ],
+   "lit": [
+    133
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b6.5"
+   ],
+   "lit": [
+    127,
+    128,
+    129
+   ],
+   "loose": [
+    130,
+    131
+   ],
+   "sup": [],
+   "why": "διάγῃς 'you may pass (your time)'; \"the time\" spells out its object.",
+   "check": false
+  },
+  {
+   "g": [
+    "43b6.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'and' links this sentence to the last; the translator starts afresh.",
+   "check": false
+  },
+  {
+   "g": [
+    "43b6.7"
+   ],
+   "lit": [
+    138
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b6.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b6.9"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δή 'indeed' stresses πολλάκις 'often'; untranslated.",
+   "check": false
+  },
+  {
+   "g": [
+    "43b8.0"
+   ],
+   "lit": [
+    151
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b6.10"
+   ],
+   "lit": [],
+   "loose": [
+    145
+   ],
+   "sup": [],
+   "why": "σε 'you', object of ηὐδαιμόνισα, becomes the subject of \"that you were\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b7.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'also' goes with πρότερον; untranslated.",
+   "check": false
+  },
+  {
+   "g": [
+    "43b7.1"
+   ],
+   "lit": [
+    143
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b7.2",
+    "43b7.3"
+   ],
+   "lit": [],
+   "loose": [
+    140
+   ],
+   "sup": [],
+   "why": "ἐν παντί 'in all (your life)': the translator gives \"throughout\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b7.4"
+   ],
+   "lit": [
+    141
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b7.5"
+   ],
+   "lit": [
+    142
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b7.6"
+   ],
+   "lit": [
+    136,
+    137
+   ],
+   "loose": [
+    139,
+    144,
+    146,
+    149
+   ],
+   "sup": [],
+   "why": "ηὐδαιμόνισα 'I counted (you) happy'; the translator gives \"thought that you were of a happy\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b7.7",
+    "43b7.8"
+   ],
+   "lit": [],
+   "loose": [
+    147,
+    148,
+    150
+   ],
+   "sup": [],
+   "why": "τοῦ, the article with τρόπου, has no English.; τρόπου 'for your character', a genitive of cause; the translator gives \"of a … disposition\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b7.9"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πολύ 'by far' strengthens μάλιστα; \"more than ever\" renders both.",
+   "check": false
+  },
+  {
+   "g": [
+    "43b8.1"
+   ],
+   "lit": [],
+   "loose": [
+    155,
+    156,
+    157
+   ],
+   "sup": [
+    152,
+    153,
+    154
+   ],
+   "why": "μάλιστα 'most'; \"I think so\" supplies ηὐδαιμόνισα, which the Greek leaves understood.",
+   "check": false
+  },
+  {
+   "g": [
+    "43b8.2"
+   ],
+   "lit": [
+    158
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b8.4"
+   ],
+   "lit": [],
+   "loose": [
+    159
+   ],
+   "sup": [],
+   "why": "νῦν 'now' in attributive position; the translator gives \"this\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b8.5"
+   ],
+   "lit": [
+    160
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b8.3",
+    "43b8.6"
+   ],
+   "lit": [
+    161
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τῇ, the article, has no English; νῦν gives \"this\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b8.7"
+   ],
+   "lit": [
+    162
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b8.8"
+   ],
+   "lit": [
+    167
+   ],
+   "loose": [
+    166
+   ],
+   "sup": [],
+   "why": "ῥᾳδίως 'easily'; \"so\" adds stress.",
+   "check": false
+  },
+  {
+   "g": [
+    "43b8.9"
+   ],
+   "lit": [
+    165
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b9.0"
+   ],
+   "lit": [
+    168
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b9.1"
+   ],
+   "lit": [
+    169
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b9.2"
+   ],
+   "lit": [
+    163,
+    164
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b10.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b10.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b10.2"
+   ],
+   "lit": [
+    173
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b10.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b10.4"
+   ],
+   "lit": [
+    171
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b10.5"
+   ],
+   "lit": [],
+   "loose": [
+    175
+   ],
+   "sup": [],
+   "why": "πλημμελές 'out of tune, unfitting'; the translator gives \"absurd\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b10.6"
+   ],
+   "lit": [
+    172,
+    174
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b10.7"
+   ],
+   "lit": [
+    180
+   ],
+   "loose": [
+    176,
+    181,
+    182
+   ],
+   "sup": [],
+   "why": "ἀγανακτεῖν 'to be vexed' is the subject of εἴη; the translator makes it a clause \"if … I were disturbed\".",
+   "check": true
+  },
+  {
+   "g": [
+    "43b11.0",
+    "43b11.1"
+   ],
+   "lit": [],
+   "loose": [
+    177,
+    178,
+    179
+   ],
+   "sup": [],
+   "why": "τηλικοῦτον ὄντα 'being so old'; the translator gives \"at my age\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b11.2"
+   ],
+   "lit": [],
+   "loose": [
+    183
+   ],
+   "sup": [],
+   "why": "εἰ 'if' after a word of feeling gives the cause (Smyth 2247); the translator gives \"because\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43b11.3"
+   ],
+   "lit": [
+    185
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b11.4"
+   ],
+   "lit": [
+    187
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43b11.5"
+   ],
+   "lit": [
+    184,
+    186
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c1.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'also, too': others as well are caught; untranslated.",
+   "check": false
+  },
+  {
+   "g": [
+    "43c1.1"
+   ],
+   "lit": [
+    188,
+    189
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c1.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c1.3"
+   ],
+   "lit": [
+    192
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c1.4"
+   ],
+   "lit": [
+    190,
+    191
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c1.5"
+   ],
+   "lit": [
+    195
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c1.6"
+   ],
+   "lit": [
+    196
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c2.0"
+   ],
+   "lit": [
+    197
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c2.1"
+   ],
+   "lit": [],
+   "loose": [
+    193,
+    194
+   ],
+   "sup": [],
+   "why": "ἁλίσκονται 'are caught'; the translator gives \"become involved\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43c2.2"
+   ],
+   "lit": [
+    198
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c2.3"
+   ],
+   "lit": [
+    202,
+    203,
+    204,
+    205
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c2.4"
+   ],
+   "lit": [
+    207
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c2.5"
+   ],
+   "lit": [
+    201
+   ],
+   "loose": [
+    206
+   ],
+   "sup": [],
+   "why": "ἐπιλύεται 'frees (them)'; with the negatives the sense is 'does not save them from'; the translator gives \"does not … prevent\".",
+   "check": true
+  },
+  {
+   "g": [
+    "43c2.6"
+   ],
+   "lit": [
+    199
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c2.7"
+   ],
+   "lit": [
+    200
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c3.1",
+    "43c3.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μὴ οὐχί, the double negative after a negated verb of hindering (Smyth 2749), has no English.",
+   "check": false
+  },
+  {
+   "g": [
+    "43c3.0",
+    "43c3.3"
+   ],
+   "lit": [
+    209,
+    210
+   ],
+   "loose": [
+    208
+   ],
+   "sup": [],
+   "why": "τό makes the infinitive a noun; the translator gives \"from\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43c3.4"
+   ],
+   "lit": [],
+   "loose": [
+    212
+   ],
+   "sup": [],
+   "why": "τῇ, the article, gives \"their\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43c3.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "παρούσῃ 'present' has no English here.",
+   "check": false
+  },
+  {
+   "g": [
+    "43c3.6"
+   ],
+   "lit": [
+    211,
+    213
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c4.0"
+   ],
+   "lit": [
+    215
+   ],
+   "loose": [
+    216
+   ],
+   "sup": [],
+   "why": "ἔστι ταῦτα 'these things are (so)'; the translator gives \"is true\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43c4.1"
+   ],
+   "lit": [
+    214
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c4.2"
+   ],
+   "lit": [
+    217
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c4.3"
+   ],
+   "lit": [
+    218
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c4.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δή 'then, just' presses the question; untranslated.",
+   "check": false
+  },
+  {
+   "g": [
+    "43c4.5"
+   ],
+   "lit": [
+    222
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c4.6"
+   ],
+   "lit": [
+    223
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c4.7"
+   ],
+   "lit": [
+    219,
+    220,
+    221
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c5.0"
+   ],
+   "lit": [
+    226
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c5.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c5.2"
+   ],
+   "lit": [
+    227
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c5.3"
+   ],
+   "lit": [
+    225
+   ],
+   "loose": [
+    224
+   ],
+   "sup": [],
+   "why": "φέρων 'bringing'; the translator gives \"To bring\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43c5.4"
+   ],
+   "lit": [
+    228
+   ],
+   "loose": [],
+   "sup": [
+    229
+   ],
+   "why": "χαλεπήν 'hard, sad'; the translator repeats \"news\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43c5.5"
+   ],
+   "lit": [
+    232
+   ],
+   "loose": [],
+   "sup": [
+    233
+   ],
+   "why": "οὐ 'not'; \"sad\" is carried over from χαλεπήν.",
+   "check": false
+  },
+  {
+   "g": [
+    "43c5.6"
+   ],
+   "lit": [
+    234,
+    235
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c5.7",
+    "43c6.0",
+    "43c6.1"
+   ],
+   "lit": [],
+   "loose": [
+    231
+   ],
+   "sup": [],
+   "why": "ὡς ἐμοὶ φαίνεται 'as it seems to me'; the translator gives \"apparently\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43c6.2"
+   ],
+   "lit": [
+    236
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c6.3"
+   ],
+   "lit": [
+    240
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c6.4"
+   ],
+   "lit": [
+    241
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c6.6"
+   ],
+   "lit": [
+    243
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c6.5",
+    "43c6.7"
+   ],
+   "lit": [
+    244
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τοῖς, the article, has no English; σοῖς gives \"your\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43c6.8"
+   ],
+   "lit": [
+    242
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c6.9"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c7.0"
+   ],
+   "lit": [
+    237
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c7.1"
+   ],
+   "lit": [
+    238
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c7.2"
+   ],
+   "lit": [
+    239
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c7.3"
+   ],
+   "lit": [],
+   "loose": [
+    245
+   ],
+   "sup": [],
+   "why": "ἥν 'which' (the news) is recast; the translator gives \"and\".",
+   "check": true
+  },
+  {
+   "g": [
+    "43c7.4"
+   ],
+   "lit": [],
+   "loose": [
+    255,
+    256
+   ],
+   "sup": [],
+   "why": "ἐγώ 'I' becomes \"to me\" in the recast clause.",
+   "check": true
+  },
+  {
+   "g": [
+    "43c7.5",
+    "43c7.6",
+    "43c7.7"
+   ],
+   "lit": [],
+   "loose": [
+    250,
+    251
+   ],
+   "sup": [],
+   "why": "ὡς ἐμοὶ δοκῶ 'as I suppose'; the translator gives \"I think\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43c7.8",
+    "43c7.9"
+   ],
+   "lit": [],
+   "loose": [
+    246,
+    247,
+    248,
+    249
+   ],
+   "sup": [],
+   "why": "ἐν τοῖς 'among (all)' with the superlative; the translator gives \"to few of them\".",
+   "check": true
+  },
+  {
+   "g": [
+    "43c7.10"
+   ],
+   "lit": [],
+   "loose": [
+    252,
+    253,
+    254
+   ],
+   "sup": [],
+   "why": "βαρύτατ' 'most heavily'; the translator gives \"so grievous as\".",
+   "check": true
+  },
+  {
+   "g": [
+    "43c8.0",
+    "43c8.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἂν ἐνέγκαιμι 'I would bear (it)': the translator recasts the clause and drops the verb.",
+   "check": true
+  },
+  {
+   "g": [
+    "43c9.0"
+   ],
+   "lit": [
+    257
+   ],
+   "loose": [],
+   "sup": [
+    258
+   ],
+   "why": "τίνα 'what'; \"is\" is supplied, the Greek has no verb.",
+   "check": false
+  },
+  {
+   "g": [
+    "43c9.1"
+   ],
+   "lit": [
+    259
+   ],
+   "loose": [],
+   "sup": [
+    260
+   ],
+   "why": "ταύτην 'this' refers to the news; \"news\" is supplied from Crito's ἀγγελίαν.",
+   "check": false
+  },
+  {
+   "g": [
+    "43c9.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἤ 'or' introduces a guess at the answer; untranslated.",
+   "check": false
+  },
+  {
+   "g": [
+    "43c9.3",
+    "43c9.4"
+   ],
+   "lit": [
+    262,
+    263
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c9.5"
+   ],
+   "lit": [
+    261,
+    264
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c9.6"
+   ],
+   "lit": [
+    265
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c9.7"
+   ],
+   "lit": [
+    266
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c9.8"
+   ],
+   "lit": [
+    270,
+    271
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43c9.9"
+   ],
+   "lit": [
+    273,
+    274
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d1.0"
+   ],
+   "lit": [],
+   "loose": [
+    267,
+    268,
+    269
+   ],
+   "sup": [],
+   "why": "ἀφικομένου 'having arrived' becomes the noun \"at the arrival\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43d1.1"
+   ],
+   "lit": [
+    275
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d1.2"
+   ],
+   "lit": [
+    272
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d2.0"
+   ],
+   "lit": [
+    278
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d2.1"
+   ],
+   "lit": [],
+   "loose": [
+    279
+   ],
+   "sup": [],
+   "why": "δή 'indeed' after οὔτοι 'certainly not'; the translator gives \"exactly\".",
+   "check": true
+  },
+  {
+   "g": [
+    "43d2.2"
+   ],
+   "lit": [
+    276,
+    277,
+    280
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d2.3"
+   ],
+   "lit": [
+    281
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d2.4"
+   ],
+   "lit": [
+    283
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d2.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μέν 'indeed' with no answering δέ marks this as his own opinion.",
+   "check": false
+  },
+  {
+   "g": [
+    "43d2.6"
+   ],
+   "lit": [
+    282
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d2.7"
+   ],
+   "lit": [
+    284,
+    285,
+    286
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d2.8"
+   ],
+   "lit": [
+    287
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d3.0"
+   ],
+   "lit": [
+    288
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d3.1"
+   ],
+   "lit": [],
+   "loose": [
+    289
+   ],
+   "sup": [],
+   "why": "ὧν 'what (things)', the object of ἀπαγγέλλουσιν; the translator makes a noun \"the reports\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43d3.2"
+   ],
+   "lit": [],
+   "loose": [
+    290,
+    291
+   ],
+   "sup": [],
+   "why": "ἀπαγγέλλουσιν 'they report' becomes the noun \"reports of\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43d3.3"
+   ],
+   "lit": [
+    294,
+    295,
+    296
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d3.4"
+   ],
+   "lit": [
+    292,
+    293
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d3.5"
+   ],
+   "lit": [
+    297
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d3.6"
+   ],
+   "lit": [
+    298
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d3.7"
+   ],
+   "lit": [
+    299
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d4.0"
+   ],
+   "lit": [
+    300
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d4.1"
+   ],
+   "lit": [
+    302
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d4.2"
+   ],
+   "lit": [
+    301
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d4.3"
+   ],
+   "lit": [
+    306
+   ],
+   "loose": [],
+   "sup": [
+    304,
+    305
+   ],
+   "why": "δῆλον 'clear'; \"it is\" is supplied, sc. ἐστί.",
+   "check": false
+  },
+  {
+   "g": [
+    "43d4.4"
+   ],
+   "lit": [],
+   "loose": [
+    303
+   ],
+   "sup": [],
+   "why": "οὖν 'so, therefore'; the translator gives \"Now\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43d4.5"
+   ],
+   "lit": [
+    307
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d4.6"
+   ],
+   "lit": [],
+   "loose": [
+    308,
+    309,
+    310
+   ],
+   "sup": [],
+   "why": "τούτων 'these (reports)'; the translator gives \"what they say\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43d4.7",
+    "43d4.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τῶν ἀγγέλων 'the messengers' is bracketed by editors; the translator has no English for it.",
+   "check": false
+  },
+  {
+   "g": [
+    "43d5.0"
+   ],
+   "lit": [
+    311
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d5.1"
+   ],
+   "lit": [
+    312,
+    313,
+    314
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d5.2"
+   ],
+   "lit": [
+    315
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d5.3"
+   ],
+   "lit": [
+    316
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d5.4"
+   ],
+   "lit": [
+    322
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d5.5"
+   ],
+   "lit": [
+    317
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d5.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "εἰς 'on, by (tomorrow)' has no English of its own; \"tomorrow\" carries it.",
+   "check": false
+  },
+  {
+   "g": [
+    "43d5.7"
+   ],
+   "lit": [
+    318
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d5.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἔσται 'will be' goes with ἀνάγκη 'there will be need'; \"must\" carries both.",
+   "check": false
+  },
+  {
+   "g": [
+    "43d5.9"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d6.0"
+   ],
+   "lit": [
+    319
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d6.1",
+    "43d6.2"
+   ],
+   "lit": [
+    321
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τόν, the article; σε gives \"your\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43d6.3"
+   ],
+   "lit": [],
+   "loose": [
+    320
+   ],
+   "sup": [],
+   "why": "σε 'you', subject of τελευτᾶν, becomes \"your\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43d6.4"
+   ],
+   "lit": [],
+   "loose": [
+    323
+   ],
+   "sup": [],
+   "why": "τελευτᾶν τὸν βίον 'to end your life'; the translator makes \"life\" the subject, \"your life must end\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43d7.0"
+   ],
+   "lit": [
+    324
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d7.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d7.2"
+   ],
+   "lit": [
+    325
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d7.3"
+   ],
+   "lit": [
+    327,
+    329
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d7.4"
+   ],
+   "lit": [
+    326
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d7.5"
+   ],
+   "lit": [
+    331
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d7.6"
+   ],
+   "lit": [],
+   "loose": [
+    332
+   ],
+   "sup": [],
+   "why": "ταύτῃ 'in this way'; the translator gives \"this\".",
+   "check": false
+  },
+  {
+   "g": [
+    "43d7.7",
+    "43d7.8"
+   ],
+   "lit": [
+    336,
+    337,
+    338
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d8.0"
+   ],
+   "lit": [],
+   "loose": [
+    334,
+    335
+   ],
+   "sup": [
+    333
+   ],
+   "why": "φίλον 'dear'; the translator gives \"the will\"; \"is\" is supplied, sc. ἐστί.",
+   "check": false
+  },
+  {
+   "g": [
+    "43d8.1"
+   ],
+   "lit": [
+    339
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d8.2"
+   ],
+   "lit": [
+    340,
+    341
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d8.3"
+   ],
+   "lit": [
+    345
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d8.4"
+   ],
+   "lit": [
+    342
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d8.5"
+   ],
+   "lit": [
+    343,
+    344,
+    346
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d8.6"
+   ],
+   "lit": [
+    348,
+    349
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d8.7"
+   ],
+   "lit": [
+    347
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "43d8.8"
+   ],
+   "lit": [
+    350
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a1.0"
+   ],
+   "lit": [],
+   "loose": [
+    351,
+    352,
+    354,
+    355
+   ],
+   "sup": [],
+   "why": "πόθεν 'from what (evidence)'; the translator gives \"What is your reason for\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a1.1"
+   ],
+   "lit": [],
+   "loose": [
+    358
+   ],
+   "sup": [
+    356
+   ],
+   "why": "τοῦτο 'this'; the translator gives \"so\", and adds \"not\" from what was just said.",
+   "check": false
+  },
+  {
+   "g": [
+    "44a1.2"
+   ],
+   "lit": [],
+   "loose": [
+    353,
+    357
+   ],
+   "sup": [],
+   "why": "τεκμαίρῃ 'do you infer'; the translator gives \"your … thinking\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a2.0"
+   ],
+   "lit": [
+    359
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a2.1"
+   ],
+   "lit": [
+    362
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a2.2"
+   ],
+   "lit": [
+    360,
+    361
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a2.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "γάρ 'for, now' introduces the explanation; untranslated.",
+   "check": false
+  },
+  {
+   "g": [
+    "44a2.5"
+   ],
+   "lit": [],
+   "loose": [
+    374,
+    375,
+    376
+   ],
+   "sup": [],
+   "why": "που 'I suppose'; the translator turns it into a tag question \"must I not?\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a2.3",
+    "44a2.6"
+   ],
+   "lit": [
+    366,
+    367,
+    368
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὑστεραίᾳ 'the next (day)', dative of time.",
+   "check": false
+  },
+  {
+   "g": [
+    "44a2.7"
+   ],
+   "lit": [
+    364
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a2.8"
+   ],
+   "lit": [
+    363
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a2.9"
+   ],
+   "lit": [
+    365
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a3.0"
+   ],
+   "lit": [],
+   "loose": [
+    369
+   ],
+   "sup": [],
+   "why": "ἤ 'than' after ὑστεραίᾳ 'later'; the translator gives \"after\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a3.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ᾗ 'on which (day)'; the English has no word for it.",
+   "check": false
+  },
+  {
+   "g": [
+    "44a3.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the subjunctive ἔλθῃ 'whenever it comes'; English uses the present \"comes\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a3.3"
+   ],
+   "lit": [
+    372,
+    373
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a3.4",
+    "44a3.5"
+   ],
+   "lit": [
+    370,
+    371
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a4.0"
+   ],
+   "lit": [
+    379
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a4.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a4.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a4.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a4.5"
+   ],
+   "lit": [
+    383,
+    384,
+    385
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a4.4",
+    "44a4.6"
+   ],
+   "lit": [
+    378,
+    380
+   ],
+   "loose": [
+    381,
+    382
+   ],
+   "sup": [],
+   "why": "κύριοι 'masters, in authority'; the translator gives \"have charge\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a5.0"
+   ],
+   "lit": [
+    391
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a5.1"
+   ],
+   "lit": [
+    386
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a5.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a5.2",
+    "44a5.4"
+   ],
+   "lit": [],
+   "loose": [
+    394
+   ],
+   "sup": [],
+   "why": "ἡμέρας 'day'; with τῆς ἐπιούσης 'the coming' the translator gives \"today\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a5.5"
+   ],
+   "lit": [
+    387,
+    388
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a5.6"
+   ],
+   "lit": [
+    389
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a5.7"
+   ],
+   "lit": [
+    390,
+    392,
+    393
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a6.0"
+   ],
+   "lit": [
+    395
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a6.1",
+    "44a6.2"
+   ],
+   "lit": [],
+   "loose": [
+    396
+   ],
+   "sup": [],
+   "why": "ἑτέρας 'the other, second (day)'; the translator gives \"tomorrow\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a6.3"
+   ],
+   "lit": [],
+   "loose": [
+    398,
+    399,
+    400,
+    401,
+    402
+   ],
+   "sup": [],
+   "why": "τεκμαίρομαι 'I infer'; the translator gives \"my reason for this is\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a6.4"
+   ],
+   "lit": [
+    397
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a6.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐκ 'from': in the recast \"is a dream\" it has no English.",
+   "check": false
+  },
+  {
+   "g": [
+    "44a6.6"
+   ],
+   "lit": [
+    403
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a6.7"
+   ],
+   "lit": [
+    404
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a6.8"
+   ],
+   "lit": [
+    405
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a6.9"
+   ],
+   "lit": [
+    406
+   ],
+   "loose": [
+    407
+   ],
+   "sup": [],
+   "why": "ἑώρακα 'I have seen'; the translator gives \"had\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a7.0"
+   ],
+   "lit": [
+    408,
+    409,
+    410
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a7.1"
+   ],
+   "lit": [
+    411
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a7.2"
+   ],
+   "lit": [
+    416
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a7.3",
+    "44a7.4"
+   ],
+   "lit": [
+    412,
+    413,
+    414,
+    415,
+    417
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τῆς, the article with ταύτης, has no English.; νυκτός, genitive of time within which, \"in the course of\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a7.5"
+   ],
+   "lit": [
+    418
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a7.6"
+   ],
+   "lit": [
+    420
+   ],
+   "loose": [
+    419
+   ],
+   "sup": [],
+   "why": "κινδυνεύεις 'you are likely to'; the translator gives \"perhaps\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a7.7"
+   ],
+   "lit": [
+    425
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a8.0"
+   ],
+   "lit": [
+    426,
+    427,
+    428
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a8.1"
+   ],
+   "lit": [],
+   "loose": [
+    424
+   ],
+   "sup": [],
+   "why": "τινι 'a certain'; the translator gives \"just\".",
+   "check": true
+  },
+  {
+   "g": [
+    "44a8.2",
+    "44a8.3"
+   ],
+   "lit": [],
+   "loose": [
+    421,
+    423
+   ],
+   "sup": [],
+   "why": "οὐκ ἐγεῖραι 'not to wake'; the translator gives \"let … sleep\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a8.4"
+   ],
+   "lit": [
+    422
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a9.0"
+   ],
+   "lit": [
+    430
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a9.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a9.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a9.3"
+   ],
+   "lit": [
+    429
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a9.4",
+    "44a9.5"
+   ],
+   "lit": [
+    431,
+    432
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a10.0"
+   ],
+   "lit": [],
+   "loose": [
+    434
+   ],
+   "sup": [],
+   "why": "ἐδόκει 'seemed'; the translator gives \"dreamed\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44a10.1"
+   ],
+   "lit": [
+    436
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a10.2"
+   ],
+   "lit": [
+    433
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a10.3"
+   ],
+   "lit": [
+    439
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a10.4"
+   ],
+   "lit": [
+    444,
+    445,
+    447
+   ],
+   "loose": [],
+   "sup": [
+    446
+   ],
+   "why": "προσελθοῦσα 'having come to' becomes \"came to … and\"; \"me\" is supplied.",
+   "check": false
+  },
+  {
+   "g": [
+    "44a10.5"
+   ],
+   "lit": [
+    437
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44a10.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'and' between the adjectives; the translator uses a comma.",
+   "check": false
+  },
+  {
+   "g": [
+    "44a10.7"
+   ],
+   "lit": [
+    438
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b1.0"
+   ],
+   "lit": [
+    442
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b1.1"
+   ],
+   "lit": [
+    443
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b1.2"
+   ],
+   "lit": [],
+   "loose": [
+    440,
+    441
+   ],
+   "sup": [],
+   "why": "ἔχουσα 'having (on)'; the translator gives \"clothed in\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44b1.3"
+   ],
+   "lit": [
+    435,
+    448
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b1.4"
+   ],
+   "lit": [
+    449
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b1.5"
+   ],
+   "lit": [
+    450
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b1.6"
+   ],
+   "lit": [
+    451
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b1.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b1.8"
+   ],
+   "lit": [
+    452
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b2.0"
+   ],
+   "lit": [
+    453,
+    456
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b2.1"
+   ],
+   "lit": [
+    458
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b2.2"
+   ],
+   "lit": [
+    454,
+    455
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b2.3"
+   ],
+   "lit": [
+    460,
+    462
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b2.4"
+   ],
+   "lit": [
+    461
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b2.5"
+   ],
+   "lit": [
+    457,
+    459
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b3.0"
+   ],
+   "lit": [
+    464
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b3.1",
+    "44b3.2"
+   ],
+   "lit": [
+    465
+   ],
+   "loose": [
+    463
+   ],
+   "sup": [],
+   "why": "τό, the article; the Greek says 'the dream is strange', and the translator makes it \"A strange dream\".",
+   "check": false
+  },
+  {
+   "g": [
+    "44b3.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b3.4"
+   ],
+   "lit": [
+    466
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b4.0"
+   ],
+   "lit": [
+    468,
+    469,
+    470
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b4.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b4.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b4.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὡς 'as' (as it seems to me); the translator drops it.",
+   "check": false
+  },
+  {
+   "g": [
+    "44b4.4"
+   ],
+   "lit": [
+    471,
+    472,
+    473
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b4.5"
+   ],
+   "lit": [
+    474
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b4.6"
+   ],
+   "lit": [
+    475
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b4.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "44b4.8"
+   ],
+   "lit": [
+    476
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  }
+ ],
+ "phrases": [
+  {
+   "g": [
+    "43a1.3",
+    "43a1.4"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; the translator has no \"O\"."
+  },
+  {
+   "g": [
+    "43a2.0",
+    "43a2.1",
+    "43a2.2"
+   ],
+   "kind": "idiom-answer",
+   "lit": [
+    13
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "πάνυ μὲν οὖν 'quite so indeed' is a formula of assent; \"Yes\" renders it as a whole."
+  },
+  {
+   "g": [
+    "43a4.0",
+    "43a4.1"
+   ],
+   "kind": "idiom",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὄρθρος βαθύς 'deep dawn', that is, well before daylight."
+  },
+  {
+   "g": [
+    "43a5.4",
+    "43a5.5",
+    "43a5.6",
+    "43a6.0"
+   ],
+   "kind": "art-the",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὁ … φύλαξ 'the watchman' with τοῦ δεσμωτηρίου 'of the prison' in attributive position."
+  },
+  {
+   "g": [
+    "43a7.4",
+    "43a7.5"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; the translator has no \"O\"."
+  },
+  {
+   "g": [
+    "43a7.6",
+    "43a7.7",
+    "43a7.8",
+    "43a8.0",
+    "43a8.1"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "διὰ τό with the infinitive 'because of the coming' (Smyth 2034); the translator makes it a clause \"because I come\"."
+  },
+  {
+   "g": [
+    "43a8.6",
+    "43a8.7"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὑπό with the genitive of the agent (Smyth 1698); the passive is turned active, so ἐμοῦ becomes \"I\"."
+  },
+  {
+   "g": [
+    "43b3.1",
+    "43b3.2",
+    "43b3.3"
+   ],
+   "kind": "oath",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μά with the accusative in an oath 'by Zeus' (Smyth 1596b)."
+  },
+  {
+   "g": [
+    "43b3.4",
+    "43b3.5"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; the translator has no \"O\"."
+  },
+  {
+   "g": [
+    "43b4.2",
+    "43b4.4"
+   ],
+   "kind": "prt-correlative",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τε … καί 'both … and' joins the two nouns; \"and\" renders it."
+  },
+  {
+   "g": [
+    "43b4.0",
+    "43b4.1",
+    "43b4.3",
+    "43b4.5"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐν τοσαύτῃ ἀγρυπνίᾳ καὶ λύπῃ 'in such sleeplessness and grief'; the translator turns the nouns into adjectives, \"so sleepless and sorrowful\"."
+  },
+  {
+   "g": [
+    "43b6.3",
+    "43b6.4"
+   ],
+   "kind": "adj-superl",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὡς with the superlative 'as … as possible' (Smyth 1086)."
+  },
+  {
+   "g": [
+    "43b6.8",
+    "43b8.0"
+   ],
+   "kind": "prt-men-de",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μέν … δέ sets his earlier judgment against the present one; \"and\" renders δέ."
+  },
+  {
+   "g": [
+    "43b7.2",
+    "43b7.3",
+    "43b7.4",
+    "43b7.5"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐν παντὶ τῷ βίῳ 'in all your life'; the article gives \"your\"."
+  },
+  {
+   "g": [
+    "43b7.9",
+    "43b8.1"
+   ],
+   "kind": "idiom",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πολὺ μάλιστα 'by far the most'; the translator gives \"more than ever\"."
+  },
+  {
+   "g": [
+    "43b8.2",
+    "43b8.3",
+    "43b8.4",
+    "43b8.5",
+    "43b8.6"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐν τῇ νῦν παρεστώσῃ συμφορᾷ 'in the misfortune now present'."
+  },
+  {
+   "g": [
+    "43b10.0",
+    "43b10.1"
+   ],
+   "kind": "prt-combination",
+   "lit": [],
+   "loose": [
+    170
+   ],
+   "sup": [],
+   "why": "καὶ γάρ 'and indeed', agreeing and giving a reason; the translator gives \"Well\"."
+  },
+  {
+   "g": [
+    "43b10.3",
+    "43b10.4"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; the translator has no \"O\"."
+  },
+  {
+   "g": [
+    "43c1.2",
+    "43c1.3"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; the translator has no \"O\"."
+  },
+  {
+   "g": [
+    "43c1.5",
+    "43c1.6",
+    "43c2.0"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐν τοιαύταις συμφοραῖς 'in such misfortunes'."
+  },
+  {
+   "g": [
+    "43c2.6",
+    "43c2.7"
+   ],
+   "kind": "art-possessive",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "The article gives \"their\"."
+  },
+  {
+   "g": [
+    "43c3.0",
+    "43c3.1",
+    "43c3.2",
+    "43c3.3"
+   ],
+   "kind": "inf-articular",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τὸ μὴ οὐχὶ ἀγανακτεῖν 'from being vexed'; the negatives only echo οὐδέν."
+  },
+  {
+   "g": [
+    "43c3.4",
+    "43c3.5",
+    "43c3.6"
+   ],
+   "kind": "art-possessive",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τῇ παρούσῃ τύχῃ 'at their present fortune', dative of cause."
+  },
+  {
+   "g": [
+    "43c5.1",
+    "43c5.2"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; the translator has no \"O\"."
+  },
+  {
+   "g": [
+    "43c6.5",
+    "43c6.6",
+    "43c6.7",
+    "43c6.8"
+   ],
+   "kind": "pron-possessive",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τοῖς σοῖς ἐπιτηδείοις πᾶσιν 'all your friends'."
+  },
+  {
+   "g": [
+    "43c6.9",
+    "43c7.1"
+   ],
+   "kind": "prt-correlative",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καὶ … καί 'both … and'; \"and\" renders it."
+  },
+  {
+   "g": [
+    "43c7.3",
+    "43c7.4",
+    "43c7.8",
+    "43c7.9",
+    "43c7.10",
+    "43c8.0",
+    "43c8.1"
+   ],
+   "kind": "paraphrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἣν ἐγὼ ἐν τοῖς βαρύτατ' ἂν ἐνέγκαιμι 'which I would bear as heavily as anyone' (ἐν τοῖς with the superlative, Smyth 1089); the translator gives \"to few of them so grievous as to me\"."
+  },
+  {
+   "g": [
+    "43c9.6",
+    "43c9.7"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": ""
+  },
+  {
+   "g": [
+    "43c9.8",
+    "43d1.0"
+   ],
+   "kind": "ptc-gen-abs",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "οὗ … ἀφικομένου 'which having arrived', a genitive absolute; the translator gives \"at the arrival of which\"."
+  },
+  {
+   "g": [
+    "43d2.0",
+    "43d2.1"
+   ],
+   "kind": "prt-combination",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "οὔτοι δή 'not yet indeed'; the translator gives \"not exactly\"."
+  },
+  {
+   "g": [
+    "43d2.4",
+    "43d2.5",
+    "43d2.6"
+   ],
+   "kind": "idiom",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δοκεῖν μοι 'as it seems to me', an absolute infinitive (Smyth 2012); \"I think\"."
+  },
+  {
+   "g": [
+    "43d3.0",
+    "43d3.1",
+    "43d3.2"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐξ ὧν ἀπαγγέλλουσιν 'from what they report'."
+  },
+  {
+   "g": [
+    "43d3.5",
+    "43d3.6"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": ""
+  },
+  {
+   "g": [
+    "43d4.5",
+    "43d4.6",
+    "43d4.7",
+    "43d4.8"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐκ τούτων 'from these'."
+  },
+  {
+   "g": [
+    "43d5.6",
+    "43d5.7"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "εἰς αὔριον 'on the morrow'."
+  },
+  {
+   "g": [
+    "43d5.9",
+    "43d6.0"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; the translator has no \"O\"."
+  },
+  {
+   "g": [
+    "43d7.1",
+    "43d7.2"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; the translator has no \"O\"."
+  },
+  {
+   "g": [
+    "43d7.3",
+    "43d7.4"
+   ],
+   "kind": "idiom",
+   "lit": [],
+   "loose": [
+    328,
+    330
+   ],
+   "sup": [],
+   "why": "τύχῃ ἀγαθῇ 'with good fortune', a formula; the translator makes it a wish, \"be … us\"."
+  },
+  {
+   "g": [
+    "44a3.1",
+    "44a3.2",
+    "44a3.3"
+   ],
+   "kind": "cl-temporal",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ᾗ ἂν ἔλθῃ 'on which (day) it comes'."
+  },
+  {
+   "g": [
+    "44a4.1",
+    "44a4.2",
+    "44a4.3"
+   ],
+   "kind": "prt-combination",
+   "lit": [],
+   "loose": [
+    377
+   ],
+   "sup": [],
+   "why": "γέ τοι δή 'yes, so at least' agrees with a reservation; the translator gives \"So\"."
+  },
+  {
+   "g": [
+    "44a4.4",
+    "44a4.5",
+    "44a4.6"
+   ],
+   "kind": "art-subst-adj",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "οἱ τούτων κύριοι 'those in authority over these things'."
+  },
+  {
+   "g": [
+    "44a5.2",
+    "44a5.3",
+    "44a5.4"
+   ],
+   "kind": "idiom",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τῆς ἐπιούσης ἡμέρας 'on the coming day' (genitive of time); it is still before dawn, so the translator gives \"today\"."
+  },
+  {
+   "g": [
+    "44a6.5",
+    "44a6.6",
+    "44a6.7"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἔκ τινος ἐνυπνίου 'from a dream'."
+  },
+  {
+   "g": [
+    "44a7.2",
+    "44a7.3",
+    "44a7.4"
+   ],
+   "kind": "pron-dem-attr",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": ""
+  },
+  {
+   "g": [
+    "44a7.7",
+    "44a8.0",
+    "44a8.1"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐν καιρῷ τινι 'at a fitting time'."
+  },
+  {
+   "g": [
+    "44a9.1",
+    "44a9.2"
+   ],
+   "kind": "prt-combination",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δὲ δή 'and just' presses the question; untranslated."
+  },
+  {
+   "g": [
+    "44b1.7",
+    "44b1.8"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; the translator has no \"O\"."
+  },
+  {
+   "g": [
+    "44b2.0",
+    "44b2.2"
+   ],
+   "kind": "dat-time",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἤματι τριτάτῳ 'on the third day', dative of time."
+  },
+  {
+   "g": [
+    "44b2.1",
+    "44b2.5"
+   ],
+   "kind": "an-potential",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "κεν (epic ἄν) with the optative ἵκοιο 'thou wouldst come'."
+  },
+  {
+   "g": [
+    "44b3.3",
+    "44b3.4"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; the translator has no \"O\"."
+  },
+  {
+   "g": [
+    "44b4.1",
+    "44b4.2"
+   ],
+   "kind": "prt-combination",
+   "lit": [
+    467
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "μὲν οὖν 'nay rather', correcting the last speaker (Smyth 2901c): \"No\"."
+  },
+  {
+   "g": [
+    "44b4.7",
+    "44b4.8"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; the translator has no \"O\"."
+  }
+ ],
+ "free": [
+  {
+   "e": [
+    230
+   ],
+   "why": "\"though\" marks the contrast; no Greek word."
+  }
+ ]
+}

@@ -32,8 +32,8 @@ CUTS = {
 }
 
 
-V7 = lambda cut: {"Opus v7 + judge": f"out7j-{cut}.json", "Sonnet v7": f"out7-{cut}-claude-sonnet-5-5.json",
-                  "Opus v7": f"out7-{cut}-claude-opus-5-5.json"}
+V7 = lambda cut: {"Opus v7 + judge": f"out7ja-{cut}.json", "Sonnet v7": f"out7a-{cut}-claude-sonnet-5-5.json",
+                  "Opus v7": f"out7a-{cut}-claude-opus-5-5.json"}   # articles joined with their word (join_articles.py, John 2026-12-15)
 
 
 def build(cut, files=None):
