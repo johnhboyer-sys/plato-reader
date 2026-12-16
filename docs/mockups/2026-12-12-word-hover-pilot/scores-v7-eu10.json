@@ -34,5 +34,41 @@
    "exact": 207
   },
   "phrase_english_left": 0
+ },
+ {
+  "run": "Opus v7",
+  "file": "out7-eu10-claude-opus-5-5.json",
+  "units": 285,
+  "as_saved": {
+   "lit_exact": 228,
+   "wrong_lit": 32,
+   "lit_missing": 27,
+   "exact": 221
+  },
+  "decided": {
+   "lit_exact": 267,
+   "wrong_lit": 8,
+   "lit_missing": 12,
+   "exact": 257
+  },
+  "phrase_english_left": 5
+ },
+ {
+  "run": "Sonnet v7",
+  "file": "out7-eu10-claude-sonnet-5-5.json",
+  "units": 285,
+  "as_saved": {
+   "lit_exact": 226,
+   "wrong_lit": 31,
+   "lit_missing": 29,
+   "exact": 217
+  },
+  "decided": {
+   "lit_exact": 262,
+   "wrong_lit": 8,
+   "lit_missing": 16,
+   "exact": 252
+  },
+  "phrase_english_left": 2
  }
 ]

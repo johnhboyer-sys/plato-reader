@@ -1,0 +1,430 @@
+You are the judge for a word-by-word Greek–English alignment of Plato, Euthyphro 10a1–10e8 (H. N. Fowler, 1914). An aligner marked each Greek unit's English as Literal (within the normal range of renderings a grammar lists for that form or construction, including English that spells out the form), Loose (the sense, by a rendering outside that range, including a passive made active) or Supplied (no Greek behind it, from context; always with a note). The units below were flagged for a second look. For each, decide against the construction table and the grammar, not against the other run: the other run is a second opinion and is often wrong too.
+
+Work in /home/user/plato-reader/docs/mockups/2026-12-12-word-hover-pilot/. Read the table index with `python3 -I table.py --index`, full entries with `python3 -I table.py <id>`, Smyth with `python3 -I gram.py smyth <N>`, Goodwin with `gram.py gmt <N>`, and the lexicon with `python3 -I lex.py eu10 <token id> --short` (LSJ, Middle Liddell and Ast's Lexicon Platonicum; it says which sense, if any, cites this passage). English word numbers are in brackets after each word.
+
+Meaning counts as well as grammar: English within a sense the LSJ or Ast lists for the word is Literal, figurative, special and extended senses included; Loose is the translator's own recasting. For every unit whose English is Loose because of the word's meaning (not because of voice or construction), look the word up before you keep it Loose, and say in "reason" what the entry gives (e.g. "LSJ II.1, Ast I cite Cri. 43a"). Cite an entry only if you read it with lex.py.
+
+Rules you must keep: every English word in one place only (if you move a word, say where it came from); notes in the house style (Greek bare, its meaning in single quotes, the translator's words in double quotes, sc., (Smyth N)), a short plain sentence, never a bare tag; ἆρα has no English unless the translator writes a listed phrase.
+
+Return JSON only: {"verdicts": [{"g": [<the unit's ids>], "verdict": "keep" or "fix", "lit": [...], "loose": [...], "sup": [...], "why": "...", "reason": "<table id and/or Smyth section, one line>", "sure": true or false}]}, one per unit below. For "keep", copy the unit's lists and note. Set "sure": false when the table and grammar do not settle it; a person will review those.
+
+60 flagged units of 330:
+### βέλτιον  ['10a1.2']
+Why flagged: the other run differs
+Greek: 10a1: Τάχ', ὠγαθέ, βέλτιον εἰσόμεθα. ἐννόησον γὰρ τὸ
+English: We[0] shall[1] soon[2] know[3] more[4] about[5] this[6] my[7] friend[8] Just[9] consider[10] this[11] question[12] Is[13] that[14] which[15] is[16] holy[17] loved[18]
+This run: lit [], loose [4], sup [], why "βέλτιον 'better'; the translator writes "know more"."
+Other run (by token): {"10a1.2": {"lit": [], "loose": [4], "sup": [5, 6]}}
+
+### εἰσόμεθα  ['10a1.3']
+Why flagged: the other run differs
+Greek: 10a1: Τάχ', ὠγαθέ, βέλτιον εἰσόμεθα. ἐννόησον γὰρ τὸ
+English: We[0] shall[1] soon[2] know[3] more[4] about[5] this[6] my[7] friend[8] Just[9] consider[10] this[11] question[12] Is[13] that[14] which[15] is[16] holy[17] loved[18]
+This run: lit [0, 1, 3], loose [], sup [5, 6], why "The Greek has no object for εἰσόμεθα 'we shall know'; the translator adds "about this"."
+Other run (by token): {"10a1.3": {"lit": [0, 1, 3], "loose": [], "sup": []}}
+
+### φράσαι  ['10a5.4']
+Why flagged: hard: φράζω aor imperat mid 2nd sg aor inf act aor opt act 3rd sg fut part act fem dat sg (doric)
+Greek: 10a5: Ἀλλ' ἐγὼ πειράσομαι σαφέστερον φράσαι. λέγομέν
+English: gods[36] I[37] don’t[38] know[39] what[40] you[41] mean[42] Socrates[43] Then[44] I[45] will[46] try[47] to[48] speak[49] more[50] clearly[51] We[52] speak[53] of[54] being[55] carried[56] and[57] of[58] carrying[59] of[60] being[61]
+This run: lit [48, 49], loose [], sup [], why ""
+Other run (by token): {"10a5.4": {"lit": [48, 49], "loose": [], "sup": []}}
+
+### φερόμενον  ['10a6.1']
+Why flagged: hard: φέρω pres part mp masc acc sg pres part mp neut nom/voc/acc sg
+Greek: 10a6: τι φερόμενον καὶ φέρον καὶ ἀγόμενον καὶ ἄγον καὶ
+English: mean[42] Socrates[43] Then[44] I[45] will[46] try[47] to[48] speak[49] more[50] clearly[51] We[52] speak[53] of[54] being[55] carried[56] and[57] of[58] carrying[59] of[60] being[61] led[62] and[63] of[64] leading[65] of[66] being[67] seen[68]
+This run: lit [55, 56], loose [54], sup [], why ""
+Other run (by token): {"10a6.1": {"lit": [55, 56], "loose": [54], "sup": []}}
+
+### φέρον  ['10a6.3']
+Why flagged: hard: φέρω pres part act masc voc sg pres part act neut nom/voc/acc sg imperf ind act 3rd pl (homeric ionic) imperf ind act 1st sg (homeric ionic)
+Greek: 10a6: τι φερόμενον καὶ φέρον καὶ ἀγόμενον καὶ ἄγον καὶ
+English: will[46] try[47] to[48] speak[49] more[50] clearly[51] We[52] speak[53] of[54] being[55] carried[56] and[57] of[58] carrying[59] of[60] being[61] led[62] and[63] of[64] leading[65] of[66] being[67] seen[68] and[69] of[70] seeing[71]
+This run: lit [59], loose [58], sup [], why ""
+Other run (by token): {"10a6.3": {"lit": [59], "loose": [58], "sup": []}}
+
+### ἀγόμενον  ['10a6.5']
+Why flagged: hard: ἄγω pres part mp masc acc sg pres part mp neut nom/voc/acc sg
+Greek: 10a6: τι φερόμενον καὶ φέρον καὶ ἀγόμενον καὶ ἄγον καὶ
+English: to[48] speak[49] more[50] clearly[51] We[52] speak[53] of[54] being[55] carried[56] and[57] of[58] carrying[59] of[60] being[61] led[62] and[63] of[64] leading[65] of[66] being[67] seen[68] and[69] of[70] seeing[71] and[72] you[73] understand[74]
+This run: lit [61, 62], loose [60], sup [], why ""
+Other run (by token): {"10a6.5": {"lit": [61, 62], "loose": [60], "sup": []}}
+
+### ἄγον  ['10a6.7']
+Why flagged: hard: ἄγω pres part act masc voc sg pres part act neut nom/voc/acc sg imperf ind act 3rd pl (homeric ionic) imperf ind act 1st sg (homeric ionic)
+Greek: 10a6: τι φερόμενον καὶ φέρον καὶ ἀγόμενον καὶ ἄγον καὶ
+English: We[52] speak[53] of[54] being[55] carried[56] and[57] of[58] carrying[59] of[60] being[61] led[62] and[63] of[64] leading[65] of[66] being[67] seen[68] and[69] of[70] seeing[71] and[72] you[73] understand[74] do[75] you[76] not[77]
+This run: lit [65], loose [64], sup [], why ""
+Other run (by token): {"10a6.7": {"lit": [65], "loose": [64], "sup": []}}
+
+### ὁρώμενον  ['10a7.0']
+Why flagged: hard: ὁράω pres part mid masc acc sg pres part mid neut nom/voc/acc sg pres part mp masc acc sg (epic) pres part mp neut nom/voc/acc sg (epic)
+Greek: 10a7: ὁρώμενον καὶ ὁρῶν καὶ πάντα τὰ τοιαῦτα μανθάνεις ὅτι
+English: of[54] being[55] carried[56] and[57] of[58] carrying[59] of[60] being[61] led[62] and[63] of[64] leading[65] of[66] being[67] seen[68] and[69] of[70] seeing[71] and[72] you[73] understand[74] do[75] you[76] not[77] that[78] in[79] all[80]
+This run: lit [67, 68], loose [66], sup [], why ""
+Other run (by token): {"10a7.0": {"lit": [67, 68], "loose": [66], "sup": []}}
+
+### ὁρῶν  ['10a7.2']
+Why flagged: hard: ὁράω pres part act masc nom sg (attic epic ionic) pres part act masc nom sg (attic epic doric ionic) pres part act masc voc sg (epic) pres part act neut nom/voc/acc sg (epic)
+Greek: 10a7: ὁρώμενον καὶ ὁρῶν καὶ πάντα τὰ τοιαῦτα μανθάνεις ὅτι
+English: of[58] carrying[59] of[60] being[61] led[62] and[63] of[64] leading[65] of[66] being[67] seen[68] and[69] of[70] seeing[71] and[72] you[73] understand[74] do[75] you[76] not[77] that[78] in[79] all[80] such[81] expressions[82] the[83]
+This run: lit [71], loose [70], sup [], why ""
+Other run (by token): {"10a7.2": {"lit": [71], "loose": [70], "sup": []}}
+
+### τὰ τοιαῦτα  ['10a7.5', '10a7.6']
+Why flagged: aligner unsure; the other run differs
+Greek: 10a7: ὁρώμενον καὶ ὁρῶν καὶ πάντα τὰ τοιαῦτα μανθάνεις ὅτι
+English: being[67] seen[68] and[69] of[70] seeing[71] and[72] you[73] understand[74] do[75] you[76] not[77] that[78] in[79] all[80] such[81] expressions[82] the[83] two[84] parts[85] differ[86] one[87] from[88] the[89] other[90] in[91] meaning[92] and[93] how[94]
+This run: lit [81], loose [79], sup [82], why "τὰ τοιαῦτα 'such things' has no noun; the translator adds "expressions". The phrase is the object of μανθάνεις, anticipating the subject of the ὅτι clause (Smyth 2182), and "in" recasts that construction."
+Other run (by token): {"10a7.5": {"lit": [81], "loose": [], "sup": [82]}, "10a7.6": {"lit": [81], "loose": [], "sup": [82]}}
+
+### μανθάνεις  ['10a7.7']
+Why flagged: the other run differs
+Greek: 10a7: ὁρώμενον καὶ ὁρῶν καὶ πάντα τὰ τοιαῦτα μανθάνεις ὅτι
+English: being[61] led[62] and[63] of[64] leading[65] of[66] being[67] seen[68] and[69] of[70] seeing[71] and[72] you[73] understand[74] do[75] you[76] not[77] that[78] in[79] all[80] such[81] expressions[82] the[83] two[84] parts[85] differ[86] one[87] from[88] the[89]
+This run: lit [73, 74], loose [], sup [75, 76, 77], why "The translator adds the tag "do you not?"; the Greek is a plain question."
+Other run (by token): {"10a7.7": {"lit": [73, 74], "loose": [], "sup": []}}
+
+### ἕτερα ἐστὶ  ['10a8.0', '10a8.2']
+Why flagged: aligner unsure; the other run differs
+Greek: 10a8: ἕτερα ἀλλήλων ἐστὶ καὶ ᾗ ἕτερα;
+English: seeing[71] and[72] you[73] understand[74] do[75] you[76] not[77] that[78] in[79] all[80] such[81] expressions[82] the[83] two[84] parts[85] differ[86] one[87] from[88] the[89] other[90] in[91] meaning[92] and[93] how[94] they[95] differ[96] I[97] think[98] I[99] understand[100] Then[101] too[102] we[103] conceive[104]
+This run: lit [], loose [86], sup [83, 84, 85, 91, 92], why "ἕτερα ἐστί 'are different' is rendered by the verb "differ". The translator supplies the subject "the two parts" and adds "in meaning" to say how they differ."
+Other run (by token): {"10a8.0": {"lit": [], "loose": [86], "sup": [83, 84, 85, 91, 92]}, "10a8.2": {"lit": [], "loose": [], "sup": []}}
+
+### ἕτερα  ['10a8.5']
+Why flagged: the other run differs
+Greek: 10a8: ἕτερα ἀλλήλων ἐστὶ καὶ ᾗ ἕτερα;
+English: the[83] two[84] parts[85] differ[86] one[87] from[88] the[89] other[90] in[91] meaning[92] and[93] how[94] they[95] differ[96] I[97] think[98] I[99] understand[100] Then[101] too[102] we[103] conceive[104] of[105] a[106] thing[107] being[108]
+This run: lit [], loose [96], sup [95], why "ᾗ ἕτερα 'in what way different' has no verb (sc. ἐστί); the translator adds "they" and turns the adjective into "differ"."
+Other run (by token): {"10a8.5": {"lit": [], "loose": [95, 96], "sup": []}}
+
+### μανθάνειν  ['10a9.3']
+Why flagged: hard: μανθάνω pres inf act (attic epic)
+Greek: 10a9: Ἔγωγέ μοι δοκῶ μανθάνειν.
+English: one[87] from[88] the[89] other[90] in[91] meaning[92] and[93] how[94] they[95] differ[96] I[97] think[98] I[99] understand[100] Then[101] too[102] we[103] conceive[104] of[105] a[106] thing[107] being[108] loved[109] and[110] of[111] a[112]
+This run: lit [99, 100], loose [], sup [], why ""
+Other run (by token): {"10a9.3": {"lit": [99, 100], "loose": [], "sup": []}}
+
+### φιλούμενόν  ['10a10.2']
+Why flagged: hard: φιλέω pres part mp masc acc sg (attic epic doric) pres part mp neut nom/voc/acc sg (attic epic doric)
+Greek: 10a10: Οὐκοῦν καὶ φιλούμενόν τί ἐστιν καὶ τούτου ἕτερον
+English: differ[96] I[97] think[98] I[99] understand[100] Then[101] too[102] we[103] conceive[104] of[105] a[106] thing[107] being[108] loved[109] and[110] of[111] a[112] thing[113] loving[114] and[115] the[116] two[117] are[118] different[119] Of[120] course[121]
+This run: lit [108, 109], loose [], sup [], why ""
+Other run (by token): {"10a10.2": {"lit": [108, 109], "loose": [], "sup": []}}
+
+### ἐστιν  ['10a10.4']
+Why flagged: aligner unsure
+Greek: 10a10: Οὐκοῦν καὶ φιλούμενόν τί ἐστιν καὶ τούτου ἕτερον
+English: in[91] meaning[92] and[93] how[94] they[95] differ[96] I[97] think[98] I[99] understand[100] Then[101] too[102] we[103] conceive[104] of[105] a[106] thing[107] being[108] loved[109] and[110] of[111] a[112] thing[113] loving[114] and[115] the[116] two[117]
+This run: lit [], loose [103, 104, 105], sup [], why "ἐστιν 'there is' (something loved); the translator recasts it as "we conceive of"."
+Other run (by token): {"10a10.4": {"lit": [], "loose": [103, 104, 105], "sup": []}}
+
+### καὶ  ['10a10.5']
+Why flagged: the other run differs
+Greek: 10a10: Οὐκοῦν καὶ φιλούμενόν τί ἐστιν καὶ τούτου ἕτερον
+English: think[98] I[99] understand[100] Then[101] too[102] we[103] conceive[104] of[105] a[106] thing[107] being[108] loved[109] and[110] of[111] a[112] thing[113] loving[114] and[115] the[116] two[117] are[118] different[119] Of[120] course[121] Now[122] tell[123] me[124] is[125] a[126] thing[127]
+This run: lit [110], loose [], sup [], why ""
+Other run (by token): {"10a10.5": {"lit": [115], "loose": [], "sup": []}}
+
+### τούτου  ['10a10.6']
+Why flagged: aligner unsure; the other run differs
+Greek: 10a10: Οὐκοῦν καὶ φιλούμενόν τί ἐστιν καὶ τούτου ἕτερον
+English: conceive[104] of[105] a[106] thing[107] being[108] loved[109] and[110] of[111] a[112] thing[113] loving[114] and[115] the[116] two[117] are[118] different[119] Of[120] course[121] Now[122] tell[123] me[124] is[125] a[126] thing[127] which[128] is[129]
+This run: lit [], loose [], sup [], why "τούτου 'from this' refers to the thing loved; the English folds it into "the two are different"."
+Other run (by token): {"10a10.6": {"lit": [], "loose": [116, 117], "sup": []}}
+
+### ἕτερον  ['10a10.7']
+Why flagged: the other run differs
+Greek: 10a10: Οὐκοῦν καὶ φιλούμενόν τί ἐστιν καὶ τούτου ἕτερον
+English: a[106] thing[107] being[108] loved[109] and[110] of[111] a[112] thing[113] loving[114] and[115] the[116] two[117] are[118] different[119] Of[120] course[121] Now[122] tell[123] me[124] is[125] a[126] thing[127] which[128] is[129] carried[130] a[131]
+This run: lit [119], loose [], sup [], why ""
+Other run (by token): {"10a10.7": {"lit": [119], "loose": [], "sup": [118]}}
+
+### τὸ φιλοῦν  ['10a11.0', '10a11.1']
+Why flagged: hard: φιλέω pres part act masc voc sg (attic epic doric) pres part act neut nom/voc/acc sg (attic epic doric); the other run differs
+Greek: 10a11: τὸ φιλοῦν;
+English: think[98] I[99] understand[100] Then[101] too[102] we[103] conceive[104] of[105] a[106] thing[107] being[108] loved[109] and[110] of[111] a[112] thing[113] loving[114] and[115] the[116] two[117] are[118] different[119] Of[120] course[121] Now[122] tell[123] me[124] is[125] a[126]
+This run: lit [112, 113, 114], loose [111], sup [], why ""of" before "a thing loving" follows "we conceive of", which recasts ἐστιν."
+Other run (by token): {"10a11.0": {"lit": [112, 113, 114], "loose": [], "sup": [110, 111]}, "10a11.1": {"lit": [112, 113, 114], "loose": [], "sup": [110, 111]}}
+
+### τὸ φερόμενον  ['10b1.4', '10b1.5']
+Why flagged: hard: φέρω pres part mp masc acc sg pres part mp neut nom/voc/acc sg
+Greek: 10b1: Λέγε δή μοι, πότερον τὸ φερόμενον διότι φέρεται
+English: loving[114] and[115] the[116] two[117] are[118] different[119] Of[120] course[121] Now[122] tell[123] me[124] is[125] a[126] thing[127] which[128] is[129] carried[130] a[131] carried[132] thing[133] because[134] one[135] carries[136] it[137] or[138] for[139] some[140] other[141] reason[142]
+This run: lit [126, 127, 128, 129, 130], loose [], sup [], why ""
+Other run (by token): {"10b1.4": {"lit": [126, 127, 128, 129, 130], "loose": [], "sup": []}, "10b1.5": {"lit": [126, 127, 128, 129, 130], "loose": [], "sup": []}}
+
+### φερόμενόν  ['10b2.0']
+Why flagged: hard: φέρω pres part mp masc acc sg pres part mp neut nom/voc/acc sg
+Greek: 10b2: φερόμενόν ἐστιν, ἢ δι' ἄλλο τι;
+English: different[119] Of[120] course[121] Now[122] tell[123] me[124] is[125] a[126] thing[127] which[128] is[129] carried[130] a[131] carried[132] thing[133] because[134] one[135] carries[136] it[137] or[138] for[139] some[140] other[141] reason[142] No[143] for[144] that[145]
+This run: lit [131, 132, 133], loose [], sup [], why ""
+Other run (by token): {"10b2.0": {"lit": [131, 132, 133], "loose": [], "sup": []}}
+
+### τὸ ἀγόμενον  ['10b4.1', '10b4.2']
+Why flagged: hard: ἄγω pres part mp masc acc sg pres part mp neut nom/voc/acc sg
+Greek: 10b4: Καὶ τὸ ἀγόμενον δὴ διότι ἄγεται, καὶ τὸ ὁρώμενον
+English: carries[136] it[137] or[138] for[139] some[140] other[141] reason[142] No[143] for[144] that[145] reason[146] And[147] a[148] thing[149] which[150] is[151] led[152] is[153] led[154] because[155] one[156] leads[157] it[158] and[159] a[160] thing[161] which[162] is[163] seen[164] is[165] so[166]
+This run: lit [148, 149, 150, 151, 152], loose [], sup [153, 154], why "The Greek leaves the verb understood (sc. ἀγόμενόν ἐστιν); the translator writes "is led"."
+Other run (by token): {"10b4.1": {"lit": [148, 149, 150, 151, 152], "loose": [], "sup": [153, 154]}, "10b4.2": {"lit": [148, 149, 150, 151, 152], "loose": [], "sup": [153, 154]}}
+
+### τὸ ὁρώμενον  ['10b4.7', '10b4.8']
+Why flagged: hard: ὁράω pres part mid masc acc sg pres part mid neut nom/voc/acc sg pres part mp masc acc sg (epic) pres part mp neut nom/voc/acc sg (epic)
+Greek: 10b4: Καὶ τὸ ἀγόμενον δὴ διότι ἄγεται, καὶ τὸ ὁρώμενον
+English: a[148] thing[149] which[150] is[151] led[152] is[153] led[154] because[155] one[156] leads[157] it[158] and[159] a[160] thing[161] which[162] is[163] seen[164] is[165] so[166] because[167] one[168] sees[169] it[170] Certainly[171] Then[172] one[173] does[174] not[175] see[176] it[177] because[178]
+This run: lit [160, 161, 162, 163, 164], loose [], sup [165, 166], why "The Greek leaves the verb understood (sc. ὁρώμενόν ἐστιν); the translator writes "is so"."
+Other run (by token): {"10b4.7": {"lit": [160, 161, 162, 163, 164], "loose": [], "sup": [165, 166]}, "10b4.8": {"lit": [160, 161, 162, 163, 164], "loose": [], "sup": [165, 166]}}
+
+### ὁρώμενόν  ['10b7.3']
+Why flagged: hard: ὁράω pres part mid masc acc sg pres part mid neut nom/voc/acc sg pres part mp masc acc sg (epic) pres part mp neut nom/voc/acc sg (epic)
+Greek: 10b7: Οὐκ ἄρα διότι ὁρώμενόν γέ ἐστιν, διὰ τοῦτο ὁρᾶται,
+English: one[168] sees[169] it[170] Certainly[171] Then[172] one[173] does[174] not[175] see[176] it[177] because[178] its[179] a[180] seen[181] thing[182] but[183] on[184] the[185] contrary[186] it[187] is[188] a[189] seen[190] thing[191] because[192] one[193] sees[194]
+This run: lit [180, 181, 182], loose [], sup [], why ""
+Other run (by token): {"10b7.3": {"lit": [180, 181, 182], "loose": [], "sup": []}}
+
+### ὁρώμενον  ['10b8.7']
+Why flagged: hard: ὁράω pres part mid masc acc sg pres part mid neut nom/voc/acc sg pres part mp masc acc sg (epic) pres part mp neut nom/voc/acc sg (epic)
+Greek: 10b8: ἀλλὰ τὸ ἐναντίον διότι ὁρᾶται, διὰ τοῦτο ὁρώμενον· οὐδὲ
+English: not[175] see[176] it[177] because[178] its[179] a[180] seen[181] thing[182] but[183] on[184] the[185] contrary[186] it[187] is[188] a[189] seen[190] thing[191] because[192] one[193] sees[194] it[195] and[196] one[197] does[198] not[199] lead[200] it[201] because[202] it[203]
+This run: lit [189, 190, 191], loose [], sup [187, 188], why "The Greek has no verb here (sc. ἐστιν); the translator writes "it is"."
+Other run (by token): {"10b8.7": {"lit": [189, 190, 191], "loose": [], "sup": [187, 188]}}
+
+### ἀγόμενόν  ['10b9.1']
+Why flagged: hard: ἄγω pres part mp masc acc sg pres part mp neut nom/voc/acc sg
+Greek: 10b9: διότι ἀγόμενόν ἐστιν, διὰ τοῦτο ἄγεται, ἀλλὰ διότι ἄγεται,
+English: one[193] sees[194] it[195] and[196] one[197] does[198] not[199] lead[200] it[201] because[202] it[203] is[204] a[205] led[206] thing[207] but[208] it[209] is[210] a[211] led[212] thing[213] because[214] one[215] leads[216] it[217] and[218] one[219]
+This run: lit [205, 206, 207], loose [], sup [], why ""
+Other run (by token): {"10b9.1": {"lit": [205, 206, 207], "loose": [], "sup": []}}
+
+### ἀγόμενον  ['10b10.2']
+Why flagged: hard: ἄγω pres part mp masc acc sg pres part mp neut nom/voc/acc sg
+Greek: 10b10: διὰ τοῦτο ἀγόμενον· οὐδὲ διότι φερόμενον φέρεται, ἀλλὰ
+English: one[197] does[198] not[199] lead[200] it[201] because[202] it[203] is[204] a[205] led[206] thing[207] but[208] it[209] is[210] a[211] led[212] thing[213] because[214] one[215] leads[216] it[217] and[218] one[219] does[220] not[221] carry[222] it[223] because[224] it[225]
+This run: lit [211, 212, 213], loose [], sup [209, 210], why "The Greek has no verb here (sc. ἐστιν); the translator writes "it is"."
+Other run (by token): {"10b10.2": {"lit": [211, 212, 213], "loose": [], "sup": [209, 210]}}
+
+### φερόμενον  ['10b10.5']
+Why flagged: hard: φέρω pres part mp masc acc sg pres part mp neut nom/voc/acc sg
+Greek: 10b10: διὰ τοῦτο ἀγόμενον· οὐδὲ διότι φερόμενον φέρεται, ἀλλὰ
+English: thing[213] because[214] one[215] leads[216] it[217] and[218] one[219] does[220] not[221] carry[222] it[223] because[224] it[225] is[226] a[227] carried[228] thing[229] but[230] it[231] is[232] a[233] carried[234] thing[235] because[236] one[237] carries[238] it[239] Is[240] it[241]
+This run: lit [227, 228, 229], loose [], sup [225, 226], why "The Greek has no verb here (sc. ἐστιν); the translator writes "it is"."
+Other run (by token): {"10b10.5": {"lit": [227, 228, 229], "loose": [], "sup": [225, 226]}}
+
+### φερόμενον  ['10b11.2']
+Why flagged: hard: φέρω pres part mp masc acc sg pres part mp neut nom/voc/acc sg
+Greek: 10b11: διότι φέρεται φερόμενον. ἆρα κατάδηλον, ὦ Εὐθύφρων, ὃ
+English: one[219] does[220] not[221] carry[222] it[223] because[224] it[225] is[226] a[227] carried[228] thing[229] but[230] it[231] is[232] a[233] carried[234] thing[235] because[236] one[237] carries[238] it[239] Is[240] it[241] clear[242] Euthyphro[243] what[244] I[245] am[246] trying[247]
+This run: lit [233, 234, 235], loose [], sup [231, 232], why "The Greek has no verb here (sc. ἐστιν); the translator writes "it is"."
+Other run (by token): {"10b11.2": {"lit": [233, 234, 235], "loose": [], "sup": [231, 232]}}
+
+### λέγειν  ['10c1.1']
+Why flagged: hard: λέγω pres inf act (attic epic)
+Greek: 10c1: βούλομαι λέγειν; βούλομαι δὲ τόδε, ὅτι εἴ τι γίγνεται ἤ τι
+English: because[236] one[237] carries[238] it[239] Is[240] it[241] clear[242] Euthyphro[243] what[244] I[245] am[246] trying[247] to[248] say[249] I[250] am[251] trying[252] to[253] say[254] this[255] that[256] if[257] anything[258] becomes[259] or[260] undergoes[261]
+This run: lit [248, 249], loose [], sup [], why ""
+Other run (by token): {"10c1.1": {"lit": [248, 249], "loose": [], "sup": []}}
+
+### γιγνόμενόν  ['10c2.3']
+Why flagged: hard: γίγνομαι pres part mp masc acc sg pres part mp neut nom/voc/acc sg
+Greek: 10c2: πάσχει, οὐχ ὅτι γιγνόμενόν ἐστι γίγνεται, ἀλλ' ὅτι γίγνεται
+English: if[257] anything[258] becomes[259] or[260] undergoes[261] it[262] does[263] not[264] become[265] because[266] it[267] is[268] in[269] a[270] state[271] of[272] becoming[273] but[274] it[275] is[276] in[277] a[278] state[279] of[280] becoming[281] because[282] it[283] becomes[284] and[285]
+This run: lit [273], loose [269, 270, 271, 272], sup [], why "γιγνόμενόν ἐστι 'it is becoming'; the translator writes "in a state of becoming"."
+Other run (by token): {"10c2.3": {"lit": [273], "loose": [269, 270, 271, 272], "sup": []}}
+
+### γιγνόμενόν  ['10c3.0']
+Why flagged: hard: γίγνομαι pres part mp masc acc sg pres part mp neut nom/voc/acc sg
+Greek: 10c3: γιγνόμενόν ἐστιν· οὐδ' ὅτι πάσχον ἐστὶ πάσχει, ἀλλ' ὅτι
+English: become[265] because[266] it[267] is[268] in[269] a[270] state[271] of[272] becoming[273] but[274] it[275] is[276] in[277] a[278] state[279] of[280] becoming[281] because[282] it[283] becomes[284] and[285] it[286] does[287] not[288] undergo[289] because[290] it[291] is[292] a[293]
+This run: lit [281], loose [277, 278, 279, 280], sup [], why "γιγνόμενόν ἐστιν 'it is becoming'; the translator writes "in a state of becoming"."
+Other run (by token): {"10c3.0": {"lit": [281], "loose": [277, 278, 279, 280], "sup": []}}
+
+### πάσχον  ['10c3.4']
+Why flagged: hard: πάσχω pres part act masc voc sg pres part act neut nom/voc/acc sg imperf ind act 3rd pl (homeric ionic) imperf ind act 1st sg (homeric ionic)
+Greek: 10c3: γιγνόμενόν ἐστιν· οὐδ' ὅτι πάσχον ἐστὶ πάσχει, ἀλλ' ὅτι
+English: becoming[281] because[282] it[283] becomes[284] and[285] it[286] does[287] not[288] undergo[289] because[290] it[291] is[292] a[293] thing[294] which[295] undergoes[296] but[297] because[298] it[299] undergoes[300] it[301] is[302] a[303] thing[304] which[305] undergoes[306] or[307] do[308]
+This run: lit [293, 294, 295, 296], loose [], sup [], why ""
+Other run (by token): {"10c3.4": {"lit": [293, 294, 295, 296], "loose": [], "sup": []}}
+
+### πάσχον  ['10c4.1']
+Why flagged: hard: πάσχω pres part act masc voc sg pres part act neut nom/voc/acc sg imperf ind act 3rd pl (homeric ionic) imperf ind act 1st sg (homeric ionic)
+Greek: 10c4: πάσχει πάσχον ἐστίν· ἢ οὐ συγχωρεῖς οὕτω;
+English: it[291] is[292] a[293] thing[294] which[295] undergoes[296] but[297] because[298] it[299] undergoes[300] it[301] is[302] a[303] thing[304] which[305] undergoes[306] or[307] do[308] you[309] not[310] agree[311] to[312] this[313] I[314] agree[315] Is[316] not[317] that[318]
+This run: lit [303, 304, 305, 306], loose [], sup [], why ""
+Other run (by token): {"10c4.1": {"lit": [303, 304, 305, 306], "loose": [], "sup": []}}
+
+### τὸ φιλούμενον  ['10c6.2', '10c6.3']
+Why flagged: hard: φιλέω pres part mp masc acc sg (attic epic doric) pres part mp neut nom/voc/acc sg (attic epic doric)
+Greek: 10c6: Οὐκοῦν καὶ τὸ φιλούμενον ἢ γιγνόμενόν τί ἐστιν ἢ
+English: undergoes[306] or[307] do[308] you[309] not[310] agree[311] to[312] this[313] I[314] agree[315] Is[316] not[317] that[318] which[319] is[320] beloved[321] a[322] thing[323] which[324] is[325] either[326] becoming[327] or[328] undergoing[329] something[330] Certainly[331] And[332] is[333]
+This run: lit [318, 319, 320, 321], loose [], sup [], why ""
+Other run (by token): {"10c6.2": {"lit": [318, 319, 320, 321], "loose": [], "sup": []}, "10c6.3": {"lit": [318, 319, 320, 321], "loose": [], "sup": []}}
+
+### γιγνόμενόν  ['10c6.5']
+Why flagged: hard: γίγνομαι pres part mp masc acc sg pres part mp neut nom/voc/acc sg
+Greek: 10c6: Οὐκοῦν καὶ τὸ φιλούμενον ἢ γιγνόμενόν τί ἐστιν ἢ
+English: to[312] this[313] I[314] agree[315] Is[316] not[317] that[318] which[319] is[320] beloved[321] a[322] thing[323] which[324] is[325] either[326] becoming[327] or[328] undergoing[329] something[330] Certainly[331] And[332] is[333] this[334] case[335] like[336] the[337] former[338] ones[339]
+This run: lit [324, 325, 327], loose [], sup [], why ""
+Other run (by token): {"10c6.5": {"lit": [324, 325, 327], "loose": [], "sup": []}}
+
+### πάσχον  ['10c7.0']
+Why flagged: hard: πάσχω pres part act masc voc sg pres part act neut nom/voc/acc sg imperf ind act 3rd pl (homeric ionic) imperf ind act 1st sg (homeric ionic)
+Greek: 10c7: πάσχον τι ὑπό του;
+English: not[317] that[318] which[319] is[320] beloved[321] a[322] thing[323] which[324] is[325] either[326] becoming[327] or[328] undergoing[329] something[330] Certainly[331] And[332] is[333] this[334] case[335] like[336] the[337] former[338] ones[339] those[340] who[341]
+This run: lit [329], loose [], sup [], why ""
+Other run (by token): {"10c7.0": {"lit": [329], "loose": [], "sup": []}}
+
+### φιλούμενόν  ['10c10.1']
+Why flagged: hard: φιλέω pres part mp masc acc sg (attic epic doric) pres part mp neut nom/voc/acc sg (attic epic doric)
+Greek: 10c10: ὅτι φιλούμενόν ἐστιν φιλεῖται ὑπὸ ὧν φιλεῖται, ἀλλ' ὅτι
+English: ones[339] those[340] who[341] love[342] it[343] do[344] not[345] love[346] it[347] because[348] it[349] is[350] a[351] beloved[352] thing[353] but[354] it[355] is[356] a[357] beloved[358] thing[359] because[360] they[361] love[362] it[363] Obviously[364] Now[365]
+This run: lit [351, 352, 353], loose [], sup [], why ""
+Other run (by token): {"10c10.1": {"lit": [351, 352, 353], "loose": [], "sup": []}}
+
+### ὑπὸ  ['10c10.4']
+Why flagged: the other run differs
+Greek: 10c10: ὅτι φιλούμενόν ἐστιν φιλεῖται ὑπὸ ὧν φιλεῖται, ἀλλ' ὅτι
+English: or[328] undergoing[329] something[330] Certainly[331] And[332] is[333] this[334] case[335] like[336] the[337] former[338] ones[339] those[340] who[341] love[342] it[343] do[344] not[345] love[346] it[347] because[348] it[349] is[350] a[351] beloved[352]
+This run: lit [], loose [340], sup [], why ""
+Other run (by token): {"10c10.4": {"lit": [], "loose": [], "sup": []}}
+
+### ὧν  ['10c10.5']
+Why flagged: the other run differs
+Greek: 10c10: ὅτι φιλούμενόν ἐστιν φιλεῖται ὑπὸ ὧν φιλεῖται, ἀλλ' ὅτι
+English: or[328] undergoing[329] something[330] Certainly[331] And[332] is[333] this[334] case[335] like[336] the[337] former[338] ones[339] those[340] who[341] love[342] it[343] do[344] not[345] love[346] it[347] because[348] it[349] is[350] a[351] beloved[352] thing[353]
+This run: lit [], loose [341], sup [], why ""
+Other run (by token): {"10c10.5": {"lit": [], "loose": [340, 341], "sup": []}}
+
+### φιλούμενον  ['10c11.1']
+Why flagged: hard: φιλέω pres part mp masc acc sg (attic epic doric) pres part mp neut nom/voc/acc sg (attic epic doric)
+Greek: 10c11: φιλεῖται φιλούμενον;
+English: it[343] do[344] not[345] love[346] it[347] because[348] it[349] is[350] a[351] beloved[352] thing[353] but[354] it[355] is[356] a[357] beloved[358] thing[359] because[360] they[361] love[362] it[363] Obviously[364] Now[365] what[366] do[367] you[368] say[369] about[370] that[371]
+This run: lit [357, 358, 359], loose [], sup [355, 356], why "The Greek has no verb here (sc. ἐστιν); the translator writes "it is"."
+Other run (by token): {"10c11.1": {"lit": [357, 358, 359], "loose": [], "sup": [355, 356]}}
+
+### ὡς  ['10d2.6']
+Why flagged: the other run differs
+Greek: 10d2: ἄλλο τι φιλεῖται ὑπὸ θεῶν πάντων, ὡς ὁ σὸς λόγος;
+English: holy[374] Euthyphro[375] It[376] is[377] loved[378] by[379] all[380] the[381] gods[382] is[383] it[384] not[385] according[386] to[387] what[388] you[389] said[390] Yes[391] For[392] this[393] reason[394] because[395] it[396] is[397] holy[398] or[399]
+This run: lit [386, 387], loose [], sup [], why ""
+Other run (by token): {"10d2.6": {"lit": [], "loose": [386, 387], "sup": []}}
+
+### θεῶν  ['10d9.7']
+Why flagged: the other run differs
+Greek: 10d9: Ἀλλὰ μὲν δὴ διότι γε φιλεῖται ὑπὸ θεῶν φιλούμενόν
+English: to[429] the[430] gods[431] is[432] dear[433] to[434] them[435] and[436] beloved[437] by[438] them[439] because[440] they[441] love[442] it[443] Of[444] course[445] Then[446] that[447] which[448] is[449] dear[450] to[451] the[452] gods[453]
+This run: lit [], loose [441], sup [], why ""
+Other run (by token): {"10d9.7": {"lit": [], "loose": [], "sup": []}}
+
+### φιλούμενόν  ['10d9.8']
+Why flagged: hard: φιλέω pres part mp masc acc sg (attic epic doric) pres part mp neut nom/voc/acc sg (attic epic doric)
+Greek: 10d9: Ἀλλὰ μὲν δὴ διότι γε φιλεῖται ὑπὸ θεῶν φιλούμενόν
+English: that[425] which[426] is[427] dear[428] to[429] the[430] gods[431] is[432] dear[433] to[434] them[435] and[436] beloved[437] by[438] them[439] because[440] they[441] love[442] it[443] Of[444] course[445] Then[446] that[447] which[448] is[449] dear[450] to[451]
+This run: lit [437], loose [], sup [438, 439], why "φιλούμενον 'loved' has no agent of its own; the translator adds "by them"."
+Other run (by token): {"10d9.8": {"lit": [437], "loose": [], "sup": [438, 439]}}
+
+### ἐστι  ['10d10.0']
+Why flagged: aligner unsure
+Greek: 10d10: ἐστι καὶ θεοφιλές.
+English: is[413] holy[414] not[415] holy[416] because[417] it[418] is[419] loved[420] I[421] think[422] so[423] But[424] that[425] which[426] is[427] dear[428] to[429] the[430] gods[431] is[432] dear[433] to[434] them[435] and[436] beloved[437] by[438] them[439] because[440] they[441] love[442] it[443] Of[444]
+This run: lit [432], loose [], sup [425, 426, 427, 428, 429, 430, 431], why "The Greek leaves the subject understood (whatever the gods love); the translator supplies "that which is dear to the gods"."
+Other run (by token): {"10d10.0": {"lit": [432], "loose": [], "sup": [425, 426, 427, 428, 429, 430, 431]}}
+
+### ὅσιόν θεοφιλές  ['10d12.4', '10d13.2']
+Why flagged: aligner unsure; the other run differs
+Greek: 10d12: Οὐκ ἄρα τὸ θεοφιλὲς ὅσιόν ἐστιν, ὦ Εὐθύφρων, οὐδὲ / 10d13: τὸ ὅσιον θεοφιλές, ὡς σὺ λέγεις, ἀλλ' ἕτερον τοῦτο τούτου.
+English: is[449] dear[450] to[451] the[452] gods[453] and[454] that[455] which[456] is[457] holy[458] are[459] not[460] identical[461] but[462] differ[463] one[464] from[465] the[466] other[467] How[468] so[469] Socrates[470] Because[471] we[472] are[473]
+This run: lit [], loose [461], sup [], why "The two predicates ὅσιον 'holy' and θεοφιλές 'dear to the gods' are paraphrased by the single word "identical"."
+Other run (by token): {"10d12.4": {"lit": [], "loose": [461], "sup": []}, "10d13.2": {"lit": [], "loose": [], "sup": []}}
+
+### ἐστιν  ['10d12.5']
+Why flagged: the other run differs
+Greek: 10d12: Οὐκ ἄρα τὸ θεοφιλὲς ὅσιόν ἐστιν, ὦ Εὐθύφρων, οὐδὲ
+English: that[447] which[448] is[449] dear[450] to[451] the[452] gods[453] and[454] that[455] which[456] is[457] holy[458] are[459] not[460] identical[461] but[462] differ[463] one[464] from[465] the[466] other[467] How[468] so[469] Socrates[470] Because[471]
+This run: lit [459], loose [], sup [], why ""
+Other run (by token): {"10d12.5": {"lit": [], "loose": [459], "sup": []}}
+
+### οὐδὲ  ['10d12.8']
+Why flagged: the other run differs
+Greek: 10d12: Οὐκ ἄρα τὸ θεοφιλὲς ὅσιόν ἐστιν, ὦ Εὐθύφρων, οὐδὲ
+English: love[442] it[443] Of[444] course[445] Then[446] that[447] which[448] is[449] dear[450] to[451] the[452] gods[453] and[454] that[455] which[456] is[457] holy[458] are[459] not[460] identical[461] but[462] differ[463] one[464] from[465] the[466]
+This run: lit [], loose [454], sup [], why "οὐδέ 'nor' joins the two denials; with one verb the English writes "and"."
+Other run (by token): {"10d12.8": {"lit": [454], "loose": [], "sup": []}}
+
+### δή  ['10e1.1']
+Why flagged: the other run differs
+Greek: 10e1: Πῶς δή, ὦ Σώκρατες;
+English: is[457] holy[458] are[459] not[460] identical[461] but[462] differ[463] one[464] from[465] the[466] other[467] How[468] so[469] Socrates[470] Because[471] we[472] are[473] agreed[474] that[475] the[476] holy[477] is[478] loved[479] because[480] it[481]
+This run: lit [469], loose [], sup [], why "δή 'then' with πῶς presses the question: "How so"."
+Other run (by token): {"10e1.1": {"lit": [], "loose": [469], "sup": []}}
+
+### φιλεῖσθαι  ['10e2.7']
+Why flagged: hard: φιλέω pres inf mp (attic epic)
+Greek: 10e2: Ὅτι ὁμολογοῦμεν τὸ μὲν ὅσιον διὰ τοῦτο φιλεῖσθαι,
+English: differ[463] one[464] from[465] the[466] other[467] How[468] so[469] Socrates[470] Because[471] we[472] are[473] agreed[474] that[475] the[476] holy[477] is[478] loved[479] because[480] it[481] is[482] holy[483] and[484] that[485] it[486] is[487] not[488] holy[489] because[490] it[491]
+This run: lit [475, 478, 479], loose [], sup [], why ""
+Other run (by token): {"10e2.7": {"lit": [475, 478, 479], "loose": [], "sup": []}}
+
+### ἀλλ'  ['10e3.3']
+Why flagged: the other run differs
+Greek: 10e3: ὅτι ὅσιόν ἐστιν, ἀλλ' οὐ διότι φιλεῖται ὅσιον εἶναι· ἦ γάρ;
+English: we[472] are[473] agreed[474] that[475] the[476] holy[477] is[478] loved[479] because[480] it[481] is[482] holy[483] and[484] that[485] it[486] is[487] not[488] holy[489] because[490] it[491] is[492] loved[493] are[494] we[495] not[496]
+This run: lit [484], loose [], sup [], why ""
+Other run (by token): {"10e3.3": {"lit": [], "loose": [484], "sup": []}}
+
+### εἶναι  ['10e3.8']
+Why flagged: hard: εἰμί pres inf act
+Greek: 10e3: ὅτι ὅσιόν ἐστιν, ἀλλ' οὐ διότι φιλεῖται ὅσιον εἶναι· ἦ γάρ;
+English: are[473] agreed[474] that[475] the[476] holy[477] is[478] loved[479] because[480] it[481] is[482] holy[483] and[484] that[485] it[486] is[487] not[488] holy[489] because[490] it[491] is[492] loved[493] are[494] we[495] not[496] Yes[497] But[498] we[499]
+This run: lit [485, 486, 487], loose [], sup [], why ""
+Other run (by token): {"10e3.8": {"lit": [485, 486, 487], "loose": [], "sup": []}}
+
+### θεῶν  ['10e5.7']
+Why flagged: the other run differs
+Greek: 10e5: Τὸ δέ γε θεοφιλὲς ὅτι φιλεῖται ὑπὸ θεῶν, αὐτῷ
+English: that[502] what[503] is[504] dear[505] to[506] the[507] gods[508] is[509] dear[510] to[511] them[512] because[513] they[514] love[515] it[516] that[517] is[518] by[519] reason[520] of[521] this[522] love[523] not[524] that[525] they[526]
+This run: lit [], loose [514], sup [], why ""
+Other run (by token): {"10e5.7": {"lit": [], "loose": [], "sup": []}}
+
+### αὐτῷ  ['10e5.8']
+Why flagged: the other run differs
+Greek: 10e5: Τὸ δέ γε θεοφιλὲς ὅτι φιλεῖται ὑπὸ θεῶν, αὐτῷ
+English: dear[505] to[506] the[507] gods[508] is[509] dear[510] to[511] them[512] because[513] they[514] love[515] it[516] that[517] is[518] by[519] reason[520] of[521] this[522] love[523] not[524] that[525] they[526] love[527] it[528] because[529] it[530]
+This run: lit [], loose [], sup [], why "αὐτῷ 'very' stresses τούτῳ; the English leaves it out."
+Other run (by token): {"10e5.8": {"lit": [], "loose": [], "sup": [517, 518]}}
+
+### τῷ φιλεῖσθαι  ['10e6.1', '10e6.2']
+Why flagged: hard: φιλέω pres inf mp (attic epic)
+Greek: 10e6: τούτῳ τῷ φιλεῖσθαι θεοφιλὲς εἶναι, ἀλλ' οὐχ ὅτι θεοφιλές,
+English: the[507] gods[508] is[509] dear[510] to[511] them[512] because[513] they[514] love[515] it[516] that[517] is[518] by[519] reason[520] of[521] this[522] love[523] not[524] that[525] they[526] love[527] it[528] because[529] it[530] is[531] dear[532] Very[533] true[534]
+This run: lit [519, 520, 521], loose [523], sup [], why "τῷ φιλεῖσθαι 'by being loved'; the dative gives the cause, "by reason of", and the translator turns the infinitive into the noun "love"."
+Other run (by token): {"10e6.1": {"lit": [519, 520, 521], "loose": [523], "sup": []}, "10e6.2": {"lit": [519, 520, 521], "loose": [523], "sup": []}}
+
+### εἶναι  ['10e6.4']
+Why flagged: hard: εἰμί pres inf act
+Greek: 10e6: τούτῳ τῷ φιλεῖσθαι θεοφιλὲς εἶναι, ἀλλ' οὐχ ὅτι θεοφιλές,
+English: is[487] not[488] holy[489] because[490] it[491] is[492] loved[493] are[494] we[495] not[496] Yes[497] But[498] we[499] are[500] agreed[501] that[502] what[503] is[504] dear[505] to[506] the[507] gods[508] is[509] dear[510] to[511] them[512] because[513] they[514] love[515] it[516] that[517] is[518] by[519] reason[520] of[521]
+This run: lit [502, 509], loose [], sup [499, 500, 501], why "εἶναι 'is' still depends on ὁμολογοῦμεν in the speech before; the translator repeats "we are agreed"."
+Other run (by token): {"10e6.4": {"lit": [502, 509], "loose": [], "sup": [499, 500, 501]}}
+
+### θεοφιλές  ['10e6.8']
+Why flagged: the other run differs
+Greek: 10e6: τούτῳ τῷ φιλεῖσθαι θεοφιλὲς εἶναι, ἀλλ' οὐχ ὅτι θεοφιλές,
+English: is[518] by[519] reason[520] of[521] this[522] love[523] not[524] that[525] they[526] love[527] it[528] because[529] it[530] is[531] dear[532] Very[533] true[534]
+This run: lit [532], loose [], sup [530, 531], why "θεοφιλές stands without a verb (sc. ἐστί); the translator writes "it is"."
+Other run (by token): {"10e6.8": {"lit": [530, 531, 532], "loose": [], "sup": []}}
+
+### φιλεῖσθαι  ['10e7.2']
+Why flagged: hard: φιλέω pres inf mp (attic epic); the other run differs
+Greek: 10e7: διὰ τοῦτο φιλεῖσθαι.
+English: because[513] they[514] love[515] it[516] that[517] is[518] by[519] reason[520] of[521] this[522] love[523] not[524] that[525] they[526] love[527] it[528] because[529] it[530] is[531] dear[532] Very[533] true[534]
+This run: lit [525], loose [526, 527, 528], sup [], why "φιλεῖσθαι 'is loved' is made active: "they love it"."
+Other run (by token): {"10e7.2": {"lit": [], "loose": [525, 526, 527, 528], "sup": []}}
+
+### Ἀληθῆ  ['10e8.0']
+Why flagged: the other run differs
+Greek: 10e8: Ἀληθῆ λέγεις.
+English: this[522] love[523] not[524] that[525] they[526] love[527] it[528] because[529] it[530] is[531] dear[532] Very[533] true[534]
+This run: lit [534], loose [], sup [], why ""
+Other run (by token): {"10e8.0": {"lit": [], "loose": [], "sup": []}}
