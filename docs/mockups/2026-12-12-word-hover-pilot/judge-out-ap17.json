@@ -1,0 +1,1018 @@
+{
+ "verdicts": [
+  {
+   "g": [
+    "17a1.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    0
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὅτι here is ὅ τι 'what' in an indirect question; the translator renders it \"How\".",
+   "reason": "cl-hoti: what / how for ὅ τι in an indirect question (Smyth 2668)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17a2.7",
+    "17a2.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    17,
+    18,
+    19
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "καὶ αὐτός 'I too, myself' is rendered by the phrase \"for my part\"; neither word has English of its own.",
+   "reason": "prt-kai, idiom-unit: for my part (καὶ αὐτός) Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "17a4.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    38
+   ],
+   "loose": [
+    37
+   ],
+   "sup": [],
+   "why": "ἀληθές 'true', used as a noun, is rendered \"truth\"; \"of\" comes from the translator's recasting of 'nothing true'.",
+   "reason": "adj-subst-noart; ML ἀληθής I gives τὸ ἀληθές 'the truth'; Ast lists Ap 17a under no sense",
+   "sure": false
+  },
+  {
+   "g": [
+    "17a4.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit, unit-phrase-word: the phrase's note covers ὡς ἔπος εἰπεῖν",
+   "sure": true
+  },
+  {
+   "g": [
+    "17a4.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    41,
+    42,
+    43
+   ],
+   "loose": [
+    39,
+    40
+   ],
+   "sup": [],
+   "why": "εἰρήκασιν 'they have said' takes the clause \"in what they have said\"; \"in what\" comes from recasting 'they have said nothing true'.",
+   "reason": "idiom-unit (ὡς … εἰπεῖν with οὐδέν, Loose); verb-tense for have said",
+   "sure": true
+  },
+  {
+   "g": [
+    "17a5.0"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "αὐτῶν 'of them', the accusers, has no English of its own; \"of\" goes to τῶν πολλῶν, beside \"the many\".",
+   "reason": "unit-one-word; case-gen-part ruling: 'of the many' to τῶν πολλῶν",
+   "sure": true
+  },
+  {
+   "g": [
+    "17a5.3",
+    "17a5.4"
+   ],
+   "verdict": "fix",
+   "lit": [
+    51,
+    52,
+    53
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τῶν πολλῶν 'of the many' is the partitive genitive with ἕν; \"of\" comes here from αὐτῶν, as it stands beside \"the many\".",
+   "reason": "case-gen-part ruling 'of the many'; unit-one-word (Smyth 1306)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17a5.6"
+   ],
+   "verdict": "fix",
+   "lit": [
+    54,
+    56,
+    57
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἐψεύσαντο 'they said falsely', with ὧν as its object, is rendered \"lies that they told\".",
+   "reason": "Ast ψεύδομαι I 'mentior, falsum dico' cites Ap 17a; ML B.2 c. acc. rei 'to say that which is untrue'",
+   "sure": false
+  },
+  {
+   "g": [
+    "17a6.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    64,
+    65,
+    66,
+    67
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-purpose (εὐλαβεῖσθαι μή); inf-complementary",
+   "sure": true
+  },
+  {
+   "g": [
+    "17a6.5"
+   ],
+   "verdict": "fix",
+   "lit": [
+    68
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "μή after εὐλαβεῖσθαι 'beware lest' is rendered \"not\"; \"to\" goes to ἐξαπατηθῆτε.",
+   "reason": "cl-purpose ruling: μή \"not\", ἐξαπατηθῆτε \"to be deceived\" (Smyth 2220)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17a6.8"
+   ],
+   "verdict": "fix",
+   "lit": [
+    69,
+    70,
+    71
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἐξαπατηθῆτε, a subjunctive after μή, is rendered as the infinitive \"to be deceived\"; \"to\" comes here from μή.",
+   "reason": "cl-purpose: Literal to be deceived, subjunctive as English infinitive (Smyth 2220)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b1.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    75,
+    76
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-inf-subject: I in \"I was\" for ὄντος (Smyth 2054)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b1.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    77,
+    79
+   ],
+   "sup": [],
+   "why": "λέγειν 'at speaking' goes with δεινοῦ 'clever'; the translator makes it the noun \"a … speaker\".",
+   "reason": "inf-complementary ruling: λέγειν \"speaker\" Loose (Smyth 2001)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b1.4",
+    "17b1.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    91,
+    92,
+    93,
+    95
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τὸ αἰσχυνθῆναι, the articular infinitive 'being ashamed', is rendered \"that they are ashamed\"; the subject \"they\" is the accusers.",
+   "reason": "inf-articular ruling: \"that they are not ashamed\" Literal (Smyth 2025, 2031)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b2.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    106,
+    110
+   ],
+   "loose": [
+    107,
+    108,
+    109
+   ],
+   "sup": [],
+   "why": "ἔργῳ 'in fact, by deed' is expanded to \"by the evidence of fact\".",
+   "reason": "case-dat-instr; Ast ἔργον I.B 'res, Wirklichkeit vel That (ut ἔργῳ, re)'; Ast lists Ap 17b under no sense",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b3.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    112,
+    113,
+    114,
+    115,
+    116
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "φαίνωμαι 'I appear' with a predicate adjective is rendered \"I show myself to be\".",
+   "reason": "verb-voice: middle φαίνομαι 'show oneself' with a predicate adjective",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b3.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    121,
+    123
+   ],
+   "sup": [],
+   "why": "λέγειν 'at speaking' goes with δεινός 'clever'; the translator makes it the noun \"a … speaker\".",
+   "reason": "inf-complementary ruling: λέγειν \"speaker\" Loose (Smyth 2001)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b4.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "εἶναι 'to be' is left unsaid in \"thought it the most shameless\".",
+   "reason": "inf-indirect: the English drops \"to be\" after \"thought it\" (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b4.1",
+    "17b4.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    124
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "εἰ μή 'if not' is rendered \"unless\".",
+   "reason": "cl-conditional ruling: εἰ μή \"unless\" one unit (Smyth 2297)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b4.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    125
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἄρα after εἰ μή gives the ironical 'unless perhaps', rendered \"indeed\" (Smyth 2796).",
+   "reason": "prt-connective; Smyth 2796 gives εἰ ἄρα 'if indeed', εἰ μὴ ἄρα 'unless perhaps'",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b4.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    127
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b4.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    129,
+    131
+   ],
+   "sup": [],
+   "why": "λέγειν 'at speaking' goes with δεινόν 'clever'; the translator makes it the noun \"a … speaker\".",
+   "reason": "inf-complementary ruling: λέγειν \"speaker\" Loose (Smyth 2001)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b4.8",
+    "17b5.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    128,
+    132,
+    133
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-ptcp: L him who speaks (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b5.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    138
+   ],
+   "loose": [
+    139,
+    140
+   ],
+   "sup": [],
+   "why": "τοῦτο 'this' is the object of λέγουσιν; the English makes it the subject of \"this is what they mean\".",
+   "reason": "pron-dem-alone; the cleft \"this is what\" recasts τοῦτο as object",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b5.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    141,
+    142
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending; λέγω 'mean' (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b5.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    144
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential ruling: ἂν \"would\" (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b6.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    152,
+    154
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "κατά 'after the manner of' is spread over \"after … fashion\".",
+   "reason": "prep-phrase; Ast κατά X 'modum indicat' cites Ap 17b",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b6.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    153
+   ],
+   "sup": [],
+   "why": "τούτους 'these men' is rendered by the possessive \"their\".",
+   "reason": "prep-phrase; pron-dem-alone: demonstrative recast as a possessive is Loose",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b6.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    146,
+    147,
+    148
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-inf-subject, inf-indirect: \"that I am\" for εἶναι (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b7.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit: little or nothing (ἤ τι ἢ οὐδέν), \"little\" at phrase level; unit-one-word",
+   "sure": true
+  },
+  {
+   "g": [
+    "17b9.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    182,
+    183,
+    184
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "κεκαλλιεπημένους 'decked out with fine phrases' (LSJ cites this passage) is rendered \"finely tricked out\".",
+   "reason": "LSJ καλλιεπέομαι Pass. cites Ap 17b; ML Pass. 'decked out with verbs and nouns'; Ast II Pass. cites Ap 17b",
+   "sure": true
+  },
+  {
+   "g": [
+    "17c1.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    188
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ῥήμασι 'phrases' is rendered \"phrases\"; the one \"with\" goes to ὀνόμασιν, beside \"words\".",
+   "reason": "case-dat-instr change 12; ML ῥῆμα I.2 'a phrase, opp. to ὄνομα'; Ast ῥῆμα I cites Ap 17c",
+   "sure": true
+  },
+  {
+   "g": [
+    "17c1.3"
+   ],
+   "verdict": "fix",
+   "lit": [
+    185,
+    186
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὀνόμασιν 'words' is a dative of means, \"with words\"; \"with\" comes here from ῥήμασι.",
+   "reason": "case-dat-instr change 12: one \"with\" goes to the dative it stands beside (Smyth 1507)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17c1.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    194
+   ],
+   "loose": [
+    193
+   ],
+   "sup": [],
+   "why": "κεκοσμημένους 'arranged, adorned'; the translator adds \"carefully\".",
+   "reason": "LSJ κοσμέω 2 'adorn, embellish' cites Ap 17c; Ast I 'ordino, dispono'; Ast I.A 'orno' cites Ap 17c",
+   "sure": true
+  },
+  {
+   "g": [
+    "17c2.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    199,
+    200
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adj-subst-noart: L things (said)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17c2.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    206
+   ],
+   "loose": [
+    207,
+    208,
+    209
+   ],
+   "sup": [
+    210,
+    211
+   ],
+   "why": "ἐπιτυχοῦσιν 'chance, whatever come to hand' is recast as \"that happen to occur\"; the translator adds \"to me\".",
+   "reason": "ptc-substantive; Ast ἐπιτυγχάνω IV 'ὁ ἐπιτυχών primus quisque vel quivis' cites Ap 17c; ML I.3 'the first one meets, any one'",
+   "sure": false
+  },
+  {
+   "g": [
+    "17c3.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    215,
+    219
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: that + finite verb (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17c4.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    232
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential ruling: ἂν \"would\" (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17c4.9",
+    "17c5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    236,
+    240
+   ],
+   "loose": [
+    237,
+    238
+   ],
+   "sup": [],
+   "why": "τῇ ἡλικίᾳ 'for this age' becomes a person in \"for one of my age\"; \"one of\" is the translator's.",
+   "reason": "Ast ἡλικία I 'aetas' cites Ap 17c; Ast II and ML II give the concrete 'men of an age', not citing it",
+   "sure": true
+  },
+  {
+   "g": [
+    "17c5.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    248,
+    249
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive: attributive participle with μειρακίῳ; πλάσσω 'make up, fabricate' (Smyth 2049)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17c5.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    241,
+    242
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: to + verb (Smyth 1989)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17c6.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    251
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-combination ruling: καὶ μέντοι καί \"And\" (Smyth 2880)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17c7.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    265,
+    266,
+    267
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἀπολογουμένου 'speaking in my defence' is rendered \"making my defence\".",
+   "reason": "ptc-supp-discourse: L making, -ing after a verb of perception (Smyth 2112)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17c8.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    278,
+    279
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: εἴωθα λέγειν \"to speak\" (Smyth 1989)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17c8.8",
+    "17c9.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    286,
+    287,
+    288
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τράπεζα 'table' here is the money-changer's table, rendered \"bankers tables\".",
+   "reason": "LSJ τράπεζα II 'money-changer's counter' cites Ap 17c; Ast I.A 'mensa numularii' cites Ap 17c",
+   "sure": true
+  },
+  {
+   "g": [
+    "17d1.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    299,
+    300,
+    301
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-will / prt-correlative μήτε … μήτε; to + verb (Smyth 1991)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17d1.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    303,
+    304,
+    305,
+    306
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-will: to + verb (Smyth 1991)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17d2.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    315,
+    316
+   ],
+   "sup": [],
+   "why": "νῦν 'now' with πρῶτον is recast as \"this is the first time\".",
+   "reason": "unit-supplied: Loose, a recasting of construction (νῦν πρῶτον)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17d2.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    317,
+    318,
+    319
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "πρῶτον 'for the first time' is rendered \"the first time\".",
+   "reason": "adverbial πρῶτον 'for the first time'; \"the first time\" is its standard English",
+   "sure": true
+  },
+  {
+   "g": [
+    "17d2.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    321,
+    322
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ML ἀναβαίνω II.5 'to come before the court, Plat.'; Ast I cites Ap 17d; verb-tense",
+   "sure": true
+  },
+  {
+   "g": [
+    "17d2.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    326,
+    327,
+    328,
+    331
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "γεγονώς 'having been born' with ἔτη gives the age, \"I am … old\"; \"although\" renders the participle's concession.",
+   "reason": "ptc-circumstantial ruling: concessive γεγονώς \"although\" (Smyth 2066); ptc-inf-subject",
+   "sure": true
+  },
+  {
+   "g": [
+    "17d3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    335,
+    337
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ξένως 'in a foreign way' with ἔχω is rendered \"an … foreigner\".",
+   "reason": "LSJ ξένος adv. ξένως ἔχω 'I am a stranger to' cites Ap 17d; Ast ξένως I 'peregrinus sum' cites it; noun-a",
+   "sure": true
+  },
+  {
+   "g": [
+    "17d4.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    348
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-unreal ruling: \"would\" to the first ἄν (Smyth 1765)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17d4.4",
+    "17d4.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    354
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τῷ ὄντι 'in reality' is rendered \"really\".",
+   "reason": "idiom-unit: τῷ ὄντι 'in reality', \"really\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "17d4.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    352
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἐτύγχανον 'I happened (to be)' gives the \"I\"; the English leaves 'happened' unsaid.",
+   "reason": "ptc-supp-tynchano ruling: ἐτύγχανον takes \"I\" and a note (Smyth 2096)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17d4.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    353
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-supp-tynchano ruling: ὤν takes \"were\" (Smyth 2096)",
+   "sure": true
+  },
+  {
+   "g": [
+    "17d5.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν is repeated with συνεγιγνώσκετε; \"would\" goes to the first ἄν (Smyth 1765).",
+   "reason": "an-unreal ruling: note on the second ἄν (Smyth 1765)",
+   "sure": true
+  },
+  {
+   "g": [
+    "18a2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    377
+   ],
+   "loose": [
+    378,
+    380
+   ],
+   "sup": [],
+   "why": "δέομαι 'I ask' is rendered \"I make … request\".",
+   "reason": "ML δέω2 II.2 'to ask for a thing from a person', τοῦτο δέομαι ὑμῶν Plat.; Ast files Ap 18a under no sense",
+   "sure": true
+  },
+  {
+   "g": [
+    "18a3.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    391,
+    392,
+    393
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἐᾶν 'to let alone', in Ast's sense 'not care for', is rendered \"that you disregard\".",
+   "reason": "inf-will ruling (Smyth 1991); Ast ἐάω I 'negligo vel non curo' cites Ap 18a",
+   "sure": true
+  },
+  {
+   "g": [
+    "18a3.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    402
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential ruling: ἂν \"might\" (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "18a4.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    409
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-will; σκοπέω 'look at, observe'",
+   "sure": true
+  },
+  {
+   "g": [
+    "18a4.5",
+    "18a4.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    412
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-no-english: L attention (article unrendered); idiom-unit",
+   "sure": true
+  },
+  {
+   "g": [
+    "18a4.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    411
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit: τὸν νοῦν προσέχειν \"pay attention\"; a word keeps its own English",
+   "sure": true
+  },
+  {
+   "g": [
+    "18a4.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    421
+   ],
+   "loose": [
+    417,
+    420
+   ],
+   "sup": [],
+   "why": "δίκαια 'just things' is the object of λέγω; the English recasts it as \"what I say is just\".",
+   "reason": "unit-supplied: Loose for English recasting the construction",
+   "sure": true
+  },
+  {
+   "g": [
+    "18a5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    418,
+    419
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "18a6.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    437,
+    438
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: to + verb (Smyth 1989)",
+   "sure": true
+  }
+ ]
+}
