@@ -6,7 +6,7 @@
 - **25** Euthyphro 10c6 γιγνόμενόν τί ἐστιν: τί takes "a thing" Literal ('something becoming'); "something" stays on πάσχον τι. `verb-periphrastic`.
 - **26** Apology: his Literal rows stand for ἀτεχνῶς "utter", ξένως ἔχω "I am an … foreigner", δέομαι "I make request", δοκῶ "it seems", τὸν νοῦν προσέχειν "pay attention". Prompt v7's Literal definition now names English that keeps the sense in another word class, with these as examples.
 
-His review-database rows are not changed; `score_v7.py` applies 23–25 to its scoring copy.
+23–25 written to his Euthyphro rows at his word (2026-12-16: "Three goes in. For 24, sure. Twenty-five, yes."): 15 corrections, note 10c6.6 rewritten, note 10c6.7 removed (it described "a thing" on ἐστιν). Snapshots `john-db-eu10/*-2026-12-16.json` before, `*-2026-12-16b.json` after; `john-eu10.json` rebuilt from the after snapshot.
 
 **Answered 2026-12-15** on the decisions page (https://claude.ai/artifact/7hQC6k29kmkAH8nj9ni7uY; answers copied to `john-decisions-2026-12-15/`). Applied to the table (`table-*.json`, each entry's `john` field). He followed the grammar on 1–7 and 10–12 and took the recommendation on 13–22, with three exceptions:
 - **8** kept Loose: at Euthyphro 10c10 Fowler made the passive active, so "those" is the agent turned subject, not an omitted antecedent; "who" for ὧν 'by whom' is Loose too.

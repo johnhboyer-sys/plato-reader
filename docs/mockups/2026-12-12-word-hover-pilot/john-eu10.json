@@ -1011,12 +1011,11 @@
 "lit": [
 139,
 140,
-141
-],
-"loose": [],
-"sup": [
+141,
 142
 ],
+"loose": [],
+"sup": [],
 "why": "",
 "src": "john"
 },
@@ -1049,12 +1048,11 @@
 ],
 "lit": [
 144,
-145
-],
-"loose": [],
-"sup": [
+145,
 146
 ],
+"loose": [],
+"sup": [],
 "why": "",
 "src": "john"
 },
@@ -2250,10 +2248,13 @@
 "g": [
 "10c6.6"
 ],
-"lit": [],
+"lit": [
+322,
+323
+],
 "loose": [],
 "sup": [],
-"why": "τι 'something' goes with γιγνόμενον, 'becoming something', parallel to πάσχον τι 'undergoing something'. Fowler's one \"something\" serves both and is linked to the second.",
+"why": "τι 'something' goes with γιγνόμενον, 'something becoming'; Fowler renders it \"a thing\". The \"something\" after \"undergoing\" belongs to πάσχον τι.",
 "src": "john"
 },
 {
@@ -2264,11 +2265,8 @@
 316
 ],
 "loose": [],
-"sup": [
-322,
-323
-],
-"why": "Fowler adds \"a thing\" as the noun that \"becoming\" and \"undergoing\" describe.",
+"sup": [],
+"why": "",
 "src": "john"
 },
 {
@@ -2748,12 +2746,11 @@
 ],
 "lit": [
 392,
-393
-],
-"loose": [],
-"sup": [
+393,
 394
 ],
+"loose": [],
+"sup": [],
 "why": "",
 "src": "john"
 },
@@ -2815,12 +2812,11 @@
 "lit": [
 400,
 401,
-402
-],
-"loose": [],
-"sup": [
+402,
 403
 ],
+"loose": [],
+"sup": [],
 "why": "",
 "src": "john"
 },
@@ -2853,12 +2849,11 @@
 ],
 "lit": [
 405,
-406
-],
-"loose": [],
-"sup": [
+406,
 407
 ],
+"loose": [],
+"sup": [],
 "why": "",
 "src": "john"
 },
@@ -3085,8 +3080,7 @@
 "lit": [
 432
 ],
-"loose": [],
-"sup": [
+"loose": [
 425,
 426,
 427,
@@ -3095,6 +3089,7 @@
 430,
 431
 ],
+"sup": [],
 "why": "The Greek has no subject: 'because it is loved by gods, it is a loved thing and god-loved'. Fowler puts θεοφιλές up front as the subject, \"that which is dear to the gods\", and says it again as \"dear to them\".",
 "src": "john"
 },

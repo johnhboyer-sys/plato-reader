@@ -47,13 +47,7 @@ REMAP = {
         "10e3.8": [("loose", "lit", "it")],
         # 11: ἀλλ' οὐ "and not"; 12: ἦ γάρ "are we not?"
         "10e3.3": [("loose", "lit", "and")], "10e3.9+10e3.10": [("loose", "lit", "are we not")],
-        # 23 (2026-12-16): διὰ τοῦτο "for this reason", δι' ἄλλο τι "for some other reason": "reason" Literal
-        **{u: [("sup", "lit", "reason")] for u in (
-            "10b2.3+10b2.4+10b2.5", "10b3.2+10b3.3", "10d4.1+10d4.2", "10d4.7+10d4.8+10d4.9", "10d5.2+10d5.3")},
-        # 24: a noun subject the English adds for a finite verb is Loose (replaces the 10d9 row)
-        "10d10.0": [("sup", "loose", "that which is dear to the gods")],
-        # 25: τί with γιγνόμενον takes "a thing" Literal (moved from ἐστιν, Supplied)
-        "10c6.7": [("sup", "lit", "a thing", "10c6.6")],
+        # 23-25 (2026-12-16) are written to his rows (snapshot john-db-eu10/*-2026-12-16b.json), so no remap.
     },
     "ap17": {
         # 6: participle and infinitive subjects Literal; 4 and 5: "that" with the infinitive
