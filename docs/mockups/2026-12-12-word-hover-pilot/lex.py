@@ -130,7 +130,7 @@ def main(a):
     if not a:
         sys.exit(__doc__)
     if a[0] in CUTS and len(a) == 2:                      # a token of a cut
-        morph = json.loads((HERE / f"morph-{a[0]}.json").read_text())
+        morph = json.loads((HERE / (f"morph-{a[0]}.json" if (HERE / f"morph-{a[0]}.json").exists() else "morph.json")).read_text())   # the Apology's is morph.json
         heads = list(dict.fromkeys(c["h"] for c in morph.get(a[1], []) if not c.get("u"))) or \
             list(dict.fromkeys(c["h"] for c in morph.get(a[1], [])))
         if not heads:
