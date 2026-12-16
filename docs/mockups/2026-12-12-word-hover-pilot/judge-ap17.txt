@@ -1,0 +1,472 @@
+You are the judge for a word-by-word Greek–English alignment of ap17 (H. N. Fowler, 1914). An aligner marked each Greek unit's English as Literal (within the normal range of renderings a grammar lists for that form or construction, including English that spells out the form), Loose (the sense, by a rendering outside that range, including a passive made active) or Supplied (no Greek behind it, from context; always with a note). The units below were flagged for a second look. For each, decide against the construction table and the grammar, not against the other run: the other run is a second opinion and is often wrong too.
+
+Work in /home/user/plato-reader/docs/mockups/2026-12-12-word-hover-pilot/. Read the table index with `python3 -I table.py --index`, full entries with `python3 -I table.py <id>`, Smyth with `python3 -I gram.py smyth <N>`, Goodwin with `gram.py gmt <N>`, and the lexicon with `python3 -I lex.py ap17 <token id> --short` (LSJ, Middle Liddell and Ast's Lexicon Platonicum; it says which sense, if any, cites this passage). English word numbers are in brackets after each word.
+
+Meaning counts as well as grammar: English within a sense the LSJ or Ast lists for the word is Literal, figurative, special and extended senses included; Loose is the translator's own recasting. For every unit whose English is Loose because of the word's meaning (not because of voice or construction), look the word up before you keep it Loose, and say in "reason" what the entry gives (e.g. "LSJ II.1, Ast I cite Cri. 43a"). Cite an entry only if you read it with lex.py.
+
+Rules you must keep: every English word in one place only (if you move a word, say where it came from); notes in the house style (Greek bare, its meaning in single quotes, the translator's words in double quotes, sc., (Smyth N)), a short plain sentence, never a bare tag; ἆρα has no English unless the translator writes a listed phrase.
+
+Return JSON only: {"verdicts": [{"g": [<the unit's ids>], "verdict": "keep" or "fix", "lit": [...], "loose": [...], "sup": [...], "why": "...", "reason": "<table id and/or Smyth section, one line>", "sure": true or false}]}, one per unit below. For "keep", copy the unit's lists and note. Set "sure": false when the table and grammar do not settle it; a person will review those.
+
+66 flagged units of 296:
+### Ὅτι  ['17a1.0']
+Why flagged: the other run differs
+Greek: 17a1: Ὅτι μὲν ὑμεῖς, ὦ ἄνδρες Ἀθηναῖοι, πεπόνθατε ὑπὸ τῶν
+English: How[0] you[1] men[2] of[3] Athens[4] have[5] been[6] affected[7] by[8] my[9] accusers[10] I[11] do[12]
+This run: lit [0], loose [], sup [], why "ὅτι here is ὅ τι 'what' in an indirect question; the translator renders it "How"."
+Other run (by token): {"17a1.0": {"lit": [], "loose": [0], "sup": []}}
+
+### καὶ αὐτὸς  ['17a2.7', '17a2.8']
+Why flagged: the other run differs
+Greek: 17a2: ἐμῶν κατηγόρων, οὐκ οἶδα· ἐγὼ δ' οὖν καὶ αὐτὸς ὑπ' αὐτῶν
+English: have[5] been[6] affected[7] by[8] my[9] accusers[10] I[11] do[12] not[13] know[14] but[15] I[16] for[17] my[18] part[19] almost[20] forgot[21] my[22] own[23] identity[24] so[25] persuasively[26] did[27] they[28] talk[29] and[30] yet[31]
+This run: lit [17, 18, 19], loose [], sup [], why "καὶ αὐτός 'I too, myself' is rendered by the phrase "for my part"; neither word has English of its own."
+Other run (by token): {"17a2.7": {"lit": [], "loose": [], "sup": []}, "17a2.8": {"lit": [], "loose": [], "sup": []}}
+
+### ἀληθές  ['17a4.0']
+Why flagged: the other run differs
+Greek: 17a4: ἀληθές γε ὡς ἔπος εἰπεῖν οὐδὲν εἰρήκασιν. μάλιστα δὲ
+English: so[25] persuasively[26] did[27] they[28] talk[29] and[30] yet[31] there[32] is[33] hardly[34] a[35] word[36] of[37] truth[38] in[39] what[40] they[41] have[42] said[43] But[44] I[45] was[46] most[47] amazed[48] by[49] one[50]
+This run: lit [], loose [37, 38], sup [], why "ἀληθές 'true' becomes the noun phrase "of truth" in the translator's recasting."
+Other run (by token): {"17a4.0": {"lit": [38], "loose": [37], "sup": []}}
+
+### εἰπεῖν  ['17a4.4']
+Why flagged: hard: εἶπον aor inf act (attic epic doric)
+Greek: 17a4: ἀληθές γε ὡς ἔπος εἰπεῖν οὐδὲν εἰρήκασιν. μάλιστα δὲ
+English: How[0] you[1] men[2] of[3] Athens[4] have[5] been[6] affected[7] by[8] my[9] accusers[10] I[11] do[12]
+This run: lit [], loose [], sup [], why ""
+Other run (by token): {"17a4.4": {"lit": [], "loose": [], "sup": []}}
+
+### εἰρήκασιν  ['17a4.6']
+Why flagged: aligner unsure
+Greek: 17a4: ἀληθές γε ὡς ἔπος εἰπεῖν οὐδὲν εἰρήκασιν. μάλιστα δὲ
+English: did[27] they[28] talk[29] and[30] yet[31] there[32] is[33] hardly[34] a[35] word[36] of[37] truth[38] in[39] what[40] they[41] have[42] said[43] But[44] I[45] was[46] most[47] amazed[48] by[49] one[50] of[51] the[52] many[53] lies[54] that[55]
+This run: lit [41, 42, 43], loose [39, 40], sup [], why "εἰρήκασιν 'they have said' takes the clause "in what they have said"; "in what" comes from recasting 'they have said nothing true'."
+Other run (by token): {"17a4.6": {"lit": [41, 42, 43], "loose": [39, 40], "sup": []}}
+
+### αὐτῶν  ['17a5.0']
+Why flagged: aligner unsure
+Greek: 17a5: αὐτῶν ἓν ἐθαύμασα τῶν πολλῶν ὧν ἐψεύσαντο, τοῦτο ἐν ᾧ
+English: in[39] what[40] they[41] have[42] said[43] But[44] I[45] was[46] most[47] amazed[48] by[49] one[50] of[51] the[52] many[53] lies[54] that[55] they[56] told[57] when[58] they[59] said[60] that[61] you[62] must[63]
+This run: lit [51], loose [], sup [], why "αὐτῶν 'of them' points ahead to τῶν πολλῶν; the English gives "of" once, here."
+Other run (by token): {"17a5.0": {"lit": [51], "loose": [], "sup": []}}
+
+### τῶν πολλῶν  ['17a5.3', '17a5.4']
+Why flagged: the other run differs
+Greek: 17a5: αὐτῶν ἓν ἐθαύμασα τῶν πολλῶν ὧν ἐψεύσαντο, τοῦτο ἐν ᾧ
+English: what[40] they[41] have[42] said[43] But[44] I[45] was[46] most[47] amazed[48] by[49] one[50] of[51] the[52] many[53] lies[54] that[55] they[56] told[57] when[58] they[59] said[60] that[61] you[62] must[63] be[64] on[65] your[66]
+This run: lit [52, 53], loose [], sup [], why ""
+Other run (by token): {"17a5.3": {"lit": [52, 53], "loose": [], "sup": [54]}, "17a5.4": {"lit": [52, 53], "loose": [], "sup": [54]}}
+
+### ἐψεύσαντο  ['17a5.6']
+Why flagged: aligner unsure; the other run differs
+Greek: 17a5: αὐτῶν ἓν ἐθαύμασα τῶν πολλῶν ὧν ἐψεύσαντο, τοῦτο ἐν ᾧ
+English: have[42] said[43] But[44] I[45] was[46] most[47] amazed[48] by[49] one[50] of[51] the[52] many[53] lies[54] that[55] they[56] told[57] when[58] they[59] said[60] that[61] you[62] must[63] be[64] on[65] your[66] guard[67] not[68] to[69]
+This run: lit [56], loose [54, 57], sup [], why "ἐψεύσαντο 'they lied' is recast as "lies that they told"; "lies" also serves as the noun for τῶν πολλῶν."
+Other run (by token): {"17a5.6": {"lit": [56], "loose": [57], "sup": []}}
+
+### εὐλαβεῖσθαι  ['17a6.4']
+Why flagged: hard: εὐλαβέομαι pres inf mp (attic epic)
+Greek: 17a6: ἔλεγον ὡς χρῆν ὑμᾶς εὐλαβεῖσθαι μὴ ὑπ' ἐμοῦ ἐξαπατηθῆτε
+English: the[52] many[53] lies[54] that[55] they[56] told[57] when[58] they[59] said[60] that[61] you[62] must[63] be[64] on[65] your[66] guard[67] not[68] to[69] be[70] deceived[71] by[72] me[73] because[74] I[75] was[76] a[77] clever[78] speaker[79]
+This run: lit [64, 65, 66, 67], loose [], sup [], why ""
+Other run (by token): {"17a6.4": {"lit": [64, 65, 66, 67], "loose": [], "sup": []}}
+
+### μὴ  ['17a6.5']
+Why flagged: the other run differs
+Greek: 17a6: ἔλεγον ὡς χρῆν ὑμᾶς εὐλαβεῖσθαι μὴ ὑπ' ἐμοῦ ἐξαπατηθῆτε
+English: they[56] told[57] when[58] they[59] said[60] that[61] you[62] must[63] be[64] on[65] your[66] guard[67] not[68] to[69] be[70] deceived[71] by[72] me[73] because[74] I[75] was[76] a[77] clever[78] speaker[79] For[80] I[81]
+This run: lit [68, 69], loose [], sup [], why ""
+Other run (by token): {"17a6.5": {"lit": [68], "loose": [], "sup": []}}
+
+### ἐξαπατηθῆτε  ['17a6.8']
+Why flagged: the other run differs
+Greek: 17a6: ἔλεγον ὡς χρῆν ὑμᾶς εὐλαβεῖσθαι μὴ ὑπ' ἐμοῦ ἐξαπατηθῆτε
+English: told[57] when[58] they[59] said[60] that[61] you[62] must[63] be[64] on[65] your[66] guard[67] not[68] to[69] be[70] deceived[71] by[72] me[73] because[74] I[75] was[76] a[77] clever[78] speaker[79] For[80] I[81] thought[82] it[83]
+This run: lit [70, 71], loose [], sup [], why ""
+Other run (by token): {"17a6.8": {"lit": [69, 70, 71], "loose": [], "sup": []}}
+
+### ὄντος  ['17b1.2']
+Why flagged: hard: εἰμί pres part act masc/neut gen sg
+Greek: 17b1: ὡς δεινοῦ ὄντος λέγειν. τὸ γὰρ μὴ αἰσχυνθῆναι ὅτι αὐτίκα
+English: must[63] be[64] on[65] your[66] guard[67] not[68] to[69] be[70] deceived[71] by[72] me[73] because[74] I[75] was[76] a[77] clever[78] speaker[79] For[80] I[81] thought[82] it[83] the[84] most[85] shameless[86] part[87] of[88]
+This run: lit [75, 76], loose [], sup [], why ""
+Other run (by token): {"17b1.2": {"lit": [75, 76], "loose": [], "sup": []}}
+
+### λέγειν  ['17b1.3']
+Why flagged: hard: λέγω pres inf act (attic epic)
+Greek: 17b1: ὡς δεινοῦ ὄντος λέγειν. τὸ γὰρ μὴ αἰσχυνθῆναι ὅτι αὐτίκα
+English: on[65] your[66] guard[67] not[68] to[69] be[70] deceived[71] by[72] me[73] because[74] I[75] was[76] a[77] clever[78] speaker[79] For[80] I[81] thought[82] it[83] the[84] most[85] shameless[86] part[87] of[88] their[89] conduct[90] that[91]
+This run: lit [], loose [77, 79], sup [], why "λέγειν 'at speaking' goes with δεινοῦ 'clever'; the translator makes it the noun "a … speaker"."
+Other run (by token): {"17b1.3": {"lit": [], "loose": [77, 79], "sup": []}}
+
+### τὸ αἰσχυνθῆναι  ['17b1.4', '17b1.7']
+Why flagged: hard: αἰσχύνω aor inf pass
+Greek: 17b1: ὡς δεινοῦ ὄντος λέγειν. τὸ γὰρ μὴ αἰσχυνθῆναι ὅτι αὐτίκα
+English: speaker[79] For[80] I[81] thought[82] it[83] the[84] most[85] shameless[86] part[87] of[88] their[89] conduct[90] that[91] they[92] are[93] not[94] ashamed[95] because[96] they[97] will[98] immediately[99] be[100] convicted[101] by[102] me[103] of[104] falsehood[105] by[106] the[107]
+This run: lit [91, 92, 93, 95], loose [], sup [], why "τὸ αἰσχυνθῆναι, the articular infinitive 'being ashamed', is rendered "that they are ashamed"; the subject "they" is the accusers."
+Other run (by token): {"17b1.4": {"lit": [91, 92, 93, 95], "loose": [], "sup": []}, "17b1.7": {"lit": [91, 92, 93, 95], "loose": [], "sup": []}}
+
+### ἔργῳ  ['17b2.3']
+Why flagged: the other run differs
+Greek: 17b2: ὑπ' ἐμοῦ ἐξελεγχθήσονται ἔργῳ, ἐπειδὰν μηδ' ὁπωστιοῦν
+English: not[94] ashamed[95] because[96] they[97] will[98] immediately[99] be[100] convicted[101] by[102] me[103] of[104] falsehood[105] by[106] the[107] evidence[108] of[109] fact[110] when[111] I[112] show[113] myself[114] to[115] be[116] not[117] in[118] the[119] least[120] a[121] clever[122]
+This run: lit [106, 110], loose [107, 108, 109], sup [], why "ἔργῳ 'in fact, by deed' is expanded to "by the evidence of fact"."
+Other run (by token): {"17b2.3": {"lit": [], "loose": [106, 107, 108, 109, 110], "sup": []}}
+
+### φαίνωμαι  ['17b3.0']
+Why flagged: aligner unsure
+Greek: 17b3: φαίνωμαι δεινὸς λέγειν, τοῦτό μοι ἔδοξεν αὐτῶν ἀναισχυντότατον
+English: be[100] convicted[101] by[102] me[103] of[104] falsehood[105] by[106] the[107] evidence[108] of[109] fact[110] when[111] I[112] show[113] myself[114] to[115] be[116] not[117] in[118] the[119] least[120] a[121] clever[122] speaker[123] unless[124] indeed[125] they[126] call[127] him[128]
+This run: lit [112, 113, 114, 115, 116], loose [], sup [], why "φαίνωμαι 'I appear' with a predicate adjective is rendered "I show myself to be"."
+Other run (by token): {"17b3.0": {"lit": [112, 113, 114, 115, 116], "loose": [], "sup": []}}
+
+### λέγειν  ['17b3.2']
+Why flagged: hard: λέγω pres inf act (attic epic)
+Greek: 17b3: φαίνωμαι δεινὸς λέγειν, τοῦτό μοι ἔδοξεν αὐτῶν ἀναισχυντότατον
+English: of[109] fact[110] when[111] I[112] show[113] myself[114] to[115] be[116] not[117] in[118] the[119] least[120] a[121] clever[122] speaker[123] unless[124] indeed[125] they[126] call[127] him[128] a[129] clever[130] speaker[131] who[132] speaks[133] the[134] truth[135]
+This run: lit [], loose [121, 123], sup [], why "λέγειν 'at speaking' goes with δεινός 'clever'; the translator makes it the noun "a … speaker"."
+Other run (by token): {"17b3.2": {"lit": [], "loose": [121, 123], "sup": []}}
+
+### εἶναι  ['17b4.0']
+Why flagged: hard: εἰμί pres inf act
+Greek: 17b4: εἶναι, εἰ μὴ ἄρα δεινὸν καλοῦσιν οὗτοι λέγειν τὸν
+English: How[0] you[1] men[2] of[3] Athens[4] have[5] been[6] affected[7] by[8] my[9] accusers[10] I[11] do[12]
+This run: lit [], loose [], sup [], why "εἶναι 'to be' is left unsaid in "thought it the most shameless"."
+Other run (by token): {"17b4.0": {"lit": [], "loose": [], "sup": []}}
+
+### εἰ μὴ  ['17b4.1', '17b4.2']
+Why flagged: the other run differs
+Greek: 17b4: εἶναι, εἰ μὴ ἄρα δεινὸν καλοῦσιν οὗτοι λέγειν τὸν
+English: I[112] show[113] myself[114] to[115] be[116] not[117] in[118] the[119] least[120] a[121] clever[122] speaker[123] unless[124] indeed[125] they[126] call[127] him[128] a[129] clever[130] speaker[131] who[132] speaks[133] the[134] truth[135] for[136]
+This run: lit [124], loose [], sup [], why "εἰ μή 'if not' is rendered "unless"."
+Other run (by token): {"17b4.1": {"lit": [], "loose": [], "sup": []}, "17b4.2": {"lit": [], "loose": [], "sup": []}}
+
+### ἄρα  ['17b4.3']
+Why flagged: the other run differs
+Greek: 17b4: εἶναι, εἰ μὴ ἄρα δεινὸν καλοῦσιν οὗτοι λέγειν τὸν
+English: show[113] myself[114] to[115] be[116] not[117] in[118] the[119] least[120] a[121] clever[122] speaker[123] unless[124] indeed[125] they[126] call[127] him[128] a[129] clever[130] speaker[131] who[132] speaks[133] the[134] truth[135] for[136] if[137]
+This run: lit [125], loose [], sup [], why "ἄρα after εἰ μή gives the ironical 'unless perhaps', rendered "indeed" (Smyth 2796)."
+Other run (by token): {"17b4.3": {"lit": [], "loose": [125], "sup": []}}
+
+### καλοῦσιν  ['17b4.5']
+Why flagged: hard: καλέω fut part act masc/neut dat pl (attic epic doric) fut ind act 3rd pl (attic epic doric) pres part act masc/neut dat pl (attic epic doric) pres ind act 3rd pl (attic epic doric)
+Greek: 17b4: εἶναι, εἰ μὴ ἄρα δεινὸν καλοῦσιν οὗτοι λέγειν τὸν
+English: to[115] be[116] not[117] in[118] the[119] least[120] a[121] clever[122] speaker[123] unless[124] indeed[125] they[126] call[127] him[128] a[129] clever[130] speaker[131] who[132] speaks[133] the[134] truth[135] for[136] if[137] this[138] is[139]
+This run: lit [127], loose [], sup [], why ""
+Other run (by token): {"17b4.5": {"lit": [127], "loose": [], "sup": []}}
+
+### λέγειν  ['17b4.7']
+Why flagged: hard: λέγω pres inf act (attic epic)
+Greek: 17b4: εἶναι, εἰ μὴ ἄρα δεινὸν καλοῦσιν οὗτοι λέγειν τὸν
+English: not[117] in[118] the[119] least[120] a[121] clever[122] speaker[123] unless[124] indeed[125] they[126] call[127] him[128] a[129] clever[130] speaker[131] who[132] speaks[133] the[134] truth[135] for[136] if[137] this[138] is[139] what[140] they[141] mean[142] I[143]
+This run: lit [], loose [129, 131], sup [], why "λέγειν 'at speaking' goes with δεινόν 'clever'; the translator makes it the noun "a … speaker"."
+Other run (by token): {"17b4.7": {"lit": [], "loose": [129, 131], "sup": []}}
+
+### τὸν λέγοντα  ['17b4.8', '17b5.1']
+Why flagged: hard: λέγω pres part act masc acc sg pres part act neut nom/voc/acc pl
+Greek: 17b4: εἶναι, εἰ μὴ ἄρα δεινὸν καλοῦσιν οὗτοι λέγειν τὸν / 17b5: τἀληθῆ λέγοντα· εἰ μὲν γὰρ τοῦτο λέγουσιν, ὁμολογοίην ἂν
+English: be[116] not[117] in[118] the[119] least[120] a[121] clever[122] speaker[123] unless[124] indeed[125] they[126] call[127] him[128] a[129] clever[130] speaker[131] who[132] speaks[133] the[134] truth[135] for[136] if[137] this[138] is[139] what[140] they[141] mean[142] I[143] would[144] agree[145]
+This run: lit [128, 132, 133], loose [], sup [], why ""
+Other run (by token): {"17b4.8": {"lit": [128, 132, 133], "loose": [], "sup": []}, "17b5.1": {"lit": [128, 132, 133], "loose": [], "sup": []}}
+
+### τοῦτο  ['17b5.5']
+Why flagged: the other run differs
+Greek: 17b5: τἀληθῆ λέγοντα· εἰ μὲν γὰρ τοῦτο λέγουσιν, ὁμολογοίην ἂν
+English: they[126] call[127] him[128] a[129] clever[130] speaker[131] who[132] speaks[133] the[134] truth[135] for[136] if[137] this[138] is[139] what[140] they[141] mean[142] I[143] would[144] agree[145] that[146] I[147] am[148] an[149] orator[150] not[151] after[152]
+This run: lit [138], loose [139, 140], sup [], why "τοῦτο 'this' is the object of λέγουσιν; the English makes it the subject of "this is what they mean"."
+Other run (by token): {"17b5.5": {"lit": [138], "loose": [], "sup": []}}
+
+### λέγουσιν  ['17b5.6']
+Why flagged: hard: λέγω pres ind act 3rd pl (attic epic doric ionic) pres part act masc/neut dat pl (attic epic doric ionic); the other run differs
+Greek: 17b5: τἀληθῆ λέγοντα· εἰ μὲν γὰρ τοῦτο λέγουσιν, ὁμολογοίην ἂν
+English: call[127] him[128] a[129] clever[130] speaker[131] who[132] speaks[133] the[134] truth[135] for[136] if[137] this[138] is[139] what[140] they[141] mean[142] I[143] would[144] agree[145] that[146] I[147] am[148] an[149] orator[150] not[151] after[152] their[153] fashion[154]
+This run: lit [141, 142], loose [], sup [], why ""
+Other run (by token): {"17b5.6": {"lit": [141, 142], "loose": [139, 140], "sup": []}}
+
+### ἂν  ['17b5.8']
+Why flagged: hard: ἄν
+Greek: 17b5: τἀληθῆ λέγοντα· εἰ μὲν γὰρ τοῦτο λέγουσιν, ὁμολογοίην ἂν
+English: who[132] speaks[133] the[134] truth[135] for[136] if[137] this[138] is[139] what[140] they[141] mean[142] I[143] would[144] agree[145] that[146] I[147] am[148] an[149] orator[150] not[151] after[152] their[153] fashion[154] Now[155] they[156]
+This run: lit [144], loose [], sup [], why ""
+Other run (by token): {"17b5.8": {"lit": [144], "loose": [], "sup": []}}
+
+### κατὰ  ['17b6.2']
+Why flagged: aligner unsure; the other run differs
+Greek: 17b6: ἔγωγε οὐ κατὰ τούτους εἶναι ῥήτωρ. οὗτοι μὲν οὖν, ὥσπερ
+English: what[140] they[141] mean[142] I[143] would[144] agree[145] that[146] I[147] am[148] an[149] orator[150] not[151] after[152] their[153] fashion[154] Now[155] they[156] as[157] I[158] say[159] have[160] said[161] little[162] or[163] nothing[164] true[165] but[166]
+This run: lit [152, 154], loose [], sup [], why "κατά 'after the manner of' is spread over "after … fashion"."
+Other run (by token): {"17b6.2": {"lit": [152], "loose": [], "sup": []}}
+
+### τούτους  ['17b6.3']
+Why flagged: the other run differs
+Greek: 17b6: ἔγωγε οὐ κατὰ τούτους εἶναι ῥήτωρ. οὗτοι μὲν οὖν, ὥσπερ
+English: they[141] mean[142] I[143] would[144] agree[145] that[146] I[147] am[148] an[149] orator[150] not[151] after[152] their[153] fashion[154] Now[155] they[156] as[157] I[158] say[159] have[160] said[161] little[162] or[163] nothing[164] true[165] but[166]
+This run: lit [], loose [153], sup [], why "τούτους 'these men' is rendered by the possessive "their"."
+Other run (by token): {"17b6.3": {"lit": [], "loose": [153], "sup": [154]}}
+
+### εἶναι  ['17b6.4']
+Why flagged: hard: εἰμί pres inf act
+Greek: 17b6: ἔγωγε οὐ κατὰ τούτους εἶναι ῥήτωρ. οὗτοι μὲν οὖν, ὥσπερ
+English: the[134] truth[135] for[136] if[137] this[138] is[139] what[140] they[141] mean[142] I[143] would[144] agree[145] that[146] I[147] am[148] an[149] orator[150] not[151] after[152] their[153] fashion[154] Now[155] they[156] as[157] I[158] say[159] have[160]
+This run: lit [146, 147, 148], loose [], sup [], why ""
+Other run (by token): {"17b6.4": {"lit": [146, 147, 148], "loose": [], "sup": []}}
+
+### τι  ['17b7.3']
+Why flagged: the other run differs
+Greek: 17b7: ἐγὼ λέγω, ἤ τι ἢ οὐδὲν ἀληθὲς εἰρήκασιν, ὑμεῖς δέ μου ἀκούσεσθε
+English: orator[150] not[151] after[152] their[153] fashion[154] Now[155] they[156] as[157] I[158] say[159] have[160] said[161] little[162] or[163] nothing[164] true[165] but[166] you[167] shall[168] hear[169] from[170] me[171] nothing[172] but[173] the[174]
+This run: lit [], loose [], sup [], why ""
+Other run (by token): {"17b7.3": {"lit": [162], "loose": [], "sup": []}}
+
+### κεκαλλιεπημένους  ['17b9.1']
+Why flagged: hard: καλλιεπέομαι perf part mp masc acc pl; the other run differs
+Greek: 17b9: Ἀθηναῖοι, κεκαλλιεπημένους γε λόγους, ὥσπερ οἱ τούτων,
+English: from[170] me[171] nothing[172] but[173] the[174] truth[175] Not[176] however[177] men[178] of[179] Athens[180] speeches[181] finely[182] tricked[183] out[184] with[185] words[186] and[187] phrases[188] as[189] theirs[190] are[191] nor[192] carefully[193] arranged[194] but[195] you[196]
+This run: lit [182, 183, 184], loose [], sup [], why "κεκαλλιεπημένους 'decked out with fine phrases' (LSJ cites this passage) is rendered "finely tricked out"."
+Other run (by token): {"17b9.1": {"lit": [], "loose": [182, 183, 184], "sup": []}}
+
+### ῥήμασί  ['17c1.0']
+Why flagged: the other run differs
+Greek: 17c1: ῥήμασί τε καὶ ὀνόμασιν οὐδὲ κεκοσμημένους, ἀλλ' ἀκούσεσθε
+English: but[173] the[174] truth[175] Not[176] however[177] men[178] of[179] Athens[180] speeches[181] finely[182] tricked[183] out[184] with[185] words[186] and[187] phrases[188] as[189] theirs[190] are[191] nor[192] carefully[193] arranged[194] but[195] you[196] will[197] hear[198] things[199] said[200]
+This run: lit [185, 188], loose [], sup [], why "ῥήμασι 'phrases' is the dative of means, "with"; the English puts "words and phrases" in the other order."
+Other run (by token): {"17c1.0": {"lit": [185, 186], "loose": [], "sup": []}}
+
+### ὀνόμασιν  ['17c1.3']
+Why flagged: the other run differs
+Greek: 17c1: ῥήμασί τε καὶ ὀνόμασιν οὐδὲ κεκοσμημένους, ἀλλ' ἀκούσεσθε
+English: the[174] truth[175] Not[176] however[177] men[178] of[179] Athens[180] speeches[181] finely[182] tricked[183] out[184] with[185] words[186] and[187] phrases[188] as[189] theirs[190] are[191] nor[192] carefully[193] arranged[194] but[195] you[196] will[197] hear[198] things[199] said[200]
+This run: lit [186], loose [], sup [], why ""
+Other run (by token): {"17c1.3": {"lit": [188], "loose": [], "sup": []}}
+
+### κεκοσμημένους  ['17c1.5']
+Why flagged: hard: κοσμέω perf part mp masc acc pl; the other run differs
+Greek: 17c1: ῥήμασί τε καὶ ὀνόμασιν οὐδὲ κεκοσμημένους, ἀλλ' ἀκούσεσθε
+English: speeches[181] finely[182] tricked[183] out[184] with[185] words[186] and[187] phrases[188] as[189] theirs[190] are[191] nor[192] carefully[193] arranged[194] but[195] you[196] will[197] hear[198] things[199] said[200] at[201] random[202] with[203] the[204] words[205] that[206]
+This run: lit [194], loose [193], sup [], why "κεκοσμημένους 'arranged, adorned'; the translator adds "carefully"."
+Other run (by token): {"17c1.5": {"lit": [194], "loose": [], "sup": [193]}}
+
+### λεγόμενα  ['17c2.1']
+Why flagged: hard: λέγω pres part mp neut nom/voc/acc pl
+Greek: 17c2: εἰκῇ λεγόμενα τοῖς ἐπιτυχοῦσιν ὀνόμασιν—πιστεύω
+English: and[187] phrases[188] as[189] theirs[190] are[191] nor[192] carefully[193] arranged[194] but[195] you[196] will[197] hear[198] things[199] said[200] at[201] random[202] with[203] the[204] words[205] that[206] happen[207] to[208] occur[209] to[210] me[211] For[212]
+This run: lit [199, 200], loose [], sup [], why ""
+Other run (by token): {"17c2.1": {"lit": [199, 200], "loose": [], "sup": []}}
+
+### ἐπιτυχοῦσιν  ['17c2.3']
+Why flagged: aligner unsure; hard: ἐπιτυγχάνω aor part act masc/neut dat pl (attic epic doric ionic); the other run differs
+Greek: 17c2: εἰκῇ λεγόμενα τοῖς ἐπιτυχοῦσιν ὀνόμασιν—πιστεύω
+English: arranged[194] but[195] you[196] will[197] hear[198] things[199] said[200] at[201] random[202] with[203] the[204] words[205] that[206] happen[207] to[208] occur[209] to[210] me[211] For[212] I[213] trust[214] that[215] what[216] I[217] say[218] is[219] just[220] and[221] let[222] none[223]
+This run: lit [206], loose [207, 208, 209], sup [210, 211], why "ἐπιτυχοῦσιν 'chance, whatever come to hand' is recast as "that happen to occur"; the translator adds "to me"."
+Other run (by token): {"17c2.3": {"lit": [], "loose": [206, 207, 208, 209, 210], "sup": [211]}}
+
+### εἶναι  ['17c3.2']
+Why flagged: hard: εἰμί pres inf act
+Greek: 17c3: γὰρ δίκαια εἶναι ἃ λέγω—καὶ μηδεὶς ὑμῶν προσδοκησάτω
+English: with[203] the[204] words[205] that[206] happen[207] to[208] occur[209] to[210] me[211] For[212] I[213] trust[214] that[215] what[216] I[217] say[218] is[219] just[220] and[221] let[222] none[223] of[224] you[225] expect[226] anything[227] else[228] For[229] surely[230] it[231]
+This run: lit [215, 219], loose [], sup [], why ""
+Other run (by token): {"17c3.2": {"lit": [215, 219], "loose": [], "sup": []}}
+
+### ἂν  ['17c4.3']
+Why flagged: hard: ἄν
+Greek: 17c4: ἄλλως· οὐδὲ γὰρ ἂν δήπου πρέποι, ὦ ἄνδρες, τῇδε τῇ
+English: just[220] and[221] let[222] none[223] of[224] you[225] expect[226] anything[227] else[228] For[229] surely[230] it[231] would[232] not[233] be[234] fitting[235] for[236] one[237] of[238] my[239] age[240] to[241] come[242] before[243] you[244]
+This run: lit [232], loose [], sup [], why ""
+Other run (by token): {"17c4.3": {"lit": [232], "loose": [], "sup": []}}
+
+### τῇ ἡλικίᾳ  ['17c4.9', '17c5.0']
+Why flagged: the other run differs
+Greek: 17c4: ἄλλως· οὐδὲ γὰρ ἂν δήπου πρέποι, ὦ ἄνδρες, τῇδε τῇ / 17c5: ἡλικίᾳ ὥσπερ μειρακίῳ πλάττοντι λόγους εἰς ὑμᾶς εἰσιέναι.
+English: of[224] you[225] expect[226] anything[227] else[228] For[229] surely[230] it[231] would[232] not[233] be[234] fitting[235] for[236] one[237] of[238] my[239] age[240] to[241] come[242] before[243] you[244] like[245] a[246] youngster[247] making[248] up[249] speeches[250] And[251] men[252]
+This run: lit [236, 240], loose [237, 238], sup [], why "τῇ ἡλικίᾳ 'for this age' becomes a person in "for one of my age"; "one of" is the translator's."
+Other run (by token): {"17c4.9": {"lit": [236, 240], "loose": [], "sup": [237, 238]}, "17c5.0": {"lit": [236, 240], "loose": [], "sup": [237, 238]}}
+
+### πλάττοντι  ['17c5.3']
+Why flagged: hard: πλάσσω pres part act masc/neut dat sg (attic) pres ind act 3rd pl (attic doric)
+Greek: 17c5: ἡλικίᾳ ὥσπερ μειρακίῳ πλάττοντι λόγους εἰς ὑμᾶς εἰσιέναι.
+English: for[236] one[237] of[238] my[239] age[240] to[241] come[242] before[243] you[244] like[245] a[246] youngster[247] making[248] up[249] speeches[250] And[251] men[252] of[253] Athens[254] I[255] urgently[256] beg[257] and[258] beseech[259] you[260] if[261]
+This run: lit [248, 249], loose [], sup [], why ""
+Other run (by token): {"17c5.3": {"lit": [248, 249], "loose": [], "sup": []}}
+
+### εἰσιέναι  ['17c5.7']
+Why flagged: hard: εἴσειμι pres inf act
+Greek: 17c5: ἡλικίᾳ ὥσπερ μειρακίῳ πλάττοντι λόγους εἰς ὑμᾶς εἰσιέναι.
+English: For[229] surely[230] it[231] would[232] not[233] be[234] fitting[235] for[236] one[237] of[238] my[239] age[240] to[241] come[242] before[243] you[244] like[245] a[246] youngster[247] making[248] up[249] speeches[250] And[251] men[252] of[253] Athens[254]
+This run: lit [241, 242], loose [], sup [], why ""
+Other run (by token): {"17c5.7": {"lit": [241, 242], "loose": [], "sup": []}}
+
+### καὶ  ['17c6.0']
+Why flagged: the other run differs
+Greek: 17c6: καὶ μέντοι καὶ πάνυ, ὦ ἄνδρες Ἀθηναῖοι, τοῦτο ὑμῶν δέομαι
+English: my[239] age[240] to[241] come[242] before[243] you[244] like[245] a[246] youngster[247] making[248] up[249] speeches[250] And[251] men[252] of[253] Athens[254] I[255] urgently[256] beg[257] and[258] beseech[259] you[260] if[261] you[262] hear[263]
+This run: lit [251], loose [], sup [], why ""
+Other run (by token): {"17c6.0": {"lit": [], "loose": [], "sup": []}}
+
+### ἀπολογουμένου  ['17c7.9']
+Why flagged: hard: ἀπολογέομαι pres part mp masc/neut gen sg (attic epic doric)
+Greek: 17c7: καὶ παρίεμαι· ἐὰν διὰ τῶν αὐτῶν λόγων ἀκούητέ μου ἀπολογουμένου
+English: of[253] Athens[254] I[255] urgently[256] beg[257] and[258] beseech[259] you[260] if[261] you[262] hear[263] me[264] making[265] my[266] defence[267] with[268] the[269] same[270] words[271] with[272] which[273] I[274] have[275] been[276] accustomed[277] to[278] speak[279]
+This run: lit [265, 266, 267], loose [], sup [], why "ἀπολογουμένου 'speaking in my defence' is rendered "making my defence"."
+Other run (by token): {"17c7.9": {"lit": [265, 266, 267], "loose": [], "sup": []}}
+
+### λέγειν  ['17c8.3']
+Why flagged: hard: λέγω pres inf act (attic epic)
+Greek: 17c8: δι' ὧνπερ εἴωθα λέγειν καὶ ἐν ἀγορᾷ ἐπὶ τῶν
+English: my[266] defence[267] with[268] the[269] same[270] words[271] with[272] which[273] I[274] have[275] been[276] accustomed[277] to[278] speak[279] both[280] in[281] the[282] market[283] place[284] at[285] the[286] bankers[287] tables[288] where[289] many[290] of[291]
+This run: lit [278, 279], loose [], sup [], why ""
+Other run (by token): {"17c8.3": {"lit": [278, 279], "loose": [], "sup": []}}
+
+### τῶν τραπεζῶν  ['17c8.8', '17c9.0']
+Why flagged: the other run differs
+Greek: 17c8: δι' ὧνπερ εἴωθα λέγειν καὶ ἐν ἀγορᾷ ἐπὶ τῶν / 17c9: τραπεζῶν, ἵνα ὑμῶν πολλοὶ ἀκηκόασι, καὶ ἄλλοθι, μήτε
+English: I[274] have[275] been[276] accustomed[277] to[278] speak[279] both[280] in[281] the[282] market[283] place[284] at[285] the[286] bankers[287] tables[288] where[289] many[290] of[291] you[292] have[293] heard[294] me[295] and[296] elsewhere[297] not[298] to[299] be[300]
+This run: lit [286, 287, 288], loose [], sup [], why "τράπεζα 'table' here is the money-changer's table, rendered "bankers tables"."
+Other run (by token): {"17c8.8": {"lit": [286, 288], "loose": [], "sup": [287]}, "17c9.0": {"lit": [286, 288], "loose": [], "sup": [287]}}
+
+### θαυμάζειν  ['17d1.0']
+Why flagged: hard: θαυμάζω pres inf act (attic epic)
+Greek: 17d1: θαυμάζειν μήτε θορυβεῖν τούτου ἕνεκα. ἔχει γὰρ οὑτωσί.
+English: bankers[287] tables[288] where[289] many[290] of[291] you[292] have[293] heard[294] me[295] and[296] elsewhere[297] not[298] to[299] be[300] surprised[301] or[302] to[303] make[304] a[305] disturbance[306] on[307] this[308] account[309] For[310] the[311] fact[312] is[313]
+This run: lit [299, 300, 301], loose [], sup [], why ""
+Other run (by token): {"17d1.0": {"lit": [299, 300, 301], "loose": [], "sup": []}}
+
+### θορυβεῖν  ['17d1.2']
+Why flagged: hard: θορυβέω pres inf act (attic epic doric)
+Greek: 17d1: θαυμάζειν μήτε θορυβεῖν τούτου ἕνεκα. ἔχει γὰρ οὑτωσί.
+English: of[291] you[292] have[293] heard[294] me[295] and[296] elsewhere[297] not[298] to[299] be[300] surprised[301] or[302] to[303] make[304] a[305] disturbance[306] on[307] this[308] account[309] For[310] the[311] fact[312] is[313] that[314] this[315] is[316] the[317] first[318]
+This run: lit [303, 304, 305, 306], loose [], sup [], why ""
+Other run (by token): {"17d1.2": {"lit": [303, 304, 305, 306], "loose": [], "sup": []}}
+
+### νῦν  ['17d2.0']
+Why flagged: aligner unsure
+Greek: 17d2: νῦν ἐγὼ πρῶτον ἐπὶ δικαστήριον ἀναβέβηκα, ἔτη γεγονὼς
+English: to[303] make[304] a[305] disturbance[306] on[307] this[308] account[309] For[310] the[311] fact[312] is[313] that[314] this[315] is[316] the[317] first[318] time[319] I[320] have[321] come[322] before[323] the[324] court[325] although[326] I[327] am[328]
+This run: lit [], loose [315, 316], sup [], why "νῦν 'now' with πρῶτον is recast as "this is the first time"."
+Other run (by token): {"17d2.0": {"lit": [], "loose": [315, 316], "sup": []}}
+
+### πρῶτον  ['17d2.2']
+Why flagged: the other run differs
+Greek: 17d2: νῦν ἐγὼ πρῶτον ἐπὶ δικαστήριον ἀναβέβηκα, ἔτη γεγονὼς
+English: a[305] disturbance[306] on[307] this[308] account[309] For[310] the[311] fact[312] is[313] that[314] this[315] is[316] the[317] first[318] time[319] I[320] have[321] come[322] before[323] the[324] court[325] although[326] I[327] am[328] seventy[329] years[330] old[331]
+This run: lit [317, 318, 319], loose [], sup [], why "πρῶτον 'for the first time' is rendered "the first time"."
+Other run (by token): {"17d2.2": {"lit": [], "loose": [317, 318, 319], "sup": []}}
+
+### ἀναβέβηκα  ['17d2.5']
+Why flagged: the other run differs
+Greek: 17d2: νῦν ἐγὼ πρῶτον ἐπὶ δικαστήριον ἀναβέβηκα, ἔτη γεγονὼς
+English: account[309] For[310] the[311] fact[312] is[313] that[314] this[315] is[316] the[317] first[318] time[319] I[320] have[321] come[322] before[323] the[324] court[325] although[326] I[327] am[328] seventy[329] years[330] old[331] I[332] am[333] therefore[334]
+This run: lit [321, 322], loose [], sup [], why ""
+Other run (by token): {"17d2.5": {"lit": [], "loose": [321, 322], "sup": []}}
+
+### γεγονὼς  ['17d2.7']
+Why flagged: hard: γίγνομαι perf part act masc nom/voc sg; the other run differs
+Greek: 17d2: νῦν ἐγὼ πρῶτον ἐπὶ δικαστήριον ἀναβέβηκα, ἔτη γεγονὼς
+English: that[314] this[315] is[316] the[317] first[318] time[319] I[320] have[321] come[322] before[323] the[324] court[325] although[326] I[327] am[328] seventy[329] years[330] old[331] I[332] am[333] therefore[334] an[335] utter[336] foreigner[337] to[338] the[339] manner[340] of[341] speech[342] here[343]
+This run: lit [326, 327, 328, 331], loose [], sup [], why "γεγονώς 'having been born' with ἔτη gives the age, "I am … old"; "although" renders the participle's concession."
+Other run (by token): {"17d2.7": {"lit": [326, 327, 328], "loose": [], "sup": []}}
+
+### ξένως  ['17d3.3']
+Why flagged: the other run differs
+Greek: 17d3: ἑβδομήκοντα· ἀτεχνῶς οὖν ξένως ἔχω τῆς ἐνθάδε λέξεως.
+English: before[323] the[324] court[325] although[326] I[327] am[328] seventy[329] years[330] old[331] I[332] am[333] therefore[334] an[335] utter[336] foreigner[337] to[338] the[339] manner[340] of[341] speech[342] here[343] Hence[344] just[345] as[346] you[347] would[348] of[349]
+This run: lit [335, 337], loose [], sup [], why "ξένως 'in a foreign way' with ἔχω is rendered "an … foreigner"."
+Other run (by token): {"17d3.3": {"lit": [], "loose": [335, 337], "sup": []}}
+
+### ἄν  ['17d4.2']
+Why flagged: hard: ἄν
+Greek: 17d4: ὥσπερ οὖν ἄν, εἰ τῷ ὄντι ξένος ἐτύγχανον ὤν, συνεγιγνώσκετε
+English: utter[336] foreigner[337] to[338] the[339] manner[340] of[341] speech[342] here[343] Hence[344] just[345] as[346] you[347] would[348] of[349] course[350] if[351] I[352] were[353] really[354] a[355] foreigner[356] pardon[357] me[358] if[359] I[360]
+This run: lit [348], loose [], sup [], why ""
+Other run (by token): {"17d4.2": {"lit": [348], "loose": [], "sup": []}}
+
+### τῷ ὄντι  ['17d4.4', '17d4.5']
+Why flagged: hard: εἰμί pres part act masc/neut dat sg
+Greek: 17d4: ὥσπερ οὖν ἄν, εἰ τῷ ὄντι ξένος ἐτύγχανον ὤν, συνεγιγνώσκετε
+English: speech[342] here[343] Hence[344] just[345] as[346] you[347] would[348] of[349] course[350] if[351] I[352] were[353] really[354] a[355] foreigner[356] pardon[357] me[358] if[359] I[360] spoke[361] in[362] that[363] dialect[364] and[365] that[366]
+This run: lit [354], loose [], sup [], why "τῷ ὄντι 'in reality' is rendered "really"."
+Other run (by token): {"17d4.4": {"lit": [354], "loose": [], "sup": []}, "17d4.5": {"lit": [354], "loose": [], "sup": []}}
+
+### ἐτύγχανον  ['17d4.7']
+Why flagged: the other run differs
+Greek: 17d4: ὥσπερ οὖν ἄν, εἰ τῷ ὄντι ξένος ἐτύγχανον ὤν, συνεγιγνώσκετε
+English: manner[340] of[341] speech[342] here[343] Hence[344] just[345] as[346] you[347] would[348] of[349] course[350] if[351] I[352] were[353] really[354] a[355] foreigner[356] pardon[357] me[358] if[359] I[360] spoke[361] in[362] that[363] dialect[364]
+This run: lit [352], loose [], sup [], why "ἐτύγχανον 'I happened (to be)' gives the "I"; the English leaves 'happened' unsaid."
+Other run (by token): {"17d4.7": {"lit": [], "loose": [], "sup": []}}
+
+### ὤν  ['17d4.8']
+Why flagged: hard: εἰμί pres part act masc nom sg; the other run differs
+Greek: 17d4: ὥσπερ οὖν ἄν, εἰ τῷ ὄντι ξένος ἐτύγχανον ὤν, συνεγιγνώσκετε
+English: manner[340] of[341] speech[342] here[343] Hence[344] just[345] as[346] you[347] would[348] of[349] course[350] if[351] I[352] were[353] really[354] a[355] foreigner[356] pardon[357] me[358] if[359] I[360] spoke[361] in[362] that[363] dialect[364] and[365]
+This run: lit [353], loose [], sup [], why ""
+Other run (by token): {"17d4.8": {"lit": [352, 353], "loose": [], "sup": []}}
+
+### ἄν  ['17d5.1']
+Why flagged: hard: ἄν
+Greek: 17d5: δήπου ἄν μοι εἰ ἐν ἐκείνῃ τῇ φωνῇ τε καὶ τῷ τρόπῳ
+English: How[0] you[1] men[2] of[3] Athens[4] have[5] been[6] affected[7] by[8] my[9] accusers[10] I[11] do[12]
+This run: lit [], loose [], sup [], why "ἄν is repeated with συνεγιγνώσκετε; "would" goes to the first ἄν (Smyth 1765)."
+Other run (by token): {"17d5.1": {"lit": [], "loose": [], "sup": []}}
+
+### δέομαι  ['18a2.0']
+Why flagged: the other run differs
+Greek: 18a2: δέομαι δίκαιον, ὥς γέ μοι δοκῶ, τὸν μὲν τρόπον τῆς λέξεως
+English: and[365] that[366] manner[367] in[368] which[369] I[370] had[371] been[372] brought[373] up[374] so[375] now[376] I[377] make[378] this[379] request[380] of[381] you[382] a[383] fair[384] one[385] as[386] it[387] seems[388] to[389] me[390] that[391] you[392]
+This run: lit [377], loose [378, 380], sup [], why "δέομαι 'I ask' is rendered "I make … request"."
+Other run (by token): {"18a2.0": {"lit": [], "loose": [377, 378, 380], "sup": []}}
+
+### ἐᾶν  ['18a3.0']
+Why flagged: hard: ἐάω pres inf act (attic doric) pres part act masc voc sg (doric aeolic) pres part act neut nom/voc/acc sg (doric aeolic) pres part act masc nom sg (doric aeolic) pres inf act (epic doric)
+Greek: 18a3: ἐᾶν—ἴσως μὲν γὰρ χείρων, ἴσως δὲ βελτίων ἂν εἴη—αὐτὸ
+English: this[379] request[380] of[381] you[382] a[383] fair[384] one[385] as[386] it[387] seems[388] to[389] me[390] that[391] you[392] disregard[393] the[394] manner[395] of[396] my[397] speech[398] for[399] perhaps[400] it[401] might[402] be[403] worse[404] and[405]
+This run: lit [391, 392, 393], loose [], sup [], why "ἐᾶν 'to let alone', in Ast's sense 'not care for', is rendered "that you disregard"."
+Other run (by token): {"18a3.0": {"lit": [391, 392, 393], "loose": [], "sup": []}}
+
+### ἂν  ['18a3.8']
+Why flagged: hard: ἄν
+Greek: 18a3: ἐᾶν—ἴσως μὲν γὰρ χείρων, ἴσως δὲ βελτίων ἂν εἴη—αὐτὸ
+English: me[390] that[391] you[392] disregard[393] the[394] manner[395] of[396] my[397] speech[398] for[399] perhaps[400] it[401] might[402] be[403] worse[404] and[405] perhaps[406] better[407] and[408] observe[409] and[410] pay[411] attention[412] merely[413] to[414]
+This run: lit [402], loose [], sup [], why ""
+Other run (by token): {"18a3.8": {"lit": [402], "loose": [], "sup": []}}
+
+### σκοπεῖν  ['18a4.2']
+Why flagged: hard: σκοπάω pres inf act (attic epic doric ionic)
+Greek: 18a4: δὲ τοῦτο σκοπεῖν καὶ τούτῳ τὸν νοῦν προσέχειν, εἰ δίκαια
+English: my[397] speech[398] for[399] perhaps[400] it[401] might[402] be[403] worse[404] and[405] perhaps[406] better[407] and[408] observe[409] and[410] pay[411] attention[412] merely[413] to[414] this[415] whether[416] what[417] I[418] say[419] is[420] just[421]
+This run: lit [409], loose [], sup [], why ""
+Other run (by token): {"18a4.2": {"lit": [409], "loose": [], "sup": []}}
+
+### τὸν νοῦν  ['18a4.5', '18a4.6']
+Why flagged: the other run differs
+Greek: 18a4: δὲ τοῦτο σκοπεῖν καὶ τούτῳ τὸν νοῦν προσέχειν, εἰ δίκαια
+English: perhaps[400] it[401] might[402] be[403] worse[404] and[405] perhaps[406] better[407] and[408] observe[409] and[410] pay[411] attention[412] merely[413] to[414] this[415] whether[416] what[417] I[418] say[419] is[420] just[421] or[422] not[423] for[424]
+This run: lit [412], loose [], sup [], why ""
+Other run (by token): {"18a4.5": {"lit": [], "loose": [], "sup": []}, "18a4.6": {"lit": [], "loose": [], "sup": []}}
+
+### προσέχειν  ['18a4.7']
+Why flagged: hard: προσέχω pres inf act (attic epic); the other run differs
+Greek: 18a4: δὲ τοῦτο σκοπεῖν καὶ τούτῳ τὸν νοῦν προσέχειν, εἰ δίκαια
+English: for[399] perhaps[400] it[401] might[402] be[403] worse[404] and[405] perhaps[406] better[407] and[408] observe[409] and[410] pay[411] attention[412] merely[413] to[414] this[415] whether[416] what[417] I[418] say[419] is[420] just[421] or[422] not[423]
+This run: lit [411], loose [], sup [], why ""
+Other run (by token): {"18a4.7": {"lit": [], "loose": [], "sup": []}}
+
+### δίκαια  ['18a4.9']
+Why flagged: the other run differs
+Greek: 18a4: δὲ τοῦτο σκοπεῖν καὶ τούτῳ τὸν νοῦν προσέχειν, εἰ δίκαια
+English: and[405] perhaps[406] better[407] and[408] observe[409] and[410] pay[411] attention[412] merely[413] to[414] this[415] whether[416] what[417] I[418] say[419] is[420] just[421] or[422] not[423] for[424] that[425] is[426] the[427] virtue[428] of[429] a[430] judge[431] and[432] an[433]
+This run: lit [421], loose [417, 420], sup [], why "δίκαια 'just things' is the object of λέγω; the English recasts it as "what I say is just"."
+Other run (by token): {"18a4.9": {"lit": [421], "loose": [], "sup": []}}
+
+### λέγω  ['18a5.0']
+Why flagged: the other run differs
+Greek: 18a5: λέγω ἢ μή· δικαστοῦ μὲν γὰρ αὕτη ἀρετή, ῥήτορος δὲ
+English: and[405] perhaps[406] better[407] and[408] observe[409] and[410] pay[411] attention[412] merely[413] to[414] this[415] whether[416] what[417] I[418] say[419] is[420] just[421] or[422] not[423] for[424] that[425] is[426] the[427] virtue[428] of[429] a[430] judge[431] and[432]
+This run: lit [418, 419], loose [], sup [], why ""
+Other run (by token): {"18a5.0": {"lit": [418, 419], "loose": [417, 420], "sup": []}}
+
+### λέγειν  ['18a6.1']
+Why flagged: hard: λέγω pres inf act (attic epic)
+Greek: 18a6: τἀληθῆ λέγειν.
+English: that[425] is[426] the[427] virtue[428] of[429] a[430] judge[431] and[432] an[433] orator’s[434] virtue[435] is[436] to[437] speak[438] the[439] truth[440]
+This run: lit [437, 438], loose [], sup [], why ""
+Other run (by token): {"18a6.1": {"lit": [437, 438], "loose": [], "sup": []}}
