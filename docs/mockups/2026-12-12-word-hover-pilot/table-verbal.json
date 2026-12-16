@@ -29,7 +29,7 @@
   "cgcg": [],
   "gmt": [],
   "hard": false,
-  "john": "v6p rule 2 (2026-12-14): only a finite verb's person ending makes a pronoun Literal. His rows: οἶδα \"I do know\" (17a2), Οὐκ \"don't\" (10a4).",
+  "john": "v6p rule 2 (2026-12-14): only a finite verb's person ending makes a pronoun Literal. His rows: οἶδα \"I do know\" (17a2), Οὐκ \"don't\" (10a4). John, 2026-12-16: Euthyphro 10d10, Fowler's subject \"that which is dear to the gods\" (built from θεοφιλές) is Loose on ἐστι, since the ending is the Greek behind it; this replaces the 10d9 row that had it Supplied.",
   "conflict": null,
   "check": "An English I/you/he/she/it/we/they in the unit of a finite verb of matching person and number is Literal, not Loose or Supplied."
  },
@@ -195,6 +195,10 @@
    {
     "en": "a … thing (with a predicate participle)",
     "call": "Literal"
+   },
+   {
+    "en": "a thing (τι with a predicate participle: γιγνόμενόν τί ἐστιν \"is a thing which is becoming\", Euthyphro 10c6)",
+    "call": "Literal"
    }
   ],
   "level": "word",
@@ -207,7 +211,7 @@
   "cgcg": [],
   "gmt": [],
   "hard": true,
-  "john": "2026-12-15, decisions page item 21: \"a … thing\" with a neuter predicate participle is Literal (Smyth 1048: \"peace is a fine thing\").",
+  "john": "2026-12-15, decisions page item 21: \"a … thing\" with a neuter predicate participle is Literal (Smyth 1048: \"peace is a fine thing\"). John, 2026-12-16: at Euthyphro 10c6 τί goes with γιγνόμενον as 'something becoming' and takes \"a thing\" Literal; \"something\" stays on πάσχον τι.",
   "conflict": null,
   "check": null
  },

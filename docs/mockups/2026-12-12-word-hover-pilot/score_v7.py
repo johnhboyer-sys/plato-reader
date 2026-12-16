@@ -1,4 +1,4 @@
-"""Score aligner runs against John's reading, with his 22 table decisions (2026-12-15) applied.
+"""Score aligner runs against John's reading, with his table decisions applied (1-22 of 2026-12-15, 23-26 of 2026-12-16).
 
     python3 -I score_v7.py eu10            # table; writes scores-v7-eu10.json
     python3 -I score_v7.py ap17 --list     # also every unit whose Literal English differs
@@ -47,6 +47,13 @@ REMAP = {
         "10e3.8": [("loose", "lit", "it")],
         # 11: ἀλλ' οὐ "and not"; 12: ἦ γάρ "are we not?"
         "10e3.3": [("loose", "lit", "and")], "10e3.9+10e3.10": [("loose", "lit", "are we not")],
+        # 23 (2026-12-16): διὰ τοῦτο "for this reason", δι' ἄλλο τι "for some other reason": "reason" Literal
+        **{u: [("sup", "lit", "reason")] for u in (
+            "10b2.3+10b2.4+10b2.5", "10b3.2+10b3.3", "10d4.1+10d4.2", "10d4.7+10d4.8+10d4.9", "10d5.2+10d5.3")},
+        # 24: a noun subject the English adds for a finite verb is Loose (replaces the 10d9 row)
+        "10d10.0": [("sup", "loose", "that which is dear to the gods")],
+        # 25: τί with γιγνόμενον takes "a thing" Literal (moved from ἐστιν, Supplied)
+        "10c6.7": [("sup", "lit", "a thing", "10c6.6")],
     },
     "ap17": {
         # 6: participle and infinitive subjects Literal; 4 and 5: "that" with the infinitive
@@ -75,16 +82,22 @@ L3 = ("lit", "loose", "sup")
 
 def gold(cut, W, remap):
     units = json.loads((HERE / f"john-{cut}.json").read_text())["units"]
-    G, seen = {}, set()
+    G, seen, L = {}, set(), {}
     for x in units:
-        u = tuple(x["g"])
-        lists = {k: list(x.get(k) or []) for k in L3}
-        for src, dst, words in (remap or {}).get("+".join(u), []):
+        L[tuple(x["g"])] = {k: list(x.get(k) or []) for k in L3}
+    key = {"+".join(u): u for u in L}
+    for k, moves in (remap or {}).items():
+        if k not in key:
+            continue
+        lists = L[key[k]]
+        for src, dst, words, *to in moves:
             want = None if words == "*" else words.split()
             moved = [i for i in lists[src] if want is None or W[i] in want]
-            assert moved and (want is None or sorted(W[i] for i in moved) == sorted(want)), ("remap", u, src, words)
-            lists[src] = [i for i in lists[src] if i not in moved]; lists[dst] += moved
-            seen.add("+".join(u))
+            assert moved and (want is None or sorted(W[i] for i in moved) == sorted(want)), ("remap", k, src, words)
+            lists[src] = [i for i in lists[src] if i not in moved]
+            L[key[to[0]] if to else key[k]][dst] += moved
+            seen.add(k)
+    for u, lists in L.items():
         l = set(lists["lit"]); s = set(lists["sup"]) - l
         G[u] = (l, set(lists["loose"]) - l - s, s)
     if remap:

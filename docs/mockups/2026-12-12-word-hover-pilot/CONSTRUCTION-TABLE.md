@@ -255,10 +255,10 @@ John: Rows: Apology 18a1 τοῦτο "this", δέομαι "I make request" Liter
 ## Prepositions
 
 **Preposition with its object** `prep-phrase` · phrase · hard  
-ὑπὸ τῶν ἐμῶν κατηγόρων "by my accusers" (Apology 17a1); ἐν ᾧ "when" (Apology 17a5): “the preposition's listed senses (by, in, about, for, through, with)” L; “when (for ἐν ᾧ 'in which')” Lo; “a subject for ὑπό + agent when the English verb is active ("they love it")” Lo. (S 1636, 1637, 1698; CGCG 31.1, 31.8)  
+ὑπὸ τῶν ἐμῶν κατηγόρων "by my accusers" (Apology 17a1); ἐν ᾧ "when" (Apology 17a5); διὰ τοῦτο "for this reason" (Euthyphro 10d5): “the preposition's listed senses (by, in, about, for, through, with)” L; “when (for ἐν ᾧ 'in which')” Lo; “a subject for ὑπό + agent when the English verb is active ("they love it")” Lo; “for this reason / for some other reason (διὰ τοῦτο, δι' ἄλλο τι): "reason" goes on the phrase” L. (S 1636, 1637, 1698; CGCG 31.1, 31.8)  
 Links: One phrase: preposition → its English; article → "the", a possessive or nothing; adjective and noun → theirs. τε καί joining two objects stays its own unit. A preposition phrase the English leaves out or folds into another word (ὑπ' αὐτῶν in "did they talk") gets no English and a note.
   
-John: 2026-12-14: a preposition with its whole object phrase is one unit (v6p unit rule 3); 2026-12-15: two levels, each word in the phrase keeps its own English.
+John: 2026-12-14: a preposition with its whole object phrase is one unit (v6p unit rule 3); 2026-12-15: two levels, each word in the phrase keeps its own English. John, 2026-12-16: διὰ τοῦτο "for this reason" and δι' ἄλλο τι "for some other reason" are standard English for διά + accusative (LSJ 'by reason of'), so "reason" is Literal on the phrase, not Supplied (Euthyphro 10b2, 10b3, 10d4, 10d5).
   
 Check: Every preposition is in a phrase with its object; every word of the object (except postpositive particles and τε καί) is in the same phrase.
 
@@ -282,7 +282,7 @@ Check: ὦ has English only if it is "O" or "oh"; ὦ is always in a phrase with
 οὐκ οἶδα "I do not know" (Apology 17a2); Οὐκ οἶδ' "I don't know" (Euthyphro 10a4): “I (from the ending of οἶδα)” L; “do / does / did with the verb” L; “don't (contracted, with the negative)” L; “a noun subject the Greek does not name ("the Good is")” Lo. (S 929)  
 Links: The pronoun and any do/does/did go to the verb. A contracted don't or isn't is one English word and goes to the negative. A noun subject the English names where the Greek has only the ending is Loose for the verb.
   
-John: v6p rule 2 (2026-12-14): only a finite verb's person ending makes a pronoun Literal. His rows: οἶδα "I do know" (17a2), Οὐκ "don't" (10a4).
+John: v6p rule 2 (2026-12-14): only a finite verb's person ending makes a pronoun Literal. His rows: οἶδα "I do know" (17a2), Οὐκ "don't" (10a4). John, 2026-12-16: Euthyphro 10d10, Fowler's subject "that which is dear to the gods" (built from θεοφιλές) is Loose on ἐστι, since the ending is the Greek behind it; this replaces the 10d9 row that had it Supplied.
   
 Check: An English I/you/he/she/it/we/they in the unit of a finite verb of matching person and number is Literal, not Loose or Supplied.
 
@@ -307,10 +307,10 @@ John: "Just" Supplied for ἐννόησον, with a note (10a1, 2026-12-15).
 Check: "let" in the unit of a third-person imperative or first-plural subjunctive is Literal.
 
 **Periphrastic tense: participle + εἰμί** `verb-periphrastic` · hard  
-γιγνόμενόν ἐστι "it is in a state of becoming" (Euthyphro 10c2); φερόμενόν ἐστιν "is a carried thing" (10b2): “is becoming / is being carried” L; “in a state of” Lo; “carried (in "a carried thing")” L; “a … thing (with a predicate participle)” L. (S 1961, 1962, 2050)  
+γιγνόμενόν ἐστι "it is in a state of becoming" (Euthyphro 10c2); φερόμενόν ἐστιν "is a carried thing" (10b2): “is becoming / is being carried” L; “in a state of” Lo; “carried (in "a carried thing")” L; “a … thing (with a predicate participle)” L; “a thing (τι with a predicate participle: γιγνόμενόν τί ἐστιν "is a thing which is becoming", Euthyphro 10c6)” L. (S 1961, 1962, 2050)  
 Links: εἰμί takes is/are; the participle takes its own English, and any noun the English makes of it (see ptc-substantive).
   
-John: 2026-12-15, decisions page item 21: "a … thing" with a neuter predicate participle is Literal (Smyth 1048: "peace is a fine thing").
+John: 2026-12-15, decisions page item 21: "a … thing" with a neuter predicate participle is Literal (Smyth 1048: "peace is a fine thing"). John, 2026-12-16: at Euthyphro 10c6 τί goes with γιγνόμενον as 'something becoming' and takes "a thing" Literal; "something" stays on πάσχον τι.
 
 ## Participles
 

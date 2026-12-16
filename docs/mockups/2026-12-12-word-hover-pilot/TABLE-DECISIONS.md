@@ -1,5 +1,13 @@
 # Construction table: decisions for John
 
+**Answered 2026-12-16** (after the v7 rerun; the questions came from where both models and his rows differ). He took the recommendation on all four:
+- **23** διὰ τοῦτο "for this reason", δι' ἄλλο τι "for some other reason": "reason" is Literal on the phrase, not Supplied (LSJ διά + acc. 'by reason of'). `prep-phrase`. Euthyphro 10b2, 10b3, 10d4 (twice), 10d5.
+- **24** Euthyphro 10d10: Fowler's subject "that which is dear to the gods" is Loose on ἐστι, as `verb-person-ending` says for a noun subject; this replaces his 10d9 row (Supplied).
+- **25** Euthyphro 10c6 γιγνόμενόν τί ἐστιν: τί takes "a thing" Literal ('something becoming'); "something" stays on πάσχον τι. `verb-periphrastic`.
+- **26** Apology: his Literal rows stand for ἀτεχνῶς "utter", ξένως ἔχω "I am an … foreigner", δέομαι "I make request", δοκῶ "it seems", τὸν νοῦν προσέχειν "pay attention". Prompt v7's Literal definition now names English that keeps the sense in another word class, with these as examples.
+
+His review-database rows are not changed; `score_v7.py` applies 23–25 to its scoring copy.
+
 **Answered 2026-12-15** on the decisions page (https://claude.ai/artifact/7hQC6k29kmkAH8nj9ni7uY; answers copied to `john-decisions-2026-12-15/`). Applied to the table (`table-*.json`, each entry's `john` field). He followed the grammar on 1–7 and 10–12 and took the recommendation on 13–22, with three exceptions:
 - **8** kept Loose: at Euthyphro 10c10 Fowler made the passive active, so "those" is the agent turned subject, not an omitted antecedent; "who" for ὧν 'by whom' is Loose too.
 - **9** kept Supplied: no Greek form marks the object; who is heard comes from context. Note (sc. μου).

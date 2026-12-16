@@ -10,10 +10,10 @@
    "exact": 257
   },
   "decided": {
-   "lit_exact": 234,
-   "wrong_lit": 21,
-   "lit_missing": 30,
-   "exact": 227
+   "lit_exact": 230,
+   "wrong_lit": 20,
+   "lit_missing": 35,
+   "exact": 225
   },
   "phrase_english_left": 0
  },
@@ -28,10 +28,10 @@
    "exact": 220
   },
   "decided": {
-   "lit_exact": 222,
-   "wrong_lit": 34,
-   "lit_missing": 31,
-   "exact": 207
+   "lit_exact": 218,
+   "wrong_lit": 33,
+   "lit_missing": 36,
+   "exact": 204
   },
   "phrase_english_left": 0
  },
@@ -47,9 +47,9 @@
   },
   "decided": {
    "lit_exact": 267,
-   "wrong_lit": 8,
-   "lit_missing": 12,
-   "exact": 257
+   "wrong_lit": 5,
+   "lit_missing": 15,
+   "exact": 258
   },
   "phrase_english_left": 5
  },
@@ -65,9 +65,9 @@
   },
   "decided": {
    "lit_exact": 262,
-   "wrong_lit": 8,
-   "lit_missing": 16,
-   "exact": 252
+   "wrong_lit": 5,
+   "lit_missing": 19,
+   "exact": 253
   },
   "phrase_english_left": 2
  },
@@ -83,9 +83,9 @@
   },
   "decided": {
    "lit_exact": 266,
-   "wrong_lit": 8,
-   "lit_missing": 13,
-   "exact": 255
+   "wrong_lit": 5,
+   "lit_missing": 16,
+   "exact": 258
   },
   "phrase_english_left": 5
  }
