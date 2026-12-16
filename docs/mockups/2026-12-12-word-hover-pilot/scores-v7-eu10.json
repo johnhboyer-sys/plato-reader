@@ -70,5 +70,23 @@
    "exact": 252
   },
   "phrase_english_left": 2
+ },
+ {
+  "run": "Opus v7 + judge",
+  "file": "out7j-eu10.json",
+  "units": 285,
+  "as_saved": {
+   "lit_exact": 227,
+   "wrong_lit": 32,
+   "lit_missing": 28,
+   "exact": 219
+  },
+  "decided": {
+   "lit_exact": 266,
+   "wrong_lit": 8,
+   "lit_missing": 13,
+   "exact": 255
+  },
+  "phrase_english_left": 5
  }
 ]
