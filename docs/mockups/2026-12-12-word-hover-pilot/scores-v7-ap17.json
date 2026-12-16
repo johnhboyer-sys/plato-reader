@@ -1,0 +1,38 @@
+[
+ {
+  "run": "Opus v5p",
+  "file": "out5s-ap17-claude-opus-5-5.json",
+  "units": 253,
+  "as_saved": {
+   "lit_exact": 229,
+   "wrong_lit": 14,
+   "lit_missing": 10,
+   "exact": 221
+  },
+  "decided": {
+   "lit_exact": 231,
+   "wrong_lit": 8,
+   "lit_missing": 14,
+   "exact": 222
+  },
+  "phrase_english_left": 0
+ },
+ {
+  "run": "Sonnet v5p",
+  "file": "out5s-ap17-claude-sonnet-5-5.json",
+  "units": 253,
+  "as_saved": {
+   "lit_exact": 225,
+   "wrong_lit": 24,
+   "lit_missing": 7,
+   "exact": 210
+  },
+  "decided": {
+   "lit_exact": 223,
+   "wrong_lit": 20,
+   "lit_missing": 13,
+   "exact": 211
+  },
+  "phrase_english_left": 0
+ }
+]

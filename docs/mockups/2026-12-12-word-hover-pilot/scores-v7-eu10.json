@@ -1,0 +1,38 @@
+[
+ {
+  "run": "Opus v6",
+  "file": "out6-eu10-claude-opus-5-5.json",
+  "units": 285,
+  "as_saved": {
+   "lit_exact": 273,
+   "wrong_lit": 6,
+   "lit_missing": 6,
+   "exact": 257
+  },
+  "decided": {
+   "lit_exact": 234,
+   "wrong_lit": 21,
+   "lit_missing": 30,
+   "exact": 227
+  },
+  "phrase_english_left": 0
+ },
+ {
+  "run": "Sonnet v6",
+  "file": "out6-eu10-claude-sonnet-5-5.json",
+  "units": 285,
+  "as_saved": {
+   "lit_exact": 251,
+   "wrong_lit": 25,
+   "lit_missing": 11,
+   "exact": 220
+  },
+  "decided": {
+   "lit_exact": 222,
+   "wrong_lit": 34,
+   "lit_missing": 31,
+   "exact": 207
+  },
+  "phrase_english_left": 0
+ }
+]
