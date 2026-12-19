@@ -1,0 +1,164 @@
+[
+ {
+  "id": "43a5.1",
+  "data": {
+   "at": "2026-12-15T19:53:11.663Z",
+   "unit": "43a5.1",
+   "why": "ὅπως 'how' introduces what he wonders at; the translator gives \"that\".",
+   "word": "ὅπως"
+  }
+ },
+ {
+  "id": "43a8.5",
+  "data": {
+   "at": "2026-12-15T20:08:58.892Z",
+   "unit": "43a8.5",
+   "why": "εὐεργέτηται 'he has been benefited' is passive; the translator makes it active, \"I have done something for him\".",
+   "word": "εὐεργέτηται"
+  }
+ },
+ {
+  "id": "43a9.1",
+  "data": {
+   "at": "2026-12-15T20:12:58.242Z",
+   "unit": "43a9.1",
+   "why": "δέ 'and' links the question to what was said; untranslated.",
+   "word": "δὲ"
+  }
+ },
+ {
+  "id": "43b10.7",
+  "data": {
+   "at": "2026-12-15T22:15:50.055Z",
+   "unit": "43b10.7",
+   "why": "ἀγανακτεῖν 'to be vexed' is the subject of εἴη; the translator makes it a clause \"if … I were disturbed\".",
+   "word": "ἀγανακτεῖν"
+  }
+ },
+ {
+  "id": "43b3.7",
+  "data": {
+   "at": "2026-12-15T20:22:44.075Z",
+   "unit": "43b3.7",
+   "why": "ἄν with the imperfect ἤθελον 'I would wish' makes an unreal wish (Smyth 1789); \"I only wish\" carries it.",
+   "word": "ἂν"
+  }
+ },
+ {
+  "id": "43b4.0",
+  "data": {
+   "at": "2026-12-15T20:24:46.570Z",
+   "unit": "43b4.0",
+   "why": "ἐν 'in': 'in such sleeplessness' becomes \"so sleepless\", and ἐν has no English.",
+   "word": "ἐν"
+  }
+ },
+ {
+  "id": "43b4.3",
+  "data": {
+   "at": "2026-12-15T20:25:03.188Z",
+   "unit": "43b4.3",
+   "why": "ἀγρυπνίᾳ 'sleeplessness', a noun, becomes the adjective \"sleepless\".",
+   "word": "ἀγρυπνίᾳ"
+  }
+ },
+ {
+  "id": "43b6.6",
+  "data": {
+   "at": "2026-12-15T22:11:34.648Z",
+   "unit": "43b6.6",
+   "why": "καί 'and' links this sentence to the last; the translator starts afresh.",
+   "word": "καὶ"
+  }
+ },
+ {
+  "id": "43b6.9",
+  "data": {
+   "at": "2026-12-15T22:11:28.767Z",
+   "unit": "43b6.9",
+   "why": "δή 'indeed' stresses πολλάκις 'often'; untranslated.",
+   "word": "δή"
+  }
+ },
+ {
+  "id": "43b7.0",
+  "data": {
+   "at": "2026-12-15T22:11:48.675Z",
+   "unit": "43b7.0",
+   "why": "καί 'also' goes with πρότερον; untranslated.",
+   "word": "καὶ"
+  }
+ },
+ {
+  "id": "43b7.9",
+  "data": {
+   "at": "2026-12-15T20:32:53.022Z",
+   "unit": "43b7.9",
+   "why": "πολύ 'by far' strengthens μάλιστα; \"more than ever\" renders both.",
+   "word": "πολὺ"
+  }
+ },
+ {
+  "id": "43c4.4",
+  "data": {
+   "at": "2026-12-15T22:22:18.620Z",
+   "unit": "43c4.4",
+   "why": "δή 'then, just' presses the question; untranslated.",
+   "word": "δὴ"
+  }
+ },
+ {
+  "id": "43c5.7",
+  "data": {
+   "at": "2026-12-15T22:23:22.482Z",
+   "unit": "43c5.7+43c6.0+43c6.1",
+   "why": "ὡς ἐμοὶ φαίνεται 'as it seems to me'; the translator gives \"apparently\".",
+   "word": "ὡς"
+  }
+ },
+ {
+  "id": "43c6.0",
+  "data": {
+   "at": "2026-12-15T22:23:22.482Z",
+   "unit": "43c5.7+43c6.0+43c6.1",
+   "why": "ὡς ἐμοὶ φαίνεται 'as it seems to me'; the translator gives \"apparently\".",
+   "word": "ἐμοὶ"
+  }
+ },
+ {
+  "id": "43c6.1",
+  "data": {
+   "at": "2026-12-15T22:23:22.482Z",
+   "unit": "43c5.7+43c6.0+43c6.1",
+   "why": "ὡς ἐμοὶ φαίνεται 'as it seems to me'; the translator gives \"apparently\".",
+   "word": "φαίνεται"
+  }
+ },
+ {
+  "id": "43c7.5",
+  "data": {
+   "at": "2026-12-15T22:26:12.977Z",
+   "unit": "43c7.5+43c7.6+43c7.7",
+   "why": "ὡς ἐμοὶ δοκῶ 'as I think', a parenthesis; ἐμοὶ δοκῶ gives \"I think\", and ὡς 'as' has no English.",
+   "word": "ὡς"
+  }
+ },
+ {
+  "id": "43c7.6",
+  "data": {
+   "at": "2026-12-15T22:26:12.977Z",
+   "unit": "43c7.5+43c7.6+43c7.7",
+   "why": "ὡς ἐμοὶ δοκῶ 'as I think', a parenthesis; ἐμοὶ δοκῶ gives \"I think\", and ὡς 'as' has no English.",
+   "word": "ἐμοὶ"
+  }
+ },
+ {
+  "id": "43c7.7",
+  "data": {
+   "at": "2026-12-15T22:26:12.977Z",
+   "unit": "43c7.5+43c7.6+43c7.7",
+   "why": "ὡς ἐμοὶ δοκῶ 'as I think', a parenthesis; ἐμοὶ δοκῶ gives \"I think\", and ὡς 'as' has no English.",
+   "word": "δοκῶ"
+  }
+ }
+]

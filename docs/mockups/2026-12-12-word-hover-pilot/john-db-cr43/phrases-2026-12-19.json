@@ -1,0 +1,111 @@
+[
+ {
+  "id": "43a7.0",
+  "data": {
+   "at": "2026-12-15T20:05:57.698Z",
+   "g": [
+    "43a7.0",
+    "43a7.2"
+   ],
+   "kind": "",
+   "lit": [],
+   "loose": [],
+   "removed": false,
+   "sup": [],
+   "why": ""
+  }
+ },
+ {
+  "id": "43a8.5",
+  "data": {
+   "at": "2026-12-15T20:12:08.398Z",
+   "g": [
+    "43a8.5",
+    "43a8.6",
+    "43a8.7"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "removed": false,
+   "sup": [],
+   "why": "ὑπό with the genitive of the agent (Smyth 1698); the passive is turned active, so ἐμοῦ becomes \"I\"."
+  }
+ },
+ {
+  "id": "43a8.6",
+  "data": {
+   "at": "2026-12-15T20:12:08.398Z",
+   "g": [
+    "43a8.6",
+    "43a8.7"
+   ],
+   "removed": true
+  }
+ },
+ {
+  "id": "43b3.7",
+  "data": {
+   "at": "2026-12-15T20:23:18.707Z",
+   "g": [
+    "43b3.7",
+    "43b3.9"
+   ],
+   "kind": "",
+   "lit": [],
+   "loose": [],
+   "removed": false,
+   "sup": [],
+   "why": ""
+  }
+ },
+ {
+  "id": "43b6.0",
+  "data": {
+   "at": "2026-12-15T20:26:19.221Z",
+   "g": [
+    "43b6.0",
+    "43b6.1"
+   ],
+   "kind": "",
+   "lit": [],
+   "loose": [],
+   "removed": false,
+   "sup": [],
+   "why": ""
+  }
+ },
+ {
+  "id": "43b6.10",
+  "data": {
+   "at": "2026-12-15T20:30:50.071Z",
+   "g": [
+    "43b6.10",
+    "43b7.6"
+   ],
+   "kind": "",
+   "lit": [],
+   "loose": [],
+   "removed": false,
+   "sup": [],
+   "why": ""
+  }
+ },
+ {
+  "id": "43c7.5",
+  "data": {
+   "at": "2026-12-15T22:26:44.347Z",
+   "g": [
+    "43c7.5",
+    "43c7.6",
+    "43c7.7"
+   ],
+   "kind": "",
+   "lit": [],
+   "loose": [],
+   "removed": false,
+   "sup": [],
+   "why": ""
+  }
+ }
+]

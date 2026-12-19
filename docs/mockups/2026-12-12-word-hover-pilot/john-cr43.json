@@ -764,18 +764,20 @@
 99
 ],
 "sup": [],
-"why": "οὐδ' 'nor' negates the wish; the translator puts \"not\" in the wished thing, \"were not\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
 "43b3.7"
 ],
 "lit": [],
-"loose": [],
+"loose": [
+94
+],
 "sup": [],
 "why": "ἄν with the imperfect ἤθελον 'I would wish' makes an unreal wish (Smyth 1789); \"I only wish\" carries it.",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -797,12 +799,10 @@
 93,
 95
 ],
-"loose": [
-94
-],
+"loose": [],
 "sup": [],
-"why": "ἤθελον 'I was wishing'; \"only\" stresses the wish.",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -812,7 +812,7 @@
 "loose": [],
 "sup": [],
 "why": "ἐν 'in': 'in such sleeplessness' becomes \"so sleepless\", and ἐν has no English.",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -824,7 +824,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -846,7 +846,7 @@
 ],
 "sup": [],
 "why": "ἀγρυπνίᾳ 'sleeplessness', a noun, becomes the adjective \"sleepless\".",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -858,7 +858,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -869,8 +869,8 @@
 103
 ],
 "sup": [],
-"why": "λύπῃ 'grief', a noun, becomes the adjective \"sorrowful\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -895,7 +895,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -918,7 +918,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -932,7 +932,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -947,7 +947,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -959,7 +959,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -971,7 +971,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -983,7 +983,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -996,7 +996,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1008,7 +1008,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1020,7 +1020,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1032,7 +1032,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1044,8 +1044,8 @@
 123
 ],
 "sup": [],
-"why": "οὐκ ἤγειρον 'I was not waking'; the translator gives \"refrained from waking\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1059,7 +1059,7 @@
 ],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1071,7 +1071,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1085,7 +1085,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1097,7 +1097,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1113,8 +1113,8 @@
 130,
 131
 ],
-"why": "διάγῃς 'you may pass (your time)'; \"the time\" is its understood object, sc. τὸν χρόνον.",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1124,7 +1124,7 @@
 "loose": [],
 "sup": [],
 "why": "καί 'and' links this sentence to the last; the translator starts afresh.",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1136,7 +1136,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1146,7 +1146,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1156,7 +1156,7 @@
 "loose": [],
 "sup": [],
 "why": "δή 'indeed' stresses πολλάκις 'often'; untranslated.",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1167,8 +1167,8 @@
 ],
 "loose": [],
 "sup": [],
-"why": "σε 'you', object of ηὐδαιμόνισα; \"you\" is still the person counted happy, now subject of \"that you were\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1190,7 +1190,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1202,8 +1202,8 @@
 140
 ],
 "sup": [],
-"why": "ἐν παντί 'in all (your life)': the translator gives \"throughout\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1215,7 +1215,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1227,7 +1227,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1235,17 +1235,16 @@
 ],
 "lit": [
 136,
-137
-],
-"loose": [
+137,
 139,
 144,
 146,
 149
 ],
+"loose": [],
 "sup": [],
-"why": "ηὐδαιμόνισα 'I counted (you) happy'; the translator gives \"thought that you were of a happy\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1253,25 +1252,27 @@
 "43b7.8"
 ],
 "lit": [
+147,
 148,
 150
 ],
-"loose": [
-147
-],
+"loose": [],
 "sup": [],
-"why": "τοῦ, the article with τρόπου, has no English.; τρόπου 'character', genitive of cause with ηὐδαιμόνισα 'for your character'; \"a disposition\" renders it, and \"of\" turns the cause into a quality.",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
 "43b7.9"
 ],
 "lit": [],
-"loose": [],
+"loose": [
+156,
+157
+],
 "sup": [],
 "why": "πολύ 'by far' strengthens μάλιστα; \"more than ever\" renders both.",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1283,7 +1284,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1291,17 +1292,15 @@
 ],
 "lit": [],
 "loose": [
-155,
-156,
-157
+155
 ],
 "sup": [
 152,
 153,
 154
 ],
-"why": "μάλιστα 'most'; \"I think so\" supplies ηὐδαιμόνισα, which the Greek leaves understood.",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1313,7 +1312,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1325,8 +1324,8 @@
 ],
 "loose": [],
 "sup": [],
-"why": "τῇ, the article, has no English; νῦν gives \"this\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1337,8 +1336,8 @@
 159
 ],
 "sup": [],
-"why": "νῦν 'now' in attributive position; the translator gives \"this\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1350,7 +1349,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1362,7 +1361,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1375,8 +1374,8 @@
 166
 ],
 "sup": [],
-"why": "ῥᾳδίως 'easily'; \"so\" adds stress.",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1388,7 +1387,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1400,7 +1399,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1412,7 +1411,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1425,17 +1424,19 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
 "43b10.0"
 ],
 "lit": [],
-"loose": [],
+"loose": [
+170
+],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1445,7 +1446,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1457,7 +1458,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1485,13 +1486,13 @@
 "g": [
 "43b10.5"
 ],
-"lit": [],
-"loose": [
+"lit": [
 175
 ],
+"loose": [],
 "sup": [],
-"why": "πλημμελές 'out of tune, unfitting'; the translator gives \"absurd\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1504,23 +1505,23 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
 "43b10.7"
 ],
 "lit": [
-180
+180,
+182
 ],
 "loose": [
 176,
-181,
-182
+181
 ],
 "sup": [],
 "why": "ἀγανακτεῖν 'to be vexed' is the subject of εἴη; the translator makes it a clause \"if … I were disturbed\".",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1534,8 +1535,8 @@
 179
 ],
 "sup": [],
-"why": "τηλικοῦτον ὄντα 'being so old'; the translator gives \"at my age\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1546,8 +1547,8 @@
 183
 ],
 "sup": [],
-"why": "εἰ 'if' after a word of feeling gives the cause (Smyth 2247); the translator gives \"because\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1559,7 +1560,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1571,7 +1572,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1584,7 +1585,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1607,7 +1608,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1642,7 +1643,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1654,7 +1655,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1666,7 +1667,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1678,7 +1679,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1690,8 +1691,8 @@
 194
 ],
 "sup": [],
-"why": "ἁλίσκονται 'are caught'; the translator gives \"become involved\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1703,7 +1704,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1756,7 +1757,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1768,7 +1769,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1806,8 +1807,8 @@
 212
 ],
 "sup": [],
-"why": "τῇ, the article, gives \"their\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1843,8 +1844,8 @@
 216
 ],
 "sup": [],
-"why": "ἔστι ταῦτα 'these things are (so)'; the translator gives \"is true\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1856,7 +1857,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1868,7 +1869,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1880,7 +1881,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1890,7 +1891,7 @@
 "loose": [],
 "sup": [],
 "why": "δή 'then, just' presses the question; untranslated.",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1902,7 +1903,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1914,7 +1915,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1928,7 +1929,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1940,7 +1941,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -1975,8 +1976,8 @@
 224
 ],
 "sup": [],
-"why": "φέρων 'bringing'; the translator gives \"To bring\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -1989,8 +1990,8 @@
 "sup": [
 229
 ],
-"why": "χαλεπήν 'hard, sad'; the translator repeats \"news\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -2003,8 +2004,8 @@
 "sup": [
 233
 ],
-"why": "οὐ 'not'; \"sad\" is carried over from χαλεπήν.",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -2017,7 +2018,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -2043,7 +2044,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -2055,7 +2056,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -2067,7 +2068,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -2079,8 +2080,8 @@
 ],
 "loose": [],
 "sup": [],
-"why": "τοῖς, the article, has no English; σοῖς gives \"your\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -2092,7 +2093,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -2104,7 +2105,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -2126,7 +2127,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -2138,7 +2139,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -2150,19 +2151,17 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
 "43c7.3"
 ],
 "lit": [],
-"loose": [
-245
-],
+"loose": [],
 "sup": [],
-"why": "ἥν 'which' (the news) is recast; the translator gives \"and\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -2174,23 +2173,42 @@
 256
 ],
 "sup": [],
-"why": "ἐγώ 'I' becomes \"to me\" in the recast clause.",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
-"43c7.5",
-"43c7.6",
+"43c7.5"
+],
+"lit": [],
+"loose": [],
+"sup": [],
+"why": "ὡς ἐμοὶ δοκῶ 'as I think', a parenthesis; ἐμοὶ δοκῶ gives \"I think\", and ὡς 'as' has no English.",
+"src": "john"
+},
+{
+"g": [
+"43c7.6"
+],
+"lit": [
+250
+],
+"loose": [],
+"sup": [],
+"why": "ὡς ἐμοὶ δοκῶ 'as I think', a parenthesis; ἐμοὶ δοκῶ gives \"I think\", and ὡς 'as' has no English.",
+"src": "john"
+},
+{
+"g": [
 "43c7.7"
 ],
 "lit": [
-250,
 251
 ],
 "loose": [],
 "sup": [],
 "why": "ὡς ἐμοὶ δοκῶ 'as I think', a parenthesis; ἐμοὶ δοκῶ gives \"I think\", and ὡς 'as' has no English.",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -2244,8 +2262,8 @@
 "sup": [
 258
 ],
-"why": "τίνα 'what'; \"is\" is supplied, the Greek has no verb.",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -2258,8 +2276,8 @@
 "sup": [
 260
 ],
-"why": "ταύτην 'this' refers to the news; \"news\" is supplied from Crito's ἀγγελίαν.",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -2283,7 +2301,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -2296,7 +2314,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -2308,7 +2326,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -2333,20 +2351,19 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
 "43c9.9"
 ],
-"lit": [
-273,
-274
+"lit": [],
+"loose": [
+273
 ],
-"loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -2359,20 +2376,21 @@
 269
 ],
 "sup": [],
-"why": "ἀφικομένου 'having arrived' becomes the noun \"at the arrival\".",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
 "43d1.1"
 ],
-"lit": [],
-"loose": [
+"lit": [
+274,
 275
 ],
+"loose": [],
 "sup": [],
-"why": "τεθνάναι 'to be dead', the perfect of the state; the translator gives \"die\" (Smyth 1946).",
-"src": "base"
+"why": "",
+"src": "john"
 },
 {
 "g": [
@@ -2384,7 +2402,7 @@
 "loose": [],
 "sup": [],
 "why": "",
-"src": "base"
+"src": "john"
 },
 {
 "g": [
@@ -4884,6 +4902,55 @@
 "loose": [],
 "sup": [],
 "why": "ὑπό with the genitive of the agent (Smyth 1698); the passive is turned active, so ἐμοῦ becomes \"I\".",
+"src": "john"
+},
+{
+"g": [
+"43b3.7",
+"43b3.9"
+],
+"kind": "",
+"lit": [],
+"loose": [],
+"sup": [],
+"why": "",
+"src": "john"
+},
+{
+"g": [
+"43b6.0",
+"43b6.1"
+],
+"kind": "",
+"lit": [],
+"loose": [],
+"sup": [],
+"why": "",
+"src": "john"
+},
+{
+"g": [
+"43b6.10",
+"43b7.6"
+],
+"kind": "",
+"lit": [],
+"loose": [],
+"sup": [],
+"why": "",
+"src": "john"
+},
+{
+"g": [
+"43c7.5",
+"43c7.6",
+"43c7.7"
+],
+"kind": "",
+"lit": [],
+"loose": [],
+"sup": [],
+"why": "",
 "src": "john"
 }
 ],
