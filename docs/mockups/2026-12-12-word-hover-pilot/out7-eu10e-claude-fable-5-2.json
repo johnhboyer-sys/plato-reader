@@ -1,0 +1,4855 @@
+{
+ "units": [
+  {
+   "g": [
+    "10e9.0"
+   ],
+   "lit": [
+    0
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e9.1"
+   ],
+   "lit": [
+    1
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e9.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "γε 'at least' stresses the condition, 'if, that is, they were the same'; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "10e9.3"
+   ],
+   "lit": [
+    15
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ταὐτόν is τὸ αὐτόν 'the same thing' run together (Smyth 68); \"identical\" renders it.",
+   "check": false
+  },
+  {
+   "g": [
+    "10e9.4"
+   ],
+   "lit": [
+    14
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e9.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e9.6"
+   ],
+   "lit": [
+    16,
+    17
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e9.7"
+   ],
+   "lit": [
+    18
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e9.8",
+    "10e10.0"
+   ],
+   "lit": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e10.1"
+   ],
+   "lit": [
+    9
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e10.2",
+    "10e10.3"
+   ],
+   "lit": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e10.4"
+   ],
+   "lit": [
+    20
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e10.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a2.0"
+   ],
+   "lit": [
+    43
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e10.6"
+   ],
+   "lit": [
+    25
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e10.7",
+    "10e10.9"
+   ],
+   "lit": [
+    26,
+    27
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e10.8"
+   ],
+   "lit": [
+    28
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e10.10"
+   ],
+   "lit": [
+    23,
+    24
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "10e10.11",
+    "11a1.0"
+   ],
+   "lit": [
+    21,
+    22
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a1.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'also' marks the answering clause, 'then the god-loved too'; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11a1.2"
+   ],
+   "lit": [
+    39
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a1.3",
+    "11a1.5"
+   ],
+   "lit": [
+    40,
+    41
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a1.4"
+   ],
+   "lit": [
+    42
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "θεοφιλές 'dear to the gods'; Fowler shortens it to \"dear\" here.",
+   "check": false
+  },
+  {
+   "g": [
+    "11a1.6"
+   ],
+   "lit": [
+    37,
+    38
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a1.7"
+   ],
+   "lit": [
+    36
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a1.8",
+    "11a1.9"
+   ],
+   "lit": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a1.10"
+   ],
+   "lit": [
+    44
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a2.1"
+   ],
+   "lit": [
+    54
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a2.2",
+    "11a2.3"
+   ],
+   "lit": [
+    55,
+    56,
+    57
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a2.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a2.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a2.6",
+    "11a2.7"
+   ],
+   "lit": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a2.8"
+   ],
+   "lit": [
+    53
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "θεοφιλές 'dear to the gods'; Fowler shortens it to \"dear\" here.",
+   "check": false
+  },
+  {
+   "g": [
+    "11a2.9"
+   ],
+   "lit": [],
+   "loose": [
+    52
+   ],
+   "sup": [],
+   "why": "ἦν 'were' is a past tense in a supposition contrary to fact (Smyth 2304); Fowler writes \"is\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11a2.10"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'also' marks the answering clause, 'then the holy too'; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11a3.0",
+    "11a3.1"
+   ],
+   "lit": [
+    59,
+    60,
+    61,
+    62
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a3.2"
+   ],
+   "lit": [
+    63
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a3.3"
+   ],
+   "lit": [
+    66
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a3.4",
+    "11a3.5"
+   ],
+   "lit": [
+    67,
+    68,
+    69
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a3.6"
+   ],
+   "lit": [
+    65
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a3.7"
+   ],
+   "lit": [
+    64
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a3.8"
+   ],
+   "lit": [
+    71
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a3.9"
+   ],
+   "lit": [
+    70
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a3.10"
+   ],
+   "lit": [
+    72,
+    73
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a3.11"
+   ],
+   "lit": [
+    74
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a4.0"
+   ],
+   "lit": [
+    75,
+    76
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a4.1"
+   ],
+   "lit": [],
+   "loose": [
+    77,
+    78,
+    79
+   ],
+   "sup": [],
+   "why": "ἔχετον 'the two are' is a dual; with the adverb ἐναντίως it means 'the two are oppositely placed', and Fowler makes it impersonal, \"is the case\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11a4.2"
+   ],
+   "lit": [],
+   "loose": [
+    80,
+    81
+   ],
+   "sup": [],
+   "why": "ὡς with the participle ὄντε, 'as being'; Fowler writes \"showing that\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11a4.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "παντάπασιν 'altogether' goes with ἑτέρω 'different'; Fowler leaves it out.",
+   "check": false
+  },
+  {
+   "g": [
+    "11a4.4"
+   ],
+   "lit": [
+    85
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a4.5"
+   ],
+   "lit": [
+    82,
+    83,
+    84
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὄντε 'being' is a dual participle; \"the two\" spells out the dual ending.",
+   "check": false
+  },
+  {
+   "g": [
+    "11a4.6"
+   ],
+   "lit": [
+    86,
+    87,
+    88
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a4.7"
+   ],
+   "lit": [
+    90,
+    91
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a5.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a5.7"
+   ],
+   "lit": [
+    102,
+    103
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a5.8"
+   ],
+   "lit": [
+    101
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a5.1"
+   ],
+   "lit": [
+    89
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a5.2"
+   ],
+   "lit": [
+    94,
+    95,
+    96,
+    97
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a5.3"
+   ],
+   "lit": [
+    98,
+    99,
+    100
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a5.4"
+   ],
+   "lit": [],
+   "loose": [
+    92
+   ],
+   "sup": [],
+   "why": "ἐστίν 'is'; Fowler writes \"becomes\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11a5.5",
+    "11a5.6"
+   ],
+   "lit": [
+    93
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οἷον φιλεῖσθαι 'of a kind to be loved' (Smyth 2497); \"lovable\" renders the two words together.",
+   "check": false
+  },
+  {
+   "g": [
+    "11a5.9"
+   ],
+   "lit": [
+    106
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a6.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a6.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a5.10"
+   ],
+   "lit": [
+    107,
+    108
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a6.0",
+    "11a6.1"
+   ],
+   "lit": [
+    111
+   ],
+   "loose": [],
+   "sup": [
+    109,
+    110
+   ],
+   "why": "οἷον φιλεῖσθαι 'of a kind to be loved', rendered \"lovable\"; \"in itself\" is Fowler's addition.",
+   "check": false
+  },
+  {
+   "g": [
+    "11a6.4"
+   ],
+   "lit": [
+    104,
+    105
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a6.5"
+   ],
+   "lit": [
+    112
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a6.6"
+   ],
+   "lit": [
+    114,
+    115,
+    116
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "κινδυνεύεις 'you are likely to', here 'you seem to', with the infinitives βούλεσθαι and λέγειν; Fowler makes it impersonal, \"it seems that\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11a6.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a6.8"
+   ],
+   "lit": [
+    113
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a7.0"
+   ],
+   "lit": [
+    117,
+    118,
+    119,
+    120
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a7.1",
+    "11a7.2"
+   ],
+   "lit": [
+    122
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τὸ ὅσιον 'the holy' stands ahead of its clause as the object of ἐρωτώμενος; Fowler makes it the subject of \"is\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11a7.3"
+   ],
+   "lit": [
+    121
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a7.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ποτε 'ever' sharpens the question, 'what in the world'; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11a7.5"
+   ],
+   "lit": [
+    123
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a7.6",
+    "11a7.8"
+   ],
+   "lit": [
+    131
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a8.1"
+   ],
+   "lit": [
+    130
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a7.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a8.6"
+   ],
+   "lit": [
+    132
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a8.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μοι 'to me' goes with δηλῶσαι 'make plain'; Fowler leaves it out.",
+   "check": false
+  },
+  {
+   "g": [
+    "11a8.2",
+    "11a8.3"
+   ],
+   "lit": [
+    124,
+    125,
+    126
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὐ βούλεσθαι 'not to wish'; \"unwilling\" renders the two words together.",
+   "check": false
+  },
+  {
+   "g": [
+    "11a8.4"
+   ],
+   "lit": [
+    127,
+    128,
+    129
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a8.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πάθος 'something a thing undergoes', an attribute as against its essence; Fowler folds it into \"something that has happened to\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11a8.7"
+   ],
+   "lit": [
+    135
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a8.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a8.9"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a9.0"
+   ],
+   "lit": [
+    133,
+    134
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a9.1"
+   ],
+   "lit": [
+    136
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὅτι is here ὅ τι 'which', the object of πέπονθε.",
+   "check": false
+  },
+  {
+   "g": [
+    "11a9.2"
+   ],
+   "lit": [],
+   "loose": [
+    137,
+    138,
+    139
+   ],
+   "sup": [],
+   "why": "πέπονθε 'has undergone' has τὸ ὅσιον as its subject; Fowler turns it round, \"has happened to\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11a9.3"
+   ],
+   "lit": [
+    140
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a9.4",
+    "11a9.5"
+   ],
+   "lit": [
+    141
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a9.6"
+   ],
+   "lit": [
+    143,
+    144,
+    145,
+    146
+   ],
+   "loose": [],
+   "sup": [
+    142
+   ],
+   "why": "φιλεῖσθαι 'to be loved' explains πάθος; \"namely\" is added to mark that.",
+   "check": false
+  },
+  {
+   "g": [
+    "11a9.7"
+   ],
+   "lit": [
+    147
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11a9.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πάντων 'all' goes with θεῶν, 'by all the gods'; Fowler leaves it out.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b1.0"
+   ],
+   "lit": [
+    148,
+    149
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b1.1"
+   ],
+   "lit": [
+    157
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b1.2"
+   ],
+   "lit": [
+    150
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b1.3"
+   ],
+   "lit": [
+    158,
+    160
+   ],
+   "loose": [],
+   "sup": [
+    159
+   ],
+   "why": "ὄν 'being', sc. πέπονθε τοῦτο: 'being what, it has this happen to it'; Fowler makes it a clause, and \"really\" is his addition.",
+   "check": true
+  },
+  {
+   "g": [
+    "11b1.4"
+   ],
+   "lit": [
+    153,
+    155,
+    156
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b1.5"
+   ],
+   "lit": [
+    151,
+    152,
+    154
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b1.6"
+   ],
+   "lit": [
+    162
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b1.7"
+   ],
+   "lit": [
+    161
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b1.8"
+   ],
+   "lit": [
+    163
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b1.9"
+   ],
+   "lit": [
+    164
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b1.10"
+   ],
+   "lit": [
+    166
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b1.11"
+   ],
+   "lit": [
+    169,
+    170
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "με 'me' is a second accusative with ἀποκρύπτω 'hide from' (Smyth 1628).",
+   "check": false
+  },
+  {
+   "g": [
+    "11b1.12"
+   ],
+   "lit": [
+    165,
+    167
+   ],
+   "loose": [],
+   "sup": [
+    168
+   ],
+   "why": "\"it\" is the object the Greek leaves out.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b2.0"
+   ],
+   "lit": [
+    171
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b2.1"
+   ],
+   "lit": [
+    174
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b2.2"
+   ],
+   "lit": [
+    176
+   ],
+   "loose": [],
+   "sup": [
+    177
+   ],
+   "why": "\"me\" is added; the Greek has no pronoun with εἰπέ 'tell'.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b2.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b2.4"
+   ],
+   "lit": [],
+   "loose": [
+    172
+   ],
+   "sup": [],
+   "why": "ἀρχῆς 'beginning'; Fowler makes the noun a verb, \"begin\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11b2.5"
+   ],
+   "lit": [
+    178
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b2.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ποτε 'ever' sharpens the question, 'what in the world'; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b2.7"
+   ],
+   "lit": [
+    180
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὄν 'being': 'being what, the holy is loved by the gods'; Fowler makes the participle a clause, \"what holiness is\".",
+   "check": true
+  },
+  {
+   "g": [
+    "11b2.8",
+    "11b2.9"
+   ],
+   "lit": [
+    179
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b2.10"
+   ],
+   "lit": [
+    183
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b3.3"
+   ],
+   "lit": [
+    190
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b3.0"
+   ],
+   "lit": [
+    184,
+    185,
+    186
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b3.1"
+   ],
+   "lit": [
+    187
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b3.2"
+   ],
+   "lit": [
+    188,
+    189
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b3.4"
+   ],
+   "lit": [
+    191
+   ],
+   "loose": [],
+   "sup": [
+    192
+   ],
+   "why": "ὁτιδή 'anything whatever'; \"else\" is added.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b3.5"
+   ],
+   "lit": [],
+   "loose": [
+    193,
+    194
+   ],
+   "sup": [],
+   "why": "πάσχει 'it undergoes' has the holy as its subject; Fowler turns it round, \"happens it\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11b3.6"
+   ],
+   "lit": [
+    198
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b3.7"
+   ],
+   "lit": [
+    195
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b3.8"
+   ],
+   "lit": [
+    200
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b3.9"
+   ],
+   "lit": [
+    201
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b4.0"
+   ],
+   "lit": [
+    196,
+    197,
+    199
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b4.1"
+   ],
+   "lit": [
+    202
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b4.2"
+   ],
+   "lit": [
+    203
+   ],
+   "loose": [],
+   "sup": [
+    204
+   ],
+   "why": "\"me\" is added; the Greek has no pronoun with εἰπέ 'tell'.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b4.3"
+   ],
+   "lit": [],
+   "loose": [
+    205
+   ],
+   "sup": [],
+   "why": "προθύμως 'readily, with a will'; Fowler writes \"frankly\".",
+   "check": true
+  },
+  {
+   "g": [
+    "11b4.4"
+   ],
+   "lit": [
+    206
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b4.5"
+   ],
+   "lit": [
+    207
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b4.6",
+    "11b4.8"
+   ],
+   "lit": [
+    208
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b4.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b4.9"
+   ],
+   "lit": [
+    209
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b5.0",
+    "11b5.1"
+   ],
+   "lit": [
+    212
+   ],
+   "loose": [],
+   "sup": [
+    210,
+    211
+   ],
+   "why": "The Greek has τί ἐστιν 'what is' once, for both nouns; Fowler repeats \"what is\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11b6.0"
+   ],
+   "lit": [
+    213
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b6.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b6.2"
+   ],
+   "lit": [
+    214
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b6.3"
+   ],
+   "lit": [
+    217
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b6.4"
+   ],
+   "lit": [
+    216,
+    218
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὐκ ἔχω ὅπως 'I have not how', that is, \"I do not know how\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11b6.5"
+   ],
+   "lit": [
+    215
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b6.6"
+   ],
+   "lit": [
+    219
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b6.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "σοι 'to you' goes with εἴπω 'say'; Fowler leaves it out.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b6.8"
+   ],
+   "lit": [
+    220,
+    221
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b7.0"
+   ],
+   "lit": [
+    222
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b7.1"
+   ],
+   "lit": [
+    223,
+    224
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b7.2"
+   ],
+   "lit": [
+    233,
+    234,
+    235
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b7.3"
+   ],
+   "lit": [
+    225
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b7.4"
+   ],
+   "lit": [
+    230,
+    231,
+    232
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b7.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἡμῖν 'for us', a dative of the persons concerned (Smyth 1486); the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b7.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἀεί 'every time' goes with ὃ ἂν προθώμεθα; \"whatever\" carries it.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b7.7"
+   ],
+   "lit": [
+    226
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b7.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the subjunctive makes the relative clause general (Smyth 2567); \"whatever\" carries it.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b7.9"
+   ],
+   "lit": [
+    228,
+    229
+   ],
+   "loose": [],
+   "sup": [
+    227
+   ],
+   "why": "\"statement\" is added; the Greek has only ὅ 'what'.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b7.10"
+   ],
+   "lit": [
+    236
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b8.0",
+    "11b8.1"
+   ],
+   "lit": [
+    237
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὐκ ἐθέλει 'is not willing'; \"won’t\" renders the two words together.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b8.2"
+   ],
+   "lit": [
+    238
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b8.3"
+   ],
+   "lit": [
+    239
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b8.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the subjunctive makes the clause general, 'wherever' (Smyth 2567); the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b8.5"
+   ],
+   "lit": [
+    240,
+    241
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b8.6"
+   ],
+   "lit": [
+    242
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b9.0",
+    "11b9.2"
+   ],
+   "lit": [
+    249,
+    251
+   ],
+   "loose": [],
+   "sup": [
+    248
+   ],
+   "why": "The genitive is the predicate, 'belong to our ancestor'; \"works\" is added.",
+   "check": false
+  },
+  {
+   "g": [
+    "11b9.1"
+   ],
+   "lit": [
+    250
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἡμετέρου 'our'; Socrates means himself, and Fowler writes \"my\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11c1.0"
+   ],
+   "lit": [
+    252
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b9.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b9.4"
+   ],
+   "lit": [
+    245
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11b9.5"
+   ],
+   "lit": [],
+   "loose": [
+    247
+   ],
+   "sup": [],
+   "why": "ἔοικεν 'seem': 'what you say seems to be Daedalus’s'; Fowler writes \"are like\".",
+   "check": true
+  },
+  {
+   "g": [
+    "11b9.6"
+   ],
+   "lit": [
+    246
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c1.1",
+    "11c1.4"
+   ],
+   "lit": [
+    244
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c1.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c1.3"
+   ],
+   "lit": [],
+   "loose": [
+    243
+   ],
+   "sup": [],
+   "why": "σοῦ 'you', the agent with ὑπό; Fowler writes \"Your\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11c1.5"
+   ],
+   "lit": [
+    253
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c1.6"
+   ],
+   "lit": [
+    254
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c1.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c4.10"
+   ],
+   "lit": [
+    292
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c1.8"
+   ],
+   "lit": [
+    263
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c1.9"
+   ],
+   "lit": [
+    255
+   ],
+   "loose": [
+    256,
+    257,
+    258,
+    259
+   ],
+   "sup": [],
+   "why": "ἐγώ 'I' is written out for emphasis; Fowler brings that out with \"were the one who\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11c1.10"
+   ],
+   "lit": [],
+   "loose": [
+    260
+   ],
+   "sup": [],
+   "why": "ἔλεγον 'were saying'; Fowler writes \"made\", sc. statements.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c2.0"
+   ],
+   "lit": [],
+   "loose": [
+    261
+   ],
+   "sup": [],
+   "why": "καί 'and'; Fowler writes \"or\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11c2.1"
+   ],
+   "lit": [
+    262
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c2.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἴσως 'perhaps'; \"might\" carries it.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c2.3"
+   ],
+   "lit": [
+    265
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c2.4"
+   ],
+   "lit": [
+    268
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c2.5"
+   ],
+   "lit": [
+    264,
+    266,
+    267
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c2.6"
+   ],
+   "lit": [
+    271
+   ],
+   "loose": [],
+   "sup": [
+    269,
+    270
+   ],
+   "why": "ὡς 'that, on the ground that' gives the content of the jest; \"and say\" is added.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c2.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄρα 'so it seems' with ὡς marks the jest as another's view, not the speaker's (Smyth 2798); the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c2.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'too': 'for me too', as for Daedalus; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c2.9"
+   ],
+   "lit": [],
+   "loose": [
+    279
+   ],
+   "sup": [],
+   "why": "ἐμοί 'for me', a dative of the person concerned; Fowler writes \"my\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11c2.10"
+   ],
+   "lit": [
+    272,
+    273,
+    274
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c3.0"
+   ],
+   "lit": [
+    275
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c3.1"
+   ],
+   "lit": [
+    277,
+    278
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c3.2"
+   ],
+   "lit": [
+    276
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c3.3",
+    "11c3.7"
+   ],
+   "lit": [
+    280
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c3.4"
+   ],
+   "lit": [
+    281
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c3.5",
+    "11c3.6"
+   ],
+   "lit": [
+    282
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c3.8"
+   ],
+   "lit": [
+    283,
+    284
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c4.0"
+   ],
+   "lit": [
+    285
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c4.1",
+    "11c4.2"
+   ],
+   "lit": [
+    286
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὐκ ἐθέλει 'is not willing'; \"won’t\" renders the two words together.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c4.3"
+   ],
+   "lit": [
+    287
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c4.4"
+   ],
+   "lit": [
+    288
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c4.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the subjunctive makes the clause general, 'wherever' (Smyth 2567); the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c4.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τις 'someone' is the subject of θῇ; Fowler's passive leaves it out.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c4.7"
+   ],
+   "lit": [],
+   "loose": [
+    289
+   ],
+   "sup": [],
+   "why": "αὐτά 'them' is the object of θῇ; Fowler's passive makes it the subject, \"they\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11c4.8"
+   ],
+   "lit": [],
+   "loose": [
+    290,
+    291
+   ],
+   "sup": [],
+   "why": "θῇ 'puts' is active, 'wherever someone puts them'; Fowler makes it passive.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c4.9"
+   ],
+   "lit": [
+    293
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c4.11"
+   ],
+   "lit": [
+    298
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c4.12"
+   ],
+   "lit": [],
+   "loose": [
+    294
+   ],
+   "sup": [],
+   "why": "γάρ 'for' breaks in with the reason before the main clause comes; Fowler writes \"well\" here and \"so\" for δή after.",
+   "check": true
+  },
+  {
+   "g": [
+    "11c5.0",
+    "11c5.1"
+   ],
+   "lit": [
+    295,
+    296
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὑποθέσεις 'things laid down, suppositions'; Fowler writes \"statements\", as he does for τὰ λεγόμενα.",
+   "check": true
+  },
+  {
+   "g": [
+    "11c5.2"
+   ],
+   "lit": [
+    297
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c5.3"
+   ],
+   "lit": [
+    301
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c5.4"
+   ],
+   "lit": [
+    299
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c5.5"
+   ],
+   "lit": [
+    300
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c5.6"
+   ],
+   "lit": [
+    303,
+    304
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "δεῖ with the genitive, 'there is need of'.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c5.7"
+   ],
+   "lit": [
+    302
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c5.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "οὐ 'not': the Greek says 'for they will not stay for you'; Fowler's English has no negative.",
+   "check": true
+  },
+  {
+   "g": [
+    "11c5.9"
+   ],
+   "lit": [
+    305
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c6.0"
+   ],
+   "lit": [
+    306
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἐθέλουσι 'they are willing'; only \"they\" is rendered.",
+   "check": true
+  },
+  {
+   "g": [
+    "11c6.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "σοί 'for you', a dative of the person concerned; Fowler leaves it out.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c6.2"
+   ],
+   "lit": [
+    307,
+    308
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c6.3"
+   ],
+   "lit": [
+    309
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c6.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'also' stresses αὐτῷ σοι, 'you yourself too'; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c6.5"
+   ],
+   "lit": [
+    311
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c6.6"
+   ],
+   "lit": [
+    310
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c6.7"
+   ],
+   "lit": [],
+   "loose": [
+    312
+   ],
+   "sup": [],
+   "why": "δοκεῖ 'it seems', with σοι 'to you'; Fowler writes \"see\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11c7.0"
+   ],
+   "lit": [
+    313
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c7.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δέ 'but' answers Socrates; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c7.2"
+   ],
+   "lit": [
+    314
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c7.3",
+    "11c7.4"
+   ],
+   "lit": [],
+   "loose": [
+    318
+   ],
+   "sup": [],
+   "why": "σχεδόν τι 'pretty nearly' goes with τοῦ αὐτοῦ, 'much the same'; Fowler writes \"very\".",
+   "check": true
+  },
+  {
+   "g": [
+    "11c7.5",
+    "11c7.7"
+   ],
+   "lit": [
+    315,
+    316
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c7.6"
+   ],
+   "lit": [],
+   "loose": [
+    320,
+    321,
+    322
+   ],
+   "sup": [],
+   "why": "αὐτοῦ 'the same', with the article; Fowler writes \"as it is\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11c7.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c8.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c8.1"
+   ],
+   "lit": [],
+   "loose": [
+    317,
+    319
+   ],
+   "sup": [],
+   "why": "δεῖσθαι 'need': 'what is said needs much the same jest'; Fowler turns it round, \"the jest does … well\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11c8.2",
+    "11c8.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τὰ λεγόμενα 'the things said' is the subject of δεῖσθαι; Fowler's recasting leaves it out.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c8.4",
+    "11c8.6"
+   ],
+   "lit": [
+    333,
+    334
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c8.5"
+   ],
+   "lit": [
+    323
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c8.7"
+   ],
+   "lit": [],
+   "loose": [
+    331,
+    332
+   ],
+   "sup": [],
+   "why": "αὐτοῖς 'in them', dative with ἐντιθείς 'putting in'; Fowler names them, \"these statements\".",
+   "check": true
+  },
+  {
+   "g": [
+    "11c9.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τοῦτο 'this' goes with τὸ περιιέναι, 'this going round'; Fowler does not render it there.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c9.1"
+   ],
+   "lit": [
+    335
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c9.2"
+   ],
+   "lit": [
+    336
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c9.3"
+   ],
+   "lit": [
+    337
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c9.4"
+   ],
+   "lit": [
+    338
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c9.5",
+    "11c9.6"
+   ],
+   "lit": [
+    339,
+    340
+   ],
+   "loose": [],
+   "sup": [
+    341
+   ],
+   "why": "τῷ αὐτῷ 'the same' is neuter and has no noun; \"place\" is added.",
+   "check": false
+  },
+  {
+   "g": [
+    "11c9.7"
+   ],
+   "lit": [
+    326
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c9.8"
+   ],
+   "lit": [
+    324
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c9.9"
+   ],
+   "lit": [
+    325
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11c9.10",
+    "11c9.11"
+   ],
+   "lit": [
+    327,
+    328,
+    329
+   ],
+   "loose": [
+    330
+   ],
+   "sup": [],
+   "why": "ὁ ἐντιθείς 'the one who puts in': 'I am not the one who puts this going round into them'; Fowler writes \"makes\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11d1.0"
+   ],
+   "lit": [
+    342
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d1.1"
+   ],
+   "lit": [
+    343
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d1.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μοι 'to me' goes with δοκεῖς 'you seem'; Fowler leaves it out.",
+   "check": false
+  },
+  {
+   "g": [
+    "11d1.3"
+   ],
+   "lit": [],
+   "loose": [
+    344
+   ],
+   "sup": [],
+   "why": "δοκεῖς 'you seem'; Fowler writes \"are\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11d1.4",
+    "11d1.5"
+   ],
+   "lit": [
+    345,
+    346
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d1.6"
+   ],
+   "lit": [
+    347
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d1.7"
+   ],
+   "lit": [
+    355
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d1.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "γε 'at least' stresses ἐμοῦ, 'as far as I at least go'; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11d1.9"
+   ],
+   "lit": [
+    352,
+    353,
+    354,
+    356,
+    357
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d1.10"
+   ],
+   "lit": [
+    350,
+    351
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d2.0"
+   ],
+   "lit": [
+    349
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d2.1"
+   ],
+   "lit": [
+    348
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d2.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "οὕτως 'so, as they were'; Fowler leaves it out.",
+   "check": false
+  },
+  {
+   "g": [
+    "11d3.0"
+   ],
+   "lit": [
+    358,
+    362
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "κινδυνεύω 'I am likely to', with the infinitive γεγονέναι; Fowler writes \"Apparently I\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11d3.1"
+   ],
+   "lit": [
+    359
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d3.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d3.3"
+   ],
+   "lit": [
+    360,
+    361
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d3.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d3.5",
+    "11d3.6"
+   ],
+   "lit": [
+    368
+   ],
+   "loose": [
+    369
+   ],
+   "sup": [],
+   "why": "τοῦ ἀνδρός 'than the man', a genitive of comparison (Smyth 1431); Fowler names him, \"Daedalus\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11d3.7"
+   ],
+   "lit": [
+    365,
+    366
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d4.0"
+   ],
+   "lit": [
+    363
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "γεγονέναι 'to have become', that is, to be now.",
+   "check": false
+  },
+  {
+   "g": [
+    "11d4.1",
+    "11d4.2"
+   ],
+   "lit": [],
+   "loose": [
+    364,
+    367
+   ],
+   "sup": [],
+   "why": "τὴν τέχνην 'in my art', an accusative of respect (Smyth 1600); Fowler writes \"a … artist\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11d4.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d4.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d4.5"
+   ],
+   "lit": [
+    372
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d4.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d5.5"
+   ],
+   "lit": [
+    379
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d4.7",
+    "11d4.8"
+   ],
+   "lit": [
+    375,
+    376
+   ],
+   "loose": [],
+   "sup": [
+    377
+   ],
+   "why": "τὰ αὑτοῦ 'his own things'; \"works\" is added.",
+   "check": false
+  },
+  {
+   "g": [
+    "11d5.0"
+   ],
+   "lit": [
+    374
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d5.1"
+   ],
+   "lit": [
+    373
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d5.2",
+    "11d5.3"
+   ],
+   "lit": [],
+   "loose": [
+    378
+   ],
+   "sup": [],
+   "why": "οὐ μένοντα 'not staying'; Fowler writes \"move\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11d5.4"
+   ],
+   "lit": [
+    380
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d5.6"
+   ],
+   "lit": [
+    391,
+    392,
+    393
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d5.7",
+    "11d5.8"
+   ],
+   "lit": [
+    395,
+    396
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d5.9"
+   ],
+   "lit": [
+    381
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d5.10"
+   ],
+   "lit": [
+    382,
+    383
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d6.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'also' goes with τὰ ἀλλότρια; \"as well as\" carries it.",
+   "check": false
+  },
+  {
+   "g": [
+    "11d6.1",
+    "11d6.2"
+   ],
+   "lit": [
+    387,
+    389,
+    390
+   ],
+   "loose": [],
+   "sup": [
+    388
+   ],
+   "why": "τὰ ἀλλότρια 'the things of others'; \"works\" is added.",
+   "check": false
+  },
+  {
+   "g": [
+    "11d6.3"
+   ],
+   "lit": [
+    397
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d6.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δῆτα 'indeed' adds force to καί, 'and what is more'; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11d6.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τοῦτο 'this' looks ahead to the ὅτι clause; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11d6.6"
+   ],
+   "lit": [],
+   "loose": [
+    403
+   ],
+   "sup": [],
+   "why": "μοι 'for me', a dative of the person concerned; Fowler writes \"my\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11d6.7",
+    "11d6.8"
+   ],
+   "lit": [
+    404
+   ],
+   "loose": [
+    402
+   ],
+   "sup": [],
+   "why": "τῆς τέχνης 'of the art', a genitive of the whole with κομψότατον; Fowler writes \"about\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11d6.9"
+   ],
+   "lit": [
+    405
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d7.0"
+   ],
+   "lit": [
+    398,
+    399,
+    400,
+    401
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d7.1"
+   ],
+   "lit": [
+    406
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d7.2"
+   ],
+   "lit": [
+    410,
+    411,
+    412
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d7.3"
+   ],
+   "lit": [
+    407,
+    408
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d7.4"
+   ],
+   "lit": [
+    409
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d7.5"
+   ],
+   "lit": [
+    414,
+    417
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἐβουλόμην 'I should wish', with ἄν and μᾶλλον; \"have\" belongs to the English idiom \"would rather have\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11d7.6"
+   ],
+   "lit": [
+    413
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d7.7"
+   ],
+   "lit": [
+    415
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d7.8"
+   ],
+   "lit": [],
+   "loose": [
+    418
+   ],
+   "sup": [],
+   "why": "μοι 'for me' goes with both infinitives, μένειν and γενέσθαι; Fowler writes \"my\" with the first.",
+   "check": false
+  },
+  {
+   "g": [
+    "11d8.0",
+    "11d8.1"
+   ],
+   "lit": [
+    419
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d8.2"
+   ],
+   "lit": [
+    420,
+    421
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d8.3"
+   ],
+   "lit": [
+    422
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d8.4",
+    "11d8.5"
+   ],
+   "lit": [],
+   "loose": [
+    423
+   ],
+   "sup": [],
+   "why": "ἀκινήτως ἱδρῦσθαι 'to be settled immovably'; \"stable\" renders the two words together.",
+   "check": false
+  },
+  {
+   "g": [
+    "11d8.6"
+   ],
+   "lit": [
+    416
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d8.7"
+   ],
+   "lit": [
+    424
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11d8.8"
+   ],
+   "lit": [
+    430,
+    435
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "πρός with the dative, 'in addition to' (Smyth 1695); Fowler writes \"and … besides\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11d8.9",
+    "11e1.1"
+   ],
+   "lit": [
+    426,
+    427
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e1.0"
+   ],
+   "lit": [
+    428,
+    429
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e1.2",
+    "11e1.4"
+   ],
+   "lit": [
+    431,
+    432
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e1.3"
+   ],
+   "lit": [
+    433,
+    434
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e1.5"
+   ],
+   "lit": [
+    425
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "γενέσθαι 'to come to be', with μοι 'for me', that is, \"possess\" (Smyth 1476).",
+   "check": false
+  },
+  {
+   "g": [
+    "11e1.6"
+   ],
+   "lit": [],
+   "loose": [
+    436
+   ],
+   "sup": [],
+   "why": "καί 'and'; Fowler writes \"But\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11e1.7"
+   ],
+   "lit": [
+    438,
+    439
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e2.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e2.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e2.1"
+   ],
+   "lit": [
+    437
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e2.2"
+   ],
+   "lit": [
+    440
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e2.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μοι 'to me' goes with δοκεῖς 'you seem'; Fowler leaves it out.",
+   "check": false
+  },
+  {
+   "g": [
+    "11e2.5"
+   ],
+   "lit": [
+    442
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e2.6"
+   ],
+   "lit": [
+    441
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e2.7"
+   ],
+   "lit": [
+    443,
+    444,
+    445
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τρυφᾶν 'to be soft, give oneself airs', here 'to hang back' (LSJ III, citing this passage).",
+   "check": false
+  },
+  {
+   "g": [
+    "11e2.8"
+   ],
+   "lit": [
+    450
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e2.9"
+   ],
+   "lit": [
+    449
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e3.0"
+   ],
+   "lit": [
+    446,
+    447,
+    448
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "συμπροθυμήσομαι 'I will join eagerly in the effort', with σοι 'with you'; Fowler writes \"aid\".",
+   "check": true
+  },
+  {
+   "g": [
+    "11e3.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δεῖξαι 'to show' is bracketed by the editor as not Plato's; Fowler does not translate it.",
+   "check": false
+  },
+  {
+   "g": [
+    "11e3.2"
+   ],
+   "lit": [
+    451,
+    452
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e3.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with ὅπως and the subjunctive in a purpose clause (Smyth 2201); it has no English of its own.",
+   "check": false
+  },
+  {
+   "g": [
+    "11e3.4"
+   ],
+   "lit": [
+    456
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e3.5"
+   ],
+   "lit": [
+    453,
+    454,
+    455
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e3.6"
+   ],
+   "lit": [
+    457
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e3.7",
+    "11e4.0"
+   ],
+   "lit": [
+    458
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e4.1"
+   ],
+   "lit": [
+    459
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e4.2"
+   ],
+   "lit": [
+    461
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e4.3"
+   ],
+   "lit": [
+    460,
+    462,
+    463,
+    464,
+    465
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "προαποκάμῃς 'grow weary and give up beforehand'; \"it\" belongs to the English idiom \"give it up\".",
+   "check": false
+  },
+  {
+   "g": [
+    "11e4.4"
+   ],
+   "lit": [
+    467
+   ],
+   "loose": [],
+   "sup": [
+    466
+   ],
+   "why": "\"Just\" is added to soften the command.",
+   "check": false
+  },
+  {
+   "g": [
+    "11e4.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "γάρ 'for' explains the encouragement, 'for see'; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "11e4.6"
+   ],
+   "lit": [
+    468
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e4.7"
+   ],
+   "lit": [
+    471
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e4.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἀναγκαῖον 'necessary': 'whether it does not seem to you necessary that'; Fowler leaves it out.",
+   "check": false
+  },
+  {
+   "g": [
+    "11e4.9"
+   ],
+   "lit": [
+    469
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e5.0"
+   ],
+   "lit": [
+    470,
+    472
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e5.1"
+   ],
+   "lit": [
+    479
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e5.2"
+   ],
+   "lit": [
+    473,
+    478
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e5.3"
+   ],
+   "lit": [
+    474
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "11e5.4",
+    "11e5.5"
+   ],
+   "lit": [
+    475,
+    476,
+    477
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  }
+ ],
+ "phrases": [
+  {
+   "g": [
+    "10e9.5",
+    "10e9.6",
+    "10e9.7"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\" and writes \"my dear\" for φίλε 'dear'."
+  },
+  {
+   "g": [
+    "10e10.5",
+    "11a2.0"
+   ],
+   "kind": "prt-men-de",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μέν … δέ sets the first supposition against the second; \"and\" renders δέ, and μέν 'on the one hand' is left unsaid."
+  },
+  {
+   "g": [
+    "10e10.6",
+    "10e10.7",
+    "10e10.8",
+    "10e10.9"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "διὰ τὸ ὅσιον εἶναι 'on account of being holy'; διά with an articular infinitive gives the reason (Smyth 2034b)."
+  },
+  {
+   "g": [
+    "11a1.2",
+    "11a1.3",
+    "11a1.4",
+    "11a1.5"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "διὰ τὸ θεοφιλὲς εἶναι 'on account of being dear to the gods'."
+  },
+  {
+   "g": [
+    "11a2.4",
+    "11a2.5"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὑπὸ θεῶν 'by the gods' names who does the loving; Fowler leaves it out here."
+  },
+  {
+   "g": [
+    "11a3.3",
+    "11a3.4",
+    "11a3.5"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "διὰ τὸ φιλεῖσθαι 'on account of being loved'."
+  },
+  {
+   "g": [
+    "11a4.0",
+    "11a4.1"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐναντίως ἔχετον 'the two are in the opposite condition'; ἔχω with an adverb stands for 'be' with an adjective (Smyth 1438)."
+  },
+  {
+   "g": [
+    "11a4.7",
+    "11a5.0",
+    "11a5.7",
+    "11a5.8"
+   ],
+   "kind": "art-pron",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τὸ μέν … τὸ δέ 'the one … the other' (Smyth 1107); \"whereas\" renders δέ."
+  },
+  {
+   "g": [
+    "11a5.9",
+    "11a6.2",
+    "11a6.3"
+   ],
+   "kind": "cl-resumptive",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "διὰ τοῦτο 'for this reason' takes up the ὅτι clause, 'because …, for that reason it is loved'; the English has only \"because\"."
+  },
+  {
+   "g": [
+    "11a6.7",
+    "11a6.8"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "11a7.6",
+    "11a7.8",
+    "11a8.1"
+   ],
+   "kind": "pron-possessive",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τὴν οὐσίαν αὐτοῦ 'the essence of it'."
+  },
+  {
+   "g": [
+    "11a7.7",
+    "11a8.6"
+   ],
+   "kind": "prt-men-de",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μέν … δέ sets the essence he would not show against the attribute he did name; \"but\" renders δέ."
+  },
+  {
+   "g": [
+    "11a8.8",
+    "11a8.9"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "περὶ αὐτοῦ 'about it', that is, about the holy; Fowler leaves it out."
+  },
+  {
+   "g": [
+    "11a9.3",
+    "11a9.4",
+    "11a9.5"
+   ],
+   "kind": "pron-dem-attr",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τοῦτο τὸ ὅσιον 'this holy thing'."
+  },
+  {
+   "g": [
+    "11a9.7",
+    "11a9.8",
+    "11b1.0"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὑπὸ πάντων θεῶν 'by all the gods'; ὑπό with the genitive of the agent (Smyth 1698)."
+  },
+  {
+   "g": [
+    "11b1.6",
+    "11b1.8",
+    "11b1.9"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "εἴ σοι φίλον (sc. ἐστί) 'if it is dear to you', that is, \"if you please\"."
+  },
+  {
+   "g": [
+    "11b2.3",
+    "11b2.4"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [
+    173,
+    175
+   ],
+   "sup": [],
+   "why": "ἐξ ἀρχῆς 'from the beginning'; Fowler writes \"begin over … and\"."
+  },
+  {
+   "g": [
+    "11b2.10",
+    "11b3.3"
+   ],
+   "kind": "prt-correlative",
+   "lit": [],
+   "loose": [
+    181,
+    182
+   ],
+   "sup": [],
+   "why": "εἴτε … εἴτε 'whether … or'; \"no matter\" brings out that either will do."
+  },
+  {
+   "g": [
+    "11b3.1",
+    "11b3.2"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὑπό with the genitive of the agent (Smyth 1698)."
+  },
+  {
+   "g": [
+    "11b3.8",
+    "11b3.9"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "περὶ τούτου 'about this'."
+  },
+  {
+   "g": [
+    "11b4.7",
+    "11b4.9"
+   ],
+   "kind": "prt-correlative",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τε … καί 'both … and'; \"and\" renders the pair."
+  },
+  {
+   "g": [
+    "11b6.1",
+    "11b6.2"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "11b9.0",
+    "11b9.1",
+    "11b9.2",
+    "11c1.0"
+   ],
+   "kind": "pron-possessive",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τοῦ ἡμετέρου προγόνου Δαιδάλου 'of our ancestor Daedalus'."
+  },
+  {
+   "g": [
+    "11b9.3",
+    "11b9.4"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "11c1.1",
+    "11c1.2",
+    "11c1.3",
+    "11c1.4"
+   ],
+   "kind": "ptc-substantive",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τὰ ὑπὸ σοῦ λεγόμενα 'the things said by you'."
+  },
+  {
+   "g": [
+    "11c1.7",
+    "11c4.10"
+   ],
+   "kind": "prt-men-de",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μέν … δέ sets what would be so if Socrates were speaking against what is so now; \"But\" renders δέ."
+  },
+  {
+   "g": [
+    "11c2.10",
+    "11c3.0",
+    "11c3.1",
+    "11c3.2"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "κατὰ τὴν ἐκείνου συγγένειαν 'in virtue of the kinship with him'; the article is rendered \"my\" (Smyth 1121)."
+  },
+  {
+   "g": [
+    "11c3.3",
+    "11c3.4",
+    "11c3.5",
+    "11c3.6",
+    "11c3.7"
+   ],
+   "kind": "noun-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τὰ ἐν τοῖς λόγοις ἔργα 'the works in words'; ἐν τοῖς λόγοις stands in attributive position."
+  },
+  {
+   "g": [
+    "11c7.5",
+    "11c7.6",
+    "11c7.7"
+   ],
+   "kind": "pron-autos",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τοῦ αὐτοῦ σκώμματος 'of the same jest', genitive with δεῖσθαι 'need'."
+  },
+  {
+   "g": [
+    "11c7.8",
+    "11c8.0"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ Σώκρατες 'Socrates'; Fowler leaves the address out here."
+  },
+  {
+   "g": [
+    "11c9.4",
+    "11c9.5",
+    "11c9.6"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐν τῷ αὐτῷ 'in the same', sc. place."
+  },
+  {
+   "g": [
+    "11d1.7",
+    "11d1.9"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐμοῦ ἕνεκα 'as far as depends on me'; ἕνεκα follows its genitive."
+  },
+  {
+   "g": [
+    "11d3.2",
+    "11d3.3"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\" and writes \"my friend\" for ἑταῖρε 'comrade'."
+  },
+  {
+   "g": [
+    "11d3.4",
+    "11d3.5",
+    "11d3.6"
+   ],
+   "kind": "pron-dem-attr",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐκείνου τοῦ ἀνδρός 'than that man'; Fowler writes \"than Daedalus\"."
+  },
+  {
+   "g": [
+    "11d4.3",
+    "11d4.4"
+   ],
+   "kind": "correlative",
+   "lit": [
+    370,
+    371
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τοσούτῳ … ὅσῳ 'by so much … as', datives of the degree of difference (Smyth 1513); \"inasmuch as\" renders the pair."
+  },
+  {
+   "g": [
+    "11d4.5",
+    "11d4.6",
+    "11d5.4",
+    "11d5.5"
+   ],
+   "kind": "prt-men-de",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὁ μέν … ἐγὼ δέ 'he … but I'; \"whereas\" renders δέ."
+  },
+  {
+   "g": [
+    "11d5.6",
+    "11d5.7",
+    "11d5.8"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πρὸς τοῖς ἐμαυτοῦ 'in addition to my own things'; πρός with the dative (Smyth 1695)."
+  },
+  {
+   "g": [
+    "11d6.7",
+    "11d6.8",
+    "11d7.0"
+   ],
+   "kind": "case-gen-part",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τῆς τέχνης κομψότατον 'the cleverest part of the art'."
+  },
+  {
+   "g": [
+    "11d8.8",
+    "11d8.9",
+    "11e1.0",
+    "11e1.1"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πρὸς τῇ Δαιδάλου σοφίᾳ 'in addition to the wisdom of Daedalus'; Δαιδάλου stands in attributive position."
+  },
+  {
+   "g": [
+    "11e1.2",
+    "11e1.3",
+    "11e1.4"
+   ],
+   "kind": "noun-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τὰ Ταντάλου χρήματα 'the riches of Tantalus'; Ταντάλου stands in attributive position."
+  },
+  {
+   "g": [
+    "11e2.0",
+    "11e2.3"
+   ],
+   "kind": "prt-men-de",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μέν … δέ sets off what is done with from what comes next; the English leaves both unsaid."
+  },
+  {
+   "g": [
+    "11e3.6",
+    "11e3.7",
+    "11e4.0"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "περὶ τοῦ ὁσίου 'about the holy'."
+  },
+  {
+   "g": [
+    "11e5.3",
+    "11e5.4",
+    "11e5.5"
+   ],
+   "kind": "adj-position",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πᾶν τὸ ὅσιον 'all the holy'; πᾶν stands in predicate position (Smyth 1174)."
+  }
+ ],
+ "free": [
+  {
+   "e": [
+    19
+   ],
+   "why": "\"then\" marks the main clause of the condition; the Greek has no word for it."
+  },
+  {
+   "e": [
+    58
+   ],
+   "why": "\"then\" marks the main clause of the condition; the Greek has no word for it."
+  },
+  {
+   "e": [
+    384,
+    385,
+    386,
+    394
+   ],
+   "why": "The Greek leaves the verb to be understood from ἐποίει οὐ μένοντα 'made not stay'; Fowler writes \"give motion to\", and \"to\" again before \"my own\"."
+  }
+ ]
+}

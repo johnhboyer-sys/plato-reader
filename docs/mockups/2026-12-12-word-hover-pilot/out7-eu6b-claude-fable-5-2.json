@@ -1,0 +1,4811 @@
+{
+ "units": [
+  {
+   "g": [
+    "6b7.0"
+   ],
+   "lit": [
+    0
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b7.1"
+   ],
+   "lit": [
+    8
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b7.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἆρα marks the sentence as a question; English shows this by the question mark.",
+   "check": true
+  },
+  {
+   "g": [
+    "6b7.3"
+   ],
+   "lit": [
+    3
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b7.4"
+   ],
+   "lit": [
+    2
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b7.5"
+   ],
+   "lit": [
+    4,
+    5,
+    6
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b7.6",
+    "6b7.7"
+   ],
+   "lit": [
+    7
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τῷ ὄντι 'in reality', the dative of τὸ ὄν 'that which is', used as an adverb: \"really\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6b7.8"
+   ],
+   "lit": [],
+   "loose": [
+    9
+   ],
+   "sup": [],
+   "why": "ἐν 'among'; \"between\" also covers πρὸς ἀλλήλους 'against one another'.",
+   "check": false
+  },
+  {
+   "g": [
+    "6b7.9",
+    "6b7.10"
+   ],
+   "lit": [
+    10,
+    11
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b8.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πρός 'against' has no English of its own; \"between\" covers it.",
+   "check": false
+  },
+  {
+   "g": [
+    "6b8.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἀλλήλους 'one another' has no English of its own; \"between the gods\" covers it.",
+   "check": false
+  },
+  {
+   "g": [
+    "6b8.2"
+   ],
+   "lit": [
+    12
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b8.3"
+   ],
+   "lit": [
+    14
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b8.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "γε 'yes, and' stresses ἔχθρας, the new item in the list; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "6b8.5"
+   ],
+   "lit": [
+    13
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b8.6"
+   ],
+   "lit": [
+    15
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b8.7"
+   ],
+   "lit": [
+    16
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b8.8"
+   ],
+   "lit": [
+    17
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b8.9"
+   ],
+   "lit": [
+    18,
+    19
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b9.0"
+   ],
+   "lit": [
+    20,
+    21,
+    22
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b9.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πολλά 'many' is left out of the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "6b9.2"
+   ],
+   "lit": [
+    23,
+    24
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b9.3"
+   ],
+   "lit": [
+    25,
+    26,
+    27
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b9.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b9.8"
+   ],
+   "lit": [
+    31
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b9.5"
+   ],
+   "lit": [
+    28
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b9.6",
+    "6b9.7"
+   ],
+   "lit": [
+    29,
+    30
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b9.9"
+   ],
+   "lit": [
+    36
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6b9.10",
+    "6c1.1"
+   ],
+   "lit": [
+    37,
+    39
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c1.0"
+   ],
+   "lit": [
+    38
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἀγαθῶν 'good', of a craftsman 'skilled, distinguished' (Ast); Fowler writes \"great\".",
+   "check": true
+  },
+  {
+   "g": [
+    "6c1.2",
+    "6c1.5"
+   ],
+   "lit": [
+    42,
+    43
+   ],
+   "loose": [
+    40
+   ],
+   "sup": [],
+   "why": "τὰ ἱερά 'the sacred places' is the subject of καταπεποίκιλται in the Greek; Fowler makes it the place, adding \"in\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6c1.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c1.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄλλα 'the other', sc. sacred places besides the robe, is left out of the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "6c1.6"
+   ],
+   "lit": [],
+   "loose": [
+    41
+   ],
+   "sup": [],
+   "why": "ἡμῖν 'for us', a dative of interest; Fowler turns it into \"our\".",
+   "check": true
+  },
+  {
+   "g": [
+    "6c1.7"
+   ],
+   "lit": [],
+   "loose": [
+    32,
+    33,
+    34,
+    35
+   ],
+   "sup": [],
+   "why": "καταπεποίκιλται 'have been decorated in many colours' has τὰ ἱερά as its subject; Fowler makes the stories the subject: \"represented in varied designs\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6c1.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c2.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c2.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c2.2",
+    "6c2.4"
+   ],
+   "lit": [
+    56,
+    57,
+    59
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c2.3"
+   ],
+   "lit": [
+    58
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c2.5",
+    "6c2.6"
+   ],
+   "lit": [
+    47,
+    48
+   ],
+   "loose": [
+    46
+   ],
+   "sup": [],
+   "why": "ὁ πέπλος 'the robe' is the subject of ἀνάγεται in the Greek; Fowler adds \"on\" to continue his own sentence.",
+   "check": false
+  },
+  {
+   "g": [
+    "6c2.7"
+   ],
+   "lit": [],
+   "loose": [
+    62,
+    63
+   ],
+   "sup": [],
+   "why": "μεστός 'full' describes the robe; Fowler makes it a sentence of its own, \"is covered\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6c2.8",
+    "6c3.1"
+   ],
+   "lit": [
+    64,
+    66
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ποικιλμάτων 'embroideries'; the genitive depends on μεστός, \"with\".",
+   "check": true
+  },
+  {
+   "g": [
+    "6c3.0"
+   ],
+   "lit": [
+    65
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c3.2"
+   ],
+   "lit": [
+    50,
+    51,
+    52
+   ],
+   "loose": [
+    49
+   ],
+   "sup": [],
+   "why": "ἀνάγεται 'is carried up' is the main verb of its clause; Fowler turns it into a relative clause with \"which\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6c3.3"
+   ],
+   "lit": [
+    53
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c3.4",
+    "6c3.5"
+   ],
+   "lit": [
+    54,
+    55
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c3.6"
+   ],
+   "lit": [
+    71,
+    72
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c4.0"
+   ],
+   "lit": [
+    74
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c4.1"
+   ],
+   "lit": [
+    67,
+    68,
+    69
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c4.2"
+   ],
+   "lit": [
+    70,
+    73
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c4.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c4.4"
+   ],
+   "lit": [
+    75
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c5.0"
+   ],
+   "lit": [
+    76
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c5.1"
+   ],
+   "lit": [
+    77
+   ],
+   "loose": [],
+   "sup": [
+    78,
+    79
+   ],
+   "why": "\"these things\" is carried over from ταῦτα in the question.",
+   "check": false
+  },
+  {
+   "g": [
+    "6c5.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "γε 'yes, and' stresses μὴ μόνον; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "6c5.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c5.4"
+   ],
+   "lit": [
+    80
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c5.5"
+   ],
+   "lit": [
+    81
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c5.6"
+   ],
+   "lit": [],
+   "loose": [
+    82
+   ],
+   "sup": [],
+   "why": "ὅπερ 'the very thing which'; Fowler writes \"as\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6c5.7"
+   ],
+   "lit": [
+    85,
+    86
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c5.8"
+   ],
+   "lit": [
+    83,
+    84
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c6.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'also' stresses ἄλλα; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "6c6.1"
+   ],
+   "lit": [
+    95,
+    96
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c6.2"
+   ],
+   "lit": [
+    93
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c6.3"
+   ],
+   "lit": [
+    87
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c6.4"
+   ],
+   "lit": [
+    94
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c6.5"
+   ],
+   "lit": [
+    89
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c6.6"
+   ],
+   "lit": [
+    90,
+    91
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c6.7"
+   ],
+   "lit": [
+    97
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c6.8",
+    "6c6.9"
+   ],
+   "lit": [],
+   "loose": [
+    98,
+    99
+   ],
+   "sup": [],
+   "why": "τῶν θείων 'divine things'; Fowler writes \"the gods\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6c7.0"
+   ],
+   "lit": [
+    88,
+    92
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c7.1"
+   ],
+   "lit": [
+    100
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c7.2"
+   ],
+   "lit": [
+    108
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c7.3"
+   ],
+   "lit": [
+    107,
+    109
+   ],
+   "loose": [],
+   "sup": [
+    110
+   ],
+   "why": "\"them\" has no Greek word; the object of ἀκούων is ἅ, which Fowler has already given as \"which\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6c7.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c7.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c7.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c7.7"
+   ],
+   "lit": [],
+   "loose": [
+    104,
+    105,
+    106
+   ],
+   "sup": [],
+   "why": "ἐκπλαγήσῃ 'you will be amazed' is passive; Fowler makes it active, with ἅ as the subject and \"you\" as the object.",
+   "check": false
+  },
+  {
+   "g": [
+    "6c8.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c8.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c8.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c8.3"
+   ],
+   "lit": [
+    114
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c8.4"
+   ],
+   "lit": [
+    119,
+    120
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c8.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c9.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c8.6"
+   ],
+   "lit": [
+    118
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c8.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c8.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c9.0"
+   ],
+   "lit": [
+    121
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c9.1"
+   ],
+   "lit": [
+    123
+   ],
+   "loose": [],
+   "sup": [
+    122
+   ],
+   "why": "ἐπὶ σχολῆς 'at leisure'; English idiom adds \"your\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6c9.2"
+   ],
+   "lit": [
+    115,
+    117
+   ],
+   "loose": [
+    116
+   ],
+   "sup": [],
+   "why": "διηγήσῃ 'you will tell' is a plain future; Fowler writes \"can\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6c9.3"
+   ],
+   "lit": [
+    127,
+    128
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c9.5"
+   ],
+   "lit": [
+    134
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c9.6"
+   ],
+   "lit": [
+    138,
+    139
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c9.7"
+   ],
+   "lit": [
+    137
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c9.8"
+   ],
+   "lit": [
+    135,
+    136
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6c9.9"
+   ],
+   "lit": [
+    129
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d1.0"
+   ],
+   "lit": [
+    132,
+    133
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d1.1"
+   ],
+   "lit": [
+    130,
+    131
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d1.2"
+   ],
+   "lit": [
+    145
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d1.3"
+   ],
+   "lit": [
+    140
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d1.4"
+   ],
+   "lit": [
+    147
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d1.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d1.6"
+   ],
+   "lit": [
+    141,
+    142
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d1.7",
+    "6d1.8"
+   ],
+   "lit": [
+    150
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d2.0"
+   ],
+   "lit": [
+    148
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d2.1"
+   ],
+   "lit": [
+    143,
+    144,
+    146,
+    149
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἱκανῶς ἐδίδαξας 'you taught sufficiently'; Fowler keeps the sense as verb and noun, \"give sufficient information\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6d2.2"
+   ],
+   "lit": [
+    151,
+    152,
+    153
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d2.3",
+    "6d2.4"
+   ],
+   "lit": [
+    155
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d2.5"
+   ],
+   "lit": [
+    154
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d2.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ποτ' 'ever' sharpens the question, 'what in the world'; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "6d2.7"
+   ],
+   "lit": [
+    156
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d2.8"
+   ],
+   "lit": [
+    157
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d2.9"
+   ],
+   "lit": [
+    160
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d3.0"
+   ],
+   "lit": [
+    158,
+    159
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d3.1"
+   ],
+   "lit": [
+    161
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d3.2"
+   ],
+   "lit": [
+    162
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d3.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τυγχάνει 'happens', with the participle ὄν: 'happens to be'; Fowler writes only \"was\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6d3.4"
+   ],
+   "lit": [
+    164
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d3.5"
+   ],
+   "lit": [
+    163
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d3.6"
+   ],
+   "lit": [
+    165
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d3.7"
+   ],
+   "lit": [
+    166
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d3.8"
+   ],
+   "lit": [
+    168
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d3.9"
+   ],
+   "lit": [
+    167,
+    169
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d3.10"
+   ],
+   "lit": [
+    173,
+    174
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d4.0"
+   ],
+   "lit": [
+    170
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d4.1"
+   ],
+   "lit": [
+    171
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d4.2"
+   ],
+   "lit": [
+    172
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d5.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d5.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d5.1"
+   ],
+   "lit": [
+    180
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d5.3"
+   ],
+   "lit": [
+    177,
+    178
+   ],
+   "loose": [
+    176,
+    179
+   ],
+   "sup": [],
+   "why": "ἀληθῆ ἔλεγον 'I was saying true things'; Fowler recasts it as \"what I said was true\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6d5.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d5.5"
+   ],
+   "lit": [
+    181
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d6.0"
+   ],
+   "lit": [
+    182
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d6.1"
+   ],
+   "lit": [
+    183
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d6.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d6.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d6.4"
+   ],
+   "lit": [
+    184
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d6.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'also' stresses ἄλλα; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "6d6.6"
+   ],
+   "lit": [
+    189,
+    190
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d6.7"
+   ],
+   "lit": [
+    188
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d7.0"
+   ],
+   "lit": [
+    185,
+    186
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d7.1"
+   ],
+   "lit": [
+    187,
+    191
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d7.2"
+   ],
+   "lit": [
+    192
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d8.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d8.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d8.2"
+   ],
+   "lit": [
+    198,
+    199
+   ],
+   "loose": [],
+   "sup": [
+    197
+   ],
+   "why": "\"so\" stands for ὅσια 'holy', understood from the line before.",
+   "check": false
+  },
+  {
+   "g": [
+    "6d9.0"
+   ],
+   "lit": [],
+   "loose": [
+    201,
+    202,
+    203
+   ],
+   "sup": [],
+   "why": "μέμνησαι 'do you remember' is a question in the Greek; Fowler makes it a command, \"call to mind\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6d9.1"
+   ],
+   "lit": [
+    200
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d9.2"
+   ],
+   "lit": [
+    204
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d9.3"
+   ],
+   "lit": [
+    207
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d9.4"
+   ],
+   "lit": [
+    205
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d9.5"
+   ],
+   "lit": [
+    211
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d9.6"
+   ],
+   "lit": [
+    209,
+    210
+   ],
+   "loose": [
+    206,
+    208
+   ],
+   "sup": [],
+   "why": "οὐ τοῦτό σοι διεκελευόμην 'I was not bidding you this'; Fowler recasts it as \"this is not what I asked you\".",
+   "check": true
+  },
+  {
+   "g": [
+    "6d9.7"
+   ],
+   "lit": [
+    215
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d9.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τι 'some' makes ἕν indefinite, 'some one or two'; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "6d10.0"
+   ],
+   "lit": [
+    216
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d10.1"
+   ],
+   "lit": [
+    217
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d10.2"
+   ],
+   "lit": [
+    214
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d10.3"
+   ],
+   "lit": [
+    212,
+    213
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d10.4",
+    "6d10.6"
+   ],
+   "lit": [
+    218,
+    219,
+    221
+   ],
+   "loose": [],
+   "sup": [
+    222
+   ],
+   "why": "τῶν ὁσίων 'of the holy things'; Fowler adds \"acts\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6d10.5"
+   ],
+   "lit": [
+    220
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d10.7"
+   ],
+   "lit": [
+    223
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d10.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐκεῖνο 'that' points on to the relative clause with ᾧ; Fowler has only \"the\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6d10.9"
+   ],
+   "lit": [],
+   "loose": [
+    227
+   ],
+   "sup": [],
+   "why": "αὐτό 'itself', the form itself as against its many instances; Fowler writes \"essential\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6d10.10",
+    "6d11.0"
+   ],
+   "lit": [
+    226,
+    228
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d11.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ᾧ 'by which', a dative of means; its English \"by which\" is entered on the phrase.",
+   "check": true
+  },
+  {
+   "g": [
+    "6d11.2"
+   ],
+   "lit": [
+    231
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d11.3",
+    "6d11.4"
+   ],
+   "lit": [
+    232
+   ],
+   "loose": [],
+   "sup": [
+    233
+   ],
+   "why": "τὰ ὅσια 'the holy things'; Fowler adds \"acts\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6d11.5"
+   ],
+   "lit": [
+    235
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d11.6"
+   ],
+   "lit": [
+    234
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d11.7"
+   ],
+   "lit": [
+    237,
+    238
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d11.8"
+   ],
+   "lit": [
+    236
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d11.9"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "που 'I think' softens the claim; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "6d11.10"
+   ],
+   "lit": [
+    251
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6d11.11"
+   ],
+   "lit": [
+    250,
+    252
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e1.0",
+    "6e1.2"
+   ],
+   "lit": [
+    241
+   ],
+   "loose": [
+    240
+   ],
+   "sup": [
+    242
+   ],
+   "why": "τὰ ἀνόσια 'the unholy things'; \"all\" brings out the generic article, and Fowler adds \"acts\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6e1.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e1.5"
+   ],
+   "lit": [
+    245
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e1.3"
+   ],
+   "lit": [
+    244
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e1.4"
+   ],
+   "lit": [
+    239,
+    243
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e1.6",
+    "6e1.7"
+   ],
+   "lit": [
+    247,
+    248
+   ],
+   "loose": [
+    246
+   ],
+   "sup": [],
+   "why": "τὰ ὅσια 'the holy ones'; \"all\" brings out the generic article.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e1.8"
+   ],
+   "lit": [
+    249
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e1.9"
+   ],
+   "lit": [
+    253
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e1.10"
+   ],
+   "lit": [
+    254
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e1.11"
+   ],
+   "lit": [
+    255,
+    256
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e2.0"
+   ],
+   "lit": [
+    257
+   ],
+   "loose": [],
+   "sup": [
+    258
+   ],
+   "why": "ἔγωγε 'I do'; \"remember\" is carried over from μνημονεύεις in the question.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e3.0"
+   ],
+   "lit": [
+    263
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e3.1"
+   ],
+   "lit": [
+    261
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e3.2"
+   ],
+   "lit": [
+    260
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e3.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "αὐτήν 'itself' stresses the form as against its instances; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e3.4"
+   ],
+   "lit": [
+    259
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e3.5",
+    "6e3.6"
+   ],
+   "lit": [
+    264
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e3.7"
+   ],
+   "lit": [
+    262
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e3.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ποτέ 'ever' sharpens the question, 'what in the world'; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e4.0"
+   ],
+   "lit": [
+    265
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e4.1"
+   ],
+   "lit": [
+    266
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e4.2"
+   ],
+   "lit": [
+    273
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e4.3"
+   ],
+   "lit": [
+    274
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e4.4"
+   ],
+   "lit": [
+    267,
+    268,
+    269,
+    270,
+    271,
+    272
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἀποβλέπων 'looking steadily' is a participle; Fowler makes it a verb of its own with ἵνα, \"I may keep my eye fixed\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6e4.5"
+   ],
+   "lit": [
+    275
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e4.6"
+   ],
+   "lit": [
+    276
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e4.7"
+   ],
+   "lit": [
+    277
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e4.8"
+   ],
+   "lit": [
+    278,
+    279,
+    280
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e5.0"
+   ],
+   "lit": [],
+   "loose": [
+    282,
+    283
+   ],
+   "sup": [],
+   "why": "ὃ ἄν 'whatever'; Fowler turns the relative clause into a condition, \"if anything\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6e5.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e6.5"
+   ],
+   "lit": [
+    299
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e5.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the subjunctive ᾖ makes the relative general, 'whatever' (Smyth 2567); \"if anything\" covers it.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e5.3",
+    "6e5.4"
+   ],
+   "lit": [],
+   "loose": [
+    289,
+    290,
+    291
+   ],
+   "sup": [],
+   "why": "τοιοῦτον ᾖ 'is of this kind', that is, like the model; Fowler writes \"agrees with it\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6e5.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὧν 'of the things which', a partitive genitive depending on ὅ; English leaves the relative out.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e5.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the subjunctive πράττῃ makes the relative general; the English present \"does\" covers it.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e5.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e5.9"
+   ],
+   "lit": [
+    285
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e5.8"
+   ],
+   "lit": [
+    284
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e5.10"
+   ],
+   "lit": [
+    287
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e5.11"
+   ],
+   "lit": [
+    286
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e6.0"
+   ],
+   "lit": [
+    288
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e6.1"
+   ],
+   "lit": [
+    292,
+    293
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e6.2"
+   ],
+   "lit": [
+    298
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e6.3"
+   ],
+   "lit": [
+    294,
+    297
+   ],
+   "loose": [],
+   "sup": [
+    295,
+    296
+   ],
+   "why": "\"the act\" is added as the subject of εἶναι; in the Greek it is ὅ, already given as \"anything\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6e6.4"
+   ],
+   "lit": [],
+   "loose": [
+    300
+   ],
+   "sup": [],
+   "why": "ὃ ἄν 'whatever'; Fowler turns the relative clause into a condition, \"if\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6e6.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν goes with the subjunctive ᾖ, understood from the clause before.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e6.7"
+   ],
+   "lit": [
+    301
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e6.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τοιοῦτον 'of this kind' is left unsaid in the English \"if not\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6e6.9",
+    "6e6.10"
+   ],
+   "lit": [],
+   "loose": [
+    302,
+    303,
+    304,
+    305
+   ],
+   "sup": [],
+   "why": "μὴ φῶ 'I may not say so', sc. ὅσιον εἶναι; Fowler writes \"that it is unholy\".",
+   "check": false
+  },
+  {
+   "g": [
+    "6e7.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἀλλά 'well' opens a reply that gives way; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e7.1"
+   ],
+   "lit": [
+    306
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e7.2"
+   ],
+   "lit": [
+    312,
+    313,
+    314
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e7.3"
+   ],
+   "lit": [
+    307,
+    308
+   ],
+   "loose": [],
+   "sup": [
+    309,
+    310,
+    311
+   ],
+   "why": "\"me to explain\" is understood from φράσω in the main clause.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e7.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e7.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "Σώκρατες is left out of the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e7.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'also' answers εἰ: if you wish it so, so also I will tell; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e7.7"
+   ],
+   "lit": [
+    318
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e7.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "σοι 'to you' is left out of the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e8.0"
+   ],
+   "lit": [
+    315,
+    316
+   ],
+   "loose": [
+    317
+   ],
+   "sup": [],
+   "why": "φράσω 'I will tell'; Fowler has given the verb as \"explain\" in the clause before and writes \"do\" here.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e9.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e9.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e9.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e9.2"
+   ],
+   "lit": [
+    319,
+    321
+   ],
+   "loose": [],
+   "sup": [
+    322
+   ],
+   "why": "\"it\" has no Greek word; βούλομαι has no object here.",
+   "check": false
+  },
+  {
+   "g": [
+    "6e10.0"
+   ],
+   "lit": [
+    331
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e10.1"
+   ],
+   "lit": [
+    323,
+    324
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e10.2",
+    "6e10.6"
+   ],
+   "lit": [
+    325,
+    326,
+    327
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e10.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a1.0"
+   ],
+   "lit": [
+    333
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e10.4",
+    "6e10.5"
+   ],
+   "lit": [
+    328,
+    329,
+    330
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e10.7"
+   ],
+   "lit": [
+    332
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "6e10.8",
+    "7a1.2"
+   ],
+   "lit": [
+    334,
+    335,
+    337
+   ],
+   "loose": [],
+   "sup": [
+    338,
+    339
+   ],
+   "why": "\"to them\" is carried over from τοῖς θεοῖς in the first half.",
+   "check": false
+  },
+  {
+   "g": [
+    "7a1.1"
+   ],
+   "lit": [
+    336
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a1.3"
+   ],
+   "lit": [
+    341
+   ],
+   "loose": [],
+   "sup": [
+    340
+   ],
+   "why": "\"is\" is carried over from ἔστι at the head of the sentence.",
+   "check": false
+  },
+  {
+   "g": [
+    "7a2.0"
+   ],
+   "lit": [
+    342
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a2.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a2.2"
+   ],
+   "lit": [
+    343
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a2.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'and' joins παγκάλως to the next clause; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "7a2.4"
+   ],
+   "lit": [
+    348
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a3.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a2.5"
+   ],
+   "lit": [
+    349
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a2.6"
+   ],
+   "lit": [
+    350
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": true
+  },
+  {
+   "g": [
+    "7a2.7"
+   ],
+   "lit": [
+    352,
+    353
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a3.0"
+   ],
+   "lit": [
+    351
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a3.2"
+   ],
+   "lit": [
+    344
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a3.3"
+   ],
+   "lit": [
+    345,
+    346,
+    347
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a3.4"
+   ],
+   "lit": [
+    355
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a3.5"
+   ],
+   "lit": [
+    354
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a3.6"
+   ],
+   "lit": [
+    358
+   ],
+   "loose": [],
+   "sup": [
+    356,
+    357
+   ],
+   "why": "εἰ ἀληθῶς 'whether truly', sc. ἀπεκρίνω 'you answered'; Fowler writes \"it is true\".",
+   "check": false
+  },
+  {
+   "g": [
+    "7a3.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τοῦτο 'this' takes up the clause with εἰ; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "7a3.8"
+   ],
+   "lit": [
+    361,
+    362
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a4.0"
+   ],
+   "lit": [
+    359,
+    360,
+    363
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a4.1"
+   ],
+   "lit": [
+    364
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a4.2"
+   ],
+   "lit": [
+    365
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a4.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a4.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a4.5"
+   ],
+   "lit": [
+    366,
+    369
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": true
+  },
+  {
+   "g": [
+    "7a4.6"
+   ],
+   "lit": [
+    370
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a4.7"
+   ],
+   "lit": [
+    374
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a4.8"
+   ],
+   "lit": [
+    375
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a4.9"
+   ],
+   "lit": [
+    371
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a4.10"
+   ],
+   "lit": [
+    372,
+    373
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a5.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a5.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a5.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a6.0"
+   ],
+   "lit": [
+    377
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a6.1"
+   ],
+   "lit": [
+    378
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a6.2"
+   ],
+   "lit": [
+    379,
+    380,
+    381
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a6.3",
+    "7a6.4"
+   ],
+   "lit": [],
+   "loose": [
+    382,
+    383
+   ],
+   "sup": [],
+   "why": "τί λέγομεν 'what we are saying'; Fowler writes \"our words\".",
+   "check": false
+  },
+  {
+   "g": [
+    "7a6.5",
+    "7a6.7"
+   ],
+   "lit": [
+    384,
+    385,
+    389,
+    390,
+    391,
+    392,
+    393,
+    394
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a6.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a7.6"
+   ],
+   "lit": [
+    397
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a7.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a7.1"
+   ],
+   "lit": [
+    386
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a7.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "θεοφιλής 'dear to the gods' is said a second time in the Greek; the English gives it once, with \"the thing and the person\".",
+   "check": false
+  },
+  {
+   "g": [
+    "7a7.3"
+   ],
+   "lit": [
+    387,
+    388
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a7.4"
+   ],
+   "lit": [
+    396
+   ],
+   "loose": [],
+   "sup": [
+    395
+   ],
+   "why": "\"are\" is added; the Greek leaves the verb 'is' understood.",
+   "check": false
+  },
+  {
+   "g": [
+    "7a7.5",
+    "7a7.7"
+   ],
+   "lit": [
+    398,
+    399,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a7.8"
+   ],
+   "lit": [
+    400
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a7.9",
+    "7a8.0"
+   ],
+   "lit": [
+    401,
+    402
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὁ θεομισής 'the god-hated man'; \"hateful to the gods\" is given once in the English, with τὸ θεομισές.",
+   "check": false
+  },
+  {
+   "g": [
+    "7a8.1"
+   ],
+   "lit": [
+    410
+   ],
+   "loose": [],
+   "sup": [
+    409
+   ],
+   "why": "\"are\" is added; the Greek leaves the verb 'is' understood.",
+   "check": false
+  },
+  {
+   "g": [
+    "7a8.2"
+   ],
+   "lit": [
+    415
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a8.3"
+   ],
+   "lit": [
+    416,
+    417
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a8.4"
+   ],
+   "lit": [
+    411
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a8.5"
+   ],
+   "lit": [
+    414
+   ],
+   "loose": [],
+   "sup": [
+    412,
+    413
+   ],
+   "why": "\"the two\" is added as the subject; in the Greek the subject is τὸ ὅσιον, with τῷ ἀνοσίῳ depending on ταὐτόν.",
+   "check": false
+  },
+  {
+   "g": [
+    "7a8.6"
+   ],
+   "lit": [
+    418
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a8.7",
+    "7a8.8"
+   ],
+   "lit": [
+    425,
+    426,
+    427
+   ],
+   "loose": [],
+   "sup": [
+    424
+   ],
+   "why": "\"are\" repeats ἐστίν from the first half.",
+   "check": false
+  },
+  {
+   "g": [
+    "7a9.0",
+    "7a9.1"
+   ],
+   "lit": [
+    419,
+    420
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a9.2",
+    "7a9.3"
+   ],
+   "lit": [
+    422,
+    423
+   ],
+   "loose": [
+    421,
+    428,
+    429,
+    430
+   ],
+   "sup": [],
+   "why": "τῷ ἀνοσίῳ 'to the unholy' is a dative with ταὐτόν and ἐναντιώτατον; Fowler joins it to τὸ ὅσιον with \"and\" and adds \"of each other\".",
+   "check": false
+  },
+  {
+   "g": [
+    "7a9.4"
+   ],
+   "lit": [
+    432
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a9.5"
+   ],
+   "lit": [],
+   "loose": [
+    433
+   ],
+   "sup": [
+    431,
+    434,
+    435,
+    436,
+    437
+   ],
+   "why": "οὐχ οὕτως 'not so?'; Fowler writes \"this\" and fills the question out with \"Is\" and \"what we have said\".",
+   "check": false
+  },
+  {
+   "g": [
+    "7a10.0"
+   ],
+   "lit": [],
+   "loose": [
+    440
+   ],
+   "sup": [],
+   "why": "οὕτω 'so'; Fowler writes \"this\".",
+   "check": false
+  },
+  {
+   "g": [
+    "7a10.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a10.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a11.0"
+   ],
+   "lit": [
+    441
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a11.1"
+   ],
+   "lit": [
+    446
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a11.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "γε 'at least' stresses εὖ; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "7a11.3"
+   ],
+   "lit": [
+    442,
+    443
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7a11.4"
+   ],
+   "lit": [],
+   "loose": [
+    444,
+    445
+   ],
+   "sup": [],
+   "why": "εἰρῆσθαι 'to have been said'; with εὖ 'well' Fowler writes \"to be correct\".",
+   "check": false
+  },
+  {
+   "g": [
+    "7b1.0"
+   ],
+   "lit": [
+    447,
+    448
+   ],
+   "loose": [],
+   "sup": [
+    449
+   ],
+   "why": "\"so\" is added; δοκῶ 'I think' stands alone.",
+   "check": false
+  },
+  {
+   "g": [
+    "7b1.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b1.2"
+   ],
+   "lit": [
+    450
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b1.3",
+    "7b1.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "εἴρηται γάρ 'for it has been said'; editors bracket the words, and Fowler leaves them out.",
+   "check": false
+  },
+  {
+   "g": [
+    "7b2.0"
+   ],
+   "lit": [
+    451,
+    452
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b2.1"
+   ],
+   "lit": [
+    457
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b2.2"
+   ],
+   "lit": [
+    458
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b2.3"
+   ],
+   "lit": [
+    462
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b2.4",
+    "7b2.5"
+   ],
+   "lit": [
+    459,
+    460
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b2.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b2.7"
+   ],
+   "lit": [
+    461
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b3.0"
+   ],
+   "lit": [
+    463
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b3.1"
+   ],
+   "lit": [
+    464
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b3.2"
+   ],
+   "lit": [
+    465,
+    466,
+    467
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b3.3"
+   ],
+   "lit": [
+    468
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b3.4"
+   ],
+   "lit": [
+    472
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b3.5"
+   ],
+   "lit": [
+    470,
+    471
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b3.6"
+   ],
+   "lit": [],
+   "loose": [
+    473
+   ],
+   "sup": [],
+   "why": "ἐν 'among'; \"between\" also covers πρὸς ἀλλήλους 'against one another'.",
+   "check": false
+  },
+  {
+   "g": [
+    "7b3.7"
+   ],
+   "lit": [
+    474
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b3.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πρός 'against' has no English of its own; \"between\" covers it.",
+   "check": false
+  },
+  {
+   "g": [
+    "7b4.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἀλλήλους 'one another' has no English of its own; \"between them\" covers it.",
+   "check": false
+  },
+  {
+   "g": [
+    "7b4.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'also' is said a second time with τοῦτο; the English \"also\" is given with the first καί.",
+   "check": false
+  },
+  {
+   "g": [
+    "7b4.2"
+   ],
+   "lit": [
+    456
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "7b4.3"
+   ],
+   "lit": [],
+   "loose": [
+    453,
+    454,
+    455
+   ],
+   "sup": [],
+   "why": "εἴρηται 'has been said' is passive; Fowler makes it active, with \"we\" as the subject.",
+   "check": false
+  }
+ ],
+ "phrases": [
+  {
+   "g": [
+    "6b7.8",
+    "6b7.9",
+    "6b7.10"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": ""
+  },
+  {
+   "g": [
+    "6b8.0",
+    "6b8.1"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πρὸς ἀλλήλους 'against one another'; Fowler folds it into \"between the gods\"."
+  },
+  {
+   "g": [
+    "6b9.4",
+    "6b9.8"
+   ],
+   "kind": "prt-correlative",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τε … καί 'both … and' joins what the poets tell and what the painters show; Fowler has \"and\" only."
+  },
+  {
+   "g": [
+    "6b9.5",
+    "6b9.6",
+    "6b9.7"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": ""
+  },
+  {
+   "g": [
+    "6b9.9",
+    "6b9.10",
+    "6c1.0",
+    "6c1.1"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὑπό with the genitive of the agent (Smyth 1698); ἀγαθῶν stands in attributive position."
+  },
+  {
+   "g": [
+    "6c1.3",
+    "6c1.8",
+    "6c2.0",
+    "6c2.1"
+   ],
+   "kind": "prt-combination",
+   "lit": [
+    44,
+    45
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τε … καὶ δὴ καί 'both … and in particular' (Smyth 2890) picks out the robe from the other sacred things."
+  },
+  {
+   "g": [
+    "6c2.2",
+    "6c2.3",
+    "6c2.4"
+   ],
+   "kind": "noun-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "The dative gives the time, \"at\" the festival; μεγάλοις stands in attributive position."
+  },
+  {
+   "g": [
+    "6c2.8",
+    "6c3.0",
+    "6c3.1"
+   ],
+   "kind": "noun-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": ""
+  },
+  {
+   "g": [
+    "6c3.3",
+    "6c3.4",
+    "6c3.5"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": ""
+  },
+  {
+   "g": [
+    "6c4.3",
+    "6c4.4"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "6c5.3",
+    "6c5.4"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "6c6.7",
+    "6c6.8",
+    "6c6.9"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": ""
+  },
+  {
+   "g": [
+    "6c7.4",
+    "6c7.5",
+    "6c7.6"
+   ],
+   "kind": "idiom-unit",
+   "lit": [
+    101,
+    102,
+    103
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "εὖ οἶδ' ὅτι 'I know well that', thrown in as a parenthesis: \"I am sure\"."
+  },
+  {
+   "g": [
+    "6c8.0",
+    "6c8.1",
+    "6c8.2"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "loose": [
+    111,
+    112,
+    113
+   ],
+   "sup": [],
+   "why": "οὐκ ἂν θαυμάζοιμι 'I should not wonder'; Fowler writes \"I dare say\"."
+  },
+  {
+   "g": [
+    "6c8.5",
+    "6c9.4"
+   ],
+   "kind": "prt-men-de",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μέν … δέ sets those stories, for another time, against the question for now; Fowler starts a new sentence instead."
+  },
+  {
+   "g": [
+    "6c8.7",
+    "6c8.8"
+   ],
+   "kind": "prep-phrase",
+   "lit": [
+    124,
+    125,
+    126
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "εἰς αὖθις 'for another time', \"some other time\"."
+  },
+  {
+   "g": [
+    "6c9.0",
+    "6c9.1"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": ""
+  },
+  {
+   "g": [
+    "6d1.5",
+    "6d1.6"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; \"my\" is Fowler's way with ἑταῖρε 'friend'."
+  },
+  {
+   "g": [
+    "6d3.3",
+    "6d3.5"
+   ],
+   "kind": "ptc-supp-tynchano",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τυγχάνει … ὄν 'happens to be' (Smyth 2096); the English gives the participle as \"was\" and leaves τυγχάνει unsaid."
+  },
+  {
+   "g": [
+    "6d4.1",
+    "6d4.2"
+   ],
+   "kind": "art-possessive",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "The article τῷ serves as the possessive, \"your\" (Smyth 1121)."
+  },
+  {
+   "g": [
+    "6d5.0",
+    "6d5.2"
+   ],
+   "kind": "prt-combination",
+   "lit": [],
+   "loose": [
+    175
+   ],
+   "sup": [],
+   "why": "καὶ … γε 'yes, and' adds to what was said and stresses ἀληθῆ; Fowler writes \"Well\"."
+  },
+  {
+   "g": [
+    "6d5.4",
+    "6d5.5"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "6d6.1",
+    "6d6.2"
+   ],
+   "kind": "prt-combination",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἀλλὰ γάρ 'but in fact' (Smyth 2816); Fowler has \"But\" only."
+  },
+  {
+   "g": [
+    "6d6.3",
+    "6d6.4"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "6d8.0",
+    "6d8.1"
+   ],
+   "kind": "prt-combination",
+   "lit": [],
+   "loose": [
+    196
+   ],
+   "sup": [],
+   "why": "καὶ γάρ 'for in fact', here 'yes, for' (Smyth 2814); Fowler writes \"Why\"."
+  },
+  {
+   "g": [
+    "6d9.7",
+    "6d9.8",
+    "6d10.0",
+    "6d10.1",
+    "6d10.4",
+    "6d10.5",
+    "6d10.6"
+   ],
+   "kind": "case-gen-part",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἕν τι ἢ δύο with the partitive genitive τῶν πολλῶν ὁσίων (Smyth 1306)."
+  },
+  {
+   "g": [
+    "6d10.8",
+    "6d10.9",
+    "6d10.10",
+    "6d11.0"
+   ],
+   "kind": "pron-dem-attr",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐκεῖνο αὐτὸ τὸ εἶδος 'that form itself'."
+  },
+  {
+   "g": [
+    "6d11.1"
+   ],
+   "kind": "pron-rel",
+   "lit": [
+    229,
+    230
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ᾧ 'by which', the relative in the dative of means (Smyth 1507)."
+  },
+  {
+   "g": [
+    "6d11.2",
+    "6d11.3",
+    "6d11.4"
+   ],
+   "kind": "adj-position",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": ""
+  },
+  {
+   "g": [
+    "6e1.1",
+    "6e1.5"
+   ],
+   "kind": "prt-correlative",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τε … καί 'both … and'; Fowler has \"and\" only."
+  },
+  {
+   "g": [
+    "6e3.0",
+    "6e3.3",
+    "6e3.5",
+    "6e3.6"
+   ],
+   "kind": "pron-dem-attr",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ταύτην αὐτὴν τὴν ἰδέαν 'this form itself'; it is the object of δίδαξον, and Fowler makes it the subject of \"is\"."
+  },
+  {
+   "g": [
+    "6e4.2",
+    "6e4.3"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": ""
+  },
+  {
+   "g": [
+    "6e5.1",
+    "6e6.5"
+   ],
+   "kind": "prt-men-de",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μέν … δέ sets what is of this kind against what is not."
+  },
+  {
+   "g": [
+    "6e5.7",
+    "6e5.9"
+   ],
+   "kind": "prt-correlative",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἢ … ἤ 'either … or'; Fowler has \"or\" only."
+  },
+  {
+   "g": [
+    "6e7.4",
+    "6e7.5"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ Σώκρατες 'Socrates'; Fowler leaves the address out."
+  },
+  {
+   "g": [
+    "6e9.0",
+    "6e9.1",
+    "6e9.3"
+   ],
+   "kind": "prt-combination",
+   "lit": [],
+   "loose": [
+    320
+   ],
+   "sup": [],
+   "why": "ἀλλὰ μὴν … γε 'but surely' (Smyth 2786) with γε stressing βούλομαι; Fowler gives the stress by \"do\"."
+  },
+  {
+   "g": [
+    "6e10.3",
+    "7a1.0"
+   ],
+   "kind": "prt-men-de",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μέν … δέ sets what is dear to the gods against what is not."
+  },
+  {
+   "g": [
+    "6e10.2",
+    "6e10.4",
+    "6e10.5",
+    "6e10.6"
+   ],
+   "kind": "noun-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "The dative τοῖς θεοῖς stands in attributive position between τό and προσφιλές."
+  },
+  {
+   "g": [
+    "7a2.1",
+    "7a2.2"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "7a2.4",
+    "7a3.1"
+   ],
+   "kind": "cl-comparison",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὡς … οὕτω 'as … so'; Fowler has \"as\" only."
+  },
+  {
+   "g": [
+    "7a4.3",
+    "7a4.4"
+   ],
+   "kind": "idiom-unit",
+   "lit": [
+    367,
+    368
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "δῆλον ὅτι 'it is clear that', used as an adverb: \"of course\" (Smyth 2585)."
+  },
+  {
+   "g": [
+    "7a5.0",
+    "7a5.1",
+    "7a5.2"
+   ],
+   "kind": "idiom-answer",
+   "lit": [
+    376
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "πάνυ μὲν οὖν 'yes, by all means', a fixed answer: \"Certainly\"."
+  },
+  {
+   "g": [
+    "7a6.6",
+    "7a7.6"
+   ],
+   "kind": "prt-men-de",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μέν … δέ sets the god-loved against the god-hated."
+  },
+  {
+   "g": [
+    "7a7.0",
+    "7a7.1"
+   ],
+   "kind": "prt-correlative",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τε καί 'both … and'; Fowler has \"and\" only."
+  },
+  {
+   "g": [
+    "7a10.0",
+    "7a10.1",
+    "7a10.2"
+   ],
+   "kind": "idiom-answer",
+   "lit": [
+    438,
+    439
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὕτω μὲν οὖν 'yes, just so'; μὲν οὖν in a reply affirms strongly (Smyth 2901)."
+  },
+  {
+   "g": [
+    "7b1.1",
+    "7b1.2"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "7b2.6",
+    "7b2.7"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "7b3.6",
+    "7b3.7"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": ""
+  },
+  {
+   "g": [
+    "7b3.8",
+    "7b4.0"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πρὸς ἀλλήλους 'against one another'; Fowler folds it into \"between them\"."
+  }
+ ],
+ "free": [
+  {
+   "e": [
+    1
+   ],
+   "why": "\"so\" has no Greek word of its own; it brings out the inference the question with ἆρα draws from what Euthyphro has just said."
+  },
+  {
+   "e": [
+    60,
+    61
+   ],
+   "why": "\"for this\" has no Greek behind it; Fowler adds it to turn μεστὸς τῶν τοιούτων ποικιλμάτων into a separate sentence."
+  },
+  {
+   "e": [
+    193,
+    194,
+    195
+   ],
+   "why": "\"do you not\" has no Greek behind it; Fowler turns the statement into a question."
+  },
+  {
+   "e": [
+    224,
+    225
+   ],
+   "why": "\"to tell\" is repeated from διδάξαι in the clause before."
+  },
+  {
+   "e": [
+    281
+   ],
+   "why": "\"and\" joins the clause with φῶ to the two participles, which Fowler has made verbs."
+  },
+  {
+   "e": [
+    469
+   ],
+   "why": "\"that\" repeats ὅτι, which the Greek has once."
+  }
+ ]
+}

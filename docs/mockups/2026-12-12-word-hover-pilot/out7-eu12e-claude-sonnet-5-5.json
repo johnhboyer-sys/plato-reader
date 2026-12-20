@@ -1,0 +1,4171 @@
+{
+ "units": [
+  {
+   "g": [
+    "12e5.0"
+   ],
+   "lit": [
+    0
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e5.1"
+   ],
+   "lit": [
+    1
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e5.2"
+   ],
+   "lit": [],
+   "loose": [
+    3
+   ],
+   "why": "ἔμοιγε 'to me indeed'; the translator turns the dative into the possessive \"my\" in \"my opinion\".",
+   "check": true
+  },
+  {
+   "g": [
+    "12e5.3"
+   ],
+   "lit": [],
+   "loose": [
+    2,
+    4
+   ],
+   "why": "δοκεῖ 'it seems'; the translator makes it the noun phrase \"is my opinion\".",
+   "check": false
+  },
+  {
+   "g": [
+    "12e5.4"
+   ],
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\".",
+   "check": false
+  },
+  {
+   "g": [
+    "12e5.5"
+   ],
+   "lit": [
+    5
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e5.6",
+    "12e5.7"
+   ],
+   "lit": [
+    7,
+    8
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e6.0",
+    "12e6.1"
+   ],
+   "lit": [
+    9,
+    10,
+    11
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e6.2"
+   ],
+   "lit": [
+    6
+   ],
+   "loose": [
+    21
+   ],
+   "why": "εἶναι 'to be' after δοκεῖ takes \"that\"; the translator writes \"constitutes\" for 'is'.",
+   "check": false
+  },
+  {
+   "g": [
+    "12e6.3"
+   ],
+   "lit": [
+    22
+   ],
+   "why": "εὐσεβές 'pious' stands as a noun without the article; the English gives the noun \"piety\".",
+   "check": true
+  },
+  {
+   "g": [
+    "12e6.4"
+   ],
+   "lit": [],
+   "why": "τε 'both' pairs with καί; the English has one \"and\".",
+   "check": false
+  },
+  {
+   "g": [
+    "12e6.5"
+   ],
+   "lit": [
+    23
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e6.6"
+   ],
+   "lit": [
+    24
+   ],
+   "why": "ὅσιον 'holy' stands as a noun; the English gives \"holiness\".",
+   "check": true
+  },
+  {
+   "g": [
+    "12e6.7"
+   ],
+   "lit": [
+    12
+   ],
+   "why": "τὸ 'the (part) that' before a prepositional phrase; \"which\" is the relative the English uses.",
+   "check": false
+  },
+  {
+   "g": [
+    "12e6.8"
+   ],
+   "lit": [],
+   "loose": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "why": "περί 'about, concerning'; the translator writes \"has to do with\".",
+   "check": false
+  },
+  {
+   "g": [
+    "12e6.9",
+    "12e7.0"
+   ],
+   "lit": [
+    17
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e6.10",
+    "12e6.11"
+   ],
+   "lit": [
+    18,
+    19,
+    20
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e7.1"
+   ],
+   "lit": [
+    34,
+    35
+   ],
+   "why": "τὸ 'the (part) that' before a prepositional phrase; the English writes \"that which\".",
+   "check": false
+  },
+  {
+   "g": [
+    "12e7.2"
+   ],
+   "lit": [
+    25
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e7.3"
+   ],
+   "lit": [],
+   "loose": [
+    36,
+    37,
+    38,
+    39
+   ],
+   "why": "περί 'about, concerning'; the translator writes \"has to do with\".",
+   "check": false
+  },
+  {
+   "g": [
+    "12e7.4"
+   ],
+   "lit": [
+    40
+   ],
+   "sup": [
+    41
+   ],
+   "why": "τὴν stands for τὴν θεραπείαν 'the attention' (sc. θεραπείαν); the translator adds \"service\".",
+   "check": false
+  },
+  {
+   "g": [
+    "12e7.5",
+    "12e7.6"
+   ],
+   "lit": [
+    42,
+    43
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e7.7",
+    "12e7.8"
+   ],
+   "lit": [
+    27,
+    28
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e7.9"
+   ],
+   "lit": [
+    26,
+    33
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e8.0",
+    "12e8.1"
+   ],
+   "lit": [
+    30,
+    31,
+    32
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e8.2"
+   ],
+   "lit": [
+    29
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e9.0"
+   ],
+   "lit": [],
+   "why": "Καὶ 'also, indeed' marks the agreement; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "12e9.1"
+   ],
+   "lit": [
+    48
+   ],
+   "why": "καλῶς 'well, rightly'; the English makes the adverb the adjective \"correct\".",
+   "check": false
+  },
+  {
+   "g": [
+    "12e9.2"
+   ],
+   "lit": [],
+   "why": "γε 'at least, indeed' stresses καλῶς; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "12e9.3"
+   ],
+   "lit": [
+    44
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e9.4"
+   ],
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\".",
+   "check": false
+  },
+  {
+   "g": [
+    "12e9.5"
+   ],
+   "lit": [
+    49
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "12e9.6"
+   ],
+   "lit": [
+    46
+   ],
+   "loose": [
+    45
+   ],
+   "why": "φαίνῃ 'you appear'; the translator recasts 'you seem to me' as \"I think you\".",
+   "check": false
+  },
+  {
+   "g": [
+    "12e9.7"
+   ],
+   "lit": [],
+   "loose": [
+    47
+   ],
+   "why": "λέγειν 'to speak' with καλῶς 'well'; the translator writes \"are\" with \"correct\" for 'speak well'.",
+   "check": true
+  },
+  {
+   "g": [
+    "12e9.8"
+   ],
+   "lit": [
+    50
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a1.0"
+   ],
+   "lit": [
+    54
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a1.1"
+   ],
+   "lit": [
+    53
+   ],
+   "sup": [
+    55
+   ],
+   "why": "τινος 'a certain'; the translator adds the noun \"point\" for the neuter.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a1.2"
+   ],
+   "lit": [
+    59
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a1.3"
+   ],
+   "lit": [
+    60
+   ],
+   "sup": [
+    61
+   ],
+   "why": "ἐνδεής 'lacking'; the translator adds \"information\" for what is lacking.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a1.4"
+   ],
+   "lit": [
+    58
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a1.5",
+    "13a1.7"
+   ],
+   "lit": [
+    72
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a1.6"
+   ],
+   "lit": [
+    62
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a1.8"
+   ],
+   "lit": [
+    65,
+    66
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a2.0"
+   ],
+   "lit": [
+    63,
+    64,
+    67
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a2.1"
+   ],
+   "lit": [
+    68
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a2.2"
+   ],
+   "lit": [
+    69
+   ],
+   "loose": [
+    70,
+    71
+   ],
+   "why": "ὀνομάζεις 'you name'; the translator writes \"you mean by\".",
+   "check": true
+  },
+  {
+   "g": [
+    "13a2.3"
+   ],
+   "lit": [
+    74
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a2.4"
+   ],
+   "lit": [],
+   "why": "γάρ 'for' is left unsaid in the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a2.5"
+   ],
+   "lit": [
+    73,
+    75
+   ],
+   "why": "που 'I suppose' gives \"I suppose\" in \"I don't suppose\".",
+   "check": true
+  },
+  {
+   "g": [
+    "13a2.6"
+   ],
+   "lit": [
+    76,
+    77
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a2.7"
+   ],
+   "lit": [],
+   "why": "γε 'at least' stresses λέγεις; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a2.8"
+   ],
+   "lit": [
+    86
+   ],
+   "why": "οἷαίπερ 'of the very kind which'; the English writes \"which\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13a2.9"
+   ],
+   "lit": [],
+   "why": "καὶ 'also' is left unsaid in the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a3.0",
+    "13a3.4"
+   ],
+   "lit": [
+    82
+   ],
+   "why": "θεραπεῖαί 'attentions' gets the English \"attention\", which the translator says once for both θεραπεῖαί and τοιαύτην.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a3.1"
+   ],
+   "lit": [],
+   "loose": [
+    89
+   ],
+   "why": "περί 'about, concerning'; the translator writes \"to\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13a3.2",
+    "13a3.3"
+   ],
+   "lit": [
+    90,
+    91
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a3.5"
+   ],
+   "lit": [],
+   "loose": [
+    87,
+    88
+   ],
+   "why": "εἰσιν 'are'; the translator makes it the passive \"is paid\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13a3.6"
+   ],
+   "lit": [],
+   "loose": [
+    78,
+    79,
+    80,
+    81
+   ],
+   "why": "τοιαύτην 'of such a kind'; the translator writes \"the same kind of\", with θεραπείαν understood.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a3.7"
+   ],
+   "lit": [],
+   "why": "καὶ 'also' is left unsaid in the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a3.8"
+   ],
+   "lit": [],
+   "loose": [
+    83
+   ],
+   "why": "περί 'about, concerning'; the translator writes \"to\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13a3.9"
+   ],
+   "lit": [
+    84,
+    85
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a4.0"
+   ],
+   "lit": [
+    92,
+    93
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a4.1"
+   ],
+   "lit": [],
+   "why": "γάρ 'for' is left unsaid in the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a4.2"
+   ],
+   "lit": [],
+   "why": "που 'I suppose' softens the claim; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a4.3"
+   ],
+   "lit": [
+    94,
+    95
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a4.4"
+   ],
+   "lit": [],
+   "sup": [
+    96
+   ],
+   "why": "φαμεν 'we say' repeats λέγομεν; the English says it once, and adds \"that\" to open the clause.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a4.5"
+   ],
+   "lit": [
+    104
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a4.6"
+   ],
+   "lit": [
+    97
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a4.7"
+   ],
+   "lit": [
+    98
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a4.8"
+   ],
+   "lit": [
+    99,
+    100
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a5.0"
+   ],
+   "lit": [
+    101,
+    102,
+    103
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a5.1"
+   ],
+   "lit": [
+    105
+   ],
+   "sup": [
+    106
+   ],
+   "why": "ἀλλά 'but' after a negative; the translator adds \"only\".",
+   "check": true
+  },
+  {
+   "g": [
+    "13a5.2",
+    "13a5.3"
+   ],
+   "lit": [
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a5.4"
+   ],
+   "lit": [],
+   "why": "ἦ γάρ forms the tag question; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a5.5"
+   ],
+   "lit": [],
+   "why": "γάρ is part of the tag ἦ γάρ; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a6.0"
+   ],
+   "lit": [],
+   "why": "Πάνυ γε is one formula 'very much so'; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a6.1"
+   ],
+   "lit": [],
+   "why": "γε is part of the formula Πάνυ γε; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a7.0",
+    "13a7.3"
+   ],
+   "lit": [
+    118
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a7.1"
+   ],
+   "lit": [],
+   "loose": [
+    117
+   ],
+   "why": "γάρ 'for' in a question seeking assent; the translator writes \"Then\".",
+   "check": true
+  },
+  {
+   "g": [
+    "13a7.2"
+   ],
+   "lit": [],
+   "why": "που 'I suppose' softens the claim; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a7.4"
+   ],
+   "lit": [
+    124,
+    125
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a7.5"
+   ],
+   "lit": [],
+   "loose": [
+    120,
+    122,
+    123
+   ],
+   "sup": [
+    119,
+    121
+   ],
+   "why": "θεραπεία 'attending'; the translator adds \"is\" (sc. ἐστί) and the noun \"art\", and writes \"the art of attending\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13a8.0"
+   ],
+   "lit": [
+    126
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a9.0"
+   ],
+   "lit": [
+    127,
+    128
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a9.1"
+   ],
+   "lit": [],
+   "why": "γε 'at least' stresses οὐδέ; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a9.2"
+   ],
+   "lit": [
+    135
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a9.3"
+   ],
+   "lit": [
+    129
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a9.4"
+   ],
+   "lit": [
+    130,
+    131
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a9.5"
+   ],
+   "lit": [
+    132,
+    133,
+    134
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a9.6"
+   ],
+   "lit": [
+    136
+   ],
+   "sup": [
+    137
+   ],
+   "why": "ἀλλά 'but' after a negative; the translator adds \"only\".",
+   "check": true
+  },
+  {
+   "g": [
+    "13a9.7",
+    "13a10.0"
+   ],
+   "lit": [
+    138,
+    139
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a11.0"
+   ],
+   "lit": [],
+   "loose": [
+    140,
+    141,
+    142
+   ],
+   "why": "οὕτω 'so, thus' is the whole answer; the translator writes \"That is so\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13a12.0",
+    "13a12.3"
+   ],
+   "lit": [
+    144
+   ],
+   "loose": [
+    145
+   ],
+   "sup": [
+    146
+   ],
+   "why": "ἡ κυνηγετικὴ 'the hunting (art)'; the translator writes \"huntsman's\" and adds \"art\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13a12.1"
+   ],
+   "lit": [],
+   "loose": [
+    143
+   ],
+   "why": "γάρ 'for' in a question seeking assent; the translator writes \"Then\".",
+   "check": true
+  },
+  {
+   "g": [
+    "13a12.2"
+   ],
+   "lit": [],
+   "why": "που 'I suppose' softens the claim; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13a12.4"
+   ],
+   "lit": [
+    152,
+    153
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13a12.5"
+   ],
+   "lit": [],
+   "loose": [
+    148,
+    150,
+    151
+   ],
+   "sup": [
+    147,
+    149
+   ],
+   "why": "θεραπεία 'attending'; the translator adds \"is\" (sc. ἐστί) and the noun \"art\", and writes \"the art of attending\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b1.0"
+   ],
+   "lit": [
+    154
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b2.0",
+    "13b2.3"
+   ],
+   "lit": [
+    156
+   ],
+   "loose": [
+    157
+   ],
+   "sup": [
+    158
+   ],
+   "why": "ἡ βοηλατικὴ 'the oxherding (art)'; the translator writes \"oxherd's\" and adds \"art\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b2.1"
+   ],
+   "lit": [
+    155
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b2.2"
+   ],
+   "lit": [],
+   "why": "γε 'at least' stresses δέ; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13b2.4"
+   ],
+   "lit": [
+    163,
+    164
+   ],
+   "sup": [
+    159,
+    160,
+    161,
+    162
+   ],
+   "why": "βοῶν 'of oxen' has θεραπεία understood; the translator adds \"is that of attending\" from the earlier clauses.",
+   "check": false
+  },
+  {
+   "g": [
+    "13b3.0"
+   ],
+   "lit": [],
+   "why": "Πάνυ γε is one formula 'very much so'; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13b3.1"
+   ],
+   "lit": [],
+   "why": "γε is part of the formula Πάνυ γε; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13b4.0",
+    "13b4.3"
+   ],
+   "lit": [
+    167
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b4.1"
+   ],
+   "lit": [
+    166
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b4.2"
+   ],
+   "lit": [],
+   "why": "δή 'now' marks the step in the argument; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13b4.4"
+   ],
+   "lit": [],
+   "why": "τε 'both' pairs with καί; the English has one \"and\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b4.5"
+   ],
+   "lit": [
+    168
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b4.6"
+   ],
+   "lit": [
+    169
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b4.7"
+   ],
+   "lit": [
+    175,
+    176,
+    177
+   ],
+   "sup": [
+    170,
+    171,
+    172,
+    173,
+    174
+   ],
+   "why": "θεῶν 'of the gods' has the predicate understood; the translator adds \"is the art of attending\" from the earlier clauses.",
+   "check": false
+  },
+  {
+   "g": [
+    "13b4.8"
+   ],
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b4.9"
+   ],
+   "lit": [
+    183
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b5.0"
+   ],
+   "lit": [],
+   "loose": [
+    178,
+    179,
+    180
+   ],
+   "why": "οὕτω 'so, thus' ; the translator writes \"Is that what\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b5.1"
+   ],
+   "lit": [
+    181,
+    182
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b6.0"
+   ],
+   "lit": [],
+   "loose": [
+    184
+   ],
+   "why": "ἔγωγε 'I for my part' answers the question; the translator writes \"Yes\".",
+   "check": true
+  },
+  {
+   "g": [
+    "13b7.0"
+   ],
+   "lit": [],
+   "loose": [
+    185
+   ],
+   "why": "οὐκοῦν 'then, therefore' opens the question; the translator writes \"Now\".",
+   "check": true
+  },
+  {
+   "g": [
+    "13b7.1"
+   ],
+   "lit": [
+    187
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b7.2"
+   ],
+   "lit": [],
+   "why": "γε 'at least' stresses θεραπεία; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13b7.3"
+   ],
+   "lit": [],
+   "loose": [
+    188
+   ],
+   "why": "πᾶσα 'every'; the translator writes \"always\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b7.4"
+   ],
+   "lit": [
+    192,
+    193
+   ],
+   "sup": [
+    194
+   ],
+   "why": "ταὐτόν 'the same thing'; the translator adds the noun \"end\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b7.5"
+   ],
+   "lit": [
+    186,
+    190,
+    191
+   ],
+   "sup": [
+    189
+   ],
+   "why": "διαπράττεται 'accomplishes'; the translator adds \"aim\" before \"to accomplish\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b8.0"
+   ],
+   "lit": [
+    197,
+    198
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b8.1"
+   ],
+   "lit": [
+    199
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b8.2"
+   ],
+   "lit": [
+    202
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b8.3"
+   ],
+   "lit": [
+    204
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b8.4"
+   ],
+   "lit": [
+    203
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b8.5"
+   ],
+   "lit": [
+    200
+   ],
+   "loose": [
+    201
+   ],
+   "why": "ἐστι 'it is'; with ἐπί the translator writes \"It aims\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b8.6"
+   ],
+   "lit": [],
+   "loose": [
+    205
+   ],
+   "why": "καί 'and'; the translator writes \"or\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b8.7"
+   ],
+   "lit": [
+    206
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b8.8",
+    "13b8.9"
+   ],
+   "lit": [],
+   "loose": [
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214
+   ],
+   "why": "τοῦ θεραπευομένου 'of the one being cared for'; the translator recasts it as \"to the one to whom it is given\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b9.0"
+   ],
+   "lit": [
+    215
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b9.1"
+   ],
+   "lit": [
+    216,
+    217
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b9.2"
+   ],
+   "lit": [],
+   "why": "δή 'indeed' stresses ὁρᾷς; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13b9.3"
+   ],
+   "lit": [
+    218
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b9.4",
+    "13b9.5"
+   ],
+   "lit": [
+    219
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b9.6"
+   ],
+   "lit": [
+    223
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b9.7",
+    "13b9.8"
+   ],
+   "lit": [
+    224
+   ],
+   "loose": [
+    225
+   ],
+   "sup": [
+    226
+   ],
+   "why": "τῆς ἱππικῆς 'the horsemanship (art)'; the translator writes \"horseman's\" and adds \"art\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b9.9"
+   ],
+   "lit": [
+    220,
+    221,
+    222
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b10.0"
+   ],
+   "lit": [
+    227,
+    228
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b10.1"
+   ],
+   "lit": [
+    229
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b10.2"
+   ],
+   "lit": [
+    231
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b10.3"
+   ],
+   "lit": [],
+   "loose": [
+    230
+   ],
+   "why": "γίγνονται 'become'; the translator writes the passive \"made\" after \"are\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b10.4"
+   ],
+   "lit": [
+    232
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b10.5"
+   ],
+   "lit": [
+    233
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b10.6"
+   ],
+   "lit": [],
+   "loose": [
+    235
+   ],
+   "sup": [
+    236
+   ],
+   "why": "δοκοῦσί 'they seem'; the translator recasts it as \"you think so\", adding \"so\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b11.0"
+   ],
+   "lit": [
+    234
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b12.0"
+   ],
+   "lit": [],
+   "loose": [
+    237,
+    238,
+    239
+   ],
+   "why": "ἔμοιγε 'to me indeed' answers the question; the translator writes \"Yes, I do\".",
+   "check": true
+  },
+  {
+   "g": [
+    "13b13.0"
+   ],
+   "lit": [
+    240
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b13.1",
+    "13b13.2"
+   ],
+   "lit": [
+    241
+   ],
+   "sup": [
+    242,
+    243
+   ],
+   "why": "οἱ κύνες 'the dogs' has the verb understood; the translator adds \"are benefited\" from the earlier clause.",
+   "check": false
+  },
+  {
+   "g": [
+    "13b13.3"
+   ],
+   "lit": [],
+   "why": "γε 'at least' stresses οἱ κύνες; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13b13.4"
+   ],
+   "lit": [],
+   "why": "που 'I suppose' softens the claim; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13b13.5"
+   ],
+   "lit": [
+    244
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b13.6",
+    "13b13.7"
+   ],
+   "lit": [
+    245
+   ],
+   "loose": [
+    246
+   ],
+   "sup": [
+    247
+   ],
+   "why": "τῆς κυνηγετικῆς 'the hunting (art)'; the translator writes \"huntsman's\" and adds \"art\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13b13.8"
+   ],
+   "lit": [
+    248
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13b13.9",
+    "13c1.0"
+   ],
+   "lit": [
+    249
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c1.1"
+   ],
+   "lit": [
+    250
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c1.2",
+    "13c1.3"
+   ],
+   "lit": [
+    251
+   ],
+   "loose": [
+    252
+   ],
+   "why": "τῆς βοηλατικῆς 'the oxherding (art)'; the translator writes \"oxherd's\" and leaves \"art\" unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13c1.4"
+   ],
+   "lit": [
+    253
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c1.5"
+   ],
+   "lit": [
+    255
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c1.6"
+   ],
+   "lit": [
+    254
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c1.7"
+   ],
+   "lit": [
+    256,
+    257,
+    258,
+    259
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c1.8"
+   ],
+   "lit": [
+    260
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c1.9"
+   ],
+   "lit": [
+    270
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c2.0"
+   ],
+   "lit": [
+    271,
+    272
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c2.1"
+   ],
+   "lit": [
+    261,
+    262,
+    263
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c2.2",
+    "13c2.3"
+   ],
+   "lit": [
+    273,
+    274,
+    275,
+    276,
+    277,
+    278
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c2.4",
+    "13c2.5"
+   ],
+   "lit": [
+    264,
+    266
+   ],
+   "loose": [
+    265
+   ],
+   "why": "θεραπείαν 'attention, care'; the translator writes the pair \"care and attention\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13c2.6"
+   ],
+   "lit": [
+    267
+   ],
+   "loose": [
+    269
+   ],
+   "sup": [
+    268
+   ],
+   "why": "εἶναι 'to be'; the translator writes \"are … meant\" and adds \"ever\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13c3.0"
+   ],
+   "lit": [
+    280
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c3.1"
+   ],
+   "lit": [
+    281
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c3.2"
+   ],
+   "lit": [
+    279,
+    284
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c3.3"
+   ],
+   "lit": [
+    282
+   ],
+   "sup": [
+    283
+   ],
+   "why": "ἔγωγε 'I for my part'; the translator adds \"do\" from the question's verb.",
+   "check": false
+  },
+  {
+   "g": [
+    "13c4.0"
+   ],
+   "lit": [
+    285
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c4.1"
+   ],
+   "lit": [
+    286
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c4.2"
+   ],
+   "lit": [
+    288
+   ],
+   "sup": [
+    287
+   ],
+   "why": "ὠφελίᾳ 'benefit'; the translator adds \"its\" from the context.",
+   "check": false
+  },
+  {
+   "g": [
+    "13c5.0"
+   ],
+   "lit": [],
+   "why": "Πῶς δ᾽ οὔ is one formula 'why not?'; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13c5.1"
+   ],
+   "lit": [],
+   "why": "δ᾽ is part of the formula Πῶς δ᾽ οὔ; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13c5.2"
+   ],
+   "lit": [],
+   "why": "οὔ is part of the formula Πῶς δ᾽ οὔ; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13c6.0"
+   ],
+   "lit": [],
+   "why": "Ἦ 'really?' opens the question; the English marks it by the question mark.",
+   "check": false
+  },
+  {
+   "g": [
+    "13c6.1"
+   ],
+   "lit": [
+    291
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c6.2"
+   ],
+   "lit": [],
+   "why": "καὶ 'also' is left unsaid in the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "13c6.3",
+    "13c6.4"
+   ],
+   "lit": [
+    292
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c6.5"
+   ],
+   "lit": [],
+   "loose": [
+    296,
+    298,
+    299
+   ],
+   "sup": [
+    297
+   ],
+   "why": "θεραπεία 'attending'; the translator adds the noun \"art\" and writes \"the art of attending\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13c6.6"
+   ],
+   "lit": [
+    293,
+    294,
+    295
+   ],
+   "why": "οὖσα 'being' is causal; the English writes \"since it is\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13c6.7"
+   ],
+   "lit": [
+    300,
+    301,
+    302
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c6.8"
+   ],
+   "lit": [
+    304,
+    305
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c7.0"
+   ],
+   "lit": [],
+   "why": "τε 'both' pairs with καί; the English has one \"and\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13c7.1"
+   ],
+   "lit": [
+    303
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c7.2"
+   ],
+   "lit": [
+    306,
+    307,
+    308
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c7.3"
+   ],
+   "lit": [
+    309
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c7.4"
+   ],
+   "lit": [
+    312
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c7.5",
+    "13c7.6"
+   ],
+   "lit": [],
+   "loose": [
+    311
+   ],
+   "why": "τοὺς θεοὺς 'the gods'; the translator writes the pronoun \"them\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13c7.7"
+   ],
+   "lit": [
+    310
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c7.8"
+   ],
+   "lit": [
+    313
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c7.9"
+   ],
+   "lit": [
+    314
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c7.10"
+   ],
+   "lit": [],
+   "why": "τοῦτο 'this' anticipates the ὡς clause; the English goes straight to \"that\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13c8.0"
+   ],
+   "lit": [
+    316
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c8.1"
+   ],
+   "lit": [
+    315
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c8.2"
+   ],
+   "lit": [
+    317
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c8.3"
+   ],
+   "lit": [
+    318
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c8.4"
+   ],
+   "lit": [
+    321
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c8.5"
+   ],
+   "lit": [
+    322
+   ],
+   "sup": [
+    323,
+    324,
+    325
+   ],
+   "why": "ὅσιον 'holy'; the translator adds \"or pious\" and the noun \"act\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13c8.6"
+   ],
+   "lit": [
+    319,
+    320
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c8.7"
+   ],
+   "lit": [
+    333
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c8.8"
+   ],
+   "lit": [
+    329
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c9.0",
+    "13c9.1"
+   ],
+   "lit": [
+    330,
+    331,
+    332
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c9.2"
+   ],
+   "lit": [
+    326,
+    327,
+    328
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c10.0"
+   ],
+   "lit": [
+    335
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c10.1"
+   ],
+   "lit": [
+    336
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c10.2"
+   ],
+   "lit": [
+    334,
+    337
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c10.3"
+   ],
+   "lit": [
+    338
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c11.0"
+   ],
+   "lit": [
+    339
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c11.1"
+   ],
+   "lit": [],
+   "why": "γάρ 'for' is left unsaid in the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "13c11.2"
+   ],
+   "lit": [
+    341
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c11.3"
+   ],
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13c11.4"
+   ],
+   "lit": [
+    342
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c11.5"
+   ],
+   "lit": [
+    340,
+    343
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c11.6"
+   ],
+   "lit": [
+    347
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c11.7"
+   ],
+   "lit": [
+    344
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c11.8"
+   ],
+   "lit": [
+    348
+   ],
+   "loose": [
+    345,
+    346
+   ],
+   "why": "λέγειν 'to mean'; the translator writes \"that is what you meant\".",
+   "check": true
+  },
+  {
+   "g": [
+    "13c12.0"
+   ],
+   "lit": [
+    349
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c12.1"
+   ],
+   "lit": [],
+   "why": "καὶ 'even' strengthens the idiom; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13c12.2"
+   ],
+   "lit": [],
+   "loose": [
+    350,
+    351
+   ],
+   "why": "δέω 'I lack'; with πολλοῦ the translator writes \"Far from it\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13c12.3"
+   ],
+   "lit": [
+    352
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c12.4"
+   ],
+   "lit": [],
+   "why": "τούτου 'for this' is resumed by the participle; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13c12.5"
+   ],
+   "lit": [
+    363
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13c12.6"
+   ],
+   "lit": [],
+   "why": "ἕνεκα 'for the sake of' goes with τούτου; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13c12.7"
+   ],
+   "lit": [],
+   "why": "καὶ 'also, actually' is left unsaid in the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "13c12.8"
+   ],
+   "lit": [
+    353,
+    354
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d1.0"
+   ],
+   "lit": [
+    355
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d1.1"
+   ],
+   "lit": [],
+   "why": "ποτέ 'ever' is left unsaid in the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d1.2"
+   ],
+   "lit": [
+    356,
+    357
+   ],
+   "loose": [
+    358
+   ],
+   "why": "λέγοις 'you meant'; the translator adds \"by\" to make \"what you meant by\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d1.3",
+    "13d1.4"
+   ],
+   "lit": [
+    359
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d1.5",
+    "13d1.6"
+   ],
+   "lit": [
+    360,
+    361,
+    362
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d1.7"
+   ],
+   "lit": [
+    367
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d1.8"
+   ],
+   "lit": [
+    364,
+    365,
+    366,
+    368
+   ],
+   "why": "ἡγούμενος 'thinking' is causal; the English writes \"because I did not think\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d1.9"
+   ],
+   "lit": [
+    369
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d2.0"
+   ],
+   "lit": [],
+   "loose": [
+    371,
+    372,
+    373
+   ],
+   "why": "τοιαύτην 'of such a kind'; the translator writes \"anything like that\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d2.1"
+   ],
+   "lit": [
+    370
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d3.0"
+   ],
+   "lit": [],
+   "why": "Καὶ 'also' is left unsaid in the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d3.1"
+   ],
+   "lit": [
+    376
+   ],
+   "sup": [
+    374,
+    375
+   ],
+   "why": "ὀρθῶς 'rightly'; the translator adds \"You are\" to make the adjective \"right\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d3.2"
+   ],
+   "lit": [],
+   "why": "γε 'indeed' stresses ὀρθῶς; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d3.3"
+   ],
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d3.4"
+   ],
+   "lit": [
+    377
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d3.5"
+   ],
+   "lit": [
+    380
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d3.6"
+   ],
+   "lit": [],
+   "why": "γάρ 'for' is left unsaid in the English.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d3.7"
+   ],
+   "lit": [],
+   "loose": [
+    378,
+    379,
+    381
+   ],
+   "why": "τοιαύτην 'of such a kind'; the translator writes \"that is … what\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d3.8"
+   ],
+   "lit": [
+    382,
+    383
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d4.0"
+   ],
+   "lit": [
+    384
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d4.1"
+   ],
+   "lit": [],
+   "why": "ἀλλά 'but' is left unsaid beside Εἶεν; the English writes one \"Well\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d4.2"
+   ],
+   "lit": [
+    385
+   ],
+   "loose": [
+    386,
+    387
+   ],
+   "why": "τίς 'what'; the translator writes \"what kind of\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d4.3"
+   ],
+   "lit": [],
+   "why": "δή 'then' stresses the question; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d4.4"
+   ],
+   "lit": [
+    389,
+    390,
+    391
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d4.5"
+   ],
+   "lit": [
+    388
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d4.6"
+   ],
+   "lit": [],
+   "loose": [
+    392
+   ],
+   "why": "εἴη 'would be'; the English writes the plain \"is\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d4.7"
+   ],
+   "lit": [],
+   "why": "ἄν marks the optative as potential; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d4.8",
+    "13d4.9"
+   ],
+   "lit": [
+    393
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d5.0"
+   ],
+   "lit": [
+    397
+   ],
+   "sup": [
+    394,
+    395
+   ],
+   "why": "Ἥνπερ 'which' has its antecedent understood; the translator adds \"The kind\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d5.1"
+   ],
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d5.2"
+   ],
+   "lit": [
+    396
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d5.3",
+    "13d5.4"
+   ],
+   "lit": [
+    398
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d5.5"
+   ],
+   "lit": [
+    401
+   ],
+   "why": "τοὺς 'the' is rendered as the possessive \"their\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d5.6"
+   ],
+   "lit": [
+    402
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d6.0"
+   ],
+   "lit": [],
+   "loose": [
+    399,
+    400
+   ],
+   "why": "θεραπεύουσιν 'attend, serve'; the translator writes \"pay to\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d7.0"
+   ],
+   "lit": [
+    403,
+    404
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d7.1"
+   ],
+   "lit": [
+    412
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d7.2"
+   ],
+   "lit": [
+    409,
+    410,
+    411
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d7.3"
+   ],
+   "lit": [],
+   "why": "ἄν marks the optative as potential; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d7.4"
+   ],
+   "lit": [],
+   "why": "ὡς ἔοικεν 'as it seems'; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d7.5"
+   ],
+   "lit": [],
+   "why": "ἔοικεν 'it seems'; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d7.6"
+   ],
+   "lit": [],
+   "loose": [
+    405,
+    406
+   ],
+   "why": "εἴη 'would be'; the English writes \"It is\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d7.7"
+   ],
+   "lit": [
+    413,
+    414,
+    415
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d8.0"
+   ],
+   "lit": [],
+   "why": "Πάνυ μὲν οὖν is one formula 'very much so'; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d8.1"
+   ],
+   "lit": [],
+   "why": "μὲν is part of the formula Πάνυ μὲν οὖν; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d8.2"
+   ],
+   "lit": [],
+   "why": "οὖν is part of the formula Πάνυ μὲν οὖν; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d9.0"
+   ],
+   "lit": [
+    419
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d9.1"
+   ],
+   "lit": [
+    418
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d9.2"
+   ],
+   "lit": [],
+   "loose": [
+    417
+   ],
+   "why": "οὖν 'then'; the translator writes \"Now\".",
+   "check": true
+  },
+  {
+   "g": [
+    "13d9.3"
+   ],
+   "lit": [
+    420
+   ],
+   "sup": [
+    421
+   ],
+   "why": "εἰπεῖν 'to tell'; the translator adds \"me\" as the object.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d9.4",
+    "13d9.6"
+   ],
+   "lit": [
+    424
+   ],
+   "loose": [
+    426,
+    427
+   ],
+   "sup": [
+    425
+   ],
+   "why": "ἡ ὑπηρετικὴ 'the serving (art)'; the translator adds \"art\" and writes \"that serves\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d9.5"
+   ],
+   "lit": [],
+   "loose": [
+    428,
+    429
+   ],
+   "why": "ἰατροῖς 'to the physicians'; the translator makes it the singular object \"the physician\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d9.7"
+   ],
+   "lit": [
+    431
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d9.8"
+   ],
+   "lit": [
+    422
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d10.0"
+   ],
+   "lit": [
+    423
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d10.1"
+   ],
+   "lit": [],
+   "loose": [
+    432
+   ],
+   "why": "ἀπεργασίαν 'accomplishment'; the translator writes the verb \"produce\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d10.2"
+   ],
+   "lit": [],
+   "why": "τυγχάνει 'happens to be'; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d10.3"
+   ],
+   "lit": [],
+   "why": "οὖσα 'being' goes with τυγχάνει; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13d10.4"
+   ],
+   "lit": [],
+   "loose": [
+    430
+   ],
+   "why": "ὑπηρετική 'serving'; the translator writes the verb \"serves\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d10.5"
+   ],
+   "lit": [
+    435
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d10.6"
+   ],
+   "lit": [],
+   "why": "εἰς 'toward' governs ὑγιείας; the English leaves it unsaid and writes \"Is it … health\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13d10.7"
+   ],
+   "lit": [
+    436
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13d11.0"
+   ],
+   "lit": [],
+   "loose": [
+    433,
+    434
+   ],
+   "why": "οἴει 'do you think'; the translator writes \"Is it\" for 'do you think (it is) toward'.",
+   "check": true
+  },
+  {
+   "g": [
+    "13d12.0"
+   ],
+   "lit": [],
+   "loose": [
+    437
+   ],
+   "why": "ἔγωγε 'I for my part' answers the question; the translator writes \"Yes\".",
+   "check": true
+  },
+  {
+   "g": [
+    "13e1.0"
+   ],
+   "lit": [],
+   "why": "Τί δέ 'and what of?' is one idiom; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e1.1"
+   ],
+   "lit": [],
+   "why": "δέ is part of the idiom Τί δέ; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e1.2",
+    "13e1.4"
+   ],
+   "lit": [
+    444
+   ],
+   "loose": [
+    446,
+    447
+   ],
+   "sup": [
+    445
+   ],
+   "why": "ἡ ὑπηρετική 'the serving (art)'; the translator adds \"art\" and writes \"that serves\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13e1.3"
+   ],
+   "lit": [
+    448
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e1.5"
+   ],
+   "lit": [
+    450
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e1.6"
+   ],
+   "lit": [
+    440
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e1.7"
+   ],
+   "lit": [],
+   "why": "ἔργου 'of work' is part of the phrase; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e2.0"
+   ],
+   "lit": [],
+   "loose": [
+    451
+   ],
+   "why": "ἀπεργασίαν 'accomplishment'; the translator writes the verb \"produce\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13e2.1"
+   ],
+   "lit": [],
+   "loose": [
+    449
+   ],
+   "why": "ὑπηρετική 'serving'; the translator writes the verb \"serves\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13e2.2"
+   ],
+   "lit": [],
+   "why": "ἐστιν 'is' goes with ὑπηρετική; the English writes \"serves\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13e3.0"
+   ],
+   "lit": [],
+   "why": "Δῆλον ὅτι 'evidently' is one idiom; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e3.1"
+   ],
+   "lit": [],
+   "why": "ὅτι is part of the idiom Δῆλον ὅτι; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e3.2"
+   ],
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13e3.3"
+   ],
+   "lit": [
+    453
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e3.4"
+   ],
+   "lit": [],
+   "why": "εἰς 'toward' has the accomplishment understood; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e3.5"
+   ],
+   "lit": [
+    454,
+    455
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e4.0"
+   ],
+   "lit": [
+    456
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e4.1"
+   ],
+   "lit": [
+    457,
+    458
+   ],
+   "sup": [
+    459
+   ],
+   "why": "ἡ 'the (one)' stands for ἡ ὑπηρετική; the translator adds \"serves\" from the earlier clause.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e4.2"
+   ],
+   "lit": [
+    460
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e4.3"
+   ],
+   "lit": [],
+   "why": "γε 'at least' stresses οἰκοδόμοις; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e4.4"
+   ],
+   "lit": [],
+   "why": "που 'I suppose' softens the claim; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e4.5"
+   ],
+   "lit": [
+    462
+   ],
+   "sup": [
+    461,
+    463
+   ],
+   "why": "εἰς 'toward' has the verb understood; the translator adds \"serves\" and \"build\" from the earlier clauses.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e4.6"
+   ],
+   "lit": [
+    464,
+    465
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e5.0"
+   ],
+   "lit": [
+    466
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e6.0"
+   ],
+   "lit": [
+    468
+   ],
+   "sup": [
+    469
+   ],
+   "why": "Εἰπέ 'tell'; the translator adds \"me\" as the object.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e6.1"
+   ],
+   "lit": [
+    467
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e6.2"
+   ],
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13e6.3"
+   ],
+   "lit": [],
+   "loose": [
+    470,
+    471
+   ],
+   "why": "ἄριστε 'best one', a polite address; the translator writes \"my friend\".",
+   "check": true
+  },
+  {
+   "g": [
+    "13e6.4",
+    "13e6.7"
+   ],
+   "lit": [
+    474
+   ],
+   "loose": [
+    476,
+    477
+   ],
+   "sup": [
+    475
+   ],
+   "why": "ἡ ὑπηρετικὴ 'the serving (art)'; the translator adds \"art\" and writes \"which serves\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13e6.5"
+   ],
+   "lit": [],
+   "why": "δέ 'and, but' continues the questions; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e6.6"
+   ],
+   "lit": [
+    478,
+    479
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e6.8"
+   ],
+   "lit": [
+    481
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e6.9"
+   ],
+   "lit": [
+    472
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e7.0"
+   ],
+   "lit": [],
+   "why": "ἔργου 'of work' is part of the phrase; see the phrase note.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e7.1"
+   ],
+   "lit": [],
+   "loose": [
+    482
+   ],
+   "why": "ἀπεργασίαν 'accomplishment'; the translator writes the verb \"accomplish\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13e7.2"
+   ],
+   "lit": [],
+   "loose": [
+    480
+   ],
+   "why": "ὑπηρετική 'serving'; the translator writes the verb \"serve\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13e7.3"
+   ],
+   "lit": [
+    473
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e7.4"
+   ],
+   "lit": [],
+   "why": "εἴη 'would be' goes with ἄν; the English writes \"would serve\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13e7.5"
+   ],
+   "lit": [
+    484,
+    485,
+    486
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e7.6"
+   ],
+   "lit": [
+    483
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e7.7"
+   ],
+   "lit": [
+    487
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e7.8"
+   ],
+   "lit": [
+    488
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e8.0"
+   ],
+   "lit": [
+    489
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e8.1"
+   ],
+   "lit": [
+    490
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e8.2",
+    "13e8.4"
+   ],
+   "lit": [],
+   "loose": [
+    500,
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508
+   ],
+   "why": "τὰ θεῖα 'the divine things'; the translator writes \"about matters which have to do with the gods\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13e8.3"
+   ],
+   "lit": [],
+   "why": "γε 'at least' stresses τὰ θεῖα; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "13e8.5"
+   ],
+   "lit": [],
+   "loose": [
+    495
+   ],
+   "why": "κάλλιστα 'best'; with ἀνθρώπων the translator writes \"more … than\".",
+   "check": false
+  },
+  {
+   "g": [
+    "13e8.6"
+   ],
+   "lit": [
+    491,
+    492
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e8.7"
+   ],
+   "lit": [
+    493,
+    494
+   ],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "13e8.8"
+   ],
+   "lit": [],
+   "loose": [
+    496,
+    497,
+    498,
+    499
+   ],
+   "why": "ἀνθρώπων 'of men', genitive after a superlative; the translator writes \"than any other man\".",
+   "check": false
+  }
+ ],
+ "phrases": [
+  {
+   "g": [
+    "12e5.4",
+    "12e5.5"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "12e5.6",
+    "12e5.7",
+    "12e6.0",
+    "12e6.1"
+   ],
+   "kind": "case-gen-part",
+   "lit": [],
+   "why": "τοῦ δικαίου is the whole, genitive of the whole, of which τὸ μέρος is the part (Smyth 1306)."
+  },
+  {
+   "g": [
+    "12e7.7",
+    "12e7.8",
+    "12e8.0",
+    "12e8.1",
+    "12e8.2"
+   ],
+   "kind": "case-gen-part",
+   "lit": [],
+   "why": "μέρος with τοῦ δικαίου 'the part of the right'; τὸ λοιπόν 'the remainder' stands in front (Smyth 1306)."
+  },
+  {
+   "g": [
+    "12e6.4",
+    "12e6.5"
+   ],
+   "kind": "prt-correlative",
+   "lit": [],
+   "why": "τε … καί pairs the two predicates; the English has one \"and\"."
+  },
+  {
+   "g": [
+    "12e6.8",
+    "12e6.9",
+    "12e6.10",
+    "12e6.11",
+    "12e7.0"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "why": "περί with the accusative 'concerning'; τῶν θεῶν stands in attributive position between τὴν and θεραπείαν (Smyth 1690)."
+  },
+  {
+   "g": [
+    "12e7.3",
+    "12e7.4",
+    "12e7.5",
+    "12e7.6"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "why": "περί with the accusative 'concerning'; θεραπείαν is understood after τὴν, with τῶν ἀνθρώπων between (Smyth 1690)."
+  },
+  {
+   "g": [
+    "13a1.0",
+    "13a1.1",
+    "13a1.3",
+    "13a1.4"
+   ],
+   "kind": "case-gen-verb",
+   "lit": [],
+   "loose": [
+    51,
+    52,
+    56,
+    57
+   ],
+   "why": "ἐνδεής takes the genitive σμικροῦ τινος 'lacking in some little thing'; the translator recasts it as \"there is one little point about which I want\"."
+  },
+  {
+   "g": [
+    "13a3.1",
+    "13a3.2",
+    "13a3.3"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "why": "περί with the accusative 'concerning the other things' (Smyth 1690)."
+  },
+  {
+   "g": [
+    "13a3.8",
+    "13a3.9"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "why": "περί with the accusative 'concerning the gods' (Smyth 1690)."
+  },
+  {
+   "g": [
+    "13a2.8",
+    "13a3.6"
+   ],
+   "kind": "cl-comparison",
+   "lit": [],
+   "why": "οἷαίπερ … τοιαύτην 'of the same kind as … such'; the English gives \"the same kind of … which\"."
+  },
+  {
+   "g": [
+    "13a5.4",
+    "13a5.5"
+   ],
+   "kind": "prt-question",
+   "lit": [],
+   "loose": [
+    113,
+    114,
+    115
+   ],
+   "why": "ἦ γάρ 'is it not so?' asks for assent; the translator writes the tag \"do we not?\"."
+  },
+  {
+   "g": [
+    "13a6.0",
+    "13a6.1"
+   ],
+   "kind": "idiom-answer",
+   "lit": [
+    116
+   ],
+   "why": "Πάνυ γε 'by all means' is a fixed formula of assent; the English writes \"Certainly\"."
+  },
+  {
+   "g": [
+    "13b3.0",
+    "13b3.1"
+   ],
+   "kind": "idiom-answer",
+   "lit": [
+    165
+   ],
+   "why": "Πάνυ γε 'by all means' is a fixed formula of assent; the English writes \"Certainly\"."
+  },
+  {
+   "g": [
+    "13b4.4",
+    "13b4.5"
+   ],
+   "kind": "prt-correlative",
+   "lit": [],
+   "why": "τε … καί pairs ὁσιότης and εὐσέβεια; the English has one \"and\"."
+  },
+  {
+   "g": [
+    "13b4.8",
+    "13b4.9"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "13b8.0",
+    "13b8.1"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "sup": [
+    195,
+    196
+   ],
+   "why": "οἷον τοιόνδε 'for example, of this kind'; the translator adds \"I mean\" to introduce it."
+  },
+  {
+   "g": [
+    "13b8.2",
+    "13b8.3",
+    "13b8.4",
+    "13b8.6",
+    "13b8.7"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "why": "ἐπί with the dative 'for, with a view to' governs 'some good and benefit' (Smyth 1689)."
+  },
+  {
+   "g": [
+    "13b9.6",
+    "13b9.7",
+    "13b9.8"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "why": "ὑπό with the genitive of the agent 'by the horsemanship' (Smyth 1698)."
+  },
+  {
+   "g": [
+    "13b13.5",
+    "13b13.6",
+    "13b13.7"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "why": "ὑπό with the genitive of the agent (Smyth 1698)."
+  },
+  {
+   "g": [
+    "13c1.1",
+    "13c1.2",
+    "13c1.3"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "why": "ὑπό with the genitive of the agent (Smyth 1698)."
+  },
+  {
+   "g": [
+    "13c1.9",
+    "13c2.0"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "why": "ἐπί with the dative 'for, with a view to' (Smyth 1689)."
+  },
+  {
+   "g": [
+    "13c3.0",
+    "13c3.1"
+   ],
+   "kind": "idiom-answer",
+   "lit": [],
+   "why": "Μὰ Δία 'by Zeus' is an oath; the English writes \"by Zeus\"."
+  },
+  {
+   "g": [
+    "13c4.1",
+    "13c4.2"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "why": "ἐπί with the dative 'for, with a view to' (Smyth 1689)."
+  },
+  {
+   "g": [
+    "13c5.0",
+    "13c5.1",
+    "13c5.2"
+   ],
+   "kind": "idiom-answer",
+   "lit": [
+    289,
+    290
+   ],
+   "why": "Πῶς δ᾽ οὔ 'how not?' is a fixed formula of assent; the English writes \"Of course\"."
+  },
+  {
+   "g": [
+    "13c7.0",
+    "13c7.3"
+   ],
+   "kind": "prt-correlative",
+   "lit": [],
+   "why": "τέ … καί joins the two predicates; the English has one \"and\"."
+  },
+  {
+   "g": [
+    "13c8.8",
+    "13c9.0",
+    "13c9.1"
+   ],
+   "kind": "case-gen-part",
+   "lit": [],
+   "why": "τινὰ τῶν θεῶν 'one of the gods' is a partitive genitive (Smyth 1306)."
+  },
+  {
+   "g": [
+    "13c10.0",
+    "13c10.1"
+   ],
+   "kind": "idiom-answer",
+   "lit": [],
+   "why": "Μὰ Δία 'by Zeus' is an oath; the English writes \"by Zeus\"."
+  },
+  {
+   "g": [
+    "13c11.3",
+    "13c11.4"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "13c12.0",
+    "13c12.1",
+    "13c12.2"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "why": "πολλοῦ δέω 'I lack much' means 'I am far from it'; the English writes \"Far from it\"."
+  },
+  {
+   "g": [
+    "13c12.4",
+    "13c12.5",
+    "13c12.6",
+    "13d1.8"
+   ],
+   "kind": "cl-resumptive",
+   "lit": [],
+   "why": "τούτου ἕνεκα 'for this reason' is resumed by the causal participle ἡγούμενος; the English gives \"because\" to the participle."
+  },
+  {
+   "g": [
+    "13d3.3",
+    "13d3.4"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "13d5.1",
+    "13d5.2"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "13d5.5",
+    "13d5.6"
+   ],
+   "kind": "art-possessive",
+   "lit": [],
+   "why": "τοὺς is rendered as the possessive \"their\" (Smyth 1121)."
+  },
+  {
+   "g": [
+    "13d7.4",
+    "13d7.5"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "loose": [
+    407,
+    408
+   ],
+   "why": "ὡς ἔοικεν 'as it seems'; the translator recasts it as \"you mean\"."
+  },
+  {
+   "g": [
+    "13d8.0",
+    "13d8.1",
+    "13d8.2"
+   ],
+   "kind": "idiom-answer",
+   "lit": [
+    416
+   ],
+   "why": "Πάνυ μὲν οὖν 'by all means' is a fixed formula of assent; the English writes \"Exactly\"."
+  },
+  {
+   "g": [
+    "13d9.7",
+    "13d9.8",
+    "13d10.0",
+    "13d10.1"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "why": "εἰς τίνος ἔργου ἀπεργασίαν 'to the accomplishment of what work'; the English writes \"what result … to produce\" (Smyth 1686)."
+  },
+  {
+   "g": [
+    "13d10.2",
+    "13d10.3",
+    "13d10.4"
+   ],
+   "kind": "ptc-supp-tynchano",
+   "lit": [],
+   "why": "τυγχάνει with the participle οὖσα 'happens to be serving'; the English leaves τυγχάνει unsaid and writes \"serves\" (Smyth 2096)."
+  },
+  {
+   "g": [
+    "13e1.0",
+    "13e1.1"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "loose": [
+    438,
+    439
+   ],
+   "why": "Τί δέ 'and what of?' turns to a new case; the translator writes \"Well then\"."
+  },
+  {
+   "g": [
+    "13e1.5",
+    "13e1.6",
+    "13e1.7",
+    "13e2.0"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [
+    441,
+    442,
+    443
+   ],
+   "why": "εἰς τίνος ἔργου ἀπεργασίαν 'to the accomplishment of what work'; the translator writes \"what is it which … to produce\" (Smyth 1686)."
+  },
+  {
+   "g": [
+    "13e3.0",
+    "13e3.1"
+   ],
+   "kind": "idiom-unit",
+   "lit": [
+    452
+   ],
+   "why": "Δῆλον ὅτι 'it is clear that' is the idiom 'evidently'."
+  },
+  {
+   "g": [
+    "13e3.2",
+    "13e3.3"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "13e6.2",
+    "13e6.3"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "13e6.8",
+    "13e6.9",
+    "13e7.0",
+    "13e7.1"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "why": "εἰς τίνος ἔργου ἀπεργασίαν 'to the accomplishment of what work'; the English writes \"what … to accomplish\" (Smyth 1686)."
+  },
+  {
+   "g": [
+    "13e7.5",
+    "13e7.6",
+    "13e7.7"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "why": "δῆλον ὅτι 'it is clear that'; γάρ stands between the two words."
+  },
+  {
+   "g": [
+    "13e8.5",
+    "13e8.8"
+   ],
+   "kind": "adj-superl",
+   "lit": [],
+   "why": "κάλλιστα … ἀνθρώπων 'best of men' (Smyth 1085); the English writes \"more than any other man\"."
+  }
+ ],
+ "free": []
+}
