@@ -2749,12 +2749,12 @@
    "g": [
     "12c10.4"
    ],
-   "lit": [],
-   "loose": [
+   "lit": [
     319
    ],
+   "loose": [],
    "sup": [],
-   "why": "ἐκεῖ 'there', at that point in the talk; Fowler writes \"before\".",
+   "why": "ἐκεῖ 'there', and of an earlier point in the talk 'then': \"before\".",
    "check": true
   },
   {
@@ -4264,8 +4264,8 @@
    ],
    "loose": [],
    "sup": [],
-   "why": "ἱκανῶς 'sufficiently, well enough'; Fowler writes \"duly\".",
-   "check": true
+   "why": "ἱκανῶς 'sufficiently', and so 'as is fitting': \"duly\".",
+   "check": false
   },
   {
    "g": [

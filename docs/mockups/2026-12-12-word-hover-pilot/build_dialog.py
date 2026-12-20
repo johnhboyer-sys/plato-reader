@@ -7,6 +7,9 @@ or words.
   python3 -I build_dialog.py eu10    # Euthyphro 10a-e: page-eu10/
   python3 -I build_dialog.py io530   # Ion 530a-531b: page-io530/
   python3 -I build_dialog.py cr43 v7 # prompt v7: Opus with the judge's fixes as the base, Sonnet v7, Opus v7; phrases shown
+  python3 -I build_dialog.py euth work  # whole Euthyphro (merge_work.py): Fable v7 as the base, Opus v7, Sonnet v7
+
+With "work", a unit is dotted where any of the three readings differs from the base.
 
 Every unit starts at BASE's reading. Dotted units are those where BASE and
 OTHER disagree.
@@ -29,6 +32,9 @@ CUTS = {
     "eu10": {"work": "Euthyphro", "where": "", "num": "", "title": "Loved because holy, or holy because loved?",
              "bekker": "10a1–10e8", "translator": "H. N. Fowler, 1914", "scheme": "stephanus",
              "page": "Euthyphro 10a–10e", "desc": "Plato's Euthyphro 10a–10e"},
+    "euth": {"work": "Euthyphro", "where": "", "num": "", "title": "Euthyphro, the whole dialogue",
+             "bekker": "2a1–16a3", "translator": "H. N. Fowler, 1914", "scheme": "stephanus",
+             "page": "Euthyphro 2a–16a", "desc": "the whole of Plato's Euthyphro"},
     "io530": {"work": "Ion", "where": "Opening", "num": "", "title": "Ion back from Epidaurus: Homer and Hesiod",
               "bekker": "530a1–531b10", "translator": "W. R. M. Lamb, 1925", "scheme": "stephanus",
               "page": "Ion 530a–531b", "desc": "the opening of Plato's Ion"},
@@ -44,7 +50,11 @@ def V7(cut):
             "Opus v7": a(f"out7a-{cut}-claude-opus-5-5.json", f"out7-{cut}-claude-opus-5-5.json")}
 
 
-def build(cut, files=None):
+def WORK(cut):
+    return {f"{n} v7": f"out7-{cut}-claude-{m}.json" for n, m in (("Fable", "fable-5-2"), ("Opus", "opus-5-5"), ("Sonnet", "sonnet-5-5"))}
+
+
+def build(cut, files=None, all_dots=False):
     C = CUTS[cut]
     HEAD = {k: v for k, v in C.items() if k not in ("page", "desc")}
     files = files or {"Opus v6": f"out6-{cut}-claude-opus-5-5.json", "Sonnet v6": f"out6-{cut}-claude-sonnet-5-5.json"}
@@ -83,14 +93,14 @@ def build(cut, files=None):
     base = BASE if BASE in got else labels[0]
     other = OTHER if OTHER in got else (labels[1] if len(labels) > 1 else base)
     bl, bo, bunits = got[base]
-    ol, oo, _ = got[other]
+    rivals = [got[l][:2] for l in labels if l != base] if all_dots else [got[other][:2]]
     unit_of = {k: u for u in bunits for k in u}
     todo, seen = [], set()
     for g, _ in d["greek"]:
         u = unit_of.get(g, (g,))
         if u in seen: continue
         seen.add(u)
-        if not all(bl.get(k) == ol.get(k) and bo.get(k) == oo.get(k) for k in u) or any(judged[base].get(k) == "unsure" for k in u):
+        if not all(bl.get(k) == ol.get(k) and bo.get(k) == oo.get(k) for ol, oo in rivals for k in u) or any(judged[base].get(k) == "unsure" for k in u):
             todo.extend(u)
     rows = greek_rows(d)
     sps = {}
@@ -117,4 +127,5 @@ def build(cut, files=None):
 
 
 if __name__ == "__main__":
-    build(sys.argv[1], V7(sys.argv[1]) if sys.argv[2:] == ["v7"] else None)
+    a = sys.argv[2:]
+    build(sys.argv[1], V7(sys.argv[1]) if a == ["v7"] else WORK(sys.argv[1]) if a == ["work"] else None, all_dots=a == ["work"])
