@@ -66,7 +66,7 @@ REMAP = {
 RUNS = {
     "eu10": {"Opus v6": "out6-eu10-claude-opus-5-5.json", "Sonnet v6": "out6-eu10-claude-sonnet-5-5.json",
              "Opus v7": "out7-eu10-claude-opus-5-5.json", "Sonnet v7": "out7-eu10-claude-sonnet-5-5.json",
-             "Opus v7 + judge": "out7j-eu10.json"},
+             "Opus v7 + judge": "out7j-eu10.json", "Fable v7": "out7-eu10-claude-fable-5-2.json"},
     "ap17": {"Opus v5p": "out5s-ap17-claude-opus-5-5.json", "Sonnet v5p": "out5s-ap17-claude-sonnet-5-5.json",
              "Opus v7": "out7-ap17-claude-opus-5-5.json", "Sonnet v7": "out7-ap17-claude-sonnet-5-5.json",
              "Opus v7 + judge": "out7j-ap17.json"},
