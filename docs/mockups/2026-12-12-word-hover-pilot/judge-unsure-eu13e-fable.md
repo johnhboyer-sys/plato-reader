@@ -1,0 +1,13 @@
+# Judge: units left for John (eu13e)
+
+96 units judged, 19 fixed, 9 unsure.
+
+- **πρὸς** (13e10.2): Literal none; Loose "in" "the" "name" "of"; Supplied none. πρός with the genitive in an oath, 'by'; the translator writes "in the name of". — prep-phrase; LSJ πρός A.I.4 'in adjuration, oaths, before, by', Lat. per: "in the name of" is not listed.
+- **τῶν πολλῶν** (14a9.3+14a9.4): Literal "the" "many"; Loose none; Supplied none.  — art-the; "about" moves to τί, where "how about" renders τί with the genitive.
+- **ὀλίγον** (14a11.1): Literal "a" "while"; Loose none; Supplied none.  — idiom-unit ὀλίγον πρότερον; LSJ ὀλίγος III adv. 'a little' (ὀλ. τι πρότερον), Ast I brevis, II paulo: "a while" is a short time, near the edge.
+- **σῴζει** (14b4.7): Literal none; Loose "bring" "salvation" "to" "to"; Supplied none. σῴζει 'saves, preserves'; the translator makes verb and noun of it, "bring salvation to", and repeats "to" before the second object. — LSJ σῴζω 1–2 'save, keep, preserve': "bring salvation to" is not listed; same call as ἐμεμαθήκη "obtained the instruction".
+- **τὸ κεφάλαιον** (14b9.3+14b9.4): Literal "the" "chief"; Loose "part"; Supplied none. τὸ κεφάλαιον 'the chief or main point'; the translator writes "the chief part". — LSJ κεφάλαιος II.2 'the chief or main point, the sum': "chief" is listed, "part" is the translator's.
+- **τὸν ἐρῶντα** (14c3.8+14c3.9): Literal "the"; Loose "questioner"; Supplied none. The Greek text here has ἐρῶντα 'the lover'; Fowler translates another reading, ἐρωτῶντα 'the questioner'. — art-the: "the" renders τόν; "questioner" renders a word not in this text. No table entry for a variant reading.
+- **τῷ ἐρωμένῳ** (14c4.0+14c4.1): Literal "the" "one"; Loose "questioned"; Supplied none. The Greek text here has ἐρωμένῳ 'the beloved'; Fowler translates another reading, ἐρωτωμένῳ 'the one questioned'. — art-subst-ptcp: "the one" renders the article and the substantive form; "questioned" renders a word not in this text. No table entry for a variant reading.
+- **ὀρθῶς** (14d9.5): Literal "right"; Loose "way" "of"; Supplied none. ὀρθῶς 'rightly'; the translator makes the adverb an adjective and adds "way of": τὸ ὀρθῶς αἰτεῖν becomes "the right way of asking". — No table entry lists an adverb recast as adjective and noun; "right" keeps the sense, "way of" is the recasting.
+- **ὀρθῶς** (14e1.4): Literal "right"; Loose "way" "of"; Supplied none. ὀρθῶς 'rightly'; the translator makes the adverb an adjective and adds "way of": τὸ διδόναι ὀρθῶς becomes "the right way of giving". — No table entry lists an adverb recast as adjective and noun; "right" keeps the sense, "way of" is the recasting.

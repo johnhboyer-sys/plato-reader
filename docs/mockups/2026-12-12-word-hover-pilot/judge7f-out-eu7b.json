@@ -1,0 +1,1475 @@
+{
+ "verdicts": [
+  {
+   "g": [
+    "7b5.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    0
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "γάρ in an answer marks assent, 'yes, for' (Smyth 2806); Fowler writes \"Yes\".",
+   "reason": "prt-gar; Smyth 2806: γάρ in answers marks assent ('aye', 'in truth')",
+   "sure": true
+  },
+  {
+   "g": [
+    "7b6.6",
+    "7b7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    9,
+    10
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-the",
+   "sure": true
+  },
+  {
+   "g": [
+    "7b7.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    13
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending; the phrase holds \"is\" and \"which\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "7b7.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    43
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν goes with ποιοῖ and is said early, then repeated at ἐχθροὺς ἄν (Smyth 1765); \"would\" is given once.",
+   "reason": "an-potential; Smyth 1765 (ἄν said early and repeated)",
+   "sure": true
+  },
+  {
+   "g": [
+    "7b8.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    36,
+    37,
+    38
+   ],
+   "loose": [],
+   "sup": [
+    39
+   ],
+   "why": "ὁπότερα 'which of two' has no noun; Fowler adds \"numbers\" from ἀριθμοῦ.",
+   "reason": "pron-interrog; adj-subst-noart (specific noun Supplied)",
+   "sure": true
+  },
+  {
+   "g": [
+    "7b8.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    41,
+    42
+   ],
+   "loose": [],
+   "sup": [
+    40
+   ],
+   "why": "πλείω 'more' stands without a verb (sc. ἐστί); Fowler adds \"were\".",
+   "reason": "adj-superl (comparative \"the greater\"); sc. ἐστί Supplied",
+   "sure": true
+  },
+  {
+   "g": [
+    "7b8.10"
+   ],
+   "verdict": "keep",
+   "lit": [
+    47,
+    48
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-dem-alone (L these things)",
+   "sure": true
+  },
+  {
+   "g": [
+    "7b9.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν is said a second time here; its \"would\" is given at the first ἄν.",
+   "reason": "an-unreal (ἄν repeated), Smyth 1765",
+   "sure": true
+  },
+  {
+   "g": [
+    "7b9.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    55
+   ],
+   "loose": [],
+   "sup": [
+    53,
+    54
+   ],
+   "why": "ὀργίζεσθαι 'to be angry' depends on ποιοῖ, and its subject is ἡμᾶς; Fowler repeats \"make us\", which the Greek says once.",
+   "reason": "inf-will (object infinitive after ποιοῖ)",
+   "sure": true
+  },
+  {
+   "g": [
+    "7b10.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    66,
+    67
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial (by + -ing); prep-phrase note",
+   "sure": true
+  },
+  {
+   "g": [
+    "7b10.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase (left out, note on the phrase)",
+   "sure": true
+  },
+  {
+   "g": [
+    "7b10.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "γε 'at least' limits the claim to matters of this kind; Fowler leaves it unsaid.",
+   "reason": "prt-ge (note given)",
+   "sure": true
+  },
+  {
+   "g": [
+    "7b10.6",
+    "7b10.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-oblique: \"it\" stands for the dispute, not for 'such things'; prep-phrase note covers the omission",
+   "sure": false
+  },
+  {
+   "g": [
+    "7b10.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    60
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c1.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    61,
+    64
+   ],
+   "loose": [],
+   "sup": [
+    65
+   ],
+   "why": "ἀπαλλαγεῖμεν 'we should part reconciled', said of people who settle a dispute; it has no object, and Fowler adds \"it\".",
+   "reason": "Ast ἀπαλλάττω VII.C (litigants who come to terms) cites this passage; pron-oblique for \"it\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c4.2",
+    "7c4.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    97
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-inf (L by …ing via the phrase)",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c4.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial; \"by\" is on the phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c4.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    87,
+    90,
+    91,
+    92
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "παυσαίμεθα 'we should cease' takes the genitive of what one ceases from; Fowler writes \"put an end to\".",
+   "reason": "Ast παύω II (Med. finem facio) cites this passage; case-gen-verb puts \"to\" on τῆς διαφορᾶς",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c4.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    88
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c5.0",
+    "7c5.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    93,
+    94,
+    95
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "case-gen-verb (preposition to the genitive word); art-the",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c7.3",
+    "7c7.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    111
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-inf",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c7.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial; \"by\" is on the phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c8.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    101
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c10.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    117,
+    118,
+    119,
+    120
+   ],
+   "sup": [],
+   "why": "διενεχθέντες 'having differed' is a participle with 'we' as its subject; Fowler makes it a clause of its own, \"would a disagreement be\".",
+   "reason": "ptc-circumstantial; a participle made a separate clause is Loose here",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c10.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase; \"settle\" is on the phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c10.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    121
+   ],
+   "sup": [],
+   "why": "τίνα 'what' is a second question word, with κρίσιν; Fowler makes it the relative \"which\".",
+   "reason": "pron-interrog (τίνα made a relative is Loose)",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c10.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase; \"settle\" is on the phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c11.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    122,
+    123
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial (separate finite verb); pron-subject",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c11.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase; \"settle\" is on the phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c11.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    128
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c11.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    132
+   ],
+   "loose": [
+    130,
+    131
+   ],
+   "sup": [],
+   "why": "εἶμεν 'we should be'; Fowler makes the disagreement the cause, so 'we' becomes \"us to be\".",
+   "reason": "verb-person-ending; \"which\" and \"cause\" are free",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c12.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    142
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὐ 'not' is the negative in \"cannot\"; the \"can\" comes from Fowler's recasting.",
+   "reason": "neg-ou-me; the \"can\" of \"cannot\" belongs to the phrase's recasting",
+   "sure": false
+  },
+  {
+   "g": [
+    "7c12.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    146
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast πρόχειρος I (paratus, in promptu) cites this passage; Middle Liddell III gives 'off-hand' for the adverb",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c12.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "paraphrase phrase holds \"give an answer\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c12.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    149
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "case-gen-abs (the noun as English subject)",
+   "sure": true
+  },
+  {
+   "g": [
+    "7c12.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    148,
+    150
+   ],
+   "sup": [
+    151
+   ],
+   "why": "λέγοντος 'speaking'; Fowler turns the genitive absolute into a request, \"let me suggest\", and adds \"it\".",
+   "reason": "ptc-gen-abs; Ast λέγω I (indico, pono) is near \"suggest\", but the request form recasts the genitive absolute",
+   "sure": true
+  },
+  {
+   "g": [
+    "7d1.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    154
+   ],
+   "sup": [],
+   "why": "εἰ 'whether' depends on σκόπει, 'consider whether'; Fowler makes a direct question, \"Is it not\".",
+   "reason": "cl-indirect-question; the direct negative question is Fowler's own frame",
+   "sure": false
+  },
+  {
+   "g": [
+    "7d1.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    153
+   ],
+   "sup": [],
+   "why": "τάδε 'these', pointing forward to the list; Fowler writes \"it\".",
+   "reason": "pron-dem-alone (L this, these things; \"it\" is outside the range)",
+   "sure": true
+  },
+  {
+   "g": [
+    "7d1.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    152
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending",
+   "sure": true
+  },
+  {
+   "g": [
+    "7d2.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    169
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-dem-alone",
+   "sure": true
+  },
+  {
+   "g": [
+    "7d3.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    173
+   ],
+   "loose": [],
+   "sup": [
+    170,
+    171
+   ],
+   "why": "ὧν 'which' has no antecedent written, 'the things about which'; Fowler names it \"the questions\".",
+   "reason": "cl-relative; adj-subst-noart (specific noun Supplied with a note)",
+   "sure": true
+  },
+  {
+   "g": [
+    "7d3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    187,
+    188,
+    189
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial (L because)",
+   "sure": true
+  },
+  {
+   "g": [
+    "7d3.5",
+    "7d3.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    193
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "neg-ou-me; ptc-circumstantial",
+   "sure": true
+  },
+  {
+   "g": [
+    "7d3.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    196
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Middle Liddell ἱκανός II.2 'sufficient, satisfactory'",
+   "sure": true
+  },
+  {
+   "g": [
+    "7d4.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    195
+   ],
+   "loose": [
+    197
+   ],
+   "sup": [],
+   "why": "κρίσιν 'decision'; Fowler writes \"agreement\".",
+   "reason": "noun-a for \"any\"; Middle Liddell κρίσις II 'decision, judgment' and Ast I (iudicium, sententia; cites this passage) give no 'agreement'",
+   "sure": true
+  },
+  {
+   "g": [
+    "7d4.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    190,
+    191
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "αὐτῶν 'of them' depends on κρίσιν, 'a decision about them'; Fowler moves \"about them\" to \"differ\".",
+   "reason": "case-gen-of (objective genitive); English order does not change the source of \"about them\"",
+   "sure": false
+  },
+  {
+   "g": [
+    "7d4.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    194
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary; ἐπί note on 7d3.7",
+   "sure": true
+  },
+  {
+   "g": [
+    "7d6.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    198
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἀλλά 'well' opens an answer that agrees; Fowler writes \"Yes\".",
+   "reason": "Ast ἀλλά I.L (affirmantis, approbantis, praec. in respons.); prt-connective",
+   "sure": true
+  },
+  {
+   "g": [
+    "7d6.2"
+   ],
+   "verdict": "fix",
+   "lit": [
+    200
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "αὕτη 'this' is the subject of ἔστιν; Fowler writes \"these\", plural to agree with \"questions\".",
+   "reason": "pron-dem-alone (L this, that); the subject of ἔστιν, not τούτων",
+   "sure": false
+  },
+  {
+   "g": [
+    "7d6.3",
+    "7d6.4"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    202,
+    203
+   ],
+   "sup": [],
+   "why": "ἡ διαφορά 'the disagreement' is the predicate of ἔστιν; Fowler writes \"the questions\".",
+   "reason": "pron-dem-attr; Middle Liddell διαφορά II 'variance, disagreement' and Ast I.A (discordia, controversia) give no 'questions'",
+   "sure": false
+  },
+  {
+   "g": [
+    "7d7.1"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    205
+   ],
+   "sup": [],
+   "why": "τούτων 'these things'; Fowler recasts περὶ τούτων as \"about which\", so τούτων becomes the relative \"which\".",
+   "reason": "prep-phrase; one Greek word cannot take both \"these\" and \"which\"; \"these\" moves to αὕτη, \"the questions\" to ἡ διαφορά",
+   "sure": false
+  },
+  {
+   "g": [
+    "7d8.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    211,
+    212
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "Τί δέ with a nominative, 'and what of …?'; Fowler writes \"how about\".",
+   "reason": "pron-interrog (Τί δέ \"what of\")",
+   "sure": true
+  },
+  {
+   "g": [
+    "7d9.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    219
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential",
+   "sure": true
+  },
+  {
+   "g": [
+    "7d10.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    226
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: Necessarily (ἀνάγκη) is Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e1.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    228,
+    229
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "voc-o: \"my\" in an English address is Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e1.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    236
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Smyth 1274-type ἄλλοι ἄλλα; phrase idiom-unit holds the rest",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    242,
+    243
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ἄλλοι ἄλλα idiom; adj-subst-noart \"things\" is Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e2.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    245
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "\"or wrong\" is free, with a note",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e2.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    241
+   ],
+   "loose": [],
+   "sup": [
+    244
+   ],
+   "why": "ἡγοῦνται 'they think' takes δίκαια as a predicate (sc. εἶναι); Fowler adds \"are\".",
+   "reason": "inf-indirect (sc. εἶναι, \"are\" Supplied)",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e3.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    261
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-unreal",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e4.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    273,
+    274
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-dem-alone",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    281
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer; adverb rendered by its adjective",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e5.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    279
+   ],
+   "loose": [
+    280
+   ],
+   "sup": [],
+   "why": "λέγεις 'you say'; Fowler writes \"You are right\", so \"are\" stands for the verb.",
+   "reason": "idiom-answer (fixed formula like ἀληθῆ λέγεις); Ast λέγω I (dico, loquor) has no 'be'; verb-person-ending for \"You\"",
+   "sure": false
+  },
+  {
+   "g": [
+    "7e6.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    286,
+    287
+   ],
+   "loose": [],
+   "sup": [
+    283,
+    284,
+    285
+   ],
+   "why": "ἕκαστοι, plural, 'each group'; Fowler adds \"the gods in\" from the context.",
+   "reason": "adj-subst-noart; \"the gods in\" from context Supplied",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e6.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "This καί 'and' joins καλά to ἀγαθά; it goes unrendered with καλά.",
+   "reason": "καί joining καλά, which Fowler drops; note given",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e6.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    295
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-correlative / connective καί \"and\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e7.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    289,
+    290
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ταῦτα 'these things' takes up the relative clause ἅπερ … δίκαια; Fowler writes \"the things\".",
+   "reason": "pron-dem-alone; cl-relative (antecedent \"the things\")",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    288
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending",
+   "sure": true
+  },
+  {
+   "g": [
+    "7e7.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    298
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a1.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    323,
+    330,
+    331
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἅ 'which' joins the clause to what goes before; such a relative has the force of a demonstrative with a connective (Smyth 2490), Fowler's \"and … these things\".",
+   "reason": "pron-rel; Smyth 2490: a relative opening a coordinate clause has the force of a demonstrative with a connective",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a1.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    324,
+    325,
+    332
+   ],
+   "sup": [],
+   "why": "καί 'also' stresses ἀμφισβητοῦντες; Fowler gives the stress by \"it is … that\".",
+   "reason": "prt-kai (Smyth 2881); the cleft \"it is … that\" carries the stress",
+   "sure": false
+  },
+  {
+   "g": [
+    "8a1.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    326,
+    327,
+    328
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial (L because)",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a1.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    333,
+    334
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    336,
+    337
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a2.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    343
+   ],
+   "sup": [
+    341,
+    344,
+    345,
+    346
+   ],
+   "why": "οὕτω 'so'; the Greek is only 'is it not so?' (sc. ἐστί), and Fowler fills it out as \"Is not this what you said?\".",
+   "reason": "prt-question (sc. ἐστί; Fowler's expansion Supplied)",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a5.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    367
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a6.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    375,
+    376,
+    377
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: So it seems (ἔοικεν) is Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    378
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-correlative (Καὶ … καί)",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a7.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    379
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-connective (ἄρα then)",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a7.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    383
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a8.1",
+    "8a8.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    390,
+    391,
+    393
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τῷ λόγῳ is a dative of manner, 'by this account'; \"according to\" spells out the case.",
+   "reason": "case-dat-instr, Smyth 1527 (manner); Middle Liddell λόγος A.II 'statement'; \"according to\" is not a listed rendering of the dative",
+   "sure": false
+  },
+  {
+   "g": [
+    "8a10.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-relative; \"my question\" is on ἠρόμην",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a10.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    402,
+    403
+   ],
+   "sup": [],
+   "why": "ἠρόμην 'I asked' is a verb; Fowler makes it the noun \"my question\".",
+   "reason": "cl-relative phrase (verb made a noun, Loose)",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a10.6"
+   ],
+   "verdict": "fix",
+   "lit": [
+    404
+   ],
+   "loose": [
+    405
+   ],
+   "sup": [],
+   "why": "θαυμάσιε 'wonderful man', said with slight irony; Fowler writes \"friend\", and the \"my\" of English address is Literal.",
+   "reason": "voc-o (L my); Middle Liddell θαυμάσιος II 'admirable, with slight irony' and Ast I (mirus, admirabilis) give no 'friend'",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a11.0",
+    "8a11.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    412
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τοῦτο … ὅ 'that which'; Fowler's \"what\" stands for both words.",
+   "reason": "cl-relative (L what, antecedent with it)",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a11.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    413
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-supp-tynchano (L is on ὄν)",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a12.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the subjunctive ᾖ makes the relative general, 'whatever is'; it has no English word.",
+   "reason": "cl-relative (general relative, Smyth 2567)",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a12.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "paraphrase phrase ὡς ἔοικεν holds the English",
+   "sure": true
+  },
+  {
+   "g": [
+    "8a12.9"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "paraphrase phrase ὡς ἔοικεν holds the English",
+   "sure": true
+  },
+  {
+   "g": [
+    "8b1.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    445,
+    446
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial (in + -ing)",
+   "sure": true
+  },
+  {
+   "g": [
+    "8b2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    441
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "neg-ou-me (L not)",
+   "sure": true
+  },
+  {
+   "g": [
+    "8b2.3",
+    "8b2.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τοῦτο δρῶν 'in doing this' takes up ὃ σὺ νῦν ποιεῖς again; Fowler says it only once.",
+   "reason": "ptc-circumstantial (resumes ὃ σὺ νῦν ποιεῖς; note given)",
+   "sure": true
+  },
+  {
+   "g": [
+    "8b2.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    458,
+    459,
+    460
+   ],
+   "loose": [],
+   "sup": [
+    456,
+    457
+   ],
+   "why": "προσφιλές 'a thing dear', a neuter adjective used as a noun; Fowler adds the noun \"an act\".",
+   "reason": "adj-subst-noart (specific noun Supplied); Middle Liddell προσφιλής I 'pleasing, agreeable' of things",
+   "sure": true
+  },
+  {
+   "g": [
+    "8b3.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    453,
+    454,
+    455
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending; verb-tense",
+   "sure": true
+  },
+  {
+   "g": [
+    "8b4.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    477
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-connective καί \"and\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "8b5.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἕτερος 'one' is in apposition to τις; Fowler's \"any\" at τις covers it.",
+   "reason": "pron-reflexive (ἕτερος ἑτέρῳ phrase)",
+   "sure": true
+  },
+  {
+   "g": [
+    "8b5.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    489,
+    490,
+    491
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-reflexive; case-dat-to \"with\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "8b5.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'also' goes with ἐκείνοις, 'for them too'; Fowler leaves it unsaid.",
+   "reason": "prt-kai (note given)",
+   "sure": true
+  },
+  {
+   "g": [
+    "8b5.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    480,
+    481,
+    482
+   ],
+   "sup": [],
+   "why": "ἐκείνοις 'for those', a dative; Fowler writes \"in respect to\" and names them from the εἰ clause.",
+   "reason": "case-dat-to (reference); \"in respect to\" Loose",
+   "sure": true
+  },
+  {
+   "g": [
+    "8b5.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase κατὰ τὰ αὐτά holds \"so forth\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "8b6.0",
+    "8b6.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase κατὰ τὰ αὐτά holds \"so forth\"",
+   "sure": true
+  }
+ ]
+}

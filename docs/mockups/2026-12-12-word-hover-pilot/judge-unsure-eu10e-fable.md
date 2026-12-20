@@ -1,0 +1,14 @@
+# Judge: units left for John (eu10e)
+
+95 units judged, 12 fixed, 10 unsure.
+
+- **ὅτι** (11a5.2): Literal "from" "the" "fact" "that"; Loose none; Supplied none.  — cl-hoti 'because' (Smyth 2240); "from the fact that" spells out the causal clause; art-subst-inf lists "the fact that"
+- **οἷον φιλεῖσθαι** (11a5.5+11a5.6): Literal "lovable"; Loose none; Supplied none. οἷον φιλεῖσθαι 'of a kind to be loved' (Smyth 2497); "lovable" renders the two words together. — Smyth 2497: οἷος with the infinitive 'of such sort as to, able to'; "lovable" is 'such as to be loved'
+- **οἷον φιλεῖσθαι** (11a6.0+11a6.1): Literal "lovable"; Loose none; Supplied "in" "itself". οἷον φιλεῖσθαι 'of a kind to be loved', rendered "lovable"; "in itself" is Fowler's addition. — Smyth 2497; unit-supplied for "in itself", which has no Greek word
+- **κινδυνεύεις** (11a6.6): Literal "it" "seems"; Loose none; Supplied none. κινδυνεύεις 'you are likely to', here 'you seem to', with the infinitives βούλεσθαι and λέγειν; Fowler makes it impersonal, "it seems". — Middle Liddell κινδυνεύω 4 'what may possibly or probably happen'; inf-indirect: "that" goes to the infinitive
+- **οὐ βούλεσθαι** (11a8.2+11a8.3): Literal "that" "you" "were" "unwilling"; Loose none; Supplied none. οὐ βούλεσθαι 'not to wish'; "that you were unwilling" makes the infinitive a clause, and "that" comes from κινδυνεύεις. — inf-indirect: "that" and the finite verb go to the infinitive (Smyth 2016)
+- **ἔοικεν** (11b9.5): Literal "like"; Loose none; Supplied none. ἔοικεν 'is like, seems'; Fowler writes "are like". — Middle Liddell ἔοικα I 'to be like, look like' (Ast lists 11b under no sense); "like" is within it, though the infinitive here points to II 'seem'
+- **ἔλεγον** (11c1.10): Literal none; Loose "made"; Supplied none. ἔλεγον 'were saying'; Fowler writes "made", sc. statements. — Ast λέγω I (explico, dico, profero, pono vel sumo) cites this passage; "made" (statements) is near profero but not a listed sense
+- **αἱ ὑποθέσεις** (11c5.0+11c5.1): Literal "the" "statements"; Loose none; Supplied none. ὑποθέσεις 'things laid down, suppositions'; Fowler writes "statements", as he does for τὰ λεγόμενα. — Ast ὑπόθεσις I 'sumtio, positio, ratio' cites this passage; ML I 'supposition'; "statements" close to positio
+- **ἐβουλόμην** (11d7.5): Literal "I"; Loose "have"; Supplied none. ἐβουλόμην 'I should wish', with ἄν and μᾶλλον; Fowler writes "would rather have", and "have" recasts the construction with the infinitive. — inf-will: the infinitive takes "to" or "that"; the causative "have" is outside the table
+- **ἀκινήτως ἱδρῦσθαι** (11d8.4+11d8.5): Literal "fixed" "stable"; Loose none; Supplied none. ἀκινήτως ἱδρῦσθαι 'to be settled immovably'; "fixed" renders ἱδρῦσθαι and "stable" ἀκινήτως. — Middle Liddell ἱδρύω I.2 'like Lat. figere, to fix'; Ast ἀκινήτως I 'sine motu' cites this passage; "fixed" moved from μένειν

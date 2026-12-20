@@ -1,0 +1,1566 @@
+{
+ "verdicts": [
+  {
+   "g": [
+    "5c1.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    7,
+    8
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary after ἐπιχειρήσειε; middle γράφομαι 'indict' (verb-voice)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c1.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    13
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: should",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c1.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    17
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "cl-indirect-question; ML ὅπη I 'where, by which way', II 'how': no sense gives \"spot\"; Ast files 5c under no sense",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c1.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    16
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ML σαθρός 1 'unsound'; Ast I cites Euthphr. 5c, 'vitiosus (schadhaft)': \"weak\" is in range",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c1.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    15
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "cl-indirect-question: the clause is recast as a noun phrase (construction)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    20
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-unreal: would",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c2.2"
+   ],
+   "verdict": "fix",
+   "lit": [
+    23
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "πρότερον 'sooner, rather' goes with ἤ 'than'; Fowler writes \"more\".",
+   "reason": "Ast πρότερον I 'prius, ante; etiam potius' ('rather'); case-gen-comp",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c2.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    24,
+    25
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast λόγος I 'sermo, disputatio, quaestio' cites Euthphr. 5c: \"a question\" is Literal; noun-a",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c2.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    19,
+    21
+   ],
+   "sup": [],
+   "why": "ἐγένετο with ἄν 'would have arisen' has λόγος as its subject; Fowler writes \"it would be\", with \"it\" as an empty subject and a present for the past.",
+   "reason": "an-unreal; aorist with ἄν rendered as a present with an empty subject (construction, Smyth 1784)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c4.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    38
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial: -ing",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c5.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    41,
+    42
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: to become",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c5.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    45,
+    46,
+    47
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial (cause): \"for\" renders the relation; pron-subject",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c5.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    53
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "prt-correlative; καί … καί made negative by οὐδέ (construction)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c6.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    49
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "prt-correlative; καί … καί made negative by οὐδέ (construction)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c6.3"
+   ],
+   "verdict": "fix",
+   "lit": [
+    50,
+    51
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὗτος 'this' after a name often marks contempt; Fowler brings that out with \"this fellow\".",
+   "reason": "ML οὗτος I.3 'used emphatically, generally in contempt'; pron-dem-attr",
+   "sure": false
+  },
+  {
+   "g": [
+    "5c6.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    57,
+    58
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary after δοκεῖ: to notice",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c6.11"
+   ],
+   "verdict": "keep",
+   "lit": [
+    68,
+    71
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὕτως 'so' stands once, with both adverbs; Fowler writes \"so\" twice.",
+   "reason": "inf-hoste; one Greek word, its English repeated (unit-one-word)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    72
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adverb rendered by its English",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c8.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    81,
+    82,
+    83
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase; Smyth 1695 πρός in entreaties",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c8.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    84,
+    85
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "case-gen-of; prep-phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c8.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    97
+   ],
+   "loose": [
+    96
+   ],
+   "sup": [],
+   "why": "σαφῶς 'clearly'; \"so\" is Fowler's own strengthening.",
+   "reason": "ML σαφῶς II 'plainly, distinctly, well, σ. εἰδέναι' gives \"well\"; Ast I 'certo'; \"so\" is Fowler's strengthening",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c8.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    93,
+    94,
+    95
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: that + finite verb",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c9.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    98,
+    103,
+    104,
+    105
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ποῖόν τι 'of what nature'; Fowler spells it out as \"What … is the nature of\".",
+   "reason": "ML ποῖος I 'of what nature? of what sort?'; Ast I 'qualis; quis'; pron-interrog",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c9.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-interrog; τι has no English of its own (phrase note)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c9.3",
+    "5c9.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    106
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-adj: L holiness",
+   "sure": true
+  },
+  {
+   "g": [
+    "5c9.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    102
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: finite verb with no \"that\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d1.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    122,
+    123
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-autos: the same",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d1.10"
+   ],
+   "verdict": "keep",
+   "lit": [
+    118
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb in a question: \"Is\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d3.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    137,
+    138
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-the-no-greek: \"the\" with a predicate noun",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d3.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    143,
+    144
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ML ὅμοιος 2 '= ὁ αὐτός, the same'; Ast I 'idem'",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d3.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    153
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial / attributive: -ing",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d4.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    157
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ML ἰδέα I.3 'kind, sort, nature'; Ast I.A 'genus vel natura': \"quality\" is near but not listed",
+   "sure": false
+  },
+  {
+   "g": [
+    "5d4.2",
+    "5d4.3",
+    "5d4.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    156
+   ],
+   "sup": [],
+   "why": "κατὰ τὴν ἀνοσιότητα 'in respect of its unholiness'; Fowler folds it into \"characteristic\".",
+   "reason": "LSJ, Ast I 'impietas' cite Euthphr. 5d; the phrase is folded into \"characteristic\" (unit-omitted-clause)",
+   "sure": false
+  },
+  {
+   "g": [
+    "5d4.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the subjunctive makes the relative clause general (Smyth 2567); English shows it in \"whatever\".",
+   "reason": "cl-relative with ἄν + subjunctive (Smyth 2567); no English, note given",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d5.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    151
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary after μέλλῃ: to be",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d7.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    168
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: finite verb with no \"that\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d8.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    178
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "εἰμί: is",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d8.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    180
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-rel: what (antecedent left out)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d9.1",
+    "5d9.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    186,
+    187
+   ],
+   "loose": [
+    188,
+    189
+   ],
+   "sup": [],
+   "why": "τῷ ἀδικοῦντι 'the one who does wrong' is rendered twice: as \"the wrongdoer\" and again as \"who commits\", with φόνους as its object.",
+   "reason": "art-subst-ptcp, ptc-substantive; the participle with περὶ φόνους recast as \"who commits murder\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d9.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase; περί unsaid (phrase note)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d9.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase; περί unsaid (phrase note)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d9.8"
+   ],
+   "verdict": "fix",
+   "lit": [
+    194,
+    195
+   ],
+   "loose": [
+    193
+   ],
+   "sup": [],
+   "why": "ἱερῶν 'of sacred things, temples' depends on κλοπάς 'thefts'; with the noun made a verb, Fowler writes \"from\" for the genitive.",
+   "reason": "Ast ἱερός I 'plur. templa' cites Euthphr. 5d; case-gen-of",
+   "sure": false
+  },
+  {
+   "g": [
+    "5d9.9"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    192
+   ],
+   "sup": [],
+   "why": "κλοπάς 'thefts' is a noun; Fowler turns it into the verb \"steals\".",
+   "reason": "LSJ, Ast I 'furtum' cite Euthphr. 5d: the noun 'theft' made a verb",
+   "sure": true
+  },
+  {
+   "g": [
+    "5d10.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    197
+   ],
+   "sup": [],
+   "why": "ἐξαμαρτάνοντι 'going wrong, offending'; Fowler writes the plain \"does\".",
+   "reason": "ML ἐξαμαρτάνω I.2 'err, do wrong', with cognate τι 'commit a fault'; Ast I 'pecco' cites Euthphr. 5d: plain \"does\" drops the wrong",
+   "sure": false
+  },
+  {
+   "g": [
+    "5d10.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    185
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-articular / explanatory infinitive: gerund",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e1.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    203
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-supp-tynchano ruling (decisions item 15): the participle takes the main verb; pron-subject",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e1.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    202
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τυγχάνῃ 'happens' goes with ὤν: 'happens to be'; Fowler leaves it unsaid, and \"he\" comes from its ending.",
+   "reason": "ptc-supp-tynchano ruling: the finite verb takes the pronoun from its ending; pron-subject",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e1.7",
+    "5e2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    214
+   ],
+   "loose": [],
+   "sup": [
+    215
+   ],
+   "why": "τὸ μὴ ἐπεξιέναι 'not prosecuting' has no object written; Fowler adds \"him\".",
+   "reason": "inf-articular; pron-oblique S object pronoun",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e2.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    221
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-indirect-question: what / how",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e2.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    223
+   ],
+   "sup": [],
+   "why": "μέγα 'great, weighty'; Fowler writes \"sure\" of a proof.",
+   "reason": "ML μέγας II.4 'great, weighty, important'; Ast I 'gravis': no sense gives \"sure\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e2.9"
+   ],
+   "verdict": "fix",
+   "lit": [
+    225
+   ],
+   "loose": [
+    226
+   ],
+   "sup": [],
+   "why": "ἐρῶ 'I shall tell'; Fowler writes \"offer\"; \"I\" comes from the ending.",
+   "reason": "verb-person-ending; ML ἐρῶ I 'I will say', II 'I will tell': no sense gives \"offer\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e3.1",
+    "5e3.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    239
+   ],
+   "sup": [],
+   "why": "τοῦ νόμου 'of the law': 'a proof of the law, that it is so'; Fowler turns the noun into \"established\".",
+   "reason": "ML νόμος I 'custom, law'; Ast I 'lex, institutum': the noun recast as \"established\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e3.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    237
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "cl-comparison; ML οὕτως I 'in this way, so'; Ast I 'ita, sic': no sense gives \"this\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e3.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    238
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-comparison: L is (ἔχει with οὕτως)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e3.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    228,
+    229
+   ],
+   "sup": [],
+   "why": "ὅ 'which' refers back to τεκμήριον; Fowler repeats \"a proof\" in its place.",
+   "reason": "pron-rel; the relative replaced by its antecedent (construction)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e3.10"
+   ],
+   "verdict": "fix",
+   "lit": [
+    230,
+    231
+   ],
+   "loose": [
+    233
+   ],
+   "sup": [],
+   "why": "εἶπον 'I told'; Fowler writes \"given\" to suit \"a proof\"; \"I\" and \"have\" spell out the ending and the aorist.",
+   "reason": "verb-person-ending, verb-tense (aorist as English perfect); ML εἶπον I 'speak, say': no sense gives \"give\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e4.1",
+    "5e4.3",
+    "5e4.4",
+    "5e4.5",
+    "5e4.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ταῦτα … ἂν εἴη οὕτω γιγνόμενα 'these things would be (rightly) done in this way'; Fowler keeps only \"right\" and lets \"this is\" serve both clauses.",
+   "reason": "unit-omitted-clause; the clause has no English apart from \"right\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e4.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    247,
+    248
+   ],
+   "loose": [
+    243,
+    244,
+    245,
+    253,
+    254
+   ],
+   "sup": [],
+   "why": "ἐπιτρέπειν 'to give way to, to let be' with the dative; the infinitive states the rule, which Fowler spells out as \"that we ought\", and he fills out \"let\" with \"go unpunished\".",
+   "reason": "LSJ and Ast I.A 'permitto, sino … indulgeo' cite Euthphr. 5e: \"let\" is Literal; \"that we ought\" and \"go unpunished\" are Fowler's filling out",
+   "sure": false
+  },
+  {
+   "g": [
+    "5e4.9",
+    "5e4.10"
+   ],
+   "verdict": "keep",
+   "lit": [
+    249,
+    250,
+    251,
+    252
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-ptcp; ptc-substantive",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e5.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-conditional phrase μηδ' ἄν; no English of its own",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e5.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-conditional phrase μηδ' ἄν; no English of its own",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e5.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    255,
+    256,
+    257
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Fowler's \"no matter who\" renders ὁστισοῦν with μηδ' ἄν folded in (phrase note)",
+   "sure": false
+  },
+  {
+   "g": [
+    "5e5.3"
+   ],
+   "verdict": "fix",
+   "lit": [
+    258
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τυγχάνῃ 'happens' goes with ὤν: 'happens to be'; Fowler leaves it unsaid, and \"he\" comes from its ending.",
+   "reason": "ptc-supp-tynchano ruling: the finite verb takes the pronoun from its ending; pron-subject",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e5.4"
+   ],
+   "verdict": "fix",
+   "lit": [
+    259,
+    260
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-supp-tynchano: the participle takes the main verb, its auxiliary with it (verb-tense)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e6.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τυγχάνουσι 'happen' goes with νομίζοντες: 'do in fact believe'; Fowler leaves it unsaid.",
+   "reason": "ptc-supp-tynchano; subject is οἱ ἄνθρωποι",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e6.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    262
+   ],
+   "loose": [],
+   "sup": [
+    263,
+    265
+   ],
+   "why": "νομίζοντες takes τὸν Δία and ἄριστον as object and predicate, with no εἶναι; Fowler adds \"that … is\".",
+   "reason": "ptc-supp-tynchano; S \"that … is\" for the εἶναι left out",
+   "sure": true
+  },
+  {
+   "g": [
+    "5e6.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    266,
+    267
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adj-superl: the best",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a1.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    275,
+    276
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending: they",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a1.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    277,
+    279,
+    282,
+    283
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: that + finite verb",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a2.1"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    289
+   ],
+   "sup": [],
+   "why": "ὑεῖς 'sons'; Fowler writes \"children\".",
+   "reason": "ML υἱός 'a son'; Ast I 'filius': no sense gives \"children\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a2.3",
+    "6a2.4",
+    "6a2.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    286
+   ],
+   "sup": [],
+   "why": "οὐκ ἐν δίκῃ 'not in justice', that is, unjustly; Fowler writes \"wickedly\".",
+   "reason": "ML δίκη II 'right', δίκῃ 'rightly': οὐκ ἐν δίκῃ 'unjustly'; no sense gives \"wickedly\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a3.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    294,
+    295
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: pluperfect for the earlier act; Ast ἐκτέμνω I.A 'castrare' cites Euthphr. 6a, ML I.3 'cut away, sever': \"mutilated\" softens it",
+   "sure": false
+  },
+  {
+   "g": [
+    "6a3.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    302,
+    303,
+    304
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending; verb-tense",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a4.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    310,
+    312
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-compound: the English preposition before the dative object goes to the object",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a4.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    308,
+    309
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-compound: \"against\" goes to the dative object, not the verb",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a4.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    313,
+    314,
+    315,
+    316,
+    317
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial (time): when + finite verb; pronoun subject Literal (ruling item 6)",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a4.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit phrase carries the English",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a5.0",
+    "6a5.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    322
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "ML ἐναντίος I.3 'contrary'; Ast I.C 'contrarius, repugnans'; the idiom is recast as \"are inconsistent\" (construction)",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a5.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    325,
+    326
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending: they",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a6.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    333
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb in a question: \"Is\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a6.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    337,
+    338,
+    339
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-rel, cl-relative: the antecedent left out goes with the relative",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a7.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    346
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τις 'someone, one' is singular; Fowler writes \"people\".",
+   "reason": "ML τις II.4 'indefinitely, where we say they, French on'; Ast VI 'man': \"people\" is in range",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a8.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    354,
+    355,
+    356
+   ],
+   "sup": [],
+   "why": "δυσχερῶς 'with annoyance, hardly' is an adverb with ἀποδέχομαι; Fowler writes \"find it hard to\".",
+   "reason": "LSJ III, Ast I 'moleste, difficulter' cite Euthphr. 6a: the adverb recast as a verb phrase (construction)",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a8.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    353,
+    357,
+    358
+   ],
+   "loose": [],
+   "sup": [
+    359
+   ],
+   "why": "ἀποδέχομαι has τὰ τοιαῦτα as its object; Fowler adds \"them\" to take it up.",
+   "reason": "pron-oblique S object pronoun",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a8.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    360,
+    361
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "διό 'wherefore': \"And therefore\" renders the relative connective",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a8.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δή 'indeed' stresses διό; Fowler leaves it unsaid.",
+   "reason": "prt-connective; δή unsaid with a note",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a8.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit phrase ὡς ἔοικε carries \"probably\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a8.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit phrase ὡς ἔοικε carries \"probably\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a9.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    363
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τις 'someone' is singular; Fowler writes \"people\".",
+   "reason": "ML τις II.4 'where we say they, French on'; Ast VI 'man': \"people\" is in range",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a9.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    367,
+    368
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: finite verb; ML ἐξαμαρτάνω I.2 'err, do wrong'",
+   "sure": true
+  },
+  {
+   "g": [
+    "6a9.9"
+   ],
+   "verdict": "fix",
+   "lit": [
+    379
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "συνδοκεῖ 'seems good also' with the dative σοί; Fowler makes \"you\" the subject of \"accept\", as with δοκεῖ μοι 'I think'.",
+   "reason": "case-dat-to (L I for μοι with δοκεῖ); ML συνδοκέω I 'seem good also'; Ast I 'probari'",
+   "sure": false
+  },
+  {
+   "g": [
+    "6a9.10",
+    "6b1.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    372,
+    373
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b1.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit phrase ὡς ἔοικε carries \"I suppose\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b1.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit phrase ὡς ἔοικε carries \"I suppose\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b1.10"
+   ],
+   "verdict": "fix",
+   "lit": [
+    384
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἡμῖν 'for us': Socrates speaks of himself in the plural (Smyth 1008); Fowler writes \"I\" as the subject of \"must\".",
+   "reason": "Smyth 1008 (plural of modesty); case-dat-to",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    387,
+    388
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-will; συγχωρεῖν 'give way'",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b2.4"
+   ],
+   "verdict": "fix",
+   "lit": [
+    391,
+    392,
+    393,
+    394
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "φήσομεν 'shall we say' is a deliberative future (Smyth 1916); Fowler writes \"am I to say\", the plural of modesty as \"I\" (Smyth 1008).",
+   "reason": "Smyth 1916, 1008; verb-person-ending",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b2.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit phrase καὶ αὐτοί carries \"frankly\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b2.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    396
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ὁμολογέω 'agree, confess'",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    398,
+    399,
+    400
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: that + finite verb",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b3.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    407,
+    408,
+    409
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase; Smyth 1695",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b4.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    410,
+    412,
+    413,
+    414,
+    415
+   ],
+   "loose": [],
+   "sup": [
+    411
+   ],
+   "why": "Φιλίου 'of the god of friendship' is a title of Zeus (sc. Διός); Fowler adds \"Zeus\".",
+   "reason": "adj-subst-noart; S \"Zeus\" (sc. Διός)",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b4.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit phrase ὡς ἀληθῶς carries \"really\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b4.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    422
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: finite verb with no \"that\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    424
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-combination; \"Yes\" on the phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "6b6.0",
+    "6b6.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    433,
+    434
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "οἱ πολλοί 'the many, most people'",
+   "sure": true
+  }
+ ]
+}

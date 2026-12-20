@@ -18705,11 +18705,14 @@
    "g": [
     "6d11.1"
    ],
-   "lit": [],
+   "lit": [
+    2165,
+    2166
+   ],
    "loose": [],
    "sup": [],
-   "why": "ᾧ 'by which' is a dative of means; its English stands on the phrase.",
-   "check": true
+   "why": "ᾧ 'by which', the relative in the dative of means (Smyth 1507).",
+   "check": false
   },
   {
    "g": [
@@ -41565,7 +41568,7 @@
     4829
    ],
    "sup": [],
-   "why": "ἤ 'than' follows ἐναντίον as after a comparative (Smyth 1071); Fowler writes \"of what\".",
+   "why": "ἤ 'than' follows ἐναντίον as after a comparative (Smyth 2863); Fowler writes \"of what\".",
    "check": true
   },
   {
@@ -44199,7 +44202,7 @@
    ],
    "loose": [],
    "sup": [],
-   "why": "τὸ ποῖον 'what sort': the article with an interrogative in an indirect question (Smyth 1341) has no English.",
+   "why": "τὸ ποῖον 'what sort': the article with an interrogative in an indirect question (Smyth 2648) has no English.",
    "check": false
   },
   {
@@ -44795,7 +44798,7 @@
    ],
    "loose": [],
    "sup": [],
-   "why": "τὸ ποῖον 'what sort': the article with an interrogative in an indirect question (Smyth 1341) has no English.",
+   "why": "τὸ ποῖον 'what sort': the article with an interrogative in an indirect question (Smyth 2648) has no English.",
    "check": false
   },
   {
@@ -61601,19 +61604,6 @@
    "loose": [],
    "sup": [],
    "why": "ἐκεῖνο αὐτὸ τὸ εἶδος 'that form itself'; Fowler has \"the essential aspect\"."
-  },
-  {
-   "g": [
-    "6d11.1"
-   ],
-   "kind": "pron-rel",
-   "lit": [
-    2165,
-    2166
-   ],
-   "loose": [],
-   "sup": [],
-   "why": "ᾧ is a dative of means, rendered \"by which\"."
   },
   {
    "g": [

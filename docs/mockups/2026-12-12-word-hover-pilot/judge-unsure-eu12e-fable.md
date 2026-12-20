@@ -1,0 +1,11 @@
+# Judge: units left for John (eu12e)
+
+104 units judged, 16 fixed, 7 unsure.
+
+- **ἔμοιγε** (12e5.2): Literal "my"; Loose none; Supplied none. ἔμοιγε 'to me at least': the dative with δοκεῖ becomes "my", and γε is left unsaid. — case-dat-to: μοι with δοκεῖ becomes the English person ("I"); "my" with "opinion" is the same turn
+- **θεραπεία** (13a7.5): Literal "attending"; Loose none; Supplied "is" "the" "art" "of". θεραπεία 'care, tendance' is rendered "attending"; "the art of" comes from ἡ ἱππική (sc. τέχνη), and "is" is supplied (sc. ἐστί). — unit-supplied; LSJ θεραπεία III cites Euthphr. 13a 'care, tendance', Ast I 'ministerium, curatio'; no sense gives 'art'
+- **θεραπεία** (13a12.5): Literal "attending"; Loose none; Supplied "is" "the" "art" "of". θεραπεία 'care, tendance' is rendered "attending"; "the art of" comes from ἡ κυνηγετική (sc. τέχνη), and "is" is supplied (sc. ἐστί). — unit-supplied; LSJ θεραπεία III cites Euthphr. 13a 'care, tendance', Ast I 'ministerium, curatio'; no sense gives 'art'
+- **δοκοῦσί** (13b10.6): Literal "think"; Loose none; Supplied "so". δοκοῦσι 'they seem' (to you) is turned round into "think"; "so" stands for the statement before, which the Greek leaves understood. — case-dat-to: δοκεῖ μοι "I think"; unit-supplied: "so" stands for a clause the Greek leaves understood
+- **θεραπεία** (13c6.5): Literal "attending"; Loose none; Supplied "the" "art" "of". θεραπεία 'care, tendance' is rendered "attending"; "the art of" is carried over from the arts named above (sc. τέχνη). — unit-supplied; LSJ θεραπεία III cites Euthphr. 13a 'care, tendance', Ast I 'ministerium, curatio'; no sense gives 'art'
+- **ἄριστε** (13e6.3): Literal "my"; Loose "friend"; Supplied none. ἄριστε 'best (of men)' is a polite address; Fowler writes "my friend". — voc-o: "my" Literal; Middle Liddell ἄριστος I 'best, noblest', Ast I 'optimus': no sense gives 'friend'
+- **τά θεῖα** (13e8.2+13e8.4): Literal "matters" "which" "have" "to" "do" "with" "the" "gods"; Loose "about"; Supplied none. τὰ θεῖα 'divine matters' is the object of εἰδέναι; Fowler adds "about". — art-subst-adj; Middle Liddell θεῖος 1 'of or from the gods', II.2 τὰ θεῖα 'divine things, the acts and attributes of the gods'

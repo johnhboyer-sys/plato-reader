@@ -1,0 +1,20 @@
+# Judge: units left for John (eu14e)
+
+91 units judged, 25 fixed, 16 unsure.
+
+- **σοι** (14e8.4): Literal "you"; Loose none; Supplied none.  — case-dat-to: dative as English subject, as μοι "I" with δοκεῖ; here with ἥδιον, not δοκεῖ
+- **ἔμοιγε** (14e9.3): Literal "I"; Loose none; Supplied none.  — case-dat-to: dative as English subject, as μοι "I" with δοκεῖ; prt-ge "I" for ἔγωγε; here with ἥδιον, not δοκεῖ
+- **τυγχάνει οὖσα** (14e10.8+14e10.9): Literal "accrues"; Loose none; Supplied none. τυγχάνει οὖσα 'happens to be'; οὖσα takes "accrues", and τυγχάνει 'happens' is left unsaid. — ptc-supp-tynchano; Ast εἰμί I.I 'quod obtingit, evenit' (14e under no sense) covers "accrues to"
+- **παντὶ** (15a1.0): Literal "everybody"; Loose none; Supplied none. παντί 'to everyone' becomes "everybody", the subject of Fowler's "knows". — case-dat-to: the dative made the English subject, as μοι "I" with δοκεῖ; matches σοι "you" at 14e8
+- **Ἀλλ'** (15a5.0): Literal "Why"; Loose none; Supplied none.  — prt-connective: ἀλλά 'but / well'; Ast ἀλλά I.D 'at, quin, immo (in obiiciendo)' and I.I 'interrog. (nun, denn)' (15a under no sense) come near the protesting "Why"
+- **ὅπερ** (15a9.10): Literal none; Loose "as"; Supplied none. ὅπερ 'the very thing which'; Fowler writes "as". — pron-rel lists no "as"; Middle Liddell ὅσπερ II gives 'as' only for absolute ἅπερ; Ast ὅσπερ (15a under no sense)
+- **Τοῦτο** (15b4.0): Literal none; Loose none; Supplied none. Τοῦτο 'this' points ahead to τὸ … φίλον 'what is dear'; Fowler leaves it unsaid. — art-subst-adj: "that which" belongs to the article of τὸ … φίλον; pron-dem-alone
+- **τὸ φίλον** (15b4.8+15b5.1): Literal "that" "which" "is" "precious"; Loose none; Supplied none.  — art-subst-adj: article + adjective "that which is precious" Literal (ruling item 1); "that" moved from Τοῦτο
+- **τὸν Δαίδαλον** (15b8.7+15b9.0): Literal "the" "Daedalus"; Loose "of" "being"; Supplied none. τὸν Δαίδαλον 'the Daedalus' stands in apposition to ἐμέ 'me'; Fowler writes "of being the Daedalus". — apposition to ἐμέ; "of being" could also be Supplied (sc. ὄντα) under unit-supplied
+- **πάλιν** (15b11.7): Literal none; Loose "from" "which" "it" "started"; Supplied none. πάλιν 'back, back again'; Fowler gives its sense as "from which it started" (moved from ταὐτόν). — Middle Liddell πάλιν 1 'back', Ast I 'retro' (15b under no sense); no sense gives this phrase
+- **ταὐτὸν** (15b11.9): Literal none; Loose "the" "point"; Supplied none. ταὐτόν 'the same (thing)'; Fowler writes "the point". — art-crasis lists "the same"; Middle Liddell αὐτός 'the same', Ast αὐτός III 'idem'; no sense gives 'point'
+- **θεοφιλὲς** (15c6.7): Literal "dear" "to" "the" "gods"; Loose "what" "is"; Supplied none. θεοφιλές 'dear to the gods' is a predicate adjective; Fowler makes it the noun clause "what is dear to the gods". — adj-subst-noart covers a substantive form only; cf. John's 10d10 ruling (verb-person-ending) on "that which is dear to the gods" Loose
+- **Ἐξ** (15c11.0): Literal none; Loose "at"; Supplied none.  — Middle Liddell ἐκ II.2 'ἐξ ἀρχῆς' 'from', II.3 'in or by' of time; none gives "at"; Ast ἐκ (15c under no sense)
+- **ἀποδειλιάσω** (15c12.9): Literal "shall"; Loose "give" "up"; Supplied none. ἀποδειλιάσω 'I shall play the coward', 'flinch'; Fowler writes "give up". — Ast ἀποδειλιάω I 'ignavum me exhibeo, labores et molestias detrecto' cites this passage; Middle Liddell 'to play the coward, flinch'; "give up" is near 'detrecto' but not listed
+- **εὖ οἶδα** (15d8.7+15d8.8): Literal "I" "am" "sure"; Loose none; Supplied none. εὖ οἶδα 'I know well', that is, "I am sure". — Middle Liddell οἶδα 1 'εὖ οἶδα I know well; εὖ ἴσθι be assured'; "I am sure" matches 'be assured'; Ast (15d under no sense)
+- **καταβαλὼν** (15e5.7): Literal "and"; Loose "leave" "cast" "down"; Supplied none. καταβαλών 'having cast (me) down'; Fowler makes it a second verb, "and leave me cast down", with the participle turned passive. — ptc-circumstantial: "and" for a separate finite verb (Smyth 2054a); verb-voice: active made passive is Loose

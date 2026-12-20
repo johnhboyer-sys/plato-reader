@@ -1,0 +1,902 @@
+{
+ "verdicts": [
+  {
+   "g": [
+    "9b9.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    5
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-conditional: ἐάνπερ \"if\"; \"that is\" belongs to γε (Smyth 2280)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9b9.7"
+   ],
+   "verdict": "fix",
+   "lit": [
+    3,
+    4
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "γε after the condition limits it, 'if, that is to say'; Fowler writes \"that is\".",
+   "reason": "prt-ge; Middle Liddell γε I.3 (ἐάν γε \"if that is to say\") and II.1 \"namely, that is\" (Smyth 2821)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9b10.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "λέγοντος 'speaking' goes with μου, 'hear me speaking'; the English has only \"listen to me\".",
+   "reason": "ptc-supp-discourse; case-gen-verb: μου λέγοντος after ἀκούω, participle left unrendered (Smyth 2112)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c1.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    17
+   ],
+   "loose": [
+    14,
+    15,
+    16
+   ],
+   "sup": [],
+   "why": "δοκῇς 'you seem' (sc. to them); Fowler turns it round as \"they find that you\".",
+   "reason": "verb-voice; Ast δοκῶ II.A videor h.e. reperior 'am found': Fowler makes it active, \"they find that\" (Smyth 1719)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c1.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    18,
+    19,
+    21
+   ],
+   "sup": [],
+   "why": "εὖ λέγειν 'to speak well' becomes \"are a good speaker\", a noun made from the infinitive.",
+   "reason": "inf-complementary: Lo speaker (noun made from λέγειν) (Smyth 1989)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c2.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    29,
+    30
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-gen-abs: \"while you were talking\" (Smyth 2070, 2081)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c2.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    32
+   ],
+   "loose": [
+    33
+   ],
+   "sup": [],
+   "why": "σκοπῶ 'I consider', a present; with πρὸς ἐμαυτόν 'with myself' Fowler writes \"I said to myself\".",
+   "reason": "verb-person-ending for \"I\"; LSJ σκοπέω 2 and Ast σκοπῶ I cite Euthphr. 9c: consider, examine, inquiro; \"said\" is outside them",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c3.0",
+    "9c3.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    42,
+    43,
+    44,
+    45
+   ],
+   "sup": [],
+   "why": "εἰ ὅτι μάλιστα 'if as much as possible', that is, 'however fully'; Fowler writes \"no matter how clearly\".",
+   "reason": "adj-superl; Ast μάλα XII.B cites this passage: concessive ὅτι μάλιστα 'really, fully'; \"no matter how clearly\" recasts it (Smyth 1086)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c3.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    38,
+    39
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-conditional \"should\" (less vivid); LSJ διδάσκω II \"show by argument, prove\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c3.9",
+    "9c4.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    52,
+    53
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "noun-phrase with τοιοῦτον: ὁ τοιοῦτος is English \"such a\" (Smyth 1180)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c4.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    51
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adj-position: τοιοῦτον \"such\" (Smyth 1180)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c4.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    54
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: \"is\" (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c5.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    65
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-interrog / cl-indirect-question: τί \"what\"; \"about the question\" stays free (Smyth 2668)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c5.10",
+    "9c6.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    71
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-adj: \"unholiness\"; the repeated \"what is\" stays free (Smyth 1023)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    75
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: \"would\" (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c7.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    85,
+    86
+   ],
+   "sup": [],
+   "why": "ἐφάνη 'were shown, appeared', a passive; Fowler makes it active and adds the subject \"we\".",
+   "reason": "verb-voice: Lo, subject added when a passive is made active (Smyth 1719)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c7.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    89,
+    94,
+    96
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-supp-discourse: \"that\" and \"are\" go to the participle (Smyth 2106)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c8.2",
+    "9c8.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-adj: L what is holy (Smyth 1023)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c8.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    103,
+    110
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-supp-discourse: \"that … is\" go to ὄν after ἐφάνη (Smyth 2106)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c8.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    112,
+    113,
+    114
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adj-subst; \"them\" is the pronoun for the gods of the compound, within its sense 'dear to the gods'",
+   "sure": true
+  },
+  {
+   "g": [
+    "9c8.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    101,
+    102
+   ],
+   "sup": [],
+   "why": "ἐφάνη 'was shown, appeared', a passive; Fowler makes it active and adds the subject \"we\".",
+   "reason": "verb-voice: Lo, subject added when a passive is made active (Smyth 1719)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d1.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    133,
+    134
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἡγείσθων 'let them think', a third person imperative that grants the point; Fowler writes \"may think\".",
+   "reason": "verb-imperative; concessive third person imperative, \"may think\" (Smyth 1839)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d1.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    138,
+    139
+   ],
+   "loose": [],
+   "sup": [
+    140
+   ],
+   "why": "μισούντων 'let them hate' has no object written; the translator adds \"it\".",
+   "reason": "verb-imperative (Smyth 1839); pron-oblique S for the object \"it\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d2.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    143,
+    145
+   ],
+   "loose": [
+    142
+   ],
+   "sup": [],
+   "why": "ἐπανορθούμεθα 'we are correcting', a present statement; Fowler makes it a question with \"shall\".",
+   "reason": "verb-tense; LSJ ἐπανορθόω 2 cites Euthphr. 9d \"correct, amend\", Ast I corrigo, emendo: \"emend\" Literal; \"shall\" recasts the present",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d2.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    146
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-possessive: τῷ \"our\" (Smyth 1121)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d2.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    147
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast λόγος II.H explicatio, definitio: \"definition\" Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d2.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    150
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-hoti: ὡς \"that\" (Smyth 2577)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d2.7",
+    "9d2.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    151
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὃ ἄν with the subjunctive is a general relative, \"whatever\" (Smyth 2567).",
+   "reason": "pron-rel / cl-relative: general relative \"whatever\" (Smyth 2567)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d3.4",
+    "9d3.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    159
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὃ ἄν with the subjunctive is a general relative, \"whatever\" (Smyth 2567).",
+   "reason": "pron-rel / cl-relative: general relative \"whatever\" (Smyth 2567)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d3.9",
+    "9d3.11"
+   ],
+   "verdict": "keep",
+   "lit": [
+    166
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὃ ἄν with the subjunctive is a general relative; here Fowler writes plain \"what\".",
+   "reason": "pron-rel / cl-relative: \"what\" (Smyth 2567)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d4.10"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    179
+   ],
+   "sup": [],
+   "why": "οὕτω 'thus, in this way'; Fowler writes the pronoun \"this\".",
+   "reason": "Middle Liddell οὕτως I \"in this way, so, thus\", Ast I ita, sic: no pronoun sense",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d5.2"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    181,
+    182,
+    184
+   ],
+   "sup": [],
+   "why": "ὡρίσθαι 'to have been defined', a perfect passive infinitive; Fowler makes it a noun, \"to be … definition\".",
+   "reason": "inf-complementary: Lo for a noun made from the infinitive (cf. \"speaker\"); Ast ὁρίζω I definio cites this passage",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d6.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    192
+   ],
+   "loose": [
+    190,
+    191
+   ],
+   "sup": [],
+   "why": "κωλύει 'hinders', a plain present; Fowler writes \"is to hinder\".",
+   "reason": "verb-tense: \"is to hinder\" for a plain present is outside the auxiliaries listed",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d7.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    198
+   ],
+   "loose": [
+    199,
+    200
+   ],
+   "sup": [],
+   "why": "ἐμέ 'me', the object of κωλύει understood, 'nothing hinders me'; Fowler writes \"I am concerned\" (words moved from γε).",
+   "reason": "pron-oblique: \"I\" is the pronoun; \"am concerned\" recasts the object (Smyth 1214)",
+   "sure": false
+  },
+  {
+   "g": [
+    "9d7.2"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    195,
+    196,
+    197
+   ],
+   "sup": [],
+   "why": "γε 'at least' limits ἐμέ, 'me at any rate'; Fowler writes \"so far as\".",
+   "reason": "prt-ge; Middle Liddell γε I \"at least, at any rate\": \"so far as\" is outside it (Smyth 2821)",
+   "sure": false
+  },
+  {
+   "g": [
+    "9d7.8",
+    "9d7.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    204,
+    205
+   ],
+   "loose": [],
+   "sup": [
+    206
+   ],
+   "why": "τὸ σόν 'what is yours, your own part'; the translator adds the noun \"position\".",
+   "reason": "pron-possessive \"your own\"; adj-subst-noart S \"position\" (Smyth 1182)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9d8.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    208,
+    209
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial \"by\"; Ast ὑποτίθημι II Med. pono, sumo, Middle Liddell I.2 \"assume\": \"adopting\" Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e1.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    223
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: \"should\" (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e1.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    225,
+    231
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: \"that … is\" (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e1.8",
+    "9e1.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    226
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὃ ἄν with the subjunctive is a general relative, 'whatever' (Smyth 2567); Fowler writes \"what\".",
+   "reason": "pron-rel / cl-relative: \"what\" (Smyth 2567)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e2.5",
+    "9e2.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    234,
+    235,
+    236,
+    237
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τὸ ἐναντίον 'the opposite', used as an adverb, 'on the contrary'; Fowler writes \"on the other hand\".",
+   "reason": "art-subst-other; Middle Liddell ἐναντίος II.1.c τοὐναντίον \"on the other hand\", Ast ἐναντίον III contra, vicissim",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e2.7",
+    "9e2.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    238
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὃ ἄν with the subjunctive is a general relative, 'whatever' (Smyth 2567); Fowler writes \"what\".",
+   "reason": "pron-rel / cl-relative: \"what\" (Smyth 2567)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e4.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    253
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-indirect-question: εἰ \"if\" for whether; \"to see\" stays free (Smyth 2668)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    256
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast καλῶς I bene, recte: \"correct\" with the verb's \"is\" (cf. cl-comparison, adverb for adjective)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e5.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    254
+   ],
+   "loose": [
+    255
+   ],
+   "sup": [],
+   "why": "καλῶς λέγεται 'it is well said'; Fowler writes \"it is correct\", so \"is\" stands for 'is said'.",
+   "reason": "verb-person-ending \"it\"; \"is\" stands for 'is said', outside verb-voice (Smyth 1719)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e5.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    266
+   ],
+   "loose": [],
+   "sup": [
+    267
+   ],
+   "why": "ἡμῶν αὐτῶν 'from ourselves', a genitive with ἀποδέχομαι 'accept from'; Fowler writes \"our own\" and adds the noun \"statement\".",
+   "reason": "pron-reflexive \"own\"; S \"statement\" with a note (Smyth 1218)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e5.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    264
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "case-gen-verb: \"accept\" with the genitive of source (Smyth 1361)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e6.1",
+    "9e6.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    270,
+    271
+   ],
+   "loose": [],
+   "sup": [
+    269
+   ],
+   "why": "τῶν ἄλλων 'from the others', a genitive with ἀποδέχομαι; the translator adds \"those\", standing for 'statements'.",
+   "reason": "case-gen-verb \"of\"; S \"those\" standing for statements (Smyth 1361)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e6.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    282
+   ],
+   "sup": [],
+   "why": "τι 'something' is the subject of ἔχειν, 'that something is so'; Fowler writes \"it\".",
+   "reason": "pron-indef: Middle Liddell τις I and Ast τίς VI give 'some one, some thing', not \"it\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e6.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    281,
+    283
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: \"that … is\" (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e6.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    276
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὕτω 'so' stands with the first ἔχειν and is understood with the second; Fowler writes \"so\" once, with \"agreeing that it is\".",
+   "reason": "cl-comparison: οὕτω \"so\" (Smyth 1438)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    272
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial: \"agreeing\" (Smyth 2054)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e7.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    273,
+    274,
+    275
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect with pron-subject \"it\" (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    285,
+    286,
+    287,
+    288,
+    289
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Smyth 2152 renders the agentless impersonal verbal \"we must\"; Ast σκέπτομαι I quaero, exploro, Middle Liddell σκεπτέος 1 \"one must consider\": \"inquire into\" Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e7.4",
+    "9e7.5",
+    "9e7.6",
+    "9e7.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    290,
+    291,
+    292,
+    293,
+    294
+   ],
+   "sup": [],
+   "why": "τί λέγει ὁ λέγων 'what the speaker says', or 'means'; Fowler recasts the clause as \"the correctness of the statement\".",
+   "reason": "unit-omitted-clause: the clause recast as a noun phrase, not a word sense (Smyth 2668)",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e8.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    295,
+    296,
+    297,
+    298
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Smyth 2152: agentless impersonal verbal rendered \"we ought\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e8.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    305
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast καλῶς I bene, recte: \"correct\" with the verb's \"is\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "9e9.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    303
+   ],
+   "sup": [],
+   "why": "καλῶς λέγεσθαι 'is well said'; Fowler writes \"is correct\", so \"is\" stands for 'is said'.",
+   "reason": "verb-voice: \"is\" stands for 'is said' (Smyth 1719)",
+   "sure": true
+  }
+ ]
+}

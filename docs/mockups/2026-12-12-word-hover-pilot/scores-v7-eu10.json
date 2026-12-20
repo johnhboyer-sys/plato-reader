@@ -106,5 +106,23 @@
    "exact": 261
   },
   "phrase_english_left": 1
+ },
+ {
+  "run": "Fable v7 + judge",
+  "file": "out7j-eu10-claude-fable-5-2.json",
+  "units": 285,
+  "as_saved": {
+   "lit_exact": 233,
+   "wrong_lit": 31,
+   "lit_missing": 23,
+   "exact": 227
+  },
+  "decided": {
+   "lit_exact": 272,
+   "wrong_lit": 7,
+   "lit_missing": 8,
+   "exact": 261
+  },
+  "phrase_english_left": 1
  }
 ]

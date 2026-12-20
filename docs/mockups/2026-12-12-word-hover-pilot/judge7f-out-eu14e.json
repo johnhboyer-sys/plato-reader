@@ -1,0 +1,1405 @@
+{
+ "verdicts": [
+  {
+   "g": [
+    "14e6.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    2
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "an-potential: ἄν with εἴη 'would be' (Smyth 1824)"
+  },
+  {
+   "g": [
+    "14e8.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    12,
+    13,
+    14
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "Repeating Ἐμπορική 'of barter' is the Greek way of saying yes (Smyth 2680); \"Yes\" spells that out.",
+   "sure": true,
+   "reason": "idiom-answer: \"Yes\" for an answer that repeats the question's word is Literal (Smyth 2680, ruling item 20)"
+  },
+  {
+   "g": [
+    "14e8.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    16
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": false,
+   "reason": "case-dat-to: dative as English subject, as μοι \"I\" with δοκεῖ; here with ἥδιον, not δοκεῖ"
+  },
+  {
+   "g": [
+    "14e8.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    18,
+    19
+   ],
+   "loose": [],
+   "sup": [
+    20
+   ],
+   "why": "ὀνομάζειν 'to call' has no object in the Greek; Fowler adds \"it\".",
+   "sure": true,
+   "reason": "unit-supplied: an object the Greek leaves out"
+  },
+  {
+   "g": [
+    "14e9.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    22
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": false,
+   "reason": "case-dat-to: dative as English subject, as μοι \"I\" with δοκεῖ; prt-ge \"I\" for ἔγωγε; here with ἥδιον, not δοκεῖ"
+  },
+  {
+   "g": [
+    "14e9.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    31
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "ptc-supp-tynchano: the participle takes the main verb (Smyth 2096)"
+  },
+  {
+   "g": [
+    "14e10.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    35
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "verb-imperative: aorist imperative \"tell\""
+  },
+  {
+   "g": [
+    "14e10.8",
+    "14e10.9"
+   ],
+   "verdict": "fix",
+   "lit": [
+    39
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τυγχάνει οὖσα 'happens to be'; οὖσα takes \"accrues\", and τυγχάνει 'happens' is left unsaid.",
+   "sure": false,
+   "reason": "ptc-supp-tynchano; Ast εἰμί I.I 'quod obtingit, evenit' (14e under no sense) covers \"accrues to\""
+  },
+  {
+   "g": [
+    "14e11.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    46,
+    47
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "verb-person-ending: \"they\" from the ending"
+  },
+  {
+   "g": [
+    "15a1.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    51
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "παντί 'to everyone' becomes \"everybody\", the subject of Fowler's \"knows\".",
+   "sure": false,
+   "reason": "case-dat-to: the dative made the English subject, as μοι \"I\" with δοκεῖ; matches σοι \"you\" at 14e8"
+  },
+  {
+   "g": [
+    "15a1.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the subjunctive δῶσιν makes the clause general, 'whatever they do not give' (Smyth 2567); English uses a plain present.",
+   "sure": true,
+   "reason": "cl-relative: ἄν with the subjunctive in a general relative clause (Smyth 2567)"
+  },
+  {
+   "g": [
+    "15a2.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    73
+   ],
+   "loose": [
+    72
+   ],
+   "sup": [],
+   "why": "ἅ 'the things which' stands first as the topic of the question; \"from\" comes with Fowler's \"derive\".",
+   "sure": true,
+   "reason": "case-acc-respect: ἅ is an accusative of respect; \"from\" is outside its listed renderings"
+  },
+  {
+   "g": [
+    "15a2.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    74,
+    75
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "verb-person-ending: \"they\" from the ending"
+  },
+  {
+   "g": [
+    "15a2.8"
+   ],
+   "verdict": "fix",
+   "lit": [
+    69,
+    70
+   ],
+   "loose": [
+    68,
+    71
+   ],
+   "sup": [],
+   "why": "ὠφελοῦνται 'are they benefited'; Fowler makes the passive active, \"do they derive advantage\".",
+   "sure": true,
+   "reason": "verb-voice (ruling item 14): passive made active is Loose; \"they\", \"do\" from the ending (verb-person-ending)"
+  },
+  {
+   "g": [
+    "15a5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    103
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": false,
+   "reason": "prt-connective: ἀλλά 'but / well'; Ast ἀλλά I.D 'at, quin, immo (in obiiciendo)' and I.I 'interrog. (nun, denn)' (15a under no sense) come near the protesting \"Why\""
+  },
+  {
+   "g": [
+    "15a5.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    104,
+    106
+   ],
+   "loose": [
+    105,
+    120,
+    121
+   ],
+   "sup": [],
+   "why": "οἴει 'do you think'; the Greek has no negative, and Fowler's \"don't\" and the tag \"do you\" bring out the surprise of ἀλλά.",
+   "sure": true,
+   "reason": "verb-person-ending \"you\"; Fowler's negative-question frame for ἀλλ' οἴει is his own"
+  },
+  {
+   "g": [
+    "15a5.6"
+   ],
+   "verdict": "fix",
+   "lit": [
+    108
+   ],
+   "loose": [
+    111,
+    112,
+    113
+   ],
+   "sup": [],
+   "why": "ὠφελεῖσθαι 'that (the gods) are benefited'; Fowler makes the passive active, \"gain any advantage\".",
+   "sure": true,
+   "reason": "verb-voice (ruling item 14): passive made active is Loose; \"that\" for the infinitive (inf-indirect)"
+  },
+  {
+   "g": [
+    "15a6.1",
+    "15a6.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    115
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τούτων ἅ 'those things which'; Fowler writes \"what\" for the pair.",
+   "sure": true,
+   "reason": "pron-rel: \"what\" for antecedent and relative together, 'that which' (Smyth 2509)"
+  },
+  {
+   "g": [
+    "15a6.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    116,
+    117
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "verb-person-ending: \"they\" from the ending"
+  },
+  {
+   "g": [
+    "15a7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    125
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "an-potential: ἄν with εἴη \"would … be\""
+  },
+  {
+   "g": [
+    "15a8.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    129
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "pron-possessive: genitive of the personal pronoun \"ours\""
+  },
+  {
+   "g": [
+    "15a9.10"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    141
+   ],
+   "sup": [],
+   "why": "ὅπερ 'the very thing which'; Fowler writes \"as\".",
+   "sure": false,
+   "reason": "pron-rel lists no \"as\"; Middle Liddell ὅσπερ II gives 'as' only for absolute ἅπερ; Ast ὅσπερ (15a under no sense)"
+  },
+  {
+   "g": [
+    "15a10.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    144
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "Ast ἄρτι I.E 'modo, paulo ante' (15a under no sense); Middle Liddell 2 'of the past, just now'"
+  },
+  {
+   "g": [
+    "15b1.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    150
+   ],
+   "loose": [],
+   "sup": [
+    151,
+    152,
+    153
+   ],
+   "why": "τοῖς θεοῖς 'to the gods' is written once, after φίλον; Fowler gives \"to the gods\" here as well (sc. τοῖς θεοῖς).",
+   "sure": true,
+   "reason": "unit-one-word: an English word in one unit only; the repeat has no Greek behind it (unit-supplied)"
+  },
+  {
+   "g": [
+    "15b2.5",
+    "15b2.6"
+   ],
+   "verdict": "fix",
+   "lit": [
+    159,
+    160,
+    161
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "art-the: τοῖς θεοῖς takes the \"to the gods\" it stands beside (unit-one-word); the first is Supplied on κεχαρισμένον"
+  },
+  {
+   "g": [
+    "15b3.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    163
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "verb-person-ending: οἶμαι \"think\", with \"I\" on ἔγωγε"
+  },
+  {
+   "g": [
+    "15b3.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    162
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "idiom-answer: ἔγωγε \"I\" Literal (prt-ge)"
+  },
+  {
+   "g": [
+    "15b3.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    167
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "Middle Liddell μάλα III gives μάλιστα 'most of all', μάλιστα μέν 'first and above all'; Ast IX 'maxime' (15b under no sense)"
+  },
+  {
+   "g": [
+    "15b4.0"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "Τοῦτο 'this' points ahead to τὸ … φίλον 'what is dear'; Fowler leaves it unsaid.",
+   "sure": false,
+   "reason": "art-subst-adj: \"that which\" belongs to the article of τὸ … φίλον; pron-dem-alone"
+  },
+  {
+   "g": [
+    "15b4.8",
+    "15b5.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    176,
+    177,
+    178,
+    179
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": false,
+   "reason": "art-subst-adj: article + adjective \"that which is precious\" Literal (ruling item 1); \"that\" moved from Τοῦτο"
+  },
+  {
+   "g": [
+    "15b7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    189,
+    190,
+    191
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "ptc-circumstantial: \"since\" for a causal participle (Smyth 2064)"
+  },
+  {
+   "g": [
+    "15b7.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    194
+   ],
+   "sup": [],
+   "why": "σοι 'to you', 'for you' is a dative of interest with φαίνωνται; Fowler turns it into the possessive \"your\".",
+   "sure": true,
+   "reason": "case-dat-to: σοι 'to you' with φαίνωνται; the possessive \"your\" is outside its listed renderings"
+  },
+  {
+   "g": [
+    "15b8.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    196,
+    198,
+    199
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "Ast μένω I 'maneo … sto, consisto' cites this passage; Middle Liddell I 'stand fast'"
+  },
+  {
+   "g": [
+    "15b8.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    201,
+    202
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "Ast βαδίζω I 'vado, incedo' cites this passage; Middle Liddell 1 'to walk, Lat. ambulare'"
+  },
+  {
+   "g": [
+    "15b8.7",
+    "15b9.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    210,
+    211
+   ],
+   "loose": [
+    208,
+    209
+   ],
+   "sup": [],
+   "why": "τὸν Δαίδαλον 'the Daedalus' stands in apposition to ἐμέ 'me'; Fowler writes \"of being the Daedalus\".",
+   "sure": false,
+   "reason": "apposition to ἐμέ; \"of being\" could also be Supplied (sc. ὄντα) under unit-supplied"
+  },
+  {
+   "g": [
+    "15b9.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    215
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "ptc-supp-discourse / inf-will: the participle as the verb \"walk\" after ποιεῖν"
+  },
+  {
+   "g": [
+    "15b9.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    212,
+    213
+   ],
+   "sup": [],
+   "why": "ποιεῖν 'of making' depends on αἰτιάσῃ; Fowler turns the infinitive into the relative clause \"who makes\".",
+   "sure": true,
+   "reason": "inf-will: an infinitive made a relative clause is the translator's recasting"
+  },
+  {
+   "g": [
+    "15b9.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    216,
+    217,
+    218
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "ptc-circumstantial: \"when\" for the participle (Smyth 2060)"
+  },
+  {
+   "g": [
+    "15b10.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    228,
+    229
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "ptc-supp-discourse: participle after ποιῶν as the English verb \"go round\""
+  },
+  {
+   "g": [
+    "15b10.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    226
+   ],
+   "loose": [],
+   "sup": [
+    227
+   ],
+   "why": "ποιῶν 'making' has no object written (sc. αὐτούς); Fowler adds \"them\".",
+   "sure": true,
+   "reason": "unit-supplied: an object the Greek leaves out (sc. αὐτούς)"
+  },
+  {
+   "g": [
+    "15b11.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    243
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "ptc-circumstantial: participle rendered with the main verb \"come round\""
+  },
+  {
+   "g": [
+    "15b11.7"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    247,
+    248,
+    249,
+    250
+   ],
+   "sup": [],
+   "why": "πάλιν 'back, back again'; Fowler gives its sense as \"from which it started\" (moved from ταὐτόν).",
+   "sure": false,
+   "reason": "Middle Liddell πάλιν 1 'back', Ast I 'retro' (15b under no sense); no sense gives this phrase"
+  },
+  {
+   "g": [
+    "15b11.9"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    245,
+    246
+   ],
+   "sup": [],
+   "why": "ταὐτόν 'the same (thing)'; Fowler writes \"the point\".",
+   "sure": false,
+   "reason": "art-crasis lists \"the same\"; Middle Liddell αὐτός 'the same', Ast αὐτός III 'idem'; no sense gives 'point'"
+  },
+  {
+   "g": [
+    "15c4.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    285,
+    286
+   ],
+   "loose": [],
+   "sup": [
+    287
+   ],
+   "why": "Ἔγωγε 'I (do)' answers yes (Smyth 2680); \"remember\" is carried over from the question's μέμνησαι.",
+   "sure": true,
+   "reason": "idiom-answer: \"Yes\" and \"I\" for ἔγωγε Literal; a word carried over from the question is Supplied (ruling item 20)"
+  },
+  {
+   "g": [
+    "15c6.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    296,
+    303
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "inf-indirect: \"that … is\" for εἶναι"
+  },
+  {
+   "g": [
+    "15c6.4",
+    "15c6.5",
+    "15c6.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    307
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἄλλο τι ἤ 'anything other than' asks a question that expects yes (Smyth 2652); Fowler writes \"is not\".",
+   "sure": true,
+   "reason": "prt-question: ἄλλο τι \"is it not?\" Literal (Smyth 2652)"
+  },
+  {
+   "g": [
+    "15c6.7"
+   ],
+   "verdict": "fix",
+   "lit": [
+    311,
+    312,
+    313,
+    314
+   ],
+   "loose": [
+    309,
+    310
+   ],
+   "sup": [],
+   "why": "θεοφιλές 'dear to the gods' is a predicate adjective; Fowler makes it the noun clause \"what is dear to the gods\".",
+   "sure": false,
+   "reason": "adj-subst-noart covers a substantive form only; cf. John's 10d10 ruling (verb-person-ending) on \"that which is dear to the gods\" Loose"
+  },
+  {
+   "g": [
+    "15c6.8"
+   ],
+   "verdict": "fix",
+   "lit": [
+    306
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "Ast γίγνομαι I 'versor, sum' (15c under no sense); Middle Liddell II 'to be so and so'"
+  },
+  {
+   "g": [
+    "15c8.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    320,
+    321,
+    322
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "Ast ἄρτι I.E 'modo, paulo ante' (15c under no sense) gives \"a while ago\""
+  },
+  {
+   "g": [
+    "15c8.3",
+    "15c8.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    324
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὐ καλῶς 'not rightly'; Fowler writes \"wrong\" for the pair.",
+   "sure": true,
+   "reason": "neg-ou-me: οὐ καλῶς 'not rightly' rendered by the one word \"wrong\" (litotes, Smyth 3032)"
+  },
+  {
+   "g": [
+    "15c8.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    318,
+    319,
+    323
+   ],
+   "sup": [],
+   "why": "ὡμολογοῦμεν 'we agreed'; Fowler makes the verb a noun and its subject a possessive, \"our agreement … was\".",
+   "sure": true,
+   "reason": "verb-person-ending: a verb made a noun with a possessive subject is the translator's recasting"
+  },
+  {
+   "g": [
+    "15c9.2",
+    "15c9.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    332
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὐκ ὀρθῶς 'not correctly'; Fowler writes \"wrong\" for the pair.",
+   "sure": true,
+   "reason": "neg-ou-me: οὐκ ὀρθῶς 'not correctly' rendered by \"wrong\""
+  },
+  {
+   "g": [
+    "15c9.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    330
+   ],
+   "loose": [
+    331
+   ],
+   "sup": [],
+   "why": "τιθέμεθα 'we lay it down', 'we posit'; Fowler writes only \"we are\".",
+   "sure": true,
+   "reason": "Middle Liddell τίθημι and Ast I ('pono … existimo') give no sense 'be'; \"we\" from the ending"
+  },
+  {
+   "g": [
+    "15c11.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    342
+   ],
+   "sup": [],
+   "why": "",
+   "sure": false,
+   "reason": "Middle Liddell ἐκ II.2 'ἐξ ἀρχῆς' 'from', II.3 'in or by' of time; none gives \"at\"; Ast ἐκ (15c under no sense)"
+  },
+  {
+   "g": [
+    "15c11.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    339
+   ],
+   "loose": [
+    346
+   ],
+   "sup": [],
+   "why": "σκεπτέον 'one must consider', 'examine'; Fowler writes \"ask\".",
+   "sure": true,
+   "reason": "Middle Liddell σκεπτέος 1 'one must reflect or consider'; no sense 'ask'; \"must\" for the verbal adjective (Smyth 2152)"
+  },
+  {
+   "g": [
+    "15c12.4"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν goes with πρὶν … μάθω 'until I learn' and has no English of its own (Smyth 2444).",
+   "sure": true,
+   "reason": "cl-temporal: πρίν ἄν + subjunctive (Smyth 2444)"
+  },
+  {
+   "g": [
+    "15c12.7"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "εἶναι goes with ἑκών in the idiom ἑκὼν εἶναι 'willingly' and has no English of its own (Smyth 2012c).",
+   "sure": true,
+   "reason": "idiom-unit: absolute infinitive ἑκὼν εἶναι (Smyth 2012c)"
+  },
+  {
+   "g": [
+    "15c12.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    352
+   ],
+   "loose": [
+    355,
+    356
+   ],
+   "sup": [],
+   "why": "ἀποδειλιάσω 'I shall play the coward', 'flinch'; Fowler writes \"give up\".",
+   "sure": false,
+   "reason": "Ast ἀποδειλιάω I 'ignavum me exhibeo, labores et molestias detrecto' cites this passage; Middle Liddell 'to play the coward, flinch'; \"give up\" is near 'detrecto' but not listed"
+  },
+  {
+   "g": [
+    "15d1.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    369,
+    376
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "ptc-circumstantial: participle as a separate finite verb joined by \"and\" (Smyth 2054a)"
+  },
+  {
+   "g": [
+    "15d2.1",
+    "15d2.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    373,
+    374,
+    375
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὅτι μάλιστα 'as much as possible' (Smyth 1086); Fowler writes \"to the utmost\".",
+   "sure": true,
+   "reason": "adj-superl: ὅτι + superlative 'as … as possible'; Middle Liddell μάλα III 'ὅτι μ., Lat. quam maxime', Ast X"
+  },
+  {
+   "g": [
+    "15d3.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    385
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "pron-indef: τις \"anyone\""
+  },
+  {
+   "g": [
+    "15d3.4",
+    "15d3.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    391
+   ],
+   "loose": [
+    392,
+    393
+   ],
+   "sup": [],
+   "why": "οὐκ ἀφετέος 'not to be let go'; Fowler turns the negative round and writes \"must be held\".",
+   "sure": true,
+   "reason": "verbal adjective in -τέος \"must\" (Smyth 2152); \"be held\" turns the negative 'not to be let go' round"
+  },
+  {
+   "g": [
+    "15d3.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    390
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "εἶ 'you are' gives \"you\"; its 'are' is taken up in \"must be\".",
+   "sure": true,
+   "reason": "verb-person-ending: \"you\" from the ending of εἶ"
+  },
+  {
+   "g": [
+    "15d4.1"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν goes with πρὶν … εἴπῃς 'until you speak' and has no English of its own (Smyth 2444).",
+   "sure": true,
+   "reason": "cl-temporal: πρίν ἄν + subjunctive (Smyth 2444)"
+  },
+  {
+   "g": [
+    "15d4.6"
+   ],
+   "verdict": "fix",
+   "lit": [
+    399
+   ],
+   "loose": [
+    400,
+    403,
+    404
+   ],
+   "sup": [],
+   "why": "ᾔδησθα 'you knew'; Fowler makes the verb a noun, \"had … knowledge of\" (\"of\" moved from τὸ ὅσιον).",
+   "sure": true,
+   "reason": "verb-person-ending: \"you\" from the ending; a verb made a noun is Loose (as ὡμολογοῦμεν \"our agreement\")"
+  },
+  {
+   "g": [
+    "15d4.8",
+    "15d4.10"
+   ],
+   "verdict": "fix",
+   "lit": [
+    405
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "art-subst-adj: τὸ ὅσιον \"holiness\"; \"of\" belongs to Fowler's noun \"knowledge\" (moved to ᾔδησθα)"
+  },
+  {
+   "g": [
+    "15d5.2",
+    "15d5.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    410
+   ],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "idiom-unit: οὐκ ἔστιν ὅπως 'there is no way that'; \"surely\" is Fowler's recasting"
+  },
+  {
+   "g": [
+    "15d5.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    409
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "an-unreal: ἄν with the aorist ἐπεχείρησας \"would … have\""
+  },
+  {
+   "g": [
+    "15d5.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἀνδρός 'a man' goes with θητός 'a hired labourer'; Fowler leaves it out.",
+   "sure": true,
+   "reason": "unit-every-word: a Greek word with no English gets a note"
+  },
+  {
+   "g": [
+    "15d6.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    414,
+    415
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "inf-complementary: \"to prosecute\""
+  },
+  {
+   "g": [
+    "15d7.2"
+   ],
+   "verdict": "fix",
+   "lit": [
+    428
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "an-unreal: ἄν takes the \"would\" beside ἔδεισας; the repeat with ᾐσχύνθης is Supplied there (unit-one-word)"
+  },
+  {
+   "g": [
+    "15d7.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    432,
+    433
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "inf-complementary: \"to risk\" after ἔδεισας"
+  },
+  {
+   "g": [
+    "15d7.6",
+    "15d7.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    445
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὐκ ὀρθῶς 'not rightly'; Fowler writes \"wrong\" for the pair.",
+   "sure": true,
+   "reason": "neg-ou-me: οὐκ ὀρθῶς rendered by \"wrong\""
+  },
+  {
+   "g": [
+    "15d7.8",
+    "15d8.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    443
+   ],
+   "loose": [
+    441,
+    442,
+    444
+   ],
+   "sup": [],
+   "why": "αὐτὸ ποιήσοις 'you should do it'; Fowler makes the verb a noun and writes \"your conduct should be\".",
+   "sure": true,
+   "reason": "cl-purpose: \"should\" for the optative after μή of fearing; the verb made a noun \"conduct\" is Fowler's recasting"
+  },
+  {
+   "g": [
+    "15d8.2",
+    "15d8.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    451,
+    452,
+    453,
+    454,
+    455
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "αἰσχύνομαι with the accusative means 'feel shame before' someone (Smyth 1595); \"in the sight of\" spells out the case.",
+   "sure": true,
+   "reason": "Smyth 1595: αἰσχύνεσθαι with the accusative 'feel shame before'; \"in the sight of\" spells out the case"
+  },
+  {
+   "g": [
+    "15d8.4"
+   ],
+   "verdict": "fix",
+   "lit": [
+    448,
+    449,
+    450
+   ],
+   "loose": [],
+   "sup": [
+    447
+   ],
+   "why": "ᾐσχύνθης shares the ἄν written with ἔδεισας; Fowler repeats \"would\" (sc. ἄν).",
+   "sure": true,
+   "reason": "an-unreal; unit-one-word: an English word in one unit only, the repeat Supplied"
+  },
+  {
+   "g": [
+    "15d8.7",
+    "15d8.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    458,
+    459,
+    460
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "εὖ οἶδα 'I know well', that is, \"I am sure\".",
+   "sure": false,
+   "reason": "Middle Liddell οἶδα 1 'εὖ οἶδα I know well; εὖ ἴσθι be assured'; \"I am sure\" matches 'be assured'; Ast (15d under no sense)"
+  },
+  {
+   "g": [
+    "15e1.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    463,
+    464
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "inf-indirect: \"you know\" after οἴει"
+  },
+  {
+   "g": [
+    "15e1.7"
+   ],
+   "verdict": "fix",
+   "lit": [
+    471
+   ],
+   "loose": [],
+   "sup": [
+    469,
+    470
+   ],
+   "why": "μή stands for τὸ μὴ ὅσιον 'what is not holy'; the article τό is written once, and Fowler repeats \"what is\" (sc. τό).",
+   "sure": true,
+   "reason": "unit-one-word: \"what is\" goes to τό ὅσιον beside it; the repeat is Supplied (neg-ou-me \"not\")"
+  },
+  {
+   "g": [
+    "15e2.4",
+    "15e2.5",
+    "15e2.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    482,
+    483
+   ],
+   "sup": [],
+   "why": "ὅ τι αὐτὸ ἡγῇ 'what you consider it to be'; Fowler shortens the clause to \"your thought\".",
+   "sure": true,
+   "reason": "cl-indirect-question: the clause shortened to a noun phrase is Fowler's recasting"
+  },
+  {
+   "g": [
+    "15e3.0",
+    "15e3.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    484,
+    485,
+    486
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "εἰς αὖθις 'for another time', 'hereafter'; Fowler writes \"Some other time\".",
+   "sure": true,
+   "reason": "Ast εἰσαῦθις I.A 'in aliud tempus' (15e under no sense); Middle Liddell αὖθις II.2 'hereafter'"
+  },
+  {
+   "g": [
+    "15e4.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    500,
+    501
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "inf-complementary: \"to go\" after ὥρα"
+  },
+  {
+   "g": [
+    "15e5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    505
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "cl-relative: exclamatory οἷα \"what\""
+  },
+  {
+   "g": [
+    "15e5.7"
+   ],
+   "verdict": "fix",
+   "lit": [
+    512
+   ],
+   "loose": [
+    513,
+    515,
+    516
+   ],
+   "sup": [],
+   "why": "καταβαλών 'having cast (me) down'; Fowler makes it a second verb, \"and leave me cast down\", with the participle turned passive.",
+   "sure": false,
+   "reason": "ptc-circumstantial: \"and\" for a separate finite verb (Smyth 2054a); verb-voice: active made passive is Loose"
+  },
+  {
+   "g": [
+    "15e6.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    524,
+    525,
+    526
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "ptc-with-particle: ὡς + participle; \"that I should learn\" spells out the expectation"
+  },
+  {
+   "g": [
+    "15e7.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    535
+   ],
+   "loose": [],
+   "sup": [
+    533,
+    534
+   ],
+   "why": "μή stands for τὰ μὴ ὅσια 'what is not holy'; the article τά is written once, and Fowler repeats \"what is\" (sc. τά).",
+   "sure": true,
+   "reason": "unit-one-word: \"what is\" goes to τὰ ὅσια beside it; the repeat is Supplied (neg-ou-me \"not\")"
+  },
+  {
+   "g": [
+    "15e7.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    541
+   ],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "prep-phrase: πρὸς Μέλητον made the possessive \"Meletus's\" is outside the preposition's listed senses"
+  },
+  {
+   "g": [
+    "15e7.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    543,
+    544
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "ptc-circumstantial: \"by showing\" (Smyth 2063)"
+  },
+  {
+   "g": [
+    "16a1.4"
+   ],
+   "verdict": "fix",
+   "lit": [
+    552
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "Middle Liddell παρά A.II.2 'τὸ παρ' ἐμοῦ ἀδίκημα done by me', A.II.4 with passive verbs; Ast I 'a, per' (16a under no sense)"
+  },
+  {
+   "g": [
+    "16a1.8"
+   ],
+   "verdict": "fix",
+   "lit": [
+    547,
+    548,
+    549,
+    550
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "Ast γίγνομαι I 'fio' (16a under no sense); Middle Liddell I.2 'to be produced'; verb-tense: perfect \"have\""
+  },
+  {
+   "g": [
+    "16a2.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    565
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "sure": true,
+   "reason": "neg-ou-me: οὐδέ 'and not' gives \"and\"; the negative is carried by \"no longer\""
+  }
+ ]
+}

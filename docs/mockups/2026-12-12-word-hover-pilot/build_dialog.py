@@ -51,7 +51,10 @@ def V7(cut):
 
 
 def WORK(cut):
-    return {f"{n} v7": f"out7-{cut}-claude-{m}.json" for n, m in (("Fable", "fable-5-2"), ("Opus", "opus-5-5"), ("Sonnet", "sonnet-5-5"))}
+    """The judged Fable run as the base once it exists, then the three raw runs."""
+    j = HERE / f"out7j-{cut}-claude-fable-5-2.json"
+    return ({"Fable v7 + judge": j.name} if j.exists() else {}) | \
+        {f"{n} v7": f"out7-{cut}-claude-{m}.json" for n, m in (("Fable", "fable-5-2"), ("Opus", "opus-5-5"), ("Sonnet", "sonnet-5-5"))}
 
 
 def build(cut, files=None, all_dots=False):

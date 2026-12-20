@@ -1,0 +1,1630 @@
+{
+ "verdicts": [
+  {
+   "g": [
+    "12e5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    0
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "Τοῦτο 'this' agrees with τὸ μέρος 'this part'; Fowler makes \"This\" the subject of \"is my opinion\".",
+   "reason": "pron-dem-alone: demonstrative → \"this\" (Smyth 1178)",
+   "sure": true
+  },
+  {
+   "g": [
+    "12e5.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    3
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἔμοιγε 'to me at least': the dative with δοκεῖ becomes \"my\", and γε is left unsaid.",
+   "reason": "case-dat-to: μοι with δοκεῖ becomes the English person (\"I\"); \"my\" with \"opinion\" is the same turn",
+   "sure": false
+  },
+  {
+   "g": [
+    "12e5.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    2,
+    4
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "δοκεῖ 'it seems' is given as verb and noun, \"is … opinion\".",
+   "reason": "Middle Liddell δοκέω I.2 'to have or form an opinion', II.4 δοκεῖ μοι 'methinks'; Ast I 'puto, arbitror'",
+   "sure": true
+  },
+  {
+   "g": [
+    "12e6.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    6
+   ],
+   "loose": [
+    21
+   ],
+   "sup": [],
+   "why": "εἶναι 'to be' after δοκεῖ gives \"that\"; Fowler writes \"constitutes\" for 'is'.",
+   "reason": "inf-indirect: \"that\" goes to the infinitive; Middle Liddell εἰμί and Ast I 'sum' give no 'constitute' (Ast X.B 'constare' is with ἐκ only)",
+   "sure": true
+  },
+  {
+   "g": [
+    "12e6.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "περί with the accusative 'concerned with' is rendered \"has to do with\".",
+   "reason": "Ast περί III.G 'to deal with something', III.I 'to pertain or relate to something' (with the accusative)",
+   "sure": true
+  },
+  {
+   "g": [
+    "12e7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    36,
+    37,
+    38,
+    39
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "περί with the accusative 'concerned with' is rendered \"has to do with\".",
+   "reason": "Ast περί III.G 'to deal with something', III.I 'to pertain or relate to something' (with the accusative)",
+   "sure": true
+  },
+  {
+   "g": [
+    "12e7.7",
+    "12e8.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    27,
+    29
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-the: article and noun one unit (Smyth 1118)",
+   "sure": true
+  },
+  {
+   "g": [
+    "12e7.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    28
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adjective in attributive position takes its own English (Smyth 1154)",
+   "sure": true
+  },
+  {
+   "g": [
+    "12e7.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    26,
+    33
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "εἶναι 'to be' still depends on δοκεῖ: \"that … is\".",
+   "reason": "inf-indirect: \"that\" and the finite verb go to the infinitive (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "12e9.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    45,
+    46
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "φαίνῃ 'you appear' (to me) is turned round into \"think you\".",
+   "reason": "case-dat-to: φαίνῃ μοι as δοκεῖ μοι, \"I think\"; \"you\" is the person ending (verb-person-ending)",
+   "sure": true
+  },
+  {
+   "g": [
+    "12e9.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    47
+   ],
+   "sup": [],
+   "why": "λέγειν 'to speak'; Fowler writes \"are\" with \"correct\" for 'to speak well'.",
+   "reason": "idiom-unit καλῶς λέγειν; Ast λέγω I 'dico, loquor … significo' gives no 'be'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a1.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    54
+   ],
+   "loose": [],
+   "sup": [
+    55
+   ],
+   "why": "σμικροῦ 'a small (thing)' has no noun; Fowler adds \"point\".",
+   "reason": "adj-subst-noart: a specific noun from context is Supplied and goes to the adjective",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a1.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    53
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τινος 'a certain' is rendered \"one\".",
+   "reason": "pron-indef: τις → \"a, a certain\"; \"one\" is the same",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a1.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    60
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἐνδεής 'lacking, in want of' is an adjective; Fowler gives the verb \"want\".",
+   "reason": "ἐνδεής 'in want of' is rendered by the verb of the same sense; all runs agree on \"want\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a1.5",
+    "13a1.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    72
+   ],
+   "loose": [
+    71
+   ],
+   "sup": [],
+   "why": "τὴν θεραπείαν 'the care' is the object of συνίημι, set ahead of its clause; Fowler moves it into the question with \"by\".",
+   "reason": "unit-supplied: \"by\" serves Fowler's recast of the proleptic object; θεραπεία 'care, tendance' (LSJ III cites 13a)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a2.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    69,
+    70
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὀνομάζεις 'you name', here 'you mean' (Ast: indico vel significo).",
+   "reason": "Ast ὀνομάζω I 'nomino … etiam indico vel significo': \"mean\" is in range",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a3.0",
+    "13a3.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    82
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "αἱ θεραπεῖαι 'the kinds of care' stands in the οἷαίπερ clause; Fowler has \"attention\" once, in the main clause.",
+   "reason": "unit-one-word: Fowler gives \"attention\" once for the θεραπεία of both clauses",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a3.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    89
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast περί III.C (with acc.) 'toward (erga)', III.E 'equivalent to a genitive'; case-gen-of 'towards' (objective)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a3.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    87
+   ],
+   "loose": [
+    88
+   ],
+   "sup": [],
+   "why": "εἰσιν 'are'; Fowler writes \"is paid\".",
+   "reason": "εἰσιν \"is\" is the copula; \"paid\" is Fowler's added verb",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a3.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    78,
+    79,
+    80,
+    81
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τοιαύτην 'of such a kind' (sc. θεραπείαν) answers οἷαίπερ: \"the same kind of\".",
+   "reason": "cl-comparison τοιαύτην … οἷαίπερ 'such … as'; Middle Liddell τοιοῦτος 1 'such as this, antecedent to οἷος', Ast I 'talis, huiusmodi'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a3.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    83
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast περί III.C (with acc.) 'toward (erga)', III.E 'equivalent to a genitive'; case-gen-of 'towards' (objective)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a4.0",
+    "13a4.1",
+    "13a4.2"
+   ],
+   "verdict": "fix",
+   "lit": [
+    92,
+    93
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "λέγομεν 'we say' breaks off and is begun again with οἷόν φαμεν; Fowler gives \"We say\" once, and it goes to the first verb. γάρ που 'for, I suppose' is left unsaid.",
+   "reason": "pron-subject, unit-one-word (change 12): one English for a repeated verb goes to the first",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a4.4"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [],
+   "sup": [
+    96
+   ],
+   "why": "φαμεν 'we say' repeats λέγομεν, which takes \"We say\"; the statement after it has no ὅτι, and Fowler supplies \"that\".",
+   "reason": "unit-one-word (change 12); unit-supplied: \"that\" has no Greek word",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    101,
+    102,
+    103
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: \"to\" goes with the infinitive (Smyth 1989)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a7.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    117
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "γάρ in a question that draws a conclusion, 'then' (Smyth 2805).",
+   "reason": "γάρ in questions 'may frequently be translated by … then' (Smyth 2805)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a7.5"
+   ],
+   "verdict": "fix",
+   "lit": [
+    123
+   ],
+   "loose": [],
+   "sup": [
+    119,
+    120,
+    121,
+    122
+   ],
+   "why": "θεραπεία 'care, tendance' is rendered \"attending\"; \"the art of\" comes from ἡ ἱππική (sc. τέχνη), and \"is\" is supplied (sc. ἐστί).",
+   "reason": "unit-supplied; LSJ θεραπεία III cites Euthphr. 13a 'care, tendance', Ast I 'ministerium, curatio'; no sense gives 'art'",
+   "sure": false
+  },
+  {
+   "g": [
+    "13a9.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    132,
+    133,
+    134
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: \"to\" goes with the infinitive (Smyth 1989)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a11.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    142
+   ],
+   "loose": [],
+   "sup": [
+    140,
+    141
+   ],
+   "why": "οὕτω 'so' stands alone as an answer (sc. ἔχει); Fowler adds \"That is\".",
+   "reason": "unit-supplied: an answer word with its verb understood, sc. ἔχει",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a12.0",
+    "13a12.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    144,
+    145,
+    146
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἡ κυνηγετική (sc. τέχνη) 'the art of hunting'.",
+   "reason": "Ast κυνηγετικός I 'venandi peritus; fem. ars venandi' (cites 13a); Middle Liddell 'of or for hunting'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a12.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    143
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "γάρ in a question that draws a conclusion, 'then' (Smyth 2805).",
+   "reason": "γάρ in questions 'may frequently be translated by … then' (Smyth 2805)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13a12.5"
+   ],
+   "verdict": "fix",
+   "lit": [
+    151
+   ],
+   "loose": [],
+   "sup": [
+    147,
+    148,
+    149,
+    150
+   ],
+   "why": "θεραπεία 'care, tendance' is rendered \"attending\"; \"the art of\" comes from ἡ κυνηγετική (sc. τέχνη), and \"is\" is supplied (sc. ἐστί).",
+   "reason": "unit-supplied; LSJ θεραπεία III cites Euthphr. 13a 'care, tendance', Ast I 'ministerium, curatio'; no sense gives 'art'",
+   "sure": false
+  },
+  {
+   "g": [
+    "13b2.0",
+    "13b2.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    156,
+    157,
+    158
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἡ βοηλατική (sc. τέχνη) 'the art of driving oxen'.",
+   "reason": "Middle Liddell βοηλατικός: ἡ βοηλατική (sc. τέχνη) 'the herdsman's art'; Ast I 'ars boum tractandorum' (cites 13b)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b2.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    163,
+    164
+   ],
+   "loose": [],
+   "sup": [
+    159,
+    160,
+    161,
+    162
+   ],
+   "why": "βοῶν 'of oxen' depends on θεραπεία understood from the line before; Fowler supplies \"is that of attending\".",
+   "reason": "unit-supplied: the governing noun is understood from the line before, sc. θεραπεία",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b4.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    175,
+    176,
+    177
+   ],
+   "loose": [],
+   "sup": [
+    170,
+    171,
+    172,
+    173,
+    174
+   ],
+   "why": "θεῶν 'of gods' depends on θεραπεία understood from above; Fowler supplies \"is the art of attending\".",
+   "reason": "unit-supplied: the governing noun is understood from above, sc. θεραπεία",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b5.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    179
+   ],
+   "sup": [],
+   "why": "οὕτω 'so, in this way'; Fowler writes the pronoun \"that\".",
+   "reason": "Middle Liddell οὕτως I 'in this way, so, thus'; Ast I 'ita, sic': no sense gives the pronoun \"that\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b7.0"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    185
+   ],
+   "sup": [],
+   "why": "οὐκοῦν 'then' leads on to the next question; Fowler writes \"Now\".",
+   "reason": "prt-question 'then / not … then'; Middle Liddell οὐκοῦν 1–2 'therefore, then', Ast 'nonne, ergo': no sense gives 'now'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b7.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    186,
+    191
+   ],
+   "loose": [
+    189,
+    190
+   ],
+   "sup": [],
+   "why": "διαπράττεται 'brings about, accomplishes'; Fowler adds \"aim to\".",
+   "reason": "Middle Liddell διαπράσσω II 'bring about, accomplish'; Ast II.A (cites 13b) 'facio, perago'; no sense gives 'aim'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b8.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    198
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit οἷον τοιόνδε 'such as this': οἷον → \"like\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b8.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    197,
+    199
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τοιόνδε 'a thing such as this', looking forward.",
+   "reason": "pron-dem-alone: τοιόνδε 'such as this', with \"something\" as the generic noun (adj-subst-noart)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b8.8",
+    "13b8.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    207,
+    208,
+    209
+   ],
+   "loose": [
+    210,
+    211,
+    212,
+    213,
+    214
+   ],
+   "sup": [],
+   "why": "τοῦ θεραπευομένου 'of the one who is cared for'; Fowler writes \"to\" for the genitive and turns the participle into \"to whom it is given\".",
+   "reason": "verb-voice / ptc-substantive: the passive participle recast as \"to whom it is given\" is Loose; \"the one\" is the generic noun",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b9.7",
+    "13b9.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    224,
+    225,
+    226
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἡ ἱππική (sc. τέχνη) 'the art of horsemanship'.",
+   "reason": "Middle Liddell ἱππικός I.2 'of horsemen'; Ast I fem. 'res equestris' (cites 13b)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b9.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    220,
+    221,
+    222
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial \"when\" + passive \"attended to\" (Smyth 2060)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b10.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    230
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "γίγνονται 'become', which serves as the passive of ποιέω: \"made\".",
+   "reason": "Ast γίγνομαι I 'fio' (the passive of facio); Middle Liddell I.2 'to be produced'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b10.6"
+   ],
+   "verdict": "fix",
+   "lit": [
+    235
+   ],
+   "loose": [],
+   "sup": [
+    236
+   ],
+   "why": "δοκοῦσι 'they seem' (to you) is turned round into \"think\"; \"so\" stands for the statement before, which the Greek leaves understood.",
+   "reason": "case-dat-to: δοκεῖ μοι \"I think\"; unit-supplied: \"so\" stands for a clause the Greek leaves understood",
+   "sure": false
+  },
+  {
+   "g": [
+    "13b12.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    237,
+    238,
+    239
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἔμοιγε 'to me at least' (sc. δοκοῦσι), a full answer in one word.",
+   "reason": "idiom-answer: \"I do / I\" (ἔγωγε) Literal; \"Yes\" for an emphatic pronoun (Smyth 2680)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b13.1",
+    "13b13.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    241
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-no-english: generic article unrendered",
+   "sure": true
+  },
+  {
+   "g": [
+    "13b13.6",
+    "13b13.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    245,
+    246,
+    247
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἡ κυνηγετική (sc. τέχνη) 'the art of hunting'.",
+   "reason": "Ast κυνηγετικός I 'venandi peritus; fem. ars venandi'; Middle Liddell 'of or for hunting'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c1.2",
+    "13c1.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    251,
+    252
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἡ βοηλατική (sc. τέχνη) 'the art of driving oxen'.",
+   "reason": "Middle Liddell βοηλατικός 'the herdsman's art'; Ast I 'ad bubulcum pertinens'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c2.2",
+    "13c2.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    273,
+    274,
+    275,
+    276,
+    277,
+    278
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-ptcp: \"that which is cared for\" (Smyth 1124); \"of\" for the genitive",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c2.4",
+    "13c2.5"
+   ],
+   "verdict": "fix",
+   "lit": [
+    264,
+    266
+   ],
+   "loose": [
+    265
+   ],
+   "sup": [],
+   "why": "τὴν θεραπείαν is one word; Fowler gives it two, \"care and attention\", and \"and\" only joins them.",
+   "reason": "Middle Liddell θεραπεία I 'service', II 'care'; Ast I 'ministerium, curatio': both nouns in range, the joining \"and\" is Fowler's",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c2.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    267
+   ],
+   "loose": [
+    269
+   ],
+   "sup": [
+    268
+   ],
+   "why": "εἶναι 'to be' with ἐπί 'is for'; Fowler writes \"are … meant\" and adds \"ever\".",
+   "reason": "εἶναι \"are\"; \"meant\" is Fowler's verb and \"ever\" his addition, with a note",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c3.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    284
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "neg-ou-me: οὐκ → \"not\"; \"No\" sits in the oath phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    282,
+    283
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: \"I do / I\" (ἔγωγε) Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c6.5"
+   ],
+   "verdict": "fix",
+   "lit": [
+    299
+   ],
+   "loose": [],
+   "sup": [
+    296,
+    297,
+    298
+   ],
+   "why": "θεραπεία 'care, tendance' is rendered \"attending\"; \"the art of\" is carried over from the arts named above (sc. τέχνη).",
+   "reason": "unit-supplied; LSJ θεραπεία III cites Euthphr. 13a 'care, tendance', Ast I 'ministerium, curatio'; no sense gives 'art'",
+   "sure": false
+  },
+  {
+   "g": [
+    "13c6.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    293,
+    294,
+    295
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial: \"since\" (cause) + the participle's subject \"it\" (Smyth 2064)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c8.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    316
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: the optative takes the verb, ἄν the modal",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c8.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    315
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: ἄν takes \"would\" (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c8.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    321
+   ],
+   "loose": [],
+   "sup": [
+    325
+   ],
+   "why": "τι 'something' with ὅσιον; Fowler writes \"a\" and adds the noun \"act\".",
+   "reason": "pron-indef \"a\"; adj-subst-noart: a specific noun (\"act\") is Supplied with a note",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c8.5"
+   ],
+   "verdict": "fix",
+   "lit": [
+    322,
+    324
+   ],
+   "loose": [
+    323
+   ],
+   "sup": [],
+   "why": "ὅσιον is one word; Fowler gives it two, \"holy or pious\", and \"or\" only joins them.",
+   "reason": "Ast ὅσιος I 'sacer … sanctus, pius'; Middle Liddell II 'pious': both adjectives in range, the joining \"or\" is Fowler's",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c10.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    337
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "neg-ou-me: οὐκ → \"not\"; \"No\" sits in the oath phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c11.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    344
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-dem-alone: τοῦτο → \"that\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c11.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    348
+   ],
+   "loose": [
+    345,
+    346
+   ],
+   "sup": [],
+   "why": "λέγειν 'that you mean'; Fowler recasts σε τοῦτο λέγειν 'that you mean this' as \"that is what you meant\".",
+   "reason": "inf-indirect: the infinitive takes the finite verb; \"is what\" is Fowler's cleft recast",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c12.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit πολλοῦ καὶ δέω: the phrase carries \"Far from it\" (Smyth 1399)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13c12.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit πολλοῦ καὶ δέω: the phrase carries \"Far from it\" (Smyth 1399)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d1.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    356,
+    357
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending: \"you\" from the ending; Ast λέγω I 'significo'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d1.3",
+    "13d1.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    359
+   ],
+   "loose": [
+    358
+   ],
+   "sup": [],
+   "why": "τὴν θεραπείαν is the object of λέγοις, 'what you called the care'; Fowler writes \"by attention\".",
+   "reason": "unit-supplied: \"by\" serves Fowler's \"mean … by\" recast; θεραπεία 'care, tendance'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d1.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    364,
+    365,
+    366,
+    368
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial: \"because\" (cause), with subject and do-support (Smyth 2064)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    371,
+    372,
+    373
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τοιαύτην 'such' (sc. θεραπείαν), 'a care of that kind'.",
+   "reason": "Ast τοιοῦτος I 'talis, huiusmodi'; \"anything\" is the generic word (adj-subst-noart)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d2.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    370
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: finite verb with no \"that\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d3.7"
+   ],
+   "verdict": "fix",
+   "lit": [
+    378
+   ],
+   "loose": [
+    379,
+    381
+   ],
+   "sup": [],
+   "why": "τοιαύτην 'such' (sc. θεραπείαν) is the object of λέγω; \"that\" renders it, and Fowler recasts the clause as \"that is … what\".",
+   "reason": "Ast τοιοῦτος I 'talis, huiusmodi; hic': \"that\" is in range; the cleft \"is … what\" is Fowler's",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d4.2"
+   ],
+   "verdict": "fix",
+   "lit": [
+    385
+   ],
+   "loose": [
+    386,
+    387
+   ],
+   "sup": [],
+   "why": "τίς 'what'; Fowler writes \"what kind of\".",
+   "reason": "Middle Liddell τίς I 'who? which? what?', Ast I 'quis': no sense gives 'what kind of'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d4.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    392
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: the optative takes the verb; ἄν has the note",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d4.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the optative εἴη, 'would be' (Smyth 1824); Fowler writes plain \"is\".",
+   "reason": "an-potential: ἄν with no English gets a note (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    394,
+    395,
+    397
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἥνπερ 'the very one which' has its antecedent left out (sc. θεραπείαν); Fowler writes \"The kind … that\".",
+   "reason": "cl-relative: the antecedent the Greek leaves out goes with the relative (Smyth 2509)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d6.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    399,
+    400
+   ],
+   "sup": [],
+   "why": "θεραπεύουσιν 'attend, serve' takes ἥνπερ as an inner object, 'the service they serve'; Fowler writes \"pay to\".",
+   "reason": "LSJ θεραπεύω II cites 13d 'serve, wait upon a master'; \"pay … to\" is Fowler's turn with \"attention\" carried over",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d7.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the optative εἴη, 'it would be' (Smyth 1824); Fowler writes plain \"is\".",
+   "reason": "an-potential: ἄν with no English gets a note (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d7.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit ὡς ἔοικεν: the phrase carries \"you mean\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d7.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    405,
+    406
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending: \"It\" from the ending, \"is\" for εἴη",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d9.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    418,
+    419
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἔχω with an infinitive, 'be able': \"can you\".",
+   "reason": "Ast ἔχω II 'with the infinitive … possum vel scio': \"can\" is in range",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d9.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the optative ἔχοις, 'would you be able' (Smyth 1824); Fowler writes plain \"can\".",
+   "reason": "an-potential: ἄν with no English gets a note; \"can\" belongs to ἔχω (Ast II 'possum')",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d9.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    417
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast οὖν II 'Iam (nun vel so)': \"Now\" is in range",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d9.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    420
+   ],
+   "loose": [],
+   "sup": [
+    421
+   ],
+   "why": "εἰπεῖν 'to say' has no object pronoun; Fowler adds \"me\".",
+   "reason": "pron-oblique: an object pronoun with no Greek word is Supplied",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d9.4",
+    "13d9.6"
+   ],
+   "verdict": "fix",
+   "lit": [
+    424,
+    426,
+    427
+   ],
+   "loose": [],
+   "sup": [
+    425
+   ],
+   "why": "ἡ ὑπηρετική 'the serving (art)': \"that serves\" renders the adjective, and \"art\" is supplied, sc. τέχνη.",
+   "reason": "adj-subst-noart: a specific noun from context is Supplied; Ast ὑπηρετικός I 'ministrans, serviens', fem. 'ministerium', gives no 'ars'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d9.5"
+   ],
+   "verdict": "fix",
+   "lit": [
+    429
+   ],
+   "loose": [
+    428
+   ],
+   "sup": [],
+   "why": "ἰατροῖς 'for physicians' has no article and is generic; Fowler writes the singular \"the physician\".",
+   "reason": "art-the-no-greek: \"the\" is Loose where the Greek noun is indefinite or generic (Smyth 1126)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d10.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    432
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἀπεργασίαν 'the producing' is a noun; Fowler gives the verb \"produce\".",
+   "reason": "LSJ ἀπεργασία II cites Euthphr. 13d 'causing, producing'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d10.3",
+    "13d10.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    430
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὖσα ὑπηρετική 'being of service'; Fowler writes the one verb \"serves\".",
+   "reason": "Ast ὑπηρετικός I 'ministrans, serviens': \"serves\" gives the sense of being of service",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d10.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    436
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "\"Is it\" stands in the free list with its note",
+   "sure": true
+  },
+  {
+   "g": [
+    "13d11.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "οἴει 'do you think' is left unsaid; Fowler asks \"Is it not health?\" outright.",
+   "reason": "οἴει has no English; Fowler asks the question outright, and \"Is it\" is in the free list",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e1.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-combination τί δέ: the phrase carries \"Well then\" (Smyth 2836)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e1.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-combination τί δέ: the phrase carries \"Well then\" (Smyth 2836)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e1.2",
+    "13e1.4"
+   ],
+   "verdict": "fix",
+   "lit": [
+    444,
+    446,
+    447
+   ],
+   "loose": [],
+   "sup": [
+    445
+   ],
+   "why": "ἡ ὑπηρετική 'the serving (art)': \"that serves\" renders the adjective, and \"art\" is supplied, sc. τέχνη.",
+   "reason": "adj-subst-noart: a specific noun from context is Supplied; Ast ὑπηρετικός I 'ministrans, serviens', fem. 'ministerium', gives no 'ars'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e1.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    440
+   ],
+   "loose": [
+    441,
+    442,
+    443
+   ],
+   "sup": [],
+   "why": "τίνος 'of what'; Fowler recasts the question with \"is it which\".",
+   "reason": "pron-interrog: τίνος → \"what\"; \"is it which\" is Fowler's recast",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    451
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἀπεργασίαν 'the producing' is a noun; Fowler gives the verb \"produce\".",
+   "reason": "LSJ ἀπεργασία II cites Euthphr. 13d 'causing, producing'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e2.1",
+    "13e2.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    449
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὑπηρετική ἐστιν 'is of service'; Fowler writes the one verb \"serves\".",
+   "reason": "Ast ὑπηρετικός I 'ministrans, serviens': \"serves\" gives the sense of being of service",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e4.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    462
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase: εἰς → \"to\"; the phrase holds the Supplied \"serves … build\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e6.3"
+   ],
+   "verdict": "fix",
+   "lit": [
+    470
+   ],
+   "loose": [
+    471
+   ],
+   "sup": [],
+   "why": "ἄριστε 'best (of men)' is a polite address; Fowler writes \"my friend\".",
+   "reason": "voc-o: \"my\" Literal; Middle Liddell ἄριστος I 'best, noblest', Ast I 'optimus': no sense gives 'friend'",
+   "sure": false
+  },
+  {
+   "g": [
+    "13e6.4",
+    "13e6.7"
+   ],
+   "verdict": "fix",
+   "lit": [
+    474,
+    476,
+    477
+   ],
+   "loose": [],
+   "sup": [
+    475
+   ],
+   "why": "ἡ ὑπηρετική 'the serving (art)': \"which serves\" renders the adjective, and \"art\" is supplied, sc. τέχνη.",
+   "reason": "adj-subst-noart: a specific noun from context is Supplied; Ast ὑπηρετικός I 'ministrans, serviens', fem. 'ministerium', gives no 'ars'",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e7.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    482
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἀπεργασίαν 'the producing' is a noun; Fowler gives the verb \"accomplish\".",
+   "reason": "Middle Liddell ἀπεργασία I 'a finishing off, completing'; Ast I 'confectio': \"accomplish\" is in range",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e7.2",
+    "13e7.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    480
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὑπηρετικὴ … εἴη 'be of service'; Fowler writes the one verb \"serve\".",
+   "reason": "Ast ὑπηρετικός I 'ministrans, serviens': \"serve\" gives the sense of being of service",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    473
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: ἄν takes \"would\" (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e7.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    486
+   ],
+   "loose": [],
+   "sup": [
+    484,
+    485
+   ],
+   "why": "δῆλον 'clear' stands without a verb (sc. ἐστί); Fowler adds \"it is\".",
+   "reason": "unit-supplied: δῆλον with ἐστί understood; \"it is\" Supplied with sc. note",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e8.2",
+    "13e8.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508
+   ],
+   "loose": [
+    500
+   ],
+   "sup": [],
+   "why": "τὰ θεῖα 'divine matters' is the object of εἰδέναι; Fowler adds \"about\".",
+   "reason": "art-subst-adj; Middle Liddell θεῖος 1 'of or from the gods', II.2 τὰ θεῖα 'divine things, the acts and attributes of the gods'",
+   "sure": false
+  },
+  {
+   "g": [
+    "13e8.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    493,
+    494
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-subject: a pronoun subject for an infinitive is Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e8.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    496,
+    497,
+    498,
+    499
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἀνθρώπων 'of men' with the superlative: \"than any other man\" (Smyth 1434).",
+   "reason": "case-gen-comp: \"better than anybody\" (superlative + ἀνθρώπων) Literal (Smyth 1434)",
+   "sure": true
+  }
+ ]
+}

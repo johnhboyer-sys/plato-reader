@@ -1,0 +1,1437 @@
+{
+ "verdicts": [
+  {
+   "g": [
+    "13e9.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    5
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: \"what\" and \"is\" are the phrase's; ἀληθῆ 'true' (Smyth 2680).",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e10.2"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "sup": [],
+   "why": "πρός with the genitive in an oath, 'by'; the translator writes \"in the name of\".",
+   "reason": "prep-phrase; LSJ πρός A.I.4 'in adjuration, oaths, before, by', Lat. per: \"in the name of\" is not listed.",
+   "sure": false
+  },
+  {
+   "g": [
+    "13e10.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    12
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase: the genitive noun takes its own English; \"of\" belongs to \"in the name of\".",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e11.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    24,
+    25
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial: L by pillaging, \"by using\" (Smyth 2060).",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e12.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    31
+   ],
+   "loose": [],
+   "sup": [
+    29,
+    30
+   ],
+   "why": "The answer leaves the verb understood, sc. ἀπεργάζονται from the question; the translator writes \"They accomplish\".",
+   "reason": "idiom-answer ruling: words carried over from the question are Supplied with an sc. note.",
+   "sure": true
+  },
+  {
+   "g": [
+    "13e12.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    32
+   ],
+   "loose": [],
+   "sup": [
+    33
+   ],
+   "why": "καλά 'fine things' has no noun; the translator adds \"results\" from ἔργον in the question.",
+   "reason": "adj-subst-noart: S a specific noun from context (\"results\" from ἔργον).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a1.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    36,
+    37
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'also': the generals too; the translator writes \"and so\".",
+   "reason": "prt-combination; Smyth 2814 gives καὶ γὰρ ἐγώ \"And so shall I\".",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a1.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    35
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "γάρ in a reply assents and gives the ground, 'yes, for'; the translator writes \"Yes\".",
+   "reason": "Smyth 2806: γάρ in answers marks assent, \"Yes\".",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a1.2",
+    "14a1.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    39
+   ],
+   "loose": [],
+   "sup": [
+    38
+   ],
+   "why": "The Greek has no verb, sc. πολλὰ καὶ καλὰ ἀπεργάζονται; \"do\" stands for it. The generic article is unrendered.",
+   "reason": "idiom-answer / unit-supplied: verb left understood, sc. note; generic article unrendered (art-no-english).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a2.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    45
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: L could (Smyth 1824).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a3.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "unit-phrase-word: \"Is that the case\" is the phrase's; ἤ has no English of its own.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a4.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: \"Of course\" is the phrase's English (πῶς δ' οὔ).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a4.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: \"Of course\" is the phrase's English (πῶς δ' οὔ).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a4.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: \"Of course\" is the phrase's English (πῶς δ' οὔ).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a5.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    73
+   ],
+   "loose": [],
+   "sup": [
+    72
+   ],
+   "why": "The clause leaves the verb understood, sc. ἀπεργάζονται from above; the translator writes \"accomplish\".",
+   "reason": "unit-supplied: a word the Greek leaves understood is Supplied, with sc.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a5.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    74
+   ],
+   "loose": [],
+   "sup": [
+    75
+   ],
+   "why": "καλά 'fine things' has no noun; the translator adds \"results\".",
+   "reason": "adj-subst-noart: S a specific noun from context (\"results\").",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a8.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: πάνυ γε \"Certainly\" is phrase-level.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a9.0"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    91,
+    92
+   ],
+   "sup": [],
+   "why": "τί with the genitive, 'what of'; the translator writes \"how about\".",
+   "reason": "pron-interrog; Middle Liddell τίς I.3 'what? why?', c. gen. 'what have I to do with', τί δέ quid vero: \"how about\" is not listed.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a9.3",
+    "14a9.4"
+   ],
+   "verdict": "fix",
+   "lit": [
+    93,
+    94
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-the; \"about\" moves to τί, where \"how about\" renders τί with the genitive.",
+   "sure": false
+  },
+  {
+   "g": [
+    "14a9.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    95
+   ],
+   "loose": [],
+   "sup": [
+    96
+   ],
+   "why": "καλῶν 'fine things' has no noun; the translator adds \"results\".",
+   "reason": "adj-subst-noart: S a specific noun from context (\"results\").",
+   "sure": true
+  },
+  {
+   "g": [
+    "14a11.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    111,
+    112
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit ὀλίγον πρότερον; LSJ ὀλίγος III adv. 'a little' (ὀλ. τι πρότερον), Ast I brevis, II paulo: \"a while\" is a short time, near the edge.",
+   "sure": false
+  },
+  {
+   "g": [
+    "14b1.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    119
+   ],
+   "sup": [],
+   "why": "πλείονος 'greater, more' is a comparative; πλείονος ἔργου ἐστίν 'it is a matter of more work' becomes \"it is a long task\".",
+   "reason": "LSJ πλείων I 'more, larger', of time 'longer': the positive \"long\" for the comparative is the translator's.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b1.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    118,
+    120
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "noun-a: \"a\" goes to the noun; \"task\" within ἔργον's range.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b1.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    116,
+    117
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-subject: the English pronoun goes to the finite verb.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b1.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    121,
+    122
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: L to speak.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b2.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    141,
+    142,
+    143
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adj-subst-noart / verb-voice: \"what is gratifying\" for the substantive participle.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    137,
+    138
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: L to speak.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b3.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    140
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: \"to\" is shared with λέγειν.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b3.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    147,
+    148
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial: the conjunction (\"in\") goes to the participle (Smyth 2060).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b4.7"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    157,
+    158,
+    159,
+    163
+   ],
+   "sup": [],
+   "why": "σῴζει 'saves, preserves'; the translator makes verb and noun of it, \"bring salvation to\", and repeats \"to\" before the second object.",
+   "reason": "LSJ σῴζω 1–2 'save, keep, preserve': \"bring salvation to\" is not listed; same call as ἐμεμαθήκη \"obtained the instruction\".",
+   "sure": false
+  },
+  {
+   "g": [
+    "14b4.10",
+    "14b5.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    161
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-no-english; LSJ οἶκος 'household, family'; \"to\" stays with σῴζει.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b5.3",
+    "14b5.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τὰ κοινά 'the common interests'; the translator gives only \"states\" for τὰ κοινὰ τῶν πόλεων.",
+   "reason": "unit-phrase-word: τὰ κοινά has no English of its own; \"states\" is πόλεων; note covers it.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b5.10",
+    "14b6.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    168,
+    169,
+    170,
+    171
+   ],
+   "loose": [],
+   "sup": [
+    172,
+    173,
+    174
+   ],
+   "why": "τῶν κεχαρισμένων 'of the gratifying things'; the translator repeats \"to the gods\" from τοῖς θεοῖς above.",
+   "reason": "art-subst-ptcp / unit-supplied: \"to the gods\" repeats τοῖς θεοῖς, with a note.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b6.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    176
+   ],
+   "loose": [],
+   "sup": [
+    175
+   ],
+   "why": "The Greek leaves the verb understood, sc. ἐστί; the translator adds \"is\".",
+   "reason": "unit-supplied: verb left understood, sc. ἐστί.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b6.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    177,
+    178
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἅ 'which' carries the sentence on, and the translator writes \"and that\".",
+   "reason": "Smyth 2490: the relative has the force of a demonstrative with a connective, \"and that\".",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b8.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    192,
+    193
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast βραχύς I cites this passage, διὰ βραχυτέρων (brevius); LSJ 3 διὰ βραχέων 'in few words'.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b9.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    183,
+    189
+   ],
+   "loose": [
+    190
+   ],
+   "sup": [],
+   "why": "εἶπες 'you said, told'; with ἄν, 'you would have told'. The translator writes \"answered\".",
+   "reason": "LSJ εἶπον I 'speak, say', II 'name, tell of': \"answered\" is not listed; Loose.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b9.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    184
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-unreal: L would have / could have; \"might\" with \"have\" (Smyth 1784).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14b9.3",
+    "14b9.4"
+   ],
+   "verdict": "fix",
+   "lit": [
+    194,
+    195
+   ],
+   "loose": [
+    196
+   ],
+   "sup": [],
+   "why": "τὸ κεφάλαιον 'the chief or main point'; the translator writes \"the chief part\".",
+   "reason": "LSJ κεφάλαιος II.2 'the chief or main point, the sum': \"chief\" is listed, \"part\" is the translator's.",
+   "sure": false
+  },
+  {
+   "g": [
+    "14b9.6"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    198,
+    199
+   ],
+   "sup": [],
+   "why": "ἠρώτων 'I was asking'; the translator turns the verb into a noun, \"my question\".",
+   "reason": "inf-complementary precedent: a noun made from the verb is Loose (Lo speaker for λέγειν).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c1.0"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    208
+   ],
+   "sup": [],
+   "why": "πρόθυμος 'eager, willing'; with εἶ, 'you are eager', here \"you do … care\".",
+   "reason": "LSJ πρόθυμος I 'ready, willing, eager', Ast I cites this passage (promtus, studiosus): the verb \"care\" is the translator's.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c1.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    209,
+    210
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: L to speak.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c1.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    203,
+    204
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Smyth 2107: δῆλος εἶ, personal construction, Englished \"it is plain that\".",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c1.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    201,
+    202
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Smyth 2107: the personal construction rendered impersonally, \"it is\".",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c1.10"
+   ],
+   "verdict": "keep",
+   "lit": [
+    217,
+    218
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "LSJ ἐπί B.I 'upon', 'at or near': \"close upon\" is within it.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c2.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    223,
+    228
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὅ 'which' is the object of ἀπεκρίνω and carries the sentence on; the translator writes \"and … it\".",
+   "reason": "Smyth 2490: the relative with the force of a pronoun plus connective, \"and … it\".",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c2.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    230
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-unreal: ἄν takes the modal (Smyth 1784).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c3.3"
+   ],
+   "verdict": "fix",
+   "lit": [
+    229,
+    232
+   ],
+   "loose": [
+    233,
+    237,
+    238
+   ],
+   "sup": [],
+   "why": "ἐμεμαθήκη 'I had learned', with ἄν 'I should have learned'; the translator writes \"have obtained the instruction\".",
+   "reason": "Ast μανθάνω I.B cites this passage (disco; audio), LSJ I 'learn': \"obtained the instruction\" is not listed.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c3.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    244,
+    245,
+    246
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "νῦν δέ after an unreal condition, 'but as it is'.",
+   "reason": "LSJ νῦν I.3 'as it is, as the case now stands'.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c3.8",
+    "14c3.9"
+   ],
+   "verdict": "fix",
+   "lit": [
+    247
+   ],
+   "loose": [
+    248
+   ],
+   "sup": [],
+   "why": "The Greek text here has ἐρῶντα 'the lover'; Fowler translates another reading, ἐρωτῶντα 'the questioner'.",
+   "reason": "art-the: \"the\" renders τόν; \"questioner\" renders a word not in this text. No table entry for a variant reading.",
+   "sure": false
+  },
+  {
+   "g": [
+    "14c4.0",
+    "14c4.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    251,
+    252
+   ],
+   "loose": [
+    253
+   ],
+   "sup": [],
+   "why": "The Greek text here has ἐρωμένῳ 'the beloved'; Fowler translates another reading, ἐρωτωμένῳ 'the one questioned'.",
+   "reason": "art-subst-ptcp: \"the one\" renders the article and the substantive form; \"questioned\" renders a word not in this text. No table entry for a variant reading.",
+   "sure": false
+  },
+  {
+   "g": [
+    "14c4.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    250
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-will: the infinitive after ἀνάγκη.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c4.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the subjunctive makes ὅπῃ general, \"wherever\"; it has no English of its own.",
+   "reason": "cl-relative: ἄν with ὅπῃ has no English; note given.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c5.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    265
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: the finite verb goes to the infinitive.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c5.7"
+   ],
+   "verdict": "fix",
+   "lit": [
+    268
+   ],
+   "loose": [],
+   "sup": [
+    266,
+    267,
+    269,
+    270,
+    271,
+    272
+   ],
+   "why": "The Greek has only οὐχί 'not' and the accusatives, sc. λέγεις … εἶναι; the translator writes \"Do you … say that it is\".",
+   "reason": "unit-supplied: words the Greek leaves understood are Supplied, with sc.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c5.8"
+   ],
+   "verdict": "fix",
+   "lit": [
+    276
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "noun-a: \"a\" introduces \"kind of\", which is τινά's English; it moves to τινά.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c6.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    273,
+    274,
+    275
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-indef: L a sort of (with a noun); \"a\" moved here from ἐπιστήμην.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c6.1",
+    "14c6.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    277,
+    278
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-articular: L of (τοῦ) + gerund.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c6.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    280
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "εὔχεσθαι shares the article τοῦ with θύειν.",
+   "reason": "inf-articular: gerund, sharing τοῦ.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    281
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἔγωγε 'I do'; the translator gives the assent as \"Yes\".",
+   "reason": "idiom-answer ruling: \"Yes\" for an emphatic pronoun is Literal (Smyth 2680).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c8.1",
+    "14c8.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    283
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-articular: gerund.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c8.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    285,
+    286
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Middle Liddell δωρέω II 'δ. τινά to make him presents': \"making gifts\" is listed.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c8.7",
+    "14c9.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    291
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-articular: gerund; \"is\" goes to αἰτεῖν with a note.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c9.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    293
+   ],
+   "loose": [],
+   "sup": [
+    292
+   ],
+   "why": "The Greek leaves the verb understood, sc. ἐστί from the first half; the translator repeats \"is\".",
+   "reason": "unit-supplied: a word the Greek leaves understood is Supplied, with sc.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c9.2",
+    "14c9.3"
+   ],
+   "verdict": "fix",
+   "lit": [
+    294
+   ],
+   "loose": [
+    295
+   ],
+   "sup": [],
+   "why": "τοὺς θεούς 'the gods' is the person asked; \"from\" gives that relation, and the translator writes \"them\" rather than repeat the noun.",
+   "reason": "case-gen-verb: L from, of (ask of) for the person asked; a pronoun for the noun is the translator's.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c10.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: καὶ μάλα \"Exactly\" is phrase-level.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14c10.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: καὶ μάλα \"Exactly\" is phrase-level.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    304
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: L would.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d3.0",
+    "14d3.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    314
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "πάνυ καλῶς 'very well'; \"perfectly\" renders the two words together.",
+   "reason": "LSJ πάνυ I 'altogether, entirely; π. μανθάνω perfectly': \"perfectly\" is listed for πάνυ with a verb of understanding.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d4.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    319,
+    322
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "γάρ in a reply assents and gives the ground, 'yes, for'; the translator writes both words.",
+   "reason": "Smyth 2806: γάρ in answers marks assent; \"Yes … for\" as in \"No, for\" (S. OT 1520).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d5.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "unit-phrase-word: \"nothing\" is the phrase's (οὐ … ὅτι ἄν).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d5.9"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "unit-phrase-word: ἄν has no English of its own; the phrase covers it.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d6.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    346
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-imperative: L tell.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    362
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: the infinitive's own English after φῄς.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d7.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    355,
+    356,
+    357
+   ],
+   "loose": [],
+   "sup": [
+    358,
+    359,
+    360,
+    361
+   ],
+   "why": "The Greek has only the infinitives after φῄς, sc. αὐτὴν εἶναι 'that it is'; the translator writes \"that it consists in\".",
+   "reason": "unit-supplied: \"that it consists in\" with no Greek, sc. note.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    363,
+    364
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-oblique: pronoun with the preposition its case needs (\"from them\").",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d7.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    366
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: the infinitive's own English.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d8.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    369
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἔγωγε 'I do'; the translator gives the assent as \"Yes\".",
+   "reason": "idiom-answer ruling: \"Yes\" for an emphatic pronoun is Literal (Smyth 2680).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d9.3",
+    "14d9.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    372,
+    376
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-articular: article \"the\" with the gerund.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d9.5"
+   ],
+   "verdict": "fix",
+   "lit": [
+    373
+   ],
+   "loose": [
+    374,
+    375
+   ],
+   "sup": [],
+   "why": "ὀρθῶς 'rightly'; the translator makes the adverb an adjective and adds \"way of\": τὸ ὀρθῶς αἰτεῖν becomes \"the right way of asking\".",
+   "reason": "No table entry lists an adverb recast as adjective and noun; \"right\" keeps the sense, \"way of\" is the recasting.",
+   "sure": false
+  },
+  {
+   "g": [
+    "14d9.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    370
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: L would.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d10.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    380,
+    381
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "case-gen-verb / pron-oblique: L ask of.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d10.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    378,
+    379
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-will: L to + verb.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14d11.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: \"else\" is the phrase's (ἀλλὰ τί).",
+   "sure": true
+  },
+  {
+   "g": [
+    "14e1.2",
+    "14e1.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    390,
+    394
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-articular: article \"the\" with the gerund.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14e1.4"
+   ],
+   "verdict": "fix",
+   "lit": [
+    391
+   ],
+   "loose": [
+    392,
+    393
+   ],
+   "sup": [],
+   "why": "ὀρθῶς 'rightly'; the translator makes the adverb an adjective and adds \"way of\": τὸ διδόναι ὀρθῶς becomes \"the right way of giving\".",
+   "reason": "No table entry lists an adverb recast as adjective and noun; \"right\" keeps the sense, \"way of\" is the recasting.",
+   "sure": false
+  },
+  {
+   "g": [
+    "14e1.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τυγχάνουσιν 'they happen' with δεόμενοι, 'happen to need'; the English leaves it unsaid.",
+   "reason": "ptc-supp-tynchano: τυγχάνω left unsaid, with a note.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14e2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    401
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-supp-tynchano: the participle takes the verb.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14e2.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    395,
+    396,
+    398
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἀντιδωρεῖσθαι 'to give as a gift in return'; \"present … with\" leaves the ἀντι- 'in return' unsaid.",
+   "reason": "LSJ ἀντιδωρέομαι cites this passage, 'present in return, τινά τινι one with a thing'; Ast vicissim dono.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14e3.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    406
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: L would.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14e3.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    405,
+    408
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-subject: the English pronoun goes to the finite verb.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14e3.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    410
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "δωροφορεῖν 'to bring gifts', here \"giving\".",
+   "reason": "Middle Liddell δωροφορέω 'to give as presents'; Ast cites this passage, dona offero.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14e3.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    411,
+    412
+   ],
+   "sup": [],
+   "why": "διδόντα 'giving' is a participle with the understood subject of δωροφορεῖν, 'for one to bring gifts by giving'; the translator makes it an infinitive.",
+   "reason": "ptc-circumstantial lists no infinitive; participle made an infinitive is Loose.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14e4.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    417
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὐδέν is adverbial here, 'not at all'.",
+   "reason": "neg-ou-me: adverbial οὐδέν, L not.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14e5.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: ἀληθῆ λέγεις \"You are right\" is phrase-level.",
+   "sure": true
+  },
+  {
+   "g": [
+    "14e5.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: ἀληθῆ λέγεις \"You are right\" is phrase-level.",
+   "sure": true
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 """Join a whole dialogue's cuts into one cut, so one review page can show it.
 
   python3 -I merge_work.py euthyphro     # writes euth.json, morph-euth.json, out7-euth-claude-<model>.json
+                                         # and, once every cut is judged, out7j-euth-claude-fable-5-2.json
 
 Greek token ids are Stephanus citations, unique across cuts, so they stay as
 they are. English word numbers and character offsets (ticks, turns) are
@@ -23,7 +24,9 @@ def main(work):
     W = WORKS[work]
     m = {"greek": [], "lines": {}, "offs": {}, "english": "", "words": [], "ticks": [], "gturns": [], "eturns": [],
          "translator": None, "title": W["title"]}
-    morph, outs = {}, {k: {"units": [], "phrases": [], "free": []} for k in MODELS}
+    judged = all((HERE / f"out7j-{c}-claude-fable-5-2.json").exists() for c in W["cuts"])
+    srcs = MODELS + (["j-fable-5-2"] if judged else [])
+    morph, outs = {}, {k: {"units": [], "phrases": [], "free": []} for k in srcs}
     for c in W["cuts"]:
         d = json.loads((HERE / f"{c}.json").read_text())
         found = WORD.findall(d["english"])
@@ -41,8 +44,8 @@ def main(work):
         assert m["translator"] == d["translator"], c
         morph.update(json.loads((HERE / f"morph-{c}.json").read_text()))
         sh = lambda xs: [x + wo for x in xs]
-        for k in MODELS:
-            r = json.loads((HERE / f"out7-{c}-claude-{k}.json").read_text())
+        for k in srcs:
+            r = json.loads((HERE / (f"out7j-{c}-claude-fable-5-2.json" if k.startswith("j-") else f"out7-{c}-claude-{k}.json")).read_text())
             for x in r.get("units") or []:
                 outs[k]["units"].append({**x, "lit": sh(x.get("lit") or []), "loose": sh(x.get("loose") or []), "sup": sh(x.get("sup") or [])})
             for x in r.get("phrases") or []:
@@ -55,10 +58,10 @@ def main(work):
     o = W["out"]
     (HERE / f"{o}.json").write_text(json.dumps(m, ensure_ascii=False))
     (HERE / f"morph-{o}.json").write_text(json.dumps(morph, ensure_ascii=False))
-    for k in MODELS:
-        (HERE / f"out7-{o}-claude-{k}.json").write_text(json.dumps(outs[k], ensure_ascii=False, indent=1))
+    for k in srcs:
+        (HERE / (f"out7j-{o}-claude-fable-5-2.json" if k.startswith("j-") else f"out7-{o}-claude-{k}.json")).write_text(json.dumps(outs[k], ensure_ascii=False, indent=1))
     print(o, {"tokens": len(m["greek"]), "words": len(m["words"]), "lines": len(m["lines"]),
-              **{k: len(outs[k]["units"]) for k in MODELS}})
+              **{k: len(outs[k]["units"]) for k in srcs}})
 
 
 if __name__ == "__main__":

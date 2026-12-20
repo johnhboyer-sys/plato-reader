@@ -1,0 +1,16 @@
+# Judge: units left for John (eu8b)
+
+110 units judged, 15 fixed, 12 unsure.
+
+- **δίκην** (8b8.8): Literal "the" "penalty"; Loose none; Supplied none.  — art-the-no-greek: δίκην in the idiom is generic, so "the" may be Lo; kept for agreement with the other δίκην διδόναι units
+- **παύονται** (8c3.3): Literal "they" "are"; Loose none; Supplied none. παύονται 'they stop' takes the participle ἀμφισβητοῦντες; its person and tense give "they are", as παύσομαι gives "I will" at 9b3. — verb-person-ending; ptc with παύομαι (Smyth 2098); moved "are" from ἀμφισβητοῦντες
+- **ἀμφισβητοῦντες** (8c3.5): Literal "arguing"; Loose none; Supplied none. ἀμφισβητοῦντες 'disputing' goes with παύονται; the translator writes "arguing". — ptc with παύομαι (Smyth 2098); "are" moved to παύονται; ML ἀμφισβητέω I.2 'argue'
+- **φεύγοντες** (8c5.4): Literal "in" "defending" "themselves" "to" "avoid"; Loose none; Supplied none. φεύγοντες τὴν δίκην: φεύγω 'flee', and with δίκην 'be the defendant' (Ast cites this passage); the translator gives both, "in defending themselves" and "to avoid". — Ast φεύγω II cites this passage (accusari, reum agi); ML IV 'be accused', II 'avoid'; Smyth 1887 φεύγω 'I am the defendant'
+- **οὐδ'** (8c10.4): Literal "and"; Loose none; Supplied none. οὐδέ after οὐ confirms the first negative (Smyth 2761); the translator keeps one "not" and writes "and". — neg-ou-me (compound negative confirming a negative); Smyth 2761
+- **ἐκεῖνο** (8d5.5): Literal "about" "this"; Loose none; Supplied none. ἐκεῖνο 'that' is the object of ἀμφισβητοῦσιν; English "argue" takes it with "about". — case-acc-respect (as to); ML ἀμφισβητέω I.4 c. acc. 'dispute a point'
+- **δρῶν** (8d6.7): Literal "he"; Loose "did"; Supplied none. δρῶν 'doing' is a present participle; the translator writes the past "he did". — ptc-inf-subject ("he"); verb-tense: past for a present participle
+- **πεπόνθασιν** (8d8.7): Literal "is" "true" "of"; Loose none; Supplied none. πεπόνθασιν 'have experienced'; Middle Liddell gives 'be the case with' for πάσχω, and the translator writes "is true of". — ML πάσχω III ('as would be the case with most men'); Ast πάσχω II cites this passage (cui aliquid accidit)
+- **τοῦτο** (8e2.1): Literal "about" "this"; Loose none; Supplied none. τοῦτο 'this' is the object of λέγεις, 'this you say truly'; the translator writes "about this" after "you are right". — case-acc-respect (as to); Smyth 1601
+- **τεθνάναι** (9a3.3): Literal "that"; Loose "lost" "his" "life"; Supplied none. τεθνάναι 'to have died'; the translator writes "lost his life". — inf-indirect ("that"); ML θνήσκω I 'die, be dead', no sense 'lose one's life'; Ast has no entry
+- **σαφὲς** (9b1.0): Literal none; Loose "clearly"; Supplied none. σαφές 'clear' agrees with τι, 'something clear'; the translator writes the adverb "clearly". — ML σαφής I 'clear', II adv. σαφῶς 'plainly'; Ast I perspicuus: adjective made adverb
+- **τὰ τοιαῦτα** (9b8.5+9b8.6): Literal "such"; Loose "them"; Supplied "acts". τὰ τοιαῦτα 'such things' is the object of μισοῦσιν and understood with ἐστιν; the translator writes "such acts" there and the pronoun "them" here, and "acts" comes from context. — adj-subst-noart (S a specific noun); pron-dem-alone ("them" is outside its listed renderings)

@@ -1,0 +1,1977 @@
+{
+ "verdicts": [
+  {
+   "g": [
+    "4b7.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    7,
+    8
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "LSJ διαφέρω impersonal 'it makes a difference'; inf-indirect (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4b8.3",
+    "4b8.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ML θνῄσκω I.2 'used like a pass. verb, be slain'; art-subst-ptcp (Smyth 1124)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4b8.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    23
+   ],
+   "loose": [],
+   "sup": [
+    22,
+    24
+   ],
+   "why": "οὐ 'not' denies an οἴει 'you think' carried over from above; the translator writes \"do … see\" for it.",
+   "reason": "neg-ou-me; unit-supplied (understood οἴει) (Smyth 2688)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4b8.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    25
+   ],
+   "loose": [
+    31
+   ],
+   "sup": [],
+   "why": "δεῖν 'that one ought' (to watch this alone); the translator recasts it as \"the only thing to consider is\".",
+   "reason": "inf-indirect (Smyth 2016); English recasts δεῖν as 'the only thing … is'",
+   "sure": true
+  },
+  {
+   "g": [
+    "4b9.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    29,
+    30
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast φυλάττω I 'observo, curo' cites this passage; inf-complementary (Smyth 1989)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4b9.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase: ἐν δίκῃ carries the English at phrase level (Smyth 1636)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4b9.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    33,
+    34,
+    38
+   ],
+   "sup": [],
+   "why": "ἔκτεινεν 'he killed'; the translator turns the verb into the noun \"action\" with \"was\".",
+   "reason": "verb-voice/unit-supplied: verb recast as noun 'action … was' (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4b9.5",
+    "4b9.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    36,
+    37
+   ],
+   "loose": [
+    35
+   ],
+   "sup": [],
+   "why": "ὁ κτείνας 'the slayer' is the subject of ἔκτεινεν; \"of\" comes from the recasting as \"the action of the slayer\".",
+   "reason": "art-subst-ptcp (Smyth 1124); 'of' comes from the recast as 'the action of'",
+   "sure": true
+  },
+  {
+   "g": [
+    "4b10.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase: ἐν δίκῃ carries the English at phrase level (Smyth 1636)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4b10.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    50,
+    51,
+    53
+   ],
+   "loose": [],
+   "sup": [
+    43,
+    48,
+    49,
+    52
+   ],
+   "why": "ἐᾶν 'to let be' still depends on δεῖν above; the translator repeats it as \"that … one ought\" and adds the object \"him\".",
+   "reason": "inf-indirect, δεῖν understood (Smyth 2016); pron-oblique for 'him' (Smyth 1214)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4b10.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    59,
+    60,
+    61
+   ],
+   "loose": [],
+   "sup": [
+    57,
+    58,
+    62
+   ],
+   "why": "ἐπεξιέναι 'to proceed against' depends on the same δεῖν; \"one ought\" is repeated from it and \"him\" is added.",
+   "reason": "LSJ ἐπέξειμι 'proceed against'; δεῖν understood; pron-oblique (Smyth 1214)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4b10.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    63,
+    64
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἐάνπερ 'if indeed', here with concessive force; the translator writes \"even if\".",
+   "reason": "cl-conditional; Smyth 2965 περ 'very, just, even'",
+   "sure": true
+  },
+  {
+   "g": [
+    "4b10.9",
+    "4b10.10"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    65
+   ],
+   "sup": [],
+   "why": "ὁ κτείνας 'the slayer' is repeated in the Greek; the translator writes \"he\".",
+   "reason": "art-subst-ptcp rendered by a pronoun: Loose (Smyth 1124)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4b10.11"
+   ],
+   "verdict": "keep",
+   "lit": [
+    66,
+    68
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "LSJ/ML συνέστιος 'sharing one's hearth', c. dat., cites this passage",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c1.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    67,
+    72
+   ],
+   "sup": [],
+   "why": "σοι 'with you'; the translator makes the case general and writes \"one's\" twice.",
+   "reason": "pron-oblique: σοι made general as 'one's' (Smyth 1214)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c1.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    70,
+    71,
+    73
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "LSJ ὁμοτράπεζος 'eating at the same table with' cites this passage",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c2.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    83
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast συνειδέναι I 'conscium esse' cites this passage; ptc-circumstantial manner (Smyth 2062)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c2.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    90
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "neg-ou-me; verb-person-ending puts 'do' with the verb (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c2.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    89,
+    91
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending: do-support goes with the verb (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c3.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    95,
+    96,
+    97
+   ],
+   "loose": [],
+   "sup": [
+    98
+   ],
+   "why": "ἐπεξιών 'proceeding against' has no object written; the translator adds \"him\".",
+   "reason": "ptc-circumstantial means (Smyth 2063); pron-oblique for 'him'",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c3.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    99,
+    100,
+    101
+   ],
+   "sup": [],
+   "why": "ἐπεί here is 'and yet' (LSJ, citing this line), bringing in a fact that tells against him; the translator writes \"In this case\".",
+   "reason": "LSJ ἐπεί B.4 cites this line as 'and yet (moreover)'; 'In this case' is outside it",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c3.6",
+    "4c3.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    102,
+    103,
+    104,
+    105,
+    106
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ML ἀποθνῄσκω II 'serving as Pass. of ἀποκτείνω, to be slain'; art-subst-ptcp",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c5.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    128,
+    129,
+    130
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "LSJ παροινέω 2 'παροινήσας in a drunken fit' cites this passage; ptc-inf-subject",
+   "sure": false
+  },
+  {
+   "g": [
+    "4c5.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί 'and' joins the two participles; the English has a comma.",
+   "reason": "ptc-circumstantial: the English 'and' goes to the participle (Smyth 2054)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c5.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    131,
+    132,
+    139
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial: 'and' before the finite verb goes to the participle (Smyth 2054)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c6.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    140
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-subject: 'he' is the participle's subject in the English (Smyth 1972)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c6.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    145
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial as separate finite verb (Smyth 2054)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c7.0",
+    "4c7.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    149
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-possessive/article unrendered in 'hand and foot' (Smyth 1121)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c7.3",
+    "4c7.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    147
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-possessive/article unrendered in 'hand and foot' (Smyth 1121)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c7.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    150,
+    155
+   ],
+   "loose": [],
+   "sup": [
+    151
+   ],
+   "why": "καταβαλών 'having thrown down' has no object written; the translator adds \"him\".",
+   "reason": "ptc-circumstantial as finite verb with 'and' (Smyth 2054); pron-oblique",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c8.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    156
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "historic present rendered past (Smyth 1883)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c8.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    162,
+    163
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial: future participle of purpose 'to ask' (Smyth 2065)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4c8.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    168,
+    169
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "χρή 'one ought'; the infinitive's subject 'he' with it (Smyth 1985)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d1.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    170,
+    171
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary (Smyth 1989)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d1.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase carries 'the meantime' at phrase level (Smyth 1636)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d1.4",
+    "4d1.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase carries 'the meantime' at phrase level (Smyth 1636)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d1.6",
+    "4d1.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    179,
+    180,
+    181,
+    186
+   ],
+   "loose": [
+    182,
+    183,
+    184,
+    185
+   ],
+   "sup": [],
+   "why": "τοῦ δεδεμένου 'the bound man'; the translator fills it out with \"as he lay there\".",
+   "reason": "art-subst-ptcp (Smyth 1124); 'as he lay there' expands the participle",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d1.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    175,
+    176,
+    177,
+    178
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast ὀλιγωρῶ 'non curo, negligo' cites this passage; ML 'take no heed'",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d2.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    199
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "neg-ou-me (Smyth 2688)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d2.6"
+   ],
+   "verdict": "fix",
+   "lit": [
+    197
+   ],
+   "loose": [
+    198
+   ],
+   "sup": [],
+   "why": "ὄν 'being' in οὐδὲν ὂν πρᾶγμα 'it being no matter'; \"it\" is its subject, and \"did\" comes from making πρᾶγμα the verb \"matter\".",
+   "reason": "idiom-unit / verb-person-ending (Smyth 2076)",
+   "sure": false
+  },
+  {
+   "g": [
+    "4d3.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    206,
+    207,
+    209,
+    210
+   ],
+   "loose": [],
+   "sup": [
+    208
+   ],
+   "why": "ὅπερ 'the very thing which' opens a new sentence as 'and that' (Smyth 2490); \"just\" is -περ (Smyth 2965), and the translator adds \"is\" to make \"that is just what\".",
+   "reason": "cl-relative; Smyth 2490, 2965",
+   "sure": false
+  },
+  {
+   "g": [
+    "4d3.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "οὖν 'in fact' confirms the relative clause; the English leaves it unsaid.",
+   "reason": "prt-connective; unrendered, with a note (Smyth 2964)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    211,
+    212,
+    213
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast πάσχω II (dicitur cui aliquid accidit) cites this passage",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    227,
+    228
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast ἀφικνοῦμαι I 'venio … etiam revertor'",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d5.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-combination: δὴ οὖν carries 'Now' at phrase level",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d5.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-combination: δὴ οὖν carries 'Now' at phrase level",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d6.0",
+    "4d6.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    236,
+    237
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Smyth 1272 οἱ ἄλλοι 'the rest'",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d6.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    238,
+    240
+   ],
+   "loose": [],
+   "sup": [
+    239
+   ],
+   "why": "οἰκεῖοι 'relatives' has no possessive; the translator adds \"my\".",
+   "reason": "adj-subst; 'my' supplied (Smyth 1121)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d7.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    264
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-correlative / neg-ou-me; 'did' goes with the verb (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    262,
+    263,
+    265
+   ],
+   "loose": [],
+   "sup": [
+    266
+   ],
+   "why": "ἀποκτείναντι 'having killed' agrees with τῷ πατρί and has no object written; the translator adds \"him\".",
+   "reason": "ptc-circumstantial as finite verb; ptc-inf-subject; pron-oblique (Smyth 2054)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d7.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὡς 'as' (they say); the translator makes φασιν the main verb and drops it.",
+   "reason": "cl-comparison: ὡς unrendered when φασιν is made the main verb; 'For' is free",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d8.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adj-superl: ὅτι μάλιστα carries 'never so much' at phrase level (Smyth 1086)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d8.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "γε 'at any rate' stresses ἀνδροφόνου; the English leaves it unsaid.",
+   "reason": "prt-ge: unrendered, with a note; 'yet' is free (Smyth 2821)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d8.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    277,
+    281
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-gen-abs, causal: 'since … was' (Smyth 2070)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d8.8",
+    "4d9.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    278,
+    279,
+    280
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-ptcp, 'the dead man' (Smyth 1124)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d9.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    284,
+    285
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-inf-subject: 'I' for the infinitive's subject; inf-indirect (Smyth 1972)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4d9.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    287,
+    288,
+    289
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "LSJ φροντίζω 'to be concerned or anxious about … ὑπέρ τινος' cites this passage",
+   "sure": true
+  },
+  {
+   "g": [
+    "4e1.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    295,
+    296
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: 'it is' (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4e1.2",
+    "4e1.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    301,
+    302
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-articular: 'to prosecute' (Smyth 2025)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4e1.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    311,
+    312
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial made a finite verb; 'Which shows' is free (Smyth 2054)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4e2.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    313
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit ὡς ἔχει: ἔχω + adverb for εἰμί + adjective (Smyth 1438), so 'how' → 'what … is'; cl-indirect-question",
+   "sure": false
+  },
+  {
+   "g": [
+    "4e4.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    325,
+    326,
+    327
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase: πρός + gen. in an appeal, 'in the name of' (Smyth 1695)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4e4.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    328,
+    329
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "case-gen-of: 'of' goes to the genitive word (Smyth 1290)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4e5.1"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    334,
+    335,
+    343
+   ],
+   "sup": [],
+   "why": "ἐπίστασθαι 'that you know'; the translator turns the verb into \"your knowledge … is\".",
+   "reason": "inf-indirect lists 'that' + finite verb; a noun for the verb is Loose (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4e6.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    347
+   ],
+   "loose": [
+    350
+   ],
+   "sup": [],
+   "why": "πραχθέντων 'having been done'; the translator writes \"are\".",
+   "reason": "ptc-gen-abs: 'when' Literal, 'are' Loose for 'having been done' (Smyth 2070)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4e7.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    363,
+    364
+   ],
+   "loose": [],
+   "sup": [
+    367,
+    368
+   ],
+   "why": "δικαζόμενος 'going to law with'; the translator adds \"for murder\" from the earlier φόνου.",
+   "reason": "ptc-circumstantial 'in prosecuting' (Smyth 2054); 'for murder' supplied",
+   "sure": true
+  },
+  {
+   "g": [
+    "4e7.5",
+    "4e7.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    358
+   ],
+   "sup": [],
+   "why": "ὅπως μή 'lest' after a verb of fearing (Smyth 2230); the translator writes \"of\" with \"doing\".",
+   "reason": "cl-purpose: μή after a verb of fearing (Smyth 2221); 'of' + gerund is the translator's",
+   "sure": false
+  },
+  {
+   "g": [
+    "4e7.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    362
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-subject: emphatic σύ 'you yourself' (Smyth 1190)",
+   "sure": false
+  },
+  {
+   "g": [
+    "4e8.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    360
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adj-subst-noart: 'something' for πρᾶγμα 'a thing' with ἀνόσιον (Smyth 1023)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4e8.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    359
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-supp-tynchano: participle takes the English (Smyth 2096)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4e9.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    370
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: 'should' (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4e9.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    372,
+    374
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ὄφελος 'use': 'be of no use' (Smyth 1328)",
+   "sure": true
+  },
+  {
+   "g": [
+    "4e9.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    376,
+    381
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "neg-ou-me: οὐδέ 'and not' (Smyth 2933)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a1.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    378
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: 'would' (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a1.4",
+    "5a1.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    384,
+    386
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "case-gen-verb: separation with διαφέρω, 'from' (Smyth 1401)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a1.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    385
+   ],
+   "sup": [],
+   "why": "πολλῶν 'the many': τῶν πολλῶν ἀνθρώπων is 'the mass of men'; the translator writes \"other\".",
+   "reason": "Ast πολύς I 'οἱ πολλοί … multitudo, vulgus' cites this passage; 'other' is outside it",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a1.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    390
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "neg-ou-me; 'did' goes with the verb (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a1.9",
+    "5a2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    396,
+    397
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-dem-alone: 'such things' (Smyth 1023)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a2.3"
+   ],
+   "verdict": "fix",
+   "lit": [
+    388,
+    389
+   ],
+   "loose": [
+    391,
+    393,
+    394
+   ],
+   "sup": [],
+   "why": "εἰδείην 'I should know'; the translator turns the verb into \"have … knowledge about\".",
+   "reason": "verb-person-ending for 'I … did'; a noun for the verb is Loose (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a3.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    404,
+    405
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "voc-o: 'my' belongs to the address (Smyth 1283)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a3.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    399,
+    400,
+    401
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adj-subst-noart: 'thing'; art-the-no-greek with a superlative (Smyth 1085)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a4.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    408,
+    409
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary (Smyth 1989)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a4.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    413
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase: πρό 'before' (Smyth 1694)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a4.5",
+    "5a4.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    414,
+    415
+   ],
+   "loose": [],
+   "sup": [
+    418,
+    419
+   ],
+   "why": "πρὸ τῆς γραφῆς 'before the suit'; the translator adds \"comes on\".",
+   "reason": "art-the; 'comes on' supplied (Smyth 1118)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a4.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    416
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase: πρός + acc. 'with, against' (Smyth 1695)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a5.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    420,
+    421
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary, still under κράτιστόν ἐστι (Smyth 1989)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a5.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    423,
+    424
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial as finite verb with 'and' (Smyth 2054)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a5.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    425,
+    439
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὅτι 'that' stands once; the translator repeats \"that\" before the second clause.",
+   "reason": "cl-hoti: 'that', repeated before the second clause (Smyth 2577)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a5.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-correlative καί … καί carries the phrase; first καί unrendered (Smyth 2877)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    438
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-correlative: second καί 'and' (Smyth 2877)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a6.0",
+    "5a6.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase carries 'always … before' at phrase level (Smyth 1636)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a6.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    432
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ἔμπροσθεν 'before' (Smyth 1700)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a6.3",
+    "5a6.4"
+   ],
+   "verdict": "fix",
+   "lit": [
+    436,
+    437
+   ],
+   "loose": [
+    435
+   ],
+   "sup": [],
+   "why": "τὰ θεῖα 'divine things' is the object of εἰδέναι; the translator adds \"about\" (\"know about\").",
+   "reason": "adj-subst; an accusative object takes no preposition (Smyth 1023)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a6.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit: περὶ πολλοῦ ποιεῖσθαι carries 'it very important' (Smyth 1373)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a6.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    428
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit: ποιεῖσθαι in περὶ πολλοῦ ποιεῖσθαι 'think' (Smyth 1373)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a6.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    433,
+    434
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: 'to know' (Smyth 1989)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a7.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    448,
+    449,
+    450
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "LSJ αὐτοσχεδιάζω II 'act … unadvisedly' cites this passage; ptc means 'by' (Smyth 2063)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a7.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    452,
+    453
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "LSJ καινοτομέω 'make innovations'; ptc-circumstantial (Smyth 2054)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a8.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    454
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase: περί + gen. 'in (regard to)' (Smyth 1693)",
+   "sure": false
+  },
+  {
+   "g": [
+    "5a8.1",
+    "5a8.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    455,
+    456,
+    457
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ML θεῖος II.2 τὰ θεῖα 'divine things … religious observances … religion'",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a8.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    445,
+    446,
+    447
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: 'I am doing wrong' (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5a9.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    466
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: 'should' (Smyth 1824)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b1.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    471,
+    473
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: 'that … is' (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b1.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί is bracketed by the editors as not Plato's; it has no English.",
+   "reason": "bracketed καί has no English; 'then' is free",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b1.6"
+   ],
+   "verdict": "fix",
+   "lit": [
+    480
+   ],
+   "loose": [
+    483,
+    485
+   ],
+   "sup": [],
+   "why": "ὀρθῶς νομίζειν 'that I think rightly'; the translator writes \"hold … opinions\" for the verb.",
+   "reason": "inf-indirect lists 'that' + finite verb; 'hold opinions' recasts it (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b2.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    488
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "neg-ou-me; 'do' goes with the verb (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b2.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    487,
+    489,
+    491,
+    492
+   ],
+   "loose": [],
+   "sup": [
+    490
+   ],
+   "why": "δικάζου 'go to law' has no object written; the translator adds \"me\".",
+   "reason": "Ast δικάζω III Med. 'in iudicium voco' cites this passage; pron-oblique 'me'",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b2.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    497
+   ],
+   "loose": [],
+   "sup": [
+    495,
+    496,
+    498,
+    499
+   ],
+   "why": "εἰ δὲ μή 'but if not' leaves its verb understood; the translator repeats \"you do … acknowledge that\" from ὁμολογεῖς.",
+   "reason": "cl-conditional εἰ δὲ μή with verb understood; unit-supplied (Smyth 2346)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b2.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    504,
+    505
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-dem-attr / case-dat-to with δίκην λαγχάνειν 'against' (Smyth 1469)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b2.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    501
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit δίκην λαγχάνειν 'bring a suit'; 'then' is free",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b3.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    508
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast πρότερον I 'prius, ante; etiam potius' ('rather')",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b3.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    510,
+    511
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "case-dat-to with δίκην λαγχάνειν, 'against me' (Smyth 1469)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b3.3"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    512,
+    513,
+    514,
+    515
+   ],
+   "sup": [],
+   "why": "ὡς 'on the ground that' with the participle gives the charge (Smyth 2086); the translator writes \"and charge him with\".",
+   "reason": "ptc-with-particle (Smyth 2086)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b3.6"
+   ],
+   "verdict": "fix",
+   "lit": [
+    516
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-with-particle: the participle takes 'corrupting'; 'with' belongs to 'charge … with' (Smyth 2086)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b3.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    523
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-oblique: 'me' (Smyth 1214); 'namely' is free",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b4.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    527,
+    528
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial means 'by teaching' (Smyth 2063); 'which he does' is free",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b4.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    531,
+    532
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial means 'by correcting' (Smyth 2063)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b5.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    534
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial means (Smyth 2063)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b5.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    538
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-conditional: ἄν = ἐάν 'if' (Smyth 2283)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b5.6"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    544
+   ],
+   "sup": [],
+   "why": "μοι 'me', the person obeyed; the translator makes it the subject \"I\" of \"as I ask\".",
+   "reason": "case-dat-to; a dative made subject is Loose (Smyth 1469)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b5.7"
+   ],
+   "verdict": "fix",
+   "lit": [
+    539,
+    540
+   ],
+   "loose": [
+    542,
+    543,
+    545
+   ],
+   "sup": [],
+   "why": "πείθηται 'obeys' (ML πείθω B.2 'listen to one, obey him'); the translator writes \"do as … ask\".",
+   "reason": "ML πείθω B.2 'obey'; 'do as I ask' recasts it",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b5.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    546,
+    548
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "neg-ou-me: μηδέ 'and not'; 'does' goes with the verb (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b5.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    547,
+    549
+   ],
+   "loose": [],
+   "sup": [
+    550
+   ],
+   "why": "ἀφίῃ 'release' has no object written; the translator adds \"me\".",
+   "reason": "verb-person-ending: 'does' with the verb; pron-oblique 'me' supplied (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b6.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    555,
+    557
+   ],
+   "loose": [],
+   "sup": [
+    556
+   ],
+   "why": "γράφηται 'indict'; the translator writes \"bring … against\" and adds \"it\" for the indictment.",
+   "reason": "ML γράφω B.2 'γράφεσθαί τινα to indict one'; 'it' supplied for the indictment",
+   "sure": false
+  },
+  {
+   "g": [
+    "5b6.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    558
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-oblique: 'you' (Smyth 1214)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b6.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    568,
+    569
+   ],
+   "sup": [],
+   "why": "αὐτά 'very' (these very things); with no article it is not 'the same', but the translator writes \"the same\".",
+   "reason": "pron-autos: without the article αὐτά is 'very', not 'the same' (Smyth 1206)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b6.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    564
+   ],
+   "loose": [
+    562,
+    563
+   ],
+   "sup": [],
+   "why": "λέγειν 'to say' still depends on κράτιστόν ἐστι, 'is it best … to say'; the translator writes \"I could say\".",
+   "reason": "inf-complementary under κράτιστόν ἐστι; 'I could' is the translator's (Smyth 1989)",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b7.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    571
+   ],
+   "loose": [
+    572,
+    573,
+    574,
+    575
+   ],
+   "sup": [],
+   "why": "προυκαλούμην 'I challenged' (him to); the translator writes \"I said in my challenge\".",
+   "reason": "ML προκαλέω I 'challenge'; Ast I 'provoco' cites this passage; 'said in my challenge' recasts it",
+   "sure": true
+  },
+  {
+   "g": [
+    "5b7.3"
+   ],
+   "verdict": "fix",
+   "lit": [
+    577
+   ],
+   "loose": [
+    576
+   ],
+   "sup": [],
+   "why": "αὐτόν 'him', object of προυκαλούμην; \"to\" comes from the recast \"my challenge to him\".",
+   "reason": "pron-oblique: an accusative takes no preposition (Smyth 1214)",
+   "sure": true
+  }
+ ]
+}

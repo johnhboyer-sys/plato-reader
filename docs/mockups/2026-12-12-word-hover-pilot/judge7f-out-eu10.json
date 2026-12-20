@@ -1,0 +1,1070 @@
+{
+ "verdicts": [
+  {
+   "g": [
+    "10a1.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    4
+   ],
+   "sup": [],
+   "why": "βέλτιον 'better'; the translator writes \"more\" because he adds \"about this\".",
+   "reason": "LSJ/Middle Liddell βελτίων 'better'; Ast βέλτιον adv. melius, rectius: no sense 'more'; Loose by meaning.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a1.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    0,
+    1,
+    3
+   ],
+   "loose": [],
+   "sup": [
+    5,
+    6
+   ],
+   "why": "εἰσόμεθα 'we shall know' has no object; the translator adds \"about this\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    44
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἀλλά 'well then' opens the reply; Ast lists this sense (itaque, 'so').",
+   "reason": "prt-connective; Ast ἀλλά I.H quamobrem, itaque (so, nun) covers \"Then\".",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a5.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    48,
+    49
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a6.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    55,
+    56
+   ],
+   "loose": [
+    54
+   ],
+   "sup": [],
+   "why": "φερόμενον 'a thing carried'; the translator makes it a gerund and adds \"of\" after \"speak\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a6.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    59
+   ],
+   "loose": [
+    58
+   ],
+   "sup": [],
+   "why": "φέρον 'a thing carrying'; the translator makes it a gerund and adds \"of\" after \"speak\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a6.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    61,
+    62
+   ],
+   "loose": [
+    60
+   ],
+   "sup": [],
+   "why": "ἀγόμενον 'a thing led'; the translator makes it a gerund and adds \"of\" after \"speak\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a6.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    65
+   ],
+   "loose": [
+    64
+   ],
+   "sup": [],
+   "why": "ἄγον 'a thing leading'; the translator makes it a gerund and adds \"of\" after \"speak\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    67,
+    68
+   ],
+   "loose": [
+    66
+   ],
+   "sup": [],
+   "why": "ὁρώμενον 'a thing seen'; the translator makes it a gerund and adds \"of\" after \"speak\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a7.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    71
+   ],
+   "loose": [
+    70
+   ],
+   "sup": [],
+   "why": "ὁρῶν 'a thing seeing'; the translator makes it a gerund and adds \"of\" after \"speak\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a7.5",
+    "10a7.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    81
+   ],
+   "loose": [],
+   "sup": [
+    82
+   ],
+   "why": "τὰ τοιαῦτα 'such things' has no noun; the translator adds \"expressions\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a7.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    73,
+    74
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a8.0",
+    "10a8.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    86
+   ],
+   "loose": [
+    83,
+    84,
+    85
+   ],
+   "sup": [],
+   "why": "ἕτερα … ἐστί 'they are different'; \"differ\" renders the two words together, and the translator names the subject \"the two parts\".",
+   "reason": "LSJ ἕτερος III 'different', c. gen. 'different from'; \"differ\" folds ἕτερα and ἐστί into one verb; named subject Loose per verb-person-ending (Smyth 929).",
+   "sure": false
+  },
+  {
+   "g": [
+    "10a8.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    95,
+    96
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἕτερα 'different' (sc. ἐστί); \"they differ\" spells out the understood verb.",
+   "reason": "LSJ ἕτερος III 'different'; \"they differ\" folds adjective and understood copula into a verb (Smyth 944).",
+   "sure": false
+  },
+  {
+   "g": [
+    "10a9.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    99,
+    100
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a10.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    108,
+    109
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a10.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    110
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a10.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    116,
+    117
+   ],
+   "sup": [],
+   "why": "τούτου 'than this', a genitive of comparison with ἕτερον; the translator makes the pair the subject, \"the two\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a10.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    119
+   ],
+   "loose": [],
+   "sup": [
+    118
+   ],
+   "why": "The Greek leaves the verb understood (sc. ἐστί); the translator adds \"are\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a11.0",
+    "10a11.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    112,
+    113,
+    114
+   ],
+   "loose": [
+    111
+   ],
+   "sup": [],
+   "why": "τὸ φιλοῦν 'the loving thing' is the subject of ἕτερον; the translator makes it a second object of \"conceive of\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b1.4",
+    "10b1.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    126,
+    127,
+    128,
+    129,
+    130
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    131,
+    132,
+    133
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b2.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    140
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b4.1",
+    "10b4.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    148,
+    149,
+    150,
+    151,
+    152
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b4.7",
+    "10b4.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    160,
+    161,
+    162,
+    163,
+    164
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    180,
+    181,
+    182
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b8.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    189,
+    190,
+    191
+   ],
+   "loose": [],
+   "sup": [
+    187,
+    188
+   ],
+   "why": "The Greek leaves the verb understood (sc. ἐστί); the translator adds \"it is\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b9.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    205,
+    206,
+    207
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b10.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    211,
+    212,
+    213
+   ],
+   "loose": [],
+   "sup": [
+    209,
+    210
+   ],
+   "why": "The Greek leaves the verb understood (sc. ἐστί); the translator adds \"it is\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b10.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    227,
+    228,
+    229
+   ],
+   "loose": [],
+   "sup": [
+    225,
+    226
+   ],
+   "why": "The Greek leaves the verb understood (sc. ἐστί); the translator adds \"it is\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b11.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    233,
+    234,
+    235
+   ],
+   "loose": [],
+   "sup": [
+    231,
+    232
+   ],
+   "why": "The Greek leaves the verb understood (sc. ἐστί); the translator adds \"it is\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c1.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    248,
+    249
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c2.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    273
+   ],
+   "loose": [
+    269,
+    270,
+    271,
+    272
+   ],
+   "sup": [],
+   "why": "γιγνόμενόν ἐστι 'it is becoming'; the translator spells out the lasting sense of the participle with \"in a state of\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c3.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    281
+   ],
+   "loose": [
+    277,
+    278,
+    279,
+    280
+   ],
+   "sup": [],
+   "why": "γιγνόμενόν ἐστι 'it is becoming'; the translator spells out the lasting sense of the participle with \"in a state of\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c3.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    293,
+    294,
+    295,
+    296
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c4.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    303,
+    304,
+    305,
+    306
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c4.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    312,
+    313
+   ],
+   "sup": [],
+   "why": "οὕτω 'thus', 'that it is so'; the translator writes \"to this\".",
+   "reason": "Middle Liddell οὕτως I 'in this way, so, thus'; Ast οὕτω I ita, sic: no sense 'to this'; Loose by meaning.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c6.2",
+    "10c6.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    318,
+    319,
+    320,
+    321
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c6.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    324,
+    325,
+    327
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    329
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c10.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    351,
+    352,
+    353
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c10.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c10.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    341
+   ],
+   "sup": [],
+   "why": "ὧν 'by whom' (sc. ὑπό) is the agent of φιλεῖται; the translator makes it the subject \"who\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c11.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    357,
+    358,
+    359
+   ],
+   "loose": [],
+   "sup": [
+    355,
+    356
+   ],
+   "why": "The Greek leaves the verb understood (sc. ἐστί); the translator adds \"it is\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d2.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    386,
+    387
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὡς 'as': ὡς ὁ σὸς λόγος 'as your account has it'.",
+   "reason": "cl-comparison; Middle Liddell ὡς A.II.2 'according as', Ast ὡς II ut, quemadmodum.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d4.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    401
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d9.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d9.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    441
+   ],
+   "sup": [],
+   "why": "θεῶν 'by gods' is the agent of φιλεῖται; the translator makes it the subject \"they\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d9.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    437
+   ],
+   "loose": [],
+   "sup": [
+    438,
+    439
+   ],
+   "why": "φιλούμενον 'a loved thing' has no agent; the translator adds \"by them\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d10.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    432
+   ],
+   "loose": [
+    425,
+    426,
+    427,
+    428,
+    429,
+    430,
+    431
+   ],
+   "sup": [],
+   "why": "ἐστι 'it is' has no named subject; the translator names it, \"that which is dear to the gods\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d12.4",
+    "10d12.8",
+    "10d13.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    454,
+    461
+   ],
+   "sup": [],
+   "why": "τὸ θεοφιλὲς ὅσιόν ἐστιν 'the god-beloved is holy', οὐδὲ τὸ ὅσιον θεοφιλές 'nor is the holy god-beloved'; the translator joins the two subjects with \"and\" and gives both predicates as \"identical\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d12.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    459
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d13.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    463
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἕτερον 'different' (sc. ἐστί); \"differ\" spells out the understood verb.",
+   "reason": "LSJ ἕτερος III 'different'; \"differ\" folds adjective and understood copula into a verb (Smyth 944).",
+   "sure": false
+  },
+  {
+   "g": [
+    "10d13.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    464
+   ],
+   "sup": [],
+   "why": "τοῦτο 'this', the one of the two; the translator writes \"one\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d13.9"
+   ],
+   "verdict": "fix",
+   "lit": [
+    465
+   ],
+   "loose": [
+    466,
+    467
+   ],
+   "sup": [],
+   "why": "τούτου 'than this' goes with ἕτερον; \"from\" is the preposition its genitive needs, and \"the other\" recasts the demonstrative.",
+   "reason": "LSJ ἕτερος III c. gen. 'different from'; pron-reflexive (\"from\" for the case); Smyth 1401",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e1.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    469
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-connective (δή 'then'); Ast δή V in questions 'nun, denn'; Middle Liddell II.1 'so then, so'.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e2.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    475,
+    478,
+    479
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    484
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e3.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    485,
+    486,
+    487
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e5.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    514
+   ],
+   "sup": [],
+   "why": "θεῶν 'by gods' is the agent of φιλεῖται; the translator makes it the subject \"they\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e5.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "αὐτῷ 'very', 'by this very being loved'; the English leaves it unsaid.",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e6.1",
+    "10e6.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    519,
+    520,
+    521
+   ],
+   "loose": [
+    523
+   ],
+   "sup": [],
+   "why": "τῷ φιλεῖσθαι 'by the being loved', a dative of cause (Smyth 1517); the translator makes the passive infinitive the noun \"love\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e6.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    502,
+    509
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e6.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    532
+   ],
+   "loose": [],
+   "sup": [
+    530,
+    531
+   ],
+   "why": "The Greek leaves the verb understood (sc. ἐστί); the translator adds \"it is\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e7.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    525
+   ],
+   "loose": [
+    526,
+    527,
+    528
+   ],
+   "sup": [],
+   "why": "φιλεῖσθαι 'that it is loved' is passive; the English makes it active and adds \"they\" and \"it\".",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e8.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    534
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Base reading fits the construction table; no change.",
+   "sure": true
+  }
+ ]
+}

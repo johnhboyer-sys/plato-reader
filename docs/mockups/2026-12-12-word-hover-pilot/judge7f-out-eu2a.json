@@ -1,0 +1,1665 @@
+{
+ "verdicts": [
+  {
+   "g": [
+    "2a1.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    1,
+    2
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "νεώτερον 'newer' is used of something unexpected or untoward; \"thing\" makes the neuter adjective a noun.",
+   "reason": "Middle Liddell νέος II.2 of events new, strange; νεώτερος II; Ast I cites 2a; adj-subst-noart",
+   "sure": true
+  },
+  {
+   "g": [
+    "2a2.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    8,
+    9,
+    16
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "καταλιπών 'having left'; the translator makes the participle a verb of its own, joined by \"and\".",
+   "reason": "ptc-circumstantial (L separate finite verb, \"and\")",
+   "sure": true
+  },
+  {
+   "g": [
+    "2a3.0",
+    "2a3.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    23,
+    24,
+    25
+   ],
+   "loose": [
+    22,
+    26
+   ],
+   "sup": [],
+   "why": "τοῦ βασιλέως 'of the king', the King Archon at Athens, so \"king archon\" is the word's own sense; the translator turns the genitive into \"where … sits\".",
+   "reason": "LSJ βασιλεύς II cites Euthphr. 2a; Ast II.B cites; case-gen-of",
+   "sure": true
+  },
+  {
+   "g": [
+    "2a3.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-combination; phrase οὐ … που carries \"it cannot be that\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "2a3.11"
+   ],
+   "verdict": "keep",
+   "lit": [
+    33
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὖσα 'being', with the dative σοί, gives \"have\".",
+   "reason": "case-dat-poss (L have); ptc-supp-tynchano (Smyth 1476)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2a6.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    45,
+    47
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending (do-support)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b2.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐκεῖνο 'that' looks ahead to the ὡς clause; it has no English.",
+   "reason": "cl-resumptive; anticipatory ἐκεῖνο with no English (Smyth 1248)",
+   "sure": false
+  },
+  {
+   "g": [
+    "2b2.3"
+   ],
+   "verdict": "fix",
+   "lit": [
+    65
+   ],
+   "loose": [
+    67
+   ],
+   "sup": [
+    68
+   ],
+   "why": "καταγνώσομαι 'I shall lay to your charge' is future; the translator writes the present \"accuse\" and adds the object \"you\", sc. σοῦ.",
+   "reason": "LSJ καταγιγνώσκω II cites 2b with sc. σοῦ; verb-tense (future is will/shall); pron-oblique",
+   "sure": false
+  },
+  {
+   "g": [
+    "2b2.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    69
+   ],
+   "sup": [],
+   "why": "ὡς 'that' introduces what he will not think of Socrates; the translator writes \"of\" with a gerund.",
+   "reason": "cl-hoti; ὡς recast as \"of\" with a gerund",
+   "sure": false
+  },
+  {
+   "g": [
+    "2b2.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "σύ 'you' is the subject of the clause 'that you (have indicted) another'; in the English it is left inside \"having brought\".",
+   "reason": "pron-subject; LSJ καταγιγνώσκω gives sc. σοῦ for the \"you\" of \"accuse you\"",
+   "sure": false
+  },
+  {
+   "g": [
+    "2b2.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    73,
+    74,
+    75
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἕτερον 'another' is the accusative of the person indicted; English needs \"against\".",
+   "reason": "case-acc-cognate; \"against\" as with σέ in 2b1",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b3.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-combination (γὰρ οὖν, Smyth 2958)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b5.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer (πάνυ γε is one phrase)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b5.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer (πάνυ γε is one phrase)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b6.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    85
+   ],
+   "loose": [],
+   "sup": [
+    86
+   ],
+   "why": "Τίς οὗτος 'who (is) this man?' has no verb, sc. ἐστί; the translator adds \"is\".",
+   "reason": "pron-interrog; unit-supplied (sc. ἐστί)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b6.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    87
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-dem-alone (L he)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b7.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit (πάνυ τι, phrase English)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b7.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit (πάνυ τι, phrase English)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b8.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    103
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adj-subst-noart",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b8.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    102,
+    106
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τις 'a certain' with the adjectives νέος and ἀγνώς; the translator writes \"a … person\".",
+   "reason": "pron-indef (L a, someone)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b8.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    108,
+    110
+   ],
+   "sup": [],
+   "why": "ὀνομάζουσι 'they call'; the translator recasts 'they call him Meletus' as \"His name … is Meletus\".",
+   "reason": "verb recast as \"His name is\" (unit-supplied, Lo)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b10.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit (νῷ ἔχειν \"remember\")",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b10.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    123
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit; verb-person-ending (you)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b11.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "litotes phrase carries \"only a little\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "2b11.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "litotes phrase carries \"only a little\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    157
+   ],
+   "loose": [
+    158
+   ],
+   "sup": [],
+   "why": "Ἥντινα 'what?' repeats the question in its indirect form (Smyth 2670); \"sort\" follows the translator's \"what sort of\".",
+   "reason": "LSJ ὅστις III cites Euthphr 2c; Ast II cites; neither gives 'sort'; Smyth 2670",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c2.5",
+    "2c3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    167,
+    168,
+    169,
+    174,
+    175,
+    176
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τὸ … ἐγνωκέναι 'the having come to know', an articular infinitive: \"the fact that … he has apprehended\" (Smyth 2025).",
+   "reason": "art-subst-inf; inf-articular (Smyth 2025)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c3.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    171,
+    172,
+    173
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὄντα 'being', a concessive participle: \"(young) as he is\".",
+   "reason": "ptc-circumstantial (concession)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c3.5"
+   ],
+   "verdict": "fix",
+   "lit": [
+    183
+   ],
+   "loose": [],
+   "sup": [
+    184
+   ],
+   "why": "φαῦλον 'a slight thing'; the translator puts the specific noun \"credit\" in place of 'thing'.",
+   "reason": "adj-subst-noart (S a specific noun from context)",
+   "sure": false
+  },
+  {
+   "g": [
+    "2c3.6"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    181,
+    185,
+    186
+   ],
+   "sup": [],
+   "why": "ἐστιν 'is'; the translator recasts 'is no slight thing' as \"reflects no small credit upon him\".",
+   "reason": "unit-supplied (Lo); verb recast",
+   "sure": false
+  },
+  {
+   "g": [
+    "2c3.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    190
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἐκεῖνος 'that man' is the subject of οἶδε \"knows\".",
+   "reason": "pron-dem-alone (L he)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c4.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    188,
+    189
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c4.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    191
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c4.4",
+    "2c4.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    192
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τίνα τρόπον 'in what way', an adverbial accusative; the translator writes \"how\".",
+   "reason": "cl-indirect-question (L how)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    198
+   ],
+   "loose": [],
+   "sup": [
+    200
+   ],
+   "why": "τίνες 'who' has no verb, sc. εἰσί; the translator adds \"are\".",
+   "reason": "pron-interrog; unit-supplied (sc. εἰσί)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c5.1",
+    "2c5.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    199,
+    201,
+    202
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-ptcp; ptc-substantive (L those who)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c5.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    204,
+    205
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "κινδυνεύει 'he runs the chance of', used of what is probably so: \"He must (be)\".",
+   "reason": "Ast κινδυνεύω II (wohl, doch wohl, fortius unstreitig); Middle Liddell 4 probably",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c5.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    208
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "adj-subst-noart",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c5.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    207,
+    209
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-indef (L a, someone)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c6.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    206
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary (κινδυνεύει + infinitive)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c6.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    210
+   ],
+   "sup": [],
+   "why": "καί 'and'; the translator joins the clause with \"who\" instead.",
+   "reason": "prt-connective; καί recast as \"who\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c6.2",
+    "2c6.4"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    213,
+    214,
+    215
+   ],
+   "sup": [],
+   "why": "ἀμαθίαν 'ignorance'; the translator writes \"lack of wisdom\", to answer σοφός \"wise\".",
+   "reason": "Middle Liddell ἀμαθία 'ignorance'; Ast I inscientia, inscitia; neither gives wisdom",
+   "sure": false
+  },
+  {
+   "g": [
+    "2c6.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    211
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c6.6"
+   ],
+   "verdict": "fix",
+   "lit": [
+    217
+   ],
+   "loose": [
+    216
+   ],
+   "sup": [],
+   "why": "ὡς 'that' with the genitive participle after κατιδών gives \"that I am corrupting\"; the translator joins it to the first object with \"and\".",
+   "reason": "cl-hoti (ὡς 'that'); ptc-with-particle (Smyth 2086)",
+   "sure": false
+  },
+  {
+   "g": [
+    "2c6.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    218,
+    219,
+    220
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-supp-discourse (Smyth 2106)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    234,
+    235
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "κατηγορήσων is a future participle of purpose, \"to accuse\" (Smyth 2065).",
+   "reason": "ptc-circumstantial (future participle of purpose, Smyth 2065)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c7.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    227
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-comparison (L as)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2c8.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    238,
+    239
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-supp-discourse (L seems to)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2d1.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    242,
+    243,
+    251,
+    252
+   ],
+   "sup": [],
+   "why": "ἄρχεσθαι 'to begin' depends on φαίνεται, 'he alone seems to begin'; the translator writes \"to be (the only one) who begins\".",
+   "reason": "inf-complementary; ptc-supp-discourse (seems to); the infinitive is recast as a relative clause",
+   "sure": true
+  },
+  {
+   "g": [
+    "2d2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    262,
+    263,
+    264
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary (L to speak)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2d3.4"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    282,
+    283
+   ],
+   "sup": [],
+   "why": "εἰκός 'it is likely', sc. ἐστί, with the accusative and infinitive; the translator recasts it as \"will naturally\".",
+   "reason": "Middle Liddell εἰκός I likely, probable, reasonable; Ast files 2d under no sense",
+   "sure": false
+  },
+  {
+   "g": [
+    "2d3.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    284,
+    285
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary",
+   "sure": true
+  },
+  {
+   "g": [
+    "2d3.7",
+    "2d4.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    292
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "μετὰ τοῦτο 'after this', that is, \"afterwards\".",
+   "reason": "prep-phrase (μετά + acc. after)",
+   "sure": true
+  },
+  {
+   "g": [
+    "2d4.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-combination (καὶ δὴ καί, Smyth 2890)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a1.3",
+    "3a1.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    305,
+    306
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-ptcp; ptc-substantive (L who corrupt)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a3.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    316,
+    317,
+    318,
+    319,
+    320,
+    321
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἐπιμεληθείς 'having taken care of', a participle of time: \"when he has turned his attention (to)\".",
+   "reason": "Ast ἐπιμέλομαι I curo, operam do cites Euthphr 3a; ptc-circumstantial",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a3.1"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    329
+   ],
+   "sup": [],
+   "why": "πλείστων 'very many', a superlative; the translator writes \"countless\".",
+   "reason": "Middle Liddell πλεῖστος I most, very much; adj-superl (Smyth 1085)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    330
+   ],
+   "loose": [
+    331
+   ],
+   "sup": [],
+   "why": "μεγίστων 'greatest'; the translator writes \"most precious\".",
+   "reason": "Middle Liddell μέγας II.4 great, weighty; Ast I insignis, praestans; none gives precious; adj-superl",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a4.0",
+    "3a4.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    334,
+    335
+   ],
+   "loose": [
+    333
+   ],
+   "sup": [],
+   "why": "τῇ πόλει 'for the State', a dative of interest; the translator writes \"upon\" to suit \"bring\".",
+   "reason": "case-dat-to (L to, for)",
+   "sure": false
+  },
+  {
+   "g": [
+    "3a4.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    338,
+    339
+   ],
+   "sup": [],
+   "why": "ὡς 'as', with the infinitive συμβῆναι limiting the statement (Smyth 2012); the translator writes \"that is\".",
+   "reason": "ὡς with the absolute infinitive (Smyth 2012), recast",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a4.5",
+    "3a4.6"
+   ],
+   "verdict": "fix",
+   "lit": [
+    340
+   ],
+   "loose": [
+    341
+   ],
+   "sup": [],
+   "why": "τὸ εἰκός 'what is likely'; the translator writes \"the natural (outcome)\".",
+   "reason": "Middle Liddell εἰκός I likely, probable, 2 likelihood; art-subst-adj",
+   "sure": false
+  },
+  {
+   "g": [
+    "3a4.7"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    342
+   ],
+   "sup": [],
+   "why": "συμβῆναι 'to turn out, to result'; the translator makes the infinitive a noun, \"outcome\".",
+   "reason": "inf-complementary (Lo a noun made from the infinitive)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a4.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    343
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast ἐκ II whence a thing proceeds, VII may stand for a plain genitive; prep-phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a5.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    346,
+    347
+   ],
+   "loose": [
+    348
+   ],
+   "sup": [],
+   "why": "ἀρξαμένῳ 'for one who has begun' repeats the stem of ἀρχῆς; the translator writes \"he has made (the beginning)\".",
+   "reason": "ptc-inf-subject; verb-tense; Lo \"made\" for 'begun'",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a6.1"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν with the optative Βουλοίμην, 'I would wish'; \"hope\" has no \"would\".",
+   "reason": "an-potential (Smyth 1824); \"hope\" has no modal",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    361,
+    362
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Middle Liddell γίγνομαι I.3 come to pass, happen; cl-purpose (may)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a7.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    375
+   ],
+   "sup": [],
+   "why": "ἀφ' is ἀπό 'from'; the translator writes \"at\".",
+   "reason": "Middle Liddell ἀπό I from, away from; Ast I e, ex; no sense gives 'at'",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a7.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    378
+   ],
+   "sup": [
+    376
+   ],
+   "why": "ἑστίας 'the hearth', the centre of the house; the translator writes \"heart\" and adds \"its\".",
+   "reason": "LSJ ἑστία cites Euthphr 3a for the proverb 'begin from the beginning'; Middle Liddell I hearth, house; no sense gives 'heart'",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a7.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    368,
+    369,
+    370
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect (L that + finite verb)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a8.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    372
+   ],
+   "loose": [
+    371
+   ],
+   "sup": [],
+   "why": "κακουργεῖν 'to injure' depends on ἄρχεσθαι, 'begins to injure'; the translator writes \"by injuring\".",
+   "reason": "inf-complementary (L to speak, speaking)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a8.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    379,
+    380,
+    381
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial (L when)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a8.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    382,
+    383
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary",
+   "sure": true
+  },
+  {
+   "g": [
+    "3a9.2"
+   ],
+   "verdict": "fix",
+   "lit": [
+    393
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ποιοῦντα 'doing' is a participle of means, 'by doing what'; the translator makes it the finite verb \"do\".",
+   "reason": "ptc-circumstantial (L separate finite verb)",
+   "sure": false
+  },
+  {
+   "g": [
+    "3a9.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    394,
+    395
+   ],
+   "sup": [],
+   "why": "διαφθείρειν 'to corrupt' has σέ 'you' as its subject, 'he says you corrupt'; the translator writes \"that corrupts\".",
+   "reason": "inf-indirect; recast as a relative clause",
+   "sure": false
+  },
+  {
+   "g": [
+    "3b1.2"
+   ],
+   "verdict": "fix",
+   "lit": [
+    400
+   ],
+   "loose": [
+    401
+   ],
+   "sup": [],
+   "why": "θαυμάσιε 'wonderful man', a polite form of address; the translator writes \"my friend\".",
+   "reason": "voc-o (L my); Middle Liddell θαυμάσιος I wonderful, II admirable; Ast I mirus, admirabilis",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b1.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    402,
+    403
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "οὕτω 'just so, offhand', here 'at first sight' (Ast VI cites this phrase): \"at first\".",
+   "reason": "LSJ οὕτως IV cites ὡς οὕτω γ' ἀκοῦσαι 'at first hearing'; Ast VI.A",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b1.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    404
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit; inf-articular (gerund)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b2.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    409
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect (L that I am)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b2.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    416,
+    417
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-with-particle; pron-subject",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    421,
+    423,
+    424
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-with-particle; Middle Liddell νομίζω believe in",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b3.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    435
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-dem-alone (L these)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b3.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [
+    436,
+    437
+   ],
+   "why": "αὐτῶν 'very', in τούτων αὐτῶν 'these very things', has no English; the translator adds \"old ones\", taking τούτων of the old gods.",
+   "reason": "pron-autos; unit-supplied (S from context)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b5.6",
+    "3b5.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    449,
+    450
+   ],
+   "loose": [],
+   "sup": [
+    451
+   ],
+   "why": "τὸ δαιμόνιον 'the divine thing' has no noun; the translator adds \"monitor\".",
+   "reason": "art-subst-adj; adj-subst-noart (S a specific noun)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b6.2"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    452
+   ],
+   "sup": [],
+   "why": "ἑκάστοτε 'every time, on each occasion'; the translator writes \"keeps (coming)\".",
+   "reason": "Middle Liddell ἑκάστοτε each time; Ast I jedesmal cites Euthphr 3b",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b6.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    453
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast γίγνομαι III.A venio, pervenio",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b6.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    464
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-with-particle (L because, on the ground that)",
+   "sure": false
+  },
+  {
+   "g": [
+    "3b6.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    465,
+    466
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-gen-abs",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b7.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    462,
+    463
+   ],
+   "sup": [],
+   "why": "σου 'you' is the subject of the genitive absolute, 'on the ground that you are making innovations'; the translator makes it the object, \"against you\".",
+   "reason": "case-gen-abs (the genitive noun made object, Lo)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b7.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    467
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b7.2",
+    "3b7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    468
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τὰ θεῖα 'the divine things', that is, \"religion\".",
+   "reason": "Middle Liddell θεῖος II.2 τὰ θεῖα divine things, religion",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b7.5"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ταύτην 'this' has no English; \"the\" renders the article τήν.",
+   "reason": "pron-dem-attr; art-the (Smyth 1118)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b7.6",
+    "3b7.7"
+   ],
+   "verdict": "fix",
+   "lit": [
+    460,
+    461
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τὴν γραφήν 'the indictment'; \"the\" renders the article.",
+   "reason": "art-the (Smyth 1118)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b7.9"
+   ],
+   "verdict": "fix",
+   "lit": [
+    475
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὡς with the future participle marks the purpose (Smyth 2086); it takes \"to\".",
+   "reason": "ptc-with-particle (the particle takes the conjunction)",
+   "sure": false
+  },
+  {
+   "g": [
+    "3b8.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    476
+   ],
+   "loose": [],
+   "sup": [
+    477
+   ],
+   "why": "διαβαλῶν 'about to slander', a future participle of purpose; the Greek has no object, and the translator adds \"you\".",
+   "reason": "ptc-with-particle; pron-oblique (S object pronoun)",
+   "sure": false
+  },
+  {
+   "g": [
+    "3b8.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    478
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial",
+   "sure": true
+  },
+  {
+   "g": [
+    "3b9.0",
+    "3b9.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    482
+   ],
+   "loose": [
+    481
+   ],
+   "sup": [
+    483
+   ],
+   "why": "τὰ τοιαῦτα 'such things' is the subject; the translator writes \"on such subjects\", with a specific noun for 'things'.",
+   "reason": "adj-subst-noart (S a specific noun)",
+   "sure": false
+  },
+  {
+   "g": [
+    "3b9.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-combination (γάρ τοι carries \"Why\")",
+   "sure": true
+  },
+  {
+   "g": [
+    "3c1.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    511,
+    512
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "προλέγων 'foretelling'; the translator makes the participle a second verb, joined by \"and\".",
+   "reason": "ptc-circumstantial (L separate finite verb)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3c2.1",
+    "3c2.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    513,
+    514
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive (L a noun, the future)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3c2.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    491,
+    493
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending",
+   "sure": true
+  },
+  {
+   "g": [
+    "3c2.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    498,
+    499,
+    500
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-with-particle (Smyth 2086)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3c3.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    521,
+    522
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit (οὐδὲν ὅ τι οὐ, Smyth 2534)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3c3.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    529
+   ],
+   "loose": [],
+   "sup": [
+    530
+   ],
+   "why": "ὅτι is ὅ τι 'which'; the clause has no verb, sc. ἐστί, and the translator adds \"is\".",
+   "reason": "cl-relative; unit-supplied (sc. ἐστί)",
+   "sure": true
+  },
+  {
+   "g": [
+    "3c3.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    519,
+    520
+   ],
+   "sup": [],
+   "why": "εἴρηκα 'I have said': οὐδὲν … εἴρηκα 'I have said nothing'; the translator recasts it as \"there is (not one)\".",
+   "reason": "unit-supplied (Lo); the clause is recast",
+   "sure": false
+  },
+  {
+   "g": [
+    "3c3.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    534,
+    535,
+    536
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending; case-dat-to",
+   "sure": true
+  },
+  {
+   "g": [
+    "3c4.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    541,
+    542,
+    543,
+    544,
+    545
+   ],
+   "sup": [],
+   "why": "ἡμῖν 'us'; the translator spells it out as \"as you and I are\".",
+   "reason": "pron-oblique; recast as \"as you and I are\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "3c4.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    537,
+    538
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "πᾶσι 'all' is dative with φθονοῦσιν, \"are jealous of\".",
+   "reason": "adj-position (πᾶς \"all\")",
+   "sure": true
+  },
+  {
+   "g": [
+    "3c4.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    558,
+    559
+   ],
+   "sup": [],
+   "why": "αὐτῶν 'them' is the object of φροντίζειν 'heed'; the translator leaves it out there and writes \"with them\" after the second verb.",
+   "reason": "pron-oblique; English moved to the second verb",
+   "sure": false
+  },
+  {
+   "g": [
+    "3c5.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    550,
+    551
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "φροντίζειν 'to take thought of, to be anxious about', with the genitive.",
+   "reason": "Middle Liddell φροντίζω I anxious; II.2 c. gen. care about, be concerned or anxious",
+   "sure": false
+  },
+  {
+   "g": [
+    "3c5.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    555,
+    556,
+    557
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Ast ὁμόσε I cominus ire cites Euthphr 3c; Middle Liddell 1 close with the enemy",
+   "sure": true
+  },
+  {
+   "g": [
+    "3c5.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    554
+   ],
+   "loose": [],
+   "sup": [
+    553
+   ],
+   "why": "ἰέναι 'to go' depends on the one χρή; the translator repeats \"must\".",
+   "reason": "inf-complementary; unit-supplied (χρή repeated)",
+   "sure": true
+  }
+ ]
+}

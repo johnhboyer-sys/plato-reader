@@ -18613,10 +18613,13 @@
    "g": [
     "6d11.1"
    ],
-   "lit": [],
+   "lit": [
+    2165,
+    2166
+   ],
    "loose": [],
    "sup": [],
-   "why": "ᾧ 'by which' (dative of means); the phrase note gives the English.",
+   "why": "ᾧ 'by which', the relative in the dative of means (Smyth 1507).",
    "check": false
   },
   {
@@ -58451,7 +58454,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "οὐ γὰρ οὖν ‘no indeed’ answers a question with a denial; Fowler writes \"Certainly not\" (Smyth 2901)."
+   "why": "οὐ γὰρ οὖν ‘no indeed’ answers a question with a denial; Fowler writes \"Certainly not\" (Smyth 2958)."
   },
   {
    "g": [
@@ -58712,7 +58715,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "ὡς with the genitive absolute σου καινοτομοῦντος ‘you innovating’ gives the ground of the charge (Smyth 2085)."
+   "why": "ὡς with the genitive absolute σου καινοτομοῦντος ‘you innovating’ gives the ground of the charge (Smyth 2086)."
   },
   {
    "g": [
@@ -58771,7 +58774,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "ὡς with the genitive participle μαινομένου, agreeing with ἐμοῦ (Smyth 2085)."
+   "why": "ὡς with the genitive participle μαινομένου, agreeing with ἐμοῦ (Smyth 2086)."
   },
   {
    "g": [
@@ -58806,7 +58809,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "ὡς ἐμοὶ δοκεῖ 'as it seems to me' is a parenthesis rendered \"I fancy\" (Smyth 2085)."
+   "why": "ὡς ἐμοὶ δοκεῖ 'as it seems to me' is a parenthesis rendered \"I fancy\" (Smyth 2992)."
   },
   {
    "g": [
@@ -58842,7 +58845,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "εἴτε … εἴτε 'whether … or' is rendered \"either … or\" (Smyth 2675)."
+   "why": "εἴτε … εἴτε 'whether … or' is rendered \"either … or\" (Smyth 2852)."
   },
   {
    "g": [
@@ -59162,7 +59165,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "νὴ Δία 'by Zeus' is an oath (Smyth 1687)."
+   "why": "νὴ Δία 'by Zeus' is an oath (Smyth 1596b)."
   },
   {
    "g": [
@@ -59594,7 +59597,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "περί placed after its noun, \"in regard to holiness and unholiness\" (Smyth 1636)."
+   "why": "περί placed after its noun, \"in regard to holiness and unholiness\" (Smyth 1665)."
   },
   {
    "g": [
@@ -60616,10 +60619,7 @@
     "6d11.6"
    ],
    "kind": "cl-relative",
-   "lit": [
-    2165,
-    2166
-   ],
+   "lit": [],
    "loose": [],
    "sup": [],
    "why": "ᾧ 'by which' is a dative of means that opens the relative clause."
@@ -61561,7 +61561,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "περί with the genitive 'about' (Smyth 1692)."
+   "why": "περί with the genitive 'about' (Smyth 1693)."
   },
   {
    "g": [
@@ -61596,7 +61596,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "ἐκεῖνον ὃς ἂν 'that man who ever' is 'he who' (Smyth 2509)."
+   "why": "ἐκεῖνον ὃς ἂν 'that man who ever' is 'he who' (Smyth 2567)."
   },
   {
    "g": [
@@ -61746,7 +61746,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "περί with the genitive 'about', governing 'the just and unjust' (Smyth 1692)."
+   "why": "περί with the genitive 'about', governing 'the just and unjust' (Smyth 1693)."
   },
   {
    "g": [
@@ -61758,7 +61758,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "ὡς ὁ σὸς λόγος 'as your account goes' is recast \"as you say\" (Smyth 1183)."
+   "why": "ὡς ὁ σὸς λόγος 'as your account goes' is recast \"as you say\" (Smyth 2992)."
   },
   {
    "g": [
@@ -61795,7 +61795,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "οὔτε … οὔτε 'neither … nor' after οὐδεὶς, rendered \"either … or\" (Smyth 2656)."
+   "why": "οὔτε … οὔτε 'neither … nor' after οὐδεὶς, rendered \"either … or\" (Smyth 2942)."
   },
   {
    "g": [
@@ -61868,7 +61868,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "καὶ … καὶ 'both … and' joins men and gods (Smyth 2875)."
+   "why": "καὶ … καὶ 'both … and' joins men and gods (Smyth 2877)."
   },
   {
    "g": [
@@ -61906,7 +61906,7 @@
    ],
    "loose": [],
    "sup": [],
-   "why": "Πάνυ γε 'altogether, at least' is the stock answer \"Certainly\" (Smyth 2901)."
+   "why": "Πάνυ γε 'altogether, at least' is the stock answer \"Certainly\" (Smyth 2680)."
   },
   {
    "g": [
@@ -61998,7 +61998,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "περί with the genitive 'about him' (Smyth 1692)."
+   "why": "περί with the genitive 'about him' (Smyth 1693)."
   },
   {
    "g": [
@@ -62021,7 +62021,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "ὀρθῶς ἔχει 'it is in a right state', that is 'it is right' (Smyth 1960)."
+   "why": "ὀρθῶς ἔχει 'it is in a right state', that is 'it is right' (Smyth 1438)."
   },
   {
    "g": [
@@ -62043,7 +62043,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "περί with the genitive 'about' (Smyth 1692)."
+   "why": "περί with the genitive 'about' (Smyth 1693)."
   },
   {
    "g": [
@@ -62054,7 +62054,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "ὀρθῶς ἔχειν 'to be in a right state', that is 'to be right' (Smyth 1960)."
+   "why": "ὀρθῶς ἔχειν 'to be in a right state', that is 'to be right' (Smyth 1438)."
   },
   {
    "g": [
@@ -62247,7 +62247,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "τοῦτο ὃ 'this which' has no English; the sense is carried by \"our definition\" (Smyth 2509)."
+   "why": "τοῦτο ὃ 'this which' has no English; the sense is carried by \"our definition\"."
   },
   {
    "g": [
@@ -62342,7 +62342,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "σὺ δή 'you indeed' stresses the contrast with ἐμέ (Smyth 2839)."
+   "why": "σὺ δή 'you indeed' stresses the contrast with ἐμέ (Smyth 2843)."
   },
   {
    "g": [
@@ -63326,7 +63326,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "καὶ μήν 'and yet' is one expression (Smyth 2880)."
+   "why": "καὶ μήν 'and yet' is one expression (Smyth 2921)."
   },
   {
    "g": [
@@ -63558,7 +63558,7 @@
    ],
    "loose": [],
    "sup": [],
-   "why": "ὡς ἔοικεν 'as it seems' is written \"apparently\" (Smyth 2013)."
+   "why": "ὡς ἔοικεν 'as it seems' is written \"apparently\" (Smyth 2992)."
   },
   {
    "g": [
@@ -63687,7 +63687,7 @@
    ],
    "kind": "prep-phrase",
    "lit": [],
-   "why": "περί with the accusative 'concerning'; τῶν θεῶν stands in attributive position between τὴν and θεραπείαν (Smyth 1690).",
+   "why": "περί with the accusative 'concerning'; τῶν θεῶν stands in attributive position between τὴν and θεραπείαν (Smyth 1693).",
    "loose": [],
    "sup": []
   },
@@ -63700,7 +63700,7 @@
    ],
    "kind": "prep-phrase",
    "lit": [],
-   "why": "περί with the accusative 'concerning'; θεραπείαν is understood after τὴν, with τῶν ἀνθρώπων between (Smyth 1690).",
+   "why": "περί with the accusative 'concerning'; θεραπείαν is understood after τὴν, with τῶν ἀνθρώπων between (Smyth 1693).",
    "loose": [],
    "sup": []
   },
@@ -63730,7 +63730,7 @@
    ],
    "kind": "prep-phrase",
    "lit": [],
-   "why": "περί with the accusative 'concerning the other things' (Smyth 1690).",
+   "why": "περί with the accusative 'concerning the other things' (Smyth 1693).",
    "loose": [],
    "sup": []
   },
@@ -63741,7 +63741,7 @@
    ],
    "kind": "prep-phrase",
    "lit": [],
-   "why": "περί with the accusative 'concerning the gods' (Smyth 1690).",
+   "why": "περί with the accusative 'concerning the gods' (Smyth 1693).",
    "loose": [],
    "sup": []
   },
@@ -65131,7 +65131,7 @@
    ],
    "loose": [],
    "sup": [],
-   "why": "ἄλλο τι ἢ 'is it anything other than' expects yes, rendered \"not\" in \"is not\" (Smyth 2650)."
+   "why": "ἄλλο τι ἢ 'is it anything other than' expects yes, rendered \"not\" in \"is not\" (Smyth 2652)."
   },
   {
    "g": [
@@ -65280,7 +65280,7 @@
     6589
    ],
    "sup": [],
-   "why": "οὐκ ἔστιν ὅπως 'there is no way that' with ἄν is rendered \"surely not\" (Smyth 1783)."
+   "why": "οὐκ ἔστιν ὅπως 'there is no way that' with ἄν is rendered \"surely not\" (Smyth 2515)."
   },
   {
    "g": [
@@ -65471,7 +65471,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "περί with the accusative 'about, in respect to' (Smyth 1692)."
+   "why": "περί with the accusative 'about, in respect to' (Smyth 1693)."
   },
   {
    "g": [
@@ -65485,7 +65485,7 @@
    ],
    "loose": [],
    "sup": [],
-   "why": "καὶ δὴ καί 'and in particular' is rendered \"and\" (Smyth 2881)."
+   "why": "καὶ δὴ καί 'and in particular' is rendered \"and\" (Smyth 2890)."
   }
  ],
  "free": [

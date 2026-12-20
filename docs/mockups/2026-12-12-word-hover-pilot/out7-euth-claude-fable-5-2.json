@@ -18540,11 +18540,14 @@
    "g": [
     "6d11.1"
    ],
-   "lit": [],
+   "lit": [
+    2165,
+    2166
+   ],
    "loose": [],
    "sup": [],
-   "why": "ᾧ 'by which', a dative of means; its English \"by which\" is entered on the phrase.",
-   "check": true
+   "why": "ᾧ 'by which', the relative in the dative of means (Smyth 1507).",
+   "check": false
   },
   {
    "g": [
@@ -60871,19 +60874,6 @@
   },
   {
    "g": [
-    "6d11.1"
-   ],
-   "kind": "pron-rel",
-   "lit": [
-    2165,
-    2166
-   ],
-   "loose": [],
-   "sup": [],
-   "why": "ᾧ 'by which', the relative in the dative of means (Smyth 1507)."
-  },
-  {
-   "g": [
     "6d11.2",
     "6d11.3",
     "6d11.4"
@@ -63180,7 +63170,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "διὰ τοῦτο … ὅτι 'for this reason, namely because': τοῦτο looks ahead to the ὅτι clause (Smyth 2578)."
+   "why": "διὰ τοῦτο … ὅτι 'for this reason, namely because': τοῦτο looks ahead to the ὅτι clause (Smyth 2240)."
   },
   {
    "g": [
@@ -63219,7 +63209,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "ὅτι … διὰ τοῦτο 'because … for this reason': the English gives \"because\" and leaves διὰ τοῦτο unsaid (Smyth 2578)."
+   "why": "ὅτι … διὰ τοῦτο 'because … for this reason': the English gives \"because\" and leaves διὰ τοῦτο unsaid (Smyth 2240)."
   },
   {
    "g": [
@@ -63282,7 +63272,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "διὰ τοῦτο … ὅτι 'for this reason, namely because': the English gives \"because\" and leaves διὰ τοῦτο unsaid (Smyth 2578)."
+   "why": "διὰ τοῦτο … ὅτι 'for this reason, namely because': the English gives \"because\" and leaves διὰ τοῦτο unsaid (Smyth 2240)."
   },
   {
    "g": [
@@ -63344,7 +63334,7 @@
    "lit": [],
    "loose": [],
    "sup": [],
-   "why": "ὅτι … διὰ τοῦτο 'because … for this reason': the English gives \"because\" and leaves διὰ τοῦτο unsaid (Smyth 2578)."
+   "why": "ὅτι … διὰ τοῦτο 'because … for this reason': the English gives \"because\" and leaves διὰ τοῦτο unsaid (Smyth 2240)."
   },
   {
    "g": [
@@ -65012,7 +65002,7 @@
     5686
    ],
    "sup": [],
-   "why": "τί δέ; 'and what of …?' passes to the next case (Smyth 2654); Fowler writes \"Well then\"."
+   "why": "τί δέ; 'and what of …?' passes to the next case (Smyth 2836); Fowler writes \"Well then\"."
   },
   {
    "g": [
