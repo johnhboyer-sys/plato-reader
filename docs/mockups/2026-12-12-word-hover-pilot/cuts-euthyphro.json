@@ -1,0 +1,100 @@
+[
+ {
+  "cut": "eu2a",
+  "first": "2a1.0",
+  "last": "3c5.3",
+  "tokens": 397,
+  "words": 560
+ },
+ {
+  "cut": "eu3c",
+  "first": "3c6.0",
+  "last": "4b6.2",
+  "tokens": 280,
+  "words": 357
+ },
+ {
+  "cut": "eu4b",
+  "first": "4b7.0",
+  "last": "5b7.3",
+  "tokens": 415,
+  "words": 581
+ },
+ {
+  "cut": "eu5b",
+  "first": "5b8.0",
+  "last": "6b6.3",
+  "tokens": 373,
+  "words": 438
+ },
+ {
+  "cut": "eu6b",
+  "first": "6b7.0",
+  "last": "7b4.3",
+  "tokens": 372,
+  "words": 475
+ },
+ {
+  "cut": "eu7b",
+  "first": "7b5.0",
+  "last": "8b6.1",
+  "tokens": 392,
+  "words": 494
+ },
+ {
+  "cut": "eu8b",
+  "first": "8b7.0",
+  "last": "9b8.7",
+  "tokens": 375,
+  "words": 516
+ },
+ {
+  "cut": "eu9b",
+  "first": "9b9.0",
+  "last": "9e9.0",
+  "tokens": 241,
+  "words": 306
+ },
+ {
+  "cut": "eu10",
+  "first": "10a1.0",
+  "last": "10e8.1",
+  "tokens": 352,
+  "words": 535
+ },
+ {
+  "cut": "eu10e",
+  "first": "10e9.0",
+  "last": "11e5.5",
+  "tokens": 395,
+  "words": 480
+ },
+ {
+  "cut": "eu11e",
+  "first": "11e6.0",
+  "last": "12e4.9",
+  "tokens": 378,
+  "words": 505
+ },
+ {
+  "cut": "eu12e",
+  "first": "12e5.0",
+  "last": "13e8.8",
+  "tokens": 380,
+  "words": 509
+ },
+ {
+  "cut": "eu13e",
+  "first": "13e9.0",
+  "last": "14e5.3",
+  "tokens": 364,
+  "words": 423
+ },
+ {
+  "cut": "eu14e",
+  "first": "14e6.0",
+  "last": "16a3.10",
+  "tokens": 456,
+  "words": 581
+ }
+]

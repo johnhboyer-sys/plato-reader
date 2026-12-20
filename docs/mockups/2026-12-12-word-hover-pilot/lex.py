@@ -24,7 +24,7 @@ HERE = Path(__file__).parent
 G = os.environ.get("GRAMMARS", "/home/user/grammars")
 CACHE = Path(os.environ.get("LEX_CACHE", HERE / "lex-cache"))
 sys.path.insert(0, f"{G}/scripts/wordtool")
-CUTS = {"ap17": "Ap", "eu10": "Euthphr", "cr43": "Cri", "io530": "Ion"}   # Lexeis and LSJ abbreviations agree
+CUTS = {"ap17": "Ap", "eu10": "Euthphr", "cr43": "Cri", "io530": "Ion", "eu2a": "Euthphr", "eu3c": "Euthphr", "eu4b": "Euthphr", "eu5b": "Euthphr", "eu6b": "Euthphr", "eu7b": "Euthphr", "eu8b": "Euthphr", "eu9b": "Euthphr", "eu10e": "Euthphr", "eu11e": "Euthphr", "eu12e": "Euthphr", "eu13e": "Euthphr", "eu14e": "Euthphr"}   # Lexeis and LSJ abbreviations agree
 
 
 def plain(h):

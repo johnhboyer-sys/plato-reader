@@ -1,0 +1,643 @@
+You are aligning Plato's Greek with one English translation, for a bilingual reader, many of whom have no Greek. When a reader points at a Greek word, the page shows the English that renders it and the phrase it belongs to; when they point at an English word, the Greek behind it. The marks must not lead a reader without Greek to think a Greek word means more, or other, than it does.
+
+Every Greek token has an id (Stephanus page and section, line, token number). Every English word has a number.
+
+TWO LEVELS.
+- A unit is one Greek word, with two kinds of exception. (1) An article and its word are one unit ("the watchman" for ὁ … φύλαξ); an attributive standing between them (a genitive, a prepositional phrase) is a unit of its own. But an article the translator renders as a possessive ("your", "their") stays a word of its own, in a phrase with its noun, so the reader sees where the possessive comes from. (2) Words none of which has English of its own, which the English renders together: an idiom with no word-for-word English, a clause the English leaves out (one unit, one note), two predicates one English word paraphrases. Put every Greek token in exactly one unit, including tokens with no English. Do not stop before the last token.
+- A phrase groups units that belong together for the reader: a preposition with its object, a noun phrase with an attributive inside it (ὁ τοῦ δεσμωτηρίου φύλαξ: units ὁ … φύλαξ and τοῦ δεσμωτηρίου), a possessive article with its noun, ὦ with its vocative, a correlative pair (μέν … δέ, τε … καί, οὔτε … οὔτε, οὕτως … ὥσπερ, διότι … διὰ τοῦτο), a particle combination (καίτοι … γε), an idiom, a partitive genitive, τυγχάνω or λανθάνω with its participle. Inside a phrase each unit keeps its own English. Only English that renders the phrase as a whole and no single word in it belongs to the phrase (in "there is hardly a word" for ὡς ἔπος εἰπεῖν οὐδέν, ἔπος keeps "word", and "there is hardly a" belongs to the phrase).
+
+THE THREE CALLS, for each unit's English and each phrase's own English.
+- "lit" (Literal): English within the normal range of renderings a grammar lists for that Greek form or construction, and within a sense the lexicon (LSJ, Ast's Lexicon Platonicum) lists for the word, figurative, special and extended senses included (ὑπακοῦσαι "let in" of a doorkeeper: LSJ II.1, Ast I, both citing Crito 43a). That includes English that spells out the Greek form: "I" from a person ending, "will" for a future, "have been" for a perfect passive, "of" for a genitive, "to" for a dative, "would" with ἄν; "that" and its subject for an infinitive or participle of indirect statement, an articular infinitive, or an infinitive after a verb of asking; the English subject of a participle or infinitive turned into a clause; "which is", "the one who", "a thing which" for an article with an adjective or participle; a generic noun ("thing", "one", "ones") for an adjective or participle used as a noun. It also includes English that keeps the sense in another word class or a standard idiom (John, 2026-12-16): an adverb as an adjective (ἀτεχνῶς "utter"), ἔχω with an adverb as "be" with a noun (ξένως ἔχω "I am a foreigner"), a verb as verb and noun (δέομαι "I make request"), personal δοκῶ as "it seems", τὸν νοῦν προσέχειν "pay attention".
+- "loose" (Loose): English that conveys the sense by a rendering outside those ranges, the translator's own recasting: a paraphrase, a different construction, a passive made active (the verb itself is Loose too, and the subject and object the English adds), English that recasts an idiom with neighbouring words.
+- "sup" (Supplied): English with no Greek behind it, added from context: a specific noun ("conduct", "case"), a word carried over from another clause or from the question being answered, an object pronoun the Greek leaves out ("heard me"). Always give a note.
+Every English word goes in exactly one place: one list of one unit, one list of one phrase, or "free" (English that serves no Greek word, with a note). When the Greek repeats a word the English gives once, the English goes to the first Greek word and the other gets a note. A subject the English supplies for two verbs goes with the first.
+
+THE TABLE below lists the constructions: their standard renderings, each marked L (Literal), Lo (Loose) or S (Supplied), and how the words link. Follow it. Where a construction is not in it, apply the three calls above. Set "check": true on a unit when you are unsure of its call or its links; a reviewer will look at it.
+
+NOTES ("why"). Write one for: a unit with no English (unless it sits in a phrase whose note explains it); anything Supplied; a phrase or idiom whose English is not word for word, giving its literal sense ("ὀλίγου (sc. δεῖν) 'by a little', that is, "almost""); a Loose rendering whose reason a reader would not see. ἆρα has no English, only a note, unless the translator writes a phrase a grammar lists for it ("can it be that"). Style: Greek without quotation marks; its meaning in single quotes right after it (διὰ τοῦτο 'for this reason'); the translator's English in double quotes; sc. for a word the Greek leaves understood; Smyth as (Smyth 2650). Each note is a short plain sentence that names the English word and says what it does ("ταῦτα 'these things' has no noun; the translator adds "deeds""), never a bare tag ("noun implied", "emphasis not expressed"). A particle's note gives its sense ("γε 'at least' stresses ἀληθές"), not a label.
+
+EXAMPLE (Apology 17a1, Fowler): Ὅτι μὲν ὑμεῖς, ὦ ἄνδρες Ἀθηναῖοι, πεπόνθατε ὑπὸ τῶν ἐμῶν κατηγόρων, οὐκ οἶδα· ἐγὼ δ' … "How you, men of Athens, have been affected by my accusers, I do not know; but I …"
+units: {"g":["17a1.6"],"lit":[5,6,7]} πεπόνθατε "have been affected"; {"g":["17a1.7"],"lit":[8]} ὑπὸ "by"; {"g":["17a1.8","17a2.1"],"lit":[10]} τῶν … κατηγόρων "accusers"; {"g":["17a2.0"],"lit":[9]} ἐμῶν "my"; {"g":["17a1.3"],"lit":[]} ὦ; {"g":["17a1.4"],"lit":[2]} ἄνδρες "men"; {"g":["17a1.5"],"lit":[3,4]} Ἀθηναῖοι "of Athens"; {"g":["17a1.1"],"lit":[],"why":"μέν 'on the one hand' looks ahead to δ'; the English leaves it unsaid."}; {"g":["17a2.5"],"lit":[15]} δ' "but".
+phrases: {"g":["17a1.7","17a1.8","17a2.0","17a2.1"],"kind":"prep-phrase","why":"ὑπό with the genitive of the agent (Smyth 1698); ἐμῶν stands in attributive position between τῶν and κατηγόρων."}; {"g":["17a1.3","17a1.4","17a1.5"],"kind":"voc-o","why":"ὦ marks the address; Fowler has no "O"."}; {"g":["17a1.1","17a2.5"],"kind":"prt-men-de","why":"μέν … δέ sets what he cannot know against what he does."}.
+
+Return JSON: {"units": [{"g": ["<greek id>", ...], "lit": [<english word numbers>], "loose": [...], "sup": [...], "why": "<note or empty>", "check": false}], "phrases": [{"g": ["<greek id>", ...], "kind": "<table id or a short name>", "lit": [...], "loose": [...], "sup": [...], "why": "<note or empty>"}], "free": [{"e": [<english word numbers>], "why": "<note>"}]}. Every Greek token in exactly one unit; a phrase's tokens are all the tokens of the units it groups; every English word in exactly one place.
+
+In this session you can read more: `python3 -I table.py <id>` prints a table entry in full; `python3 -I gram.py smyth <N>` prints a Smyth section (also `gram.py gmt <N>` for Goodwin, `gram.py cgcg <N>` for the Cambridge Grammar, where its text is installed); `python3 -I lex.py <cut> <token id> --short` prints the word's LSJ, Middle Liddell and Ast entries and says which sense, if any, cites this passage. Before you mark a word's own English Loose because it seems far from the word's meaning, look the word up: a sense the lexicon lists makes it Literal. Read them for hard cases only; run them from docs/mockups/2026-12-12-word-hover-pilot/.
+
+<construction_table>
+[art-the] Article rendered "the": L the. Article and its word are one unit (John, 2026-12-15), taking the English of both ("the watchman"). (Smyth 1118, 1120)
+[art-no-english] Article with no English: abstract nouns, classes, proper names; generic article: L attention (article unrendered); L Homer (article unrendered); L the rhapsode / a rhapsode (generic). Article and its word are one unit (art-the); (Smyth 1122, 1131)
+[art-possessive] Article rendered as a possessive ("my", "his", "your") (phrase): L my. Exception to art-the: the article stays a word of its own with the possessive ("your", "their"), in a phrase with its noun; (Smyth 1121)
+[art-pron] Article as pronoun: ὁ μὲν … ὁ δέ, ὁ δέ, καὶ ὅς, ἦ δ' ὅς (phrase): L he, she, this; L the one … the other; L some … others; L the former … the latter; L partly … partly (τὸ μὲν … τὸ δέ). ὁ μὲν … ὁ δέ: each article → "the one" / "the other" (or "some" / "others"); (Smyth 1106, 1107)
+[art-subst-adj] Article + adjective as a noun: L the holy; L holiness; L the holy thing; L that which is holy; L what is holy. Article and its word are one unit (art-the); (Smyth 1021, 1023)
+[art-subst-ptcp] Article + participle as a noun (the article's rendering; the participle itself is in the verb table): L that which is carried; L the thing carried; L a thing which is carried; L him who speaks; L the speaker / the victors (a noun for the whole). Article and its word are one unit (art-the); (Smyth 1124, 1153)
+[art-subst-inf] Articular infinitive (the article's rendering): L being loved / to be loved; L by being loved (τῷ); L of doing (τοῦ); L the fact that … / that …. Article and its word are one unit (art-the); (Smyth 1153, 2025)
+[art-subst-other] Article + adverb or preposition phrase as a noun or adjective: L now; L on the contrary; L here; L those in power / the government. Article and its word are one unit (art-the); (Smyth 1153, 1611)
+[art-subst-gen] Article + genitive as a noun (οἱ τούτων, τὰ τῆς πόλεως): L theirs; L those of these men; L the affairs of the city; L the condition of the soldiers (Smyth 1153d). Article and its word are one unit (art-the); (Smyth 1153, 1302)
+[art-crasis] Crasis of the article (or ὦ, καί) with the next word: L the truth; L the same; L my friend; L and I (κἀγώ). One token, two words: the English for both ("the" + noun; (Smyth 62, 68)
+[art-the-no-greek] English "the" with no Greek article: L the, where the Greek noun is definite without the article (preposition phrases, ἀγορά, θεοί, a predicate noun, a superlative with a genitive); Lo the, where the Greek noun is indefinite or generic. "the" goes to the noun's unit, or to the preposition phrase it stands in. (Smyth 1085, 1126)
+[adj-subst-noart] Adjective or participle as a noun without the article; the English noun added to a substantive form: L things (said); L a (carried) thing; L a (fair) one; L (the former) ones; S a specific noun from context: "case", "reason", "expressions", "conduct". A generic noun English needs to make the form a noun ("thing(s)", "one(s)", "something", "man", "men", "people") goes to the adjective or participle (or its article, if it has one). (Smyth 1021, 1023)
+[adj-position] Attributive and predicate position: πᾶς, μέσος, μόνος, a predicate adjective (phrase): L all the truth / the whole truth (predicate position); L the whole, in all (attributive position); L every (singular, no article); Lo nothing but the truth (πᾶς with the article); L the middle of the market (ἐν μέσῃ τῇ ἀγορᾷ); L with his head bare / when it was cold (predicate adjective). πᾶς → "all"/"whole"/"every"; (Smyth 1168, 1173)
+[adj-superl] Superlative: relative, absolute, ὡς/ὅτι + superlative: L best, divinest, most …; L very … (no article, no genitive); L as … as possible (ὡς/ὅτι); Lo of all (for τῶν ποιητῶν 'of the poets'). Superlative → "-est"/"most"/"very". (Smyth 1085, 1086)
+[pron-subject] Subject pronoun: from the verb ending, or written out (ἐγώ, σύ, ἡμεῖς, ὑμεῖς): L I, we, you, he, it, they (finite verb, no pronoun written); Lo a named subject for the ending ("the Good is"); L a pronoun subject for a participle or infinitive. With no Greek pronoun, the English pronoun goes to the finite verb. (Smyth 1190, 1191)
+[pron-oblique] Unemphatic personal pronoun: μου, μοι, με, σε; αὐτοῦ, αὐτῷ, αὐτόν 'him, it, them'; an object the Greek leaves out: L me, him, it, them; S an object pronoun with no Greek word ("heard me"). Pronoun → pronoun, with the preposition its case needs ("to me", "from me"). (Smyth 1212, 1214)
+[pron-reflexive] Reflexive (ἐμαυτοῦ, σεαυτοῦ, ἑαυτοῦ) and reciprocal (ἀλλήλων): L myself, my own; Lo identity (a noun English adds); L each other, one another, one … the other. Reflexive → "myself"/"my own"; (Smyth 1199, 1218)
+[pron-possessive] Possessive adjective (ἐμός, σός, ἡμέτερος, ὑμέτερος) and genitive of a personal pronoun (phrase): L my, your, our; L a … of mine (no article); Lo you said (for ὁ σὸς λόγος 'your account'). Possessive → "my"/"your"; (Smyth 1182, 1183)
+[pron-dem-attr] Demonstrative with article and noun (οὗτος, ὅδε, ἐκεῖνος) (phrase): L this, that, these, those; Lo my (for ὅδε of the speaker). Demonstrative → "this"/"that"; (Smyth 1176, 1178)
+[pron-dem-alone] Demonstrative standing alone: 'this', 'these things', 'as follows', or subject with a predicate noun: L this, that; L these things; L as follows (τάδε); L he, she, they (οὗτος of a person); S case (a noun from context). Demonstrative → "this"/"that"/"these things". (Smyth 1178, 1238)
+[pron-autos] αὐτός: 'self', 'the same', 'him/it': L the same (after the article); L himself, itself (predicate position, or nominative alone); L very, just, merely, by itself, alone; L him, her, it, them (oblique, alone). After the article (ὁ αὐτός) → "same", the article → "the". (Smyth 1173, 1206)
+[pron-rel] Relative pronoun, with or without antecedent; attraction: L who, which, that; L what (no antecedent); L those who, the one who, he who (no antecedent); Lo when (for ἐν ᾧ 'in which'); Lo those who, for ὑπὸ ὧν 'by those by whom' when the English makes the passive active (Euthyphro 10c10). Relative → "who"/"which"/"that"/"what". (Smyth 2493, 2509)
+[pron-indef] Indefinite τις: L some, any, a, a certain; L someone, anyone, something, anything, a thing; L a sort of (with a noun or adjective); L about (with numbers); S reason (a noun from context after "some"). τις → its English. (Smyth 1118, 1267)
+[pron-interrog] Interrogative τίς, τί; ὅστις in indirect questions: L who, what, which; L why (τί); L what (ὅ τι in an indirect question). τίς/τί → "who"/"what"/"why"; (Smyth 1263, 1265)
+[noun-a] English "a"/"an" with a noun that has no article: L a, an. "a"/"an" goes to the noun. (Smyth 1118)
+[noun-dual] Dual (phrase): L two; L both. "two" or "both" spells out the dual ending: Literal for the noun. (Smyth 999)
+[noun-ethnic] Ethnic or place adjective rendered "of" + the place: L of Athens; L Athenians, Athenian. "of" + the place name are Literal for the adjective. (Smyth 1160)
+[case-gen-of] Genitive rendered "of" or 's: possession, origin, subject, object: L of; L 's; L for, towards (objective: τοῦ ὕδατος ἐπιθυμία 'desire for water'); L by (subjective). "of" or 's goes to the genitive word, never to the noun it depends on. (Smyth 1290, 1297)
+[case-gen-part] Partitive genitive (genitive of the whole) (phrase): L of; L among (οἱ ἄποροι τῶν πολιτῶν 'the needy among the citizens'); L one of (predicate, no part word); L some of, part of (as an object). The part word (ἕν, πολλοί, μηδείς, a superlative) and the genitive are one phrase. (Smyth 1306, 1307)
+[case-gen-verb] Genitive with verbs: hearing, asking, emotion (cause), ruling, separation: L a bare English object ("hear me", "beg you"); L from, of (hear from, ask of); L for, at (cause, with verbs of emotion). The English preposition, or the bare object, goes to the genitive word. (Smyth 1361, 1398)
+[case-gen-abs] Noun or pronoun in a genitive absolute: L the noun as English subject, no "of"; Lo without opposition (for οὐδενὸς κωλύοντος 'no one hindering'). The genitive noun or pronoun → the English subject of the clause. (Smyth 2070)
+[case-gen-comp] Comparison: genitive of comparison, or ἤ 'than': L than (genitive or ἤ); L of all men (superlative + genitive); L better than anybody (superlative + ἀνθρώπων). "than" → the genitive noun, or → ἤ. (Smyth 1069, 1070)
+[case-dat-to] Dative of the person: indirect object, interest, reference, ethical dative; δοκεῖ μοι: L to, for; L a bare indirect object ("gave him"); L in the eyes of, in the judgment of; L I (for μοι with δοκεῖ: "I think", "I decided"); L us, you (ethical dative), or no English with a note. "to"/"for" → the dative word. (Smyth 1469, 1474)
+[case-dat-instr] Dative of means, manner, cause, respect, degree of difference: L with, by, by means of; L in (respect: ἡλικίᾳ νέος 'young in years'); L by, much, far (degree: πολλῷ); L because of, from (cause). The English preposition → the dative word. (Smyth 1506, 1507)
+[case-dat-poss] Dative of the possessor with εἰμί, γίγνομαι: L have, has (dative as English subject); L there is … for; L belongs to. Dative → the English subject ("I", "rich people"); (Smyth 1476, 1480)
+[case-acc-respect] Accusative of respect: L in, in respect of, as to; L by (τοὔνομα 'by name'); L wide, high (with εὖρος, ὕψος). "in"/"by" → the accusative word; (Smyth 1600, 1601)
+[case-acc-cognate] Cognate (internal) accusative; neuter pronoun as internal object: L verb and noun each rendered; L one of the two dropped (the other has no English and a note). Verb → verb; (Smyth 1563, 1564)
+[prep-phrase] Preposition with its object (phrase): L the preposition's listed senses (by, in, about, for, through, with); Lo when (for ἐν ᾧ 'in which'); Lo a subject for ὑπό + agent when the English verb is active ("they love it"); L for this reason / for some other reason (διὰ τοῦτο, δι' ἄλλο τι): "reason" goes on the phrase. One phrase: preposition → its English; (Smyth 1636, 1637)
+[prep-compound] Preposition in a compound verb: L a particle or preposition for the prefix (off, up, away, together); L a perfective prefix left unrendered. One token: the prefix's English goes to the verb. (Smyth 1384, 1545)
+[voc-o] Vocative and ὦ; forms of address (phrase): L the name or noun (men, Socrates); L O (for ὦ); L gentlemen (ἄνδρες); L citizens (ἄνδρες πολῖται, ἄνδρες unrendered); L my (my friend, my good fellow). ὦ and the vocative (with its adjective) are one phrase. (Smyth 1283, 1284)
+[verb-person-ending] Finite verb: pronoun subject from the person ending; English do-support: L I (from the ending of οἶδα); L do / does / did with the verb; L don't (contracted, with the negative); Lo a noun subject the Greek does not name ("the Good is"). The pronoun and any do/does/did go to the verb. (Smyth 929)
+[verb-tense] Tense and aspect spelled out by English auxiliaries: L will / shall (future); L have / has + participle (perfect; aorist where English uses the perfect); L had (pluperfect); L was …ing (imperfect); L used to / would (customary imperfect); L tried to (conative imperfect); Lo must for a plain future (ποιήσομαι). Auxiliaries go to the verb's unit with the main verb. (Smyth 1889, 1893)
+[verb-voice] Passive and middle voice; passive rendered active: L is / are / was / been / being + -ed; Lo carries (active English for φέρεται); Lo one, it (subject and object added when a passive is made active); L myself / for himself (indirect middle); L plain active English where the middle is the verb's ordinary sense ("carried off"). Auxiliaries go to the verb. (Smyth 1713, 1719)
+[verb-imperative] Imperative, hortatory subjunctive, ὅπως + future in exhortation: L consider (imperative); L let … expect (third person); L let us take (hortatory); L come for ἄγε; L see that / mind that for ὅπως + future; S Just, please (softeners). "let" and "us" go to the verb. (Smyth 1797, 1835)
+[verb-periphrastic] Periphrastic tense: participle + εἰμί: L is becoming / is being carried; Lo in a state of; L carried (in "a carried thing"); L a … thing (with a predicate participle); L a thing (τι with a predicate participle: γιγνόμενόν τί ἐστιν "is a thing which is becoming", Euthyphro 10c6). εἰμί takes is/are; (Smyth 1961, 1962)
+[ptc-circumstantial] Circumstantial participle: time, cause, condition, concession, manner, means, purpose: L when he had said / having said / on saying / after saying; L because / since; L if; L although / though; L by pillaging; L with (ἔχων, φέρων, χρώμενος); L to ransom (future participle of purpose); L at last (τελευτῶν); L he said this and departed (separate finite verb). The conjunction the English adds (when, because, if, although, by, and) renders the participle's relation and goes to the participle. (Smyth 2054, 2060)
+[ptc-inf-subject] Subject the English gives a participle or infinitive: L I in "I was" for ὄντος; L I in "that I am" for εἶναι; L you for ὑμᾶς, the subject accusative (χρῆν ὑμᾶς εὐλαβεῖσθαι, 17a6). If the subject is a Greek word (a subject accusative, the noun of a genitive absolute), its English goes to that word. (Smyth 1972, 1973)
+[ptc-with-particle] Circumstantial participle with ὡς, ἅτε, καίπερ, ὥσπερ: L as if / on the ground that / in the belief that (ὡς); L because (ὡς, its 'as they claim' unsaid); L inasmuch as / since (ἅτε, οἷα); L although / though (καίπερ); L like / as if (ὥσπερ). The particle takes the conjunction; (Smyth 2083, 2085)
+[ptc-gen-abs] Genitive absolute (phrase): L Conon (the genitive noun); L while … was in command; L this said (τούτων λεχθέντων); Lo they, for a participle standing alone (GMT 848). Phrase: the genitive noun or pronoun and its participle. (Smyth 2070)
+[ptc-supp-tynchano] Supplementary participle with τυγχάνω, λανθάνω, φθάνω (phrase): L happened to be / was by chance / as it happens; L were, on the participle ὤν, when the English leaves τυγχάνω unsaid (ἐτύγχανον gets a note); L unnoticed / secretly / without being noticed (λανθάνω); L before / first (φθάνω). Phrase: the finite verb and its participle. (Smyth 2096)
+[ptc-supp-discourse] Supplementary participle after verbs of perceiving, knowing, showing, appearing: L making (-ing after a verb of perception); L that he will do; L is evidently / plainly (φαίνομαι + participle); L seems to / appears to (φαίνομαι + infinitive). In indirect discourse the participle stands for a finite verb: "that" and the auxiliaries go to the participle, as with the infinitive (inf-indirect). (Smyth 2106, 2112)
+[ptc-substantive] Attributive and substantive participle: the participle's own English (phrase): L which is carried / who speaks; L a thing which … / the thing …; L the one who / those who; L a noun ("the victors", "the future"); L -ing / -ed as adjective ("the standing laws"); L being carried (gerund); Lo of before that gerund ("speak of"). The article is the other half's entry. (Smyth 2049, 2050)
+[inf-complementary] Complementary infinitive; infinitive after adjectives: L to speak; L speaking / hearing (gerund: "skilled in speaking"); Lo speaker (noun made from λέγειν). "to" goes with the infinitive. (Smyth 1989, 2001)
+[inf-indirect] Infinitive in indirect statement, after verbs of saying and thinking: L that + finite verb ("that … is"); L to be ("I think it to be"); L finite verb with no "that" ("I think I understand"). "that" and the finite verb go to the infinitive. (Smyth 2016)
+[inf-will] Object infinitive after verbs of will, asking, commanding: L to disregard; L disregard; L that ("that you disregard"). The infinitive takes "to", or "that" + (should, may) + verb. (Smyth 1991, 1992)
+[inf-articular] Articular infinitive: the infinitive's own English (phrase): L being ashamed (gerund); L to be ashamed; L that they are not ashamed; L of / by for τοῦ / τῷ + infinitive. The article is the other half's entry; (Smyth 2025, 2026)
+[inf-hoste] ὥστε with the infinitive or a finite verb (result): L so as to / as to (+ infinitive); L so that (+ finite verb); L and so (with an imperative or question). ὥστε takes "so that", "so as to" or "and so"; (Smyth 2250, 2258)
+[an-potential] ἄν with the optative (potential): L would / might / could / may / can / must / should; S do it (verb understood from the question, sc. ἐξηγησαίμην). ἄν is a unit of its own and takes the modal; (Smyth 1764, 1824)
+[an-unreal] ἄν with a past indicative (unreal, past potential); ἄν repeated: L would / would have / could have; L were (imperfect in the εἰ clause); L had + participle (aorist in the εἰ clause). ἄν takes "would"; (Smyth 1765, 1784)
+[neg-ou-me] Negatives οὐ and μή; compound and accumulated negatives: L not / no / never / nor; L -n't (contracted); L lest / that … not / not to (μή after verbs of caution and fear); L any / ever / anything (compound negative confirming a negative: οὐδεὶς οὐδέν 'no one … anything'); L not … not (two negatives that cancel). Each negative is its own unit unless it belongs to a correlative (οὔτε … οὔτε), a combination (εἰ μή "unless") or an idiom. (Smyth 2688, 2220)
+[prt-men-de] μέν … δέ (phrase): L but / and; L while / whereas (concessive μέν clause); L on the one hand … on the other. Phrase: μέν and δέ grouped. (Smyth 2904, 2907)
+[prt-correlative] Correlatives: τε … καί, οὔτε … οὔτε, μήτε … μήτε, εἴτε … εἴτε, ἤ … ἤ, πότερον … ἤ (phrase): L and / both … and; L neither … nor / not … or; L either … or; L whether … or; L or (πότερον … ἤ in a direct question; πότερον untranslated). Phrase: the pair grouped. (Smyth 2656, 2675)
+[prt-combination] Particle combinations Smyth treats as one expression (phrase): L and yet (καίτοι … γε); L and what is more / And (καὶ μέντοι καί); L and in particular (καὶ δὴ καί); Lo so (καὶ δὴ καί, 18a1); L but surely / but (ἀλλὰ μὲν δή); L yes, by all means (μὲν οὖν in replies). The whole combination is one phrase. (Smyth 2880, 2893)
+[prt-gar] γάρ: causal and prefatory: L for (causal); L now / namely / that is (prefatory); L indeed / in fact (adverbial). Its own unit. (Smyth 2803, 2808)
+[prt-ge] γε: L at least / at any rate / even / certainly / indeed; L I (ἔγωγε, γε part of the word). Its own unit, unless part of a combination (καίτοι … γε) or an answer formula (πάνυ γε). (Smyth 2821)
+[prt-kai] Adverbial καί: also, too, even; καὶ αὐτός: L also / too / even; L for my part (καὶ αὐτός). Its own unit; (Smyth 2881, 2882)
+[prt-connective] Connective particles: ἀλλά, οὖν, ἄρα, δή, τοίνυν, μέντοι: L but / well / no, but (ἀλλά); L and / not (ἀλλ' οὐ after an affirmative); L therefore / then / so / accordingly (οὖν); L then / so / it seems (ἄρα); L now / then / indeed / just / quite (δή); L well then / further / now (τοίνυν); L however / yet / of course / certainly (μέντοι). Its own unit. (Smyth 2775, 2781)
+[prt-question] Question particles: ἆρα, ἦ γάρ, ἄλλο τι, οὐκοῦν, μῶν, πότερον: S Is it (for κατάδηλον, sc. ἐστί); L is it not so? / isn't it? (ἦ γάρ); L are we not? (ἦ γάρ, 10e3); L is it not? (ἄλλο τι); L then / not … then? (οὐκοῦν); L surely not? / can it be that (μῶν); Lo Do you mean to say that (μῶν); L can it be that (ἆρα, where the translator writes it). ἆρα is its own unit, with no English and a note; (Smyth 2650, 2651)
+[cl-relative] Relative clauses; antecedent unexpressed; attraction: L who / which / that; L what (relative with its antecedent left out: 'that which'); L those who / he who (antecedent left out); Lo those (ὑπὸ ὧν, 10c10); Lo when for ἐν ᾧ; Lo who, for ὧν 'by whom' made the subject of an active verb (10c10). The relative takes the relative English, and an antecedent the Greek leaves out ("those", "he", "the thing") goes with it. (Smyth 2509, 2510)
+[cl-conditional] Conditional clauses: L if; L unless / if not / except (εἰ μή); L should (less vivid protasis: 'if you should do this'); L if ever / whenever (ἐάν, general); L if indeed / if really (εἴπερ); Lo without understanding (εἰ μὴ συνείη); Lo willing (ἐθέλῃ in "God willing"; ἐάν with a note). εἰ or ἐάν takes "if"; (Smyth 2067, 2280)
+[cl-temporal] Temporal clauses; conjunctions with ἄν: L when / after / since (ἐπεί, ἐπειδή); L when / whenever (ἐπειδάν, ὅταν); L before / until (πρίν); L until / while (ἕως); L English present for the subjunctive with ἄν. The conjunction takes "when" etc.; (Smyth 2383, 2386)
+[cl-hoti] ὅτι and ὡς: 'that', 'because'; ὅ τι 'what': L that (dependent statement); L because / since; L what / how (ὅ τι in an indirect question). Its own unit. (Smyth 2240, 2577)
+[cl-resumptive] Resumptive or anticipatory demonstrative: διότι … διὰ τοῦτο, διὰ τοῦτο … ὅτι (correlative) (phrase): L because (διότι, ὅτι); L for this reason (διὰ τοῦτο, when the English has it). Phrase: the clause conjunction and the διὰ τοῦτο that resumes or anticipates it. (Smyth 2240, 2533)
+[cl-indirect-question] Indirect questions: L whether (εἰ); L whether … or (πότερον … ἤ, εἰ … ἤ); L what / how / who (interrogative or indefinite relative). The interrogative or εἰ takes its English; (Smyth 2663, 2668)
+[cl-purpose] Purpose clauses; μή after verbs of fearing and caution: L in order that / so that / that (ἵνα, ὅπως); L may / might (subjunctive, optative); L to ("to learn" for ἵνα ἐκμάθῃς); L lest / that … not / not to (μή); L to be deceived (subjunctive as English infinitive). ἵνα or ὅπως takes the conjunction (or "to"); (Smyth 2065, 2193)
+[cl-comparison] Comparative clauses: ὡς, ὥσπερ; οὕτως … ὥσπερ (phrase): L as / just as / like; L like / so … as (οὕτως … ὥσπερ); L is (ἔχει with οὕτως: ἔχω + adverb for εἰμί + adjective). Phrase: οὕτως … ὥσπερ grouped. (Smyth 1438, 2462)
+[idiom-unit] Idioms (phrase): L almost (ὀλίγου), for my part (καὶ αὐτός), little or nothing (ἤ τι ἢ οὐδέν); L evidently / obviously / of course (δῆλον ὅτι); Lo hardly (ὡς … εἰπεῖν with οὐδέν); Lo the fact is that (ἔχει … οὑτωσί); L Welcome (χαίρειν, greeting infinitive). One phrase. (Smyth 1942, 2013)
+[idiom-answer] Answers in dialogue (phrase): L Certainly / Yes / Yes, by all means (πάνυ γε, πάνυ μὲν οὖν); L Yes (ναί); L Of course / Why not? (πῶς γὰρ οὔ); L I do / I (ἔγωγε); S agree in "I agree" (from the question's συγχωρεῖς); L So it seems (ἔοικεν); Lo I think so (ἔοικεν); L Obviously / Necessarily (ἀνάγκη); L Yes (for a repeated verb of the question, φημί 'I say so'). A fixed formula (πάνυ γε, πάνυ μὲν οὖν, πῶς γὰρ οὔ, ἀληθῆ λέγεις) is one phrase with phrase-level English. (Smyth 2680, 2901)
+[idiom-boulomai] ὃ βούλομαι λέγειν 'what I mean' (phrase): L what I mean; L what I wish / want to say; L am trying (βούλομαι). Phrase: ὅ, βούλομαι, λέγειν. (Smyth 1992)
+[unit-phrase-word] Two levels: phrase and word (phrase): Lo English that renders only the phrase as a whole ("there is hardly a"). A phrase (correlative pair, particle combination, idiom, preposition + object, vocative, genitive absolute, τυγχάνω + participle, answer formula, resumptive pair) groups its words.
+[unit-one-word] One English word, one unit; a Greek word repeated where the English has it once: L anything (first τι); S people (first verb only). An English word is in one unit only.
+[unit-every-word] Every Greek token and every English word accounted for: S English that serves no single Greek word: the 'free' list, with a note. Each Greek token is in one unit.
+[unit-supplied] Supplied against Loose; Supplied always with a note: L English spelling out the Greek form (person ending, tense, case, the infinitive's "that"); Lo English spelling out the sense of a Greek word that is there; S content from context, or a word the Greek leaves understood. Supplied is only for English with no Greek word behind it.
+[unit-omitted-clause] Omitted clauses; two clauses paraphrased by one word (phrase): Lo identical (for ὅσιόν … οὐδὲ … θεοφιλές). A clause the English leaves out entirely is one unit with one note;
+[unit-note-style] Note style: . Greek bare;
+</construction_table>
+
+This passage is a dialogue. In <greek_lines> and <english_text> each speaker's turn starts with a label in brackets, such as [ΣΩ.] and [Socrates.]. The labels are not tokens or words: align nothing to them.
+
+<greek_lines>
+14e6: [ΣΩ.] Ἐμπορικὴ ἄρα τις ἂν εἴη, ὦ Εὐθύφρων, τέχνη ἡ
+14e7: ὁσιότης θεοῖς καὶ ἀνθρώποις παρ' ἀλλήλων.
+14e8: [ΕΥΘ.] Ἐμπορική, εἰ οὕτως ἥδιόν σοι ὀνομάζειν.
+14e9: [ΣΩ.] Ἀλλ' οὐδὲν ἥδιον ἔμοιγε, εἰ μὴ τυγχάνει ἀληθὲς ὄν.
+14e10: φράσον δέ μοι, τίς ἡ ὠφελία τοῖς θεοῖς τυγχάνει οὖσα ἀπὸ
+14e11: τῶν δώρων ὧν παρ' ἡμῶν λαμβάνουσιν; ἃ μὲν γὰρ διδόασι
+15a1: παντὶ δῆλον· οὐδὲν γὰρ ἡμῖν ἐστιν ἀγαθὸν ὅτι ἂν μὴ
+15a2: ἐκεῖνοι δῶσιν. ἃ δὲ παρ' ἡμῶν λαμβάνουσιν, τί ὠφελοῦνται; ἢ
+15a3: τοσοῦτον αὐτῶν πλεονεκτοῦμεν κατὰ τὴν ἐμπορίαν, ὥστε πάντα
+15a4: τὰ ἀγαθὰ παρ' αὐτῶν λαμβάνομεν, ἐκεῖνοι δὲ παρ' ἡμῶν οὐδέν;
+15a5: [ΕΥΘ.] Ἀλλ' οἴει, ὦ Σώκρατες, τοὺς θεοὺς ὠφελεῖσθαι
+15a6: ἀπὸ τούτων ἃ παρ' ἡμῶν λαμβάνουσιν;
+15a7: [ΣΩ.] Ἀλλὰ τί δήποτ' ἂν εἴη ταῦτα, ὦ Εὐθύφρων, τὰ παρ'
+15a8: ἡμῶν δῶρα τοῖς θεοῖς;
+15a9: [ΕΥΘ.] Τί δ' οἴει ἄλλο ἢ τιμή τε καὶ γέρα καί, ὅπερ ἐγὼ
+15a10: ἄρτι ἔλεγον, χάρις;
+15b1: [ΣΩ.] Κεχαρισμένον ἄρα ἐστίν, ὦ Εὐθύφρων, τὸ ὅσιον,
+15b2: ἀλλ' οὐχὶ ὠφέλιμον οὐδὲ φίλον τοῖς θεοῖς;
+15b3: [ΕΥΘ.] Οἶμαι ἔγωγε πάντων γε μάλιστα φίλον.
+15b4: [ΣΩ.] Τοῦτο ἄρ' ἐστὶν αὖ, ὡς ἔοικε, τὸ ὅσιον, τὸ τοῖς
+15b5: θεοῖς φίλον.
+15b6: [ΕΥΘ.] Μάλιστά γε.
+15b7: [ΣΩ.] Θαυμάσῃ οὖν ταῦτα λέγων ἐάν σοι οἱ λόγοι φαίνωνται
+15b8: μὴ μένοντες ἀλλὰ βαδίζοντες, καὶ ἐμὲ αἰτιάσῃ τὸν
+15b9: Δαίδαλον βαδίζοντας αὐτοὺς ποιεῖν, αὐτὸς ὢν πολύ γε
+15b10: τεχνικώτερος τοῦ Δαιδάλου καὶ κύκλῳ περιιόντα ποιῶν; ἢ
+15b11: οὐκ αἰσθάνῃ ὅτι ὁ λόγος ἡμῖν περιελθὼν πάλιν εἰς ταὐτὸν
+15c1: ἥκει; μέμνησαι γάρ που ὅτι ἐν τῷ πρόσθεν τό τε ὅσιον καὶ
+15c2: τὸ θεοφιλὲς οὐ ταὐτὸν ἡμῖν ἐφάνη ἀλλ' ἕτερα ἀλλήλων· ἢ
+15c3: οὐ μέμνησαι;
+15c4: [ΕΥΘ.] Ἔγωγε.
+15c5: [ΣΩ.] Νῦν οὖν οὐκ ἐννοεῖς ὅτι τὸ τοῖς θεοῖς φίλον φῂς
+15c6: ὅσιον εἶναι; τοῦτο δ' ἄλλο τι ἢ θεοφιλὲς γίγνεται; ἢ οὔ;
+15c7: [ΕΥΘ.] Πάνυ γε.
+15c8: [ΣΩ.] Οὐκοῦν ἢ ἄρτι οὐ καλῶς ὡμολογοῦμεν, ἢ εἰ τότε
+15c9: καλῶς, νῦν οὐκ ὀρθῶς τιθέμεθα.
+15c10: [ΕΥΘ.] Ἔοικεν.
+15c11: [ΣΩ.] Ἐξ ἀρχῆς ἄρα ἡμῖν πάλιν σκεπτέον τί ἐστι τὸ
+15c12: ὅσιον, ὡς ἐγὼ πρὶν ἂν μάθω ἑκὼν εἶναι οὐκ ἀποδειλιάσω.
+15d1: ἀλλὰ μή με ἀτιμάσῃς ἀλλὰ παντὶ τρόπῳ προσσχὼν τὸν
+15d2: νοῦν ὅτι μάλιστα νῦν εἰπὲ τὴν ἀλήθειαν· οἶσθα γὰρ εἴπερ
+15d3: τις ἄλλος ἀνθρώπων, καὶ οὐκ ἀφετέος εἶ ὥσπερ ὁ Πρωτεὺς
+15d4: πρὶν ἂν εἴπῃς. εἰ γὰρ μὴ ᾔδησθα σαφῶς τό τε ὅσιον καὶ τὸ
+15d5: ἀνόσιον, οὐκ ἔστιν ὅπως ἄν ποτε ἐπεχείρησας ὑπὲρ ἀνδρὸς
+15d6: θητὸς ἄνδρα πρεσβύτην πατέρα διωκάθειν φόνου, ἀλλὰ καὶ
+15d7: τοὺς θεοὺς ἂν ἔδεισας παρακινδυνεύειν μὴ οὐκ ὀρθῶς αὐτὸ
+15d8: ποιήσοις, καὶ τοὺς ἀνθρώπους ᾐσχύνθης· νῦν δὲ εὖ οἶδα ὅτι
+15e1: σαφῶς οἴει εἰδέναι τό τε ὅσιον καὶ μή. εἰπὲ οὖν, ὦ βέλτιστε
+15e2: Εὐθύφρων, καὶ μὴ ἀποκρύψῃ ὅτι αὐτὸ ἡγῇ.
+15e3: [ΕΥΘ.] Εἰς αὖθις τοίνυν, ὦ Σώκρατες· νῦν γὰρ σπεύδω
+15e4: ποι, καί μοι ὥρα ἀπιέναι.
+15e5: [ΣΩ.] Οἷα ποιεῖς, ὦ ἑταῖρε. ἀπ' ἐλπίδος με καταβαλὼν
+15e6: μεγάλης ἀπέρχῃ ἣν εἶχον, ὡς παρὰ σοῦ μαθὼν τά τε ὅσια
+15e7: καὶ μὴ καὶ τῆς πρὸς Μέλητον γραφῆς ἀπαλλάξομαι, ἐνδειξάμενος
+16a1: ἐκείνῳ ὅτι σοφὸς ἤδη παρ' Εὐθύφρονος τὰ θεῖα γέγονα
+16a2: καὶ ὅτι οὐκέτι ὑπ' ἀγνοίας αὐτοσχεδιάζω οὐδὲ καινοτομῶ
+16a3: περὶ αὐτά, καὶ δὴ καὶ τὸν ἄλλον βίον ὅτι ἄμεινον βιωσοίμην.
+</greek_lines>
+
+Align these Greek tokens (Plato, Euthyphro 14e6–16a3); there are 456, and every one must appear in a unit:
+<greek_tokens>
+14e6.0 Ἐμπορικὴ
+14e6.1 ἄρα
+14e6.2 τις
+14e6.3 ἂν
+14e6.4 εἴη
+14e6.5 ὦ
+14e6.6 Εὐθύφρων
+14e6.7 τέχνη
+14e6.8 ἡ
+14e7.0 ὁσιότης
+14e7.1 θεοῖς
+14e7.2 καὶ
+14e7.3 ἀνθρώποις
+14e7.4 παρ'
+14e7.5 ἀλλήλων
+14e8.0 Ἐμπορική
+14e8.1 εἰ
+14e8.2 οὕτως
+14e8.3 ἥδιόν
+14e8.4 σοι
+14e8.5 ὀνομάζειν
+14e9.0 Ἀλλ'
+14e9.1 οὐδὲν
+14e9.2 ἥδιον
+14e9.3 ἔμοιγε
+14e9.4 εἰ
+14e9.5 μὴ
+14e9.6 τυγχάνει
+14e9.7 ἀληθὲς
+14e9.8 ὄν
+14e10.0 φράσον
+14e10.1 δέ
+14e10.2 μοι
+14e10.3 τίς
+14e10.4 ἡ
+14e10.5 ὠφελία
+14e10.6 τοῖς
+14e10.7 θεοῖς
+14e10.8 τυγχάνει
+14e10.9 οὖσα
+14e10.10 ἀπὸ
+14e11.0 τῶν
+14e11.1 δώρων
+14e11.2 ὧν
+14e11.3 παρ'
+14e11.4 ἡμῶν
+14e11.5 λαμβάνουσιν
+14e11.6 ἃ
+14e11.7 μὲν
+14e11.8 γὰρ
+14e11.9 διδόασι
+15a1.0 παντὶ
+15a1.1 δῆλον
+15a1.2 οὐδὲν
+15a1.3 γὰρ
+15a1.4 ἡμῖν
+15a1.5 ἐστιν
+15a1.6 ἀγαθὸν
+15a1.7 ὅτι
+15a1.8 ἂν
+15a1.9 μὴ
+15a2.0 ἐκεῖνοι
+15a2.1 δῶσιν
+15a2.2 ἃ
+15a2.3 δὲ
+15a2.4 παρ'
+15a2.5 ἡμῶν
+15a2.6 λαμβάνουσιν
+15a2.7 τί
+15a2.8 ὠφελοῦνται
+15a2.9 ἢ
+15a3.0 τοσοῦτον
+15a3.1 αὐτῶν
+15a3.2 πλεονεκτοῦμεν
+15a3.3 κατὰ
+15a3.4 τὴν
+15a3.5 ἐμπορίαν
+15a3.6 ὥστε
+15a3.7 πάντα
+15a4.0 τὰ
+15a4.1 ἀγαθὰ
+15a4.2 παρ'
+15a4.3 αὐτῶν
+15a4.4 λαμβάνομεν
+15a4.5 ἐκεῖνοι
+15a4.6 δὲ
+15a4.7 παρ'
+15a4.8 ἡμῶν
+15a4.9 οὐδέν
+15a5.0 Ἀλλ'
+15a5.1 οἴει
+15a5.2 ὦ
+15a5.3 Σώκρατες
+15a5.4 τοὺς
+15a5.5 θεοὺς
+15a5.6 ὠφελεῖσθαι
+15a6.0 ἀπὸ
+15a6.1 τούτων
+15a6.2 ἃ
+15a6.3 παρ'
+15a6.4 ἡμῶν
+15a6.5 λαμβάνουσιν
+15a7.0 Ἀλλὰ
+15a7.1 τί
+15a7.2 δήποτ'
+15a7.3 ἂν
+15a7.4 εἴη
+15a7.5 ταῦτα
+15a7.6 ὦ
+15a7.7 Εὐθύφρων
+15a7.8 τὰ
+15a7.9 παρ'
+15a8.0 ἡμῶν
+15a8.1 δῶρα
+15a8.2 τοῖς
+15a8.3 θεοῖς
+15a9.0 Τί
+15a9.1 δ'
+15a9.2 οἴει
+15a9.3 ἄλλο
+15a9.4 ἢ
+15a9.5 τιμή
+15a9.6 τε
+15a9.7 καὶ
+15a9.8 γέρα
+15a9.9 καί
+15a9.10 ὅπερ
+15a9.11 ἐγὼ
+15a10.0 ἄρτι
+15a10.1 ἔλεγον
+15a10.2 χάρις
+15b1.0 Κεχαρισμένον
+15b1.1 ἄρα
+15b1.2 ἐστίν
+15b1.3 ὦ
+15b1.4 Εὐθύφρων
+15b1.5 τὸ
+15b1.6 ὅσιον
+15b2.0 ἀλλ'
+15b2.1 οὐχὶ
+15b2.2 ὠφέλιμον
+15b2.3 οὐδὲ
+15b2.4 φίλον
+15b2.5 τοῖς
+15b2.6 θεοῖς
+15b3.0 Οἶμαι
+15b3.1 ἔγωγε
+15b3.2 πάντων
+15b3.3 γε
+15b3.4 μάλιστα
+15b3.5 φίλον
+15b4.0 Τοῦτο
+15b4.1 ἄρ'
+15b4.2 ἐστὶν
+15b4.3 αὖ
+15b4.4 ὡς
+15b4.5 ἔοικε
+15b4.6 τὸ
+15b4.7 ὅσιον
+15b4.8 τὸ
+15b4.9 τοῖς
+15b5.0 θεοῖς
+15b5.1 φίλον
+15b6.0 Μάλιστά
+15b6.1 γε
+15b7.0 Θαυμάσῃ
+15b7.1 οὖν
+15b7.2 ταῦτα
+15b7.3 λέγων
+15b7.4 ἐάν
+15b7.5 σοι
+15b7.6 οἱ
+15b7.7 λόγοι
+15b7.8 φαίνωνται
+15b8.0 μὴ
+15b8.1 μένοντες
+15b8.2 ἀλλὰ
+15b8.3 βαδίζοντες
+15b8.4 καὶ
+15b8.5 ἐμὲ
+15b8.6 αἰτιάσῃ
+15b8.7 τὸν
+15b9.0 Δαίδαλον
+15b9.1 βαδίζοντας
+15b9.2 αὐτοὺς
+15b9.3 ποιεῖν
+15b9.4 αὐτὸς
+15b9.5 ὢν
+15b9.6 πολύ
+15b9.7 γε
+15b10.0 τεχνικώτερος
+15b10.1 τοῦ
+15b10.2 Δαιδάλου
+15b10.3 καὶ
+15b10.4 κύκλῳ
+15b10.5 περιιόντα
+15b10.6 ποιῶν
+15b10.7 ἢ
+15b11.0 οὐκ
+15b11.1 αἰσθάνῃ
+15b11.2 ὅτι
+15b11.3 ὁ
+15b11.4 λόγος
+15b11.5 ἡμῖν
+15b11.6 περιελθὼν
+15b11.7 πάλιν
+15b11.8 εἰς
+15b11.9 ταὐτὸν
+15c1.0 ἥκει
+15c1.1 μέμνησαι
+15c1.2 γάρ
+15c1.3 που
+15c1.4 ὅτι
+15c1.5 ἐν
+15c1.6 τῷ
+15c1.7 πρόσθεν
+15c1.8 τό
+15c1.9 τε
+15c1.10 ὅσιον
+15c1.11 καὶ
+15c2.0 τὸ
+15c2.1 θεοφιλὲς
+15c2.2 οὐ
+15c2.3 ταὐτὸν
+15c2.4 ἡμῖν
+15c2.5 ἐφάνη
+15c2.6 ἀλλ'
+15c2.7 ἕτερα
+15c2.8 ἀλλήλων
+15c2.9 ἢ
+15c3.0 οὐ
+15c3.1 μέμνησαι
+15c4.0 Ἔγωγε
+15c5.0 Νῦν
+15c5.1 οὖν
+15c5.2 οὐκ
+15c5.3 ἐννοεῖς
+15c5.4 ὅτι
+15c5.5 τὸ
+15c5.6 τοῖς
+15c5.7 θεοῖς
+15c5.8 φίλον
+15c5.9 φῂς
+15c6.0 ὅσιον
+15c6.1 εἶναι
+15c6.2 τοῦτο
+15c6.3 δ'
+15c6.4 ἄλλο
+15c6.5 τι
+15c6.6 ἢ
+15c6.7 θεοφιλὲς
+15c6.8 γίγνεται
+15c6.9 ἢ
+15c6.10 οὔ
+15c7.0 Πάνυ
+15c7.1 γε
+15c8.0 Οὐκοῦν
+15c8.1 ἢ
+15c8.2 ἄρτι
+15c8.3 οὐ
+15c8.4 καλῶς
+15c8.5 ὡμολογοῦμεν
+15c8.6 ἢ
+15c8.7 εἰ
+15c8.8 τότε
+15c9.0 καλῶς
+15c9.1 νῦν
+15c9.2 οὐκ
+15c9.3 ὀρθῶς
+15c9.4 τιθέμεθα
+15c10.0 Ἔοικεν
+15c11.0 Ἐξ
+15c11.1 ἀρχῆς
+15c11.2 ἄρα
+15c11.3 ἡμῖν
+15c11.4 πάλιν
+15c11.5 σκεπτέον
+15c11.6 τί
+15c11.7 ἐστι
+15c11.8 τὸ
+15c12.0 ὅσιον
+15c12.1 ὡς
+15c12.2 ἐγὼ
+15c12.3 πρὶν
+15c12.4 ἂν
+15c12.5 μάθω
+15c12.6 ἑκὼν
+15c12.7 εἶναι
+15c12.8 οὐκ
+15c12.9 ἀποδειλιάσω
+15d1.0 ἀλλὰ
+15d1.1 μή
+15d1.2 με
+15d1.3 ἀτιμάσῃς
+15d1.4 ἀλλὰ
+15d1.5 παντὶ
+15d1.6 τρόπῳ
+15d1.7 προσσχὼν
+15d1.8 τὸν
+15d2.0 νοῦν
+15d2.1 ὅτι
+15d2.2 μάλιστα
+15d2.3 νῦν
+15d2.4 εἰπὲ
+15d2.5 τὴν
+15d2.6 ἀλήθειαν
+15d2.7 οἶσθα
+15d2.8 γὰρ
+15d2.9 εἴπερ
+15d3.0 τις
+15d3.1 ἄλλος
+15d3.2 ἀνθρώπων
+15d3.3 καὶ
+15d3.4 οὐκ
+15d3.5 ἀφετέος
+15d3.6 εἶ
+15d3.7 ὥσπερ
+15d3.8 ὁ
+15d3.9 Πρωτεὺς
+15d4.0 πρὶν
+15d4.1 ἂν
+15d4.2 εἴπῃς
+15d4.3 εἰ
+15d4.4 γὰρ
+15d4.5 μὴ
+15d4.6 ᾔδησθα
+15d4.7 σαφῶς
+15d4.8 τό
+15d4.9 τε
+15d4.10 ὅσιον
+15d4.11 καὶ
+15d4.12 τὸ
+15d5.0 ἀνόσιον
+15d5.1 οὐκ
+15d5.2 ἔστιν
+15d5.3 ὅπως
+15d5.4 ἄν
+15d5.5 ποτε
+15d5.6 ἐπεχείρησας
+15d5.7 ὑπὲρ
+15d5.8 ἀνδρὸς
+15d6.0 θητὸς
+15d6.1 ἄνδρα
+15d6.2 πρεσβύτην
+15d6.3 πατέρα
+15d6.4 διωκάθειν
+15d6.5 φόνου
+15d6.6 ἀλλὰ
+15d6.7 καὶ
+15d7.0 τοὺς
+15d7.1 θεοὺς
+15d7.2 ἂν
+15d7.3 ἔδεισας
+15d7.4 παρακινδυνεύειν
+15d7.5 μὴ
+15d7.6 οὐκ
+15d7.7 ὀρθῶς
+15d7.8 αὐτὸ
+15d8.0 ποιήσοις
+15d8.1 καὶ
+15d8.2 τοὺς
+15d8.3 ἀνθρώπους
+15d8.4 ᾐσχύνθης
+15d8.5 νῦν
+15d8.6 δὲ
+15d8.7 εὖ
+15d8.8 οἶδα
+15d8.9 ὅτι
+15e1.0 σαφῶς
+15e1.1 οἴει
+15e1.2 εἰδέναι
+15e1.3 τό
+15e1.4 τε
+15e1.5 ὅσιον
+15e1.6 καὶ
+15e1.7 μή
+15e1.8 εἰπὲ
+15e1.9 οὖν
+15e1.10 ὦ
+15e1.11 βέλτιστε
+15e2.0 Εὐθύφρων
+15e2.1 καὶ
+15e2.2 μὴ
+15e2.3 ἀποκρύψῃ
+15e2.4 ὅτι
+15e2.5 αὐτὸ
+15e2.6 ἡγῇ
+15e3.0 Εἰς
+15e3.1 αὖθις
+15e3.2 τοίνυν
+15e3.3 ὦ
+15e3.4 Σώκρατες
+15e3.5 νῦν
+15e3.6 γὰρ
+15e3.7 σπεύδω
+15e4.0 ποι
+15e4.1 καί
+15e4.2 μοι
+15e4.3 ὥρα
+15e4.4 ἀπιέναι
+15e5.0 Οἷα
+15e5.1 ποιεῖς
+15e5.2 ὦ
+15e5.3 ἑταῖρε
+15e5.4 ἀπ'
+15e5.5 ἐλπίδος
+15e5.6 με
+15e5.7 καταβαλὼν
+15e6.0 μεγάλης
+15e6.1 ἀπέρχῃ
+15e6.2 ἣν
+15e6.3 εἶχον
+15e6.4 ὡς
+15e6.5 παρὰ
+15e6.6 σοῦ
+15e6.7 μαθὼν
+15e6.8 τά
+15e6.9 τε
+15e6.10 ὅσια
+15e7.0 καὶ
+15e7.1 μὴ
+15e7.2 καὶ
+15e7.3 τῆς
+15e7.4 πρὸς
+15e7.5 Μέλητον
+15e7.6 γραφῆς
+15e7.7 ἀπαλλάξομαι
+15e7.8 ἐνδειξάμενος
+16a1.0 ἐκείνῳ
+16a1.1 ὅτι
+16a1.2 σοφὸς
+16a1.3 ἤδη
+16a1.4 παρ'
+16a1.5 Εὐθύφρονος
+16a1.6 τὰ
+16a1.7 θεῖα
+16a1.8 γέγονα
+16a2.0 καὶ
+16a2.1 ὅτι
+16a2.2 οὐκέτι
+16a2.3 ὑπ'
+16a2.4 ἀγνοίας
+16a2.5 αὐτοσχεδιάζω
+16a2.6 οὐδὲ
+16a2.7 καινοτομῶ
+16a3.0 περὶ
+16a3.1 αὐτά
+16a3.2 καὶ
+16a3.3 δὴ
+16a3.4 καὶ
+16a3.5 τὸν
+16a3.6 ἄλλον
+16a3.7 βίον
+16a3.8 ὅτι
+16a3.9 ἄμεινον
+16a3.10 βιωσοίμην
+</greek_tokens>
+
+<english_text>
+[Socrates.] Then holiness would be an art of barter between gods and men? [Euthyphro.] Yes, of barter, if you like to call it so. [Socrates.] I don’t like to call it so, if it is not true. But tell me, what advantage accrues to the gods from the gifts they get from us? For everybody knows what they give, since we have nothing good which they do not give. But what advantage do they derive from what they get from us? Or have we so much the better of them in our bartering that we get all good things from them and they nothing from us? [Euthyphro.] Why you don’t suppose, Socrates, that the gods gain any advantage from what they get from us, do you? [Socrates.] Well then, what would those gifts of ours to the gods be? [Euthyphro.] What else than honor and praise, and, as I said before, gratitude? [Socrates.] Then, Euthyphro, holiness is grateful to the gods, but not advantageous or precious to the gods? [Euthyphro.] I think it is precious, above all things. [Socrates.] Then again, it seems, holiness is that which is precious to the gods. [Euthyphro.] Certainly. [Socrates.] Then will you be surprised, since you say this, if your words do not remain fixed but walk about, and will you accuse me of being the Daedalus who makes them walk, when you are yourself much more skilful than Daedalus and make them go round in a circle? Or do you not see that our definition has come round to the point from which it started? For you remember, I suppose, that a while ago we found that holiness and what is dear to the gods were not the same, but different from each other; or do you not remember? [Euthyphro.] Yes, I remember. [Socrates.] Then don’t you see that now you say that what is precious to the gods is holy? And is not this what is dear to the gods? [Euthyphro.] Certainly. [Socrates.] Then either our agreement a while ago was wrong, or if that was right, we are wrong now. [Euthyphro.] So it seems. [Socrates.] Then we must begin again at the beginning and ask what holiness is. Since I shall not willingly give up until I learn. And do not scorn me, but by all means apply your mind now to the utmost and tell me the truth; for you know, if anyone does, and like Proteus, you must be held until you speak. For if you had not clear knowledge of holiness and unholiness, you would surely not have undertaken to prosecute your aged father for murder for the sake of a servant. You would have been afraid to risk the anger of the gods, in case your conduct should be wrong, and would have been ashamed in the sight of men. But now I am sure you think you know what is holy and what is not. So tell me, most excellent Euthyphro, and do not conceal your thought. [Euthyphro.] Some other time, Socrates. Now I am in a hurry and it is time for me to go. [Socrates.] Oh my friend, what are you doing? You go away and leave me cast down from the high hope I had that I should learn from you what is holy, and what is not, and should get rid of Meletus’s indictment by showing him that I have been made wise by Euthyphro about divine matters and am no longer through ignorance acting carelessly and making innovations in respect to them, and that I shall live a better life henceforth.
+</english_text>
+
+<english_words>
+0:Then 1:holiness 2:would 3:be 4:an 5:art 6:of 7:barter 8:between 9:gods 10:and 11:men 12:Yes 13:of 14:barter 15:if 16:you 17:like 18:to 19:call 20:it 21:so 22:I 23:don’t 24:like 25:to 26:call 27:it 28:so 29:if 30:it 31:is 32:not 33:true 34:But 35:tell 36:me 37:what 38:advantage 39:accrues 40:to 41:the 42:gods 43:from 44:the 45:gifts 46:they 47:get 48:from 49:us 50:For 51:everybody 52:knows 53:what 54:they 55:give 56:since 57:we 58:have 59:nothing 60:good 61:which 62:they 63:do 64:not 65:give 66:But 67:what 68:advantage 69:do 70:they 71:derive 72:from 73:what 74:they 75:get 76:from 77:us 78:Or 79:have 80:we 81:so 82:much 83:the 84:better 85:of 86:them 87:in 88:our 89:bartering 90:that 91:we 92:get 93:all 94:good 95:things 96:from 97:them 98:and 99:they 100:nothing 101:from 102:us 103:Why 104:you 105:don’t 106:suppose 107:Socrates 108:that 109:the 110:gods 111:gain 112:any 113:advantage 114:from 115:what 116:they 117:get 118:from 119:us 120:do 121:you 122:Well 123:then 124:what 125:would 126:those 127:gifts 128:of 129:ours 130:to 131:the 132:gods 133:be 134:What 135:else 136:than 137:honor 138:and 139:praise 140:and 141:as 142:I 143:said 144:before 145:gratitude 146:Then 147:Euthyphro 148:holiness 149:is 150:grateful 151:to 152:the 153:gods 154:but 155:not 156:advantageous 157:or 158:precious 159:to 160:the 161:gods 162:I 163:think 164:it 165:is 166:precious 167:above 168:all 169:things 170:Then 171:again 172:it 173:seems 174:holiness 175:is 176:that 177:which 178:is 179:precious 180:to 181:the 182:gods 183:Certainly 184:Then 185:will 186:you 187:be 188:surprised 189:since 190:you 191:say 192:this 193:if 194:your 195:words 196:do 197:not 198:remain 199:fixed 200:but 201:walk 202:about 203:and 204:will 205:you 206:accuse 207:me 208:of 209:being 210:the 211:Daedalus 212:who 213:makes 214:them 215:walk 216:when 217:you 218:are 219:yourself 220:much 221:more 222:skilful 223:than 224:Daedalus 225:and 226:make 227:them 228:go 229:round 230:in 231:a 232:circle 233:Or 234:do 235:you 236:not 237:see 238:that 239:our 240:definition 241:has 242:come 243:round 244:to 245:the 246:point 247:from 248:which 249:it 250:started 251:For 252:you 253:remember 254:I 255:suppose 256:that 257:a 258:while 259:ago 260:we 261:found 262:that 263:holiness 264:and 265:what 266:is 267:dear 268:to 269:the 270:gods 271:were 272:not 273:the 274:same 275:but 276:different 277:from 278:each 279:other 280:or 281:do 282:you 283:not 284:remember 285:Yes 286:I 287:remember 288:Then 289:don’t 290:you 291:see 292:that 293:now 294:you 295:say 296:that 297:what 298:is 299:precious 300:to 301:the 302:gods 303:is 304:holy 305:And 306:is 307:not 308:this 309:what 310:is 311:dear 312:to 313:the 314:gods 315:Certainly 316:Then 317:either 318:our 319:agreement 320:a 321:while 322:ago 323:was 324:wrong 325:or 326:if 327:that 328:was 329:right 330:we 331:are 332:wrong 333:now 334:So 335:it 336:seems 337:Then 338:we 339:must 340:begin 341:again 342:at 343:the 344:beginning 345:and 346:ask 347:what 348:holiness 349:is 350:Since 351:I 352:shall 353:not 354:willingly 355:give 356:up 357:until 358:I 359:learn 360:And 361:do 362:not 363:scorn 364:me 365:but 366:by 367:all 368:means 369:apply 370:your 371:mind 372:now 373:to 374:the 375:utmost 376:and 377:tell 378:me 379:the 380:truth 381:for 382:you 383:know 384:if 385:anyone 386:does 387:and 388:like 389:Proteus 390:you 391:must 392:be 393:held 394:until 395:you 396:speak 397:For 398:if 399:you 400:had 401:not 402:clear 403:knowledge 404:of 405:holiness 406:and 407:unholiness 408:you 409:would 410:surely 411:not 412:have 413:undertaken 414:to 415:prosecute 416:your 417:aged 418:father 419:for 420:murder 421:for 422:the 423:sake 424:of 425:a 426:servant 427:You 428:would 429:have 430:been 431:afraid 432:to 433:risk 434:the 435:anger 436:of 437:the 438:gods 439:in 440:case 441:your 442:conduct 443:should 444:be 445:wrong 446:and 447:would 448:have 449:been 450:ashamed 451:in 452:the 453:sight 454:of 455:men 456:But 457:now 458:I 459:am 460:sure 461:you 462:think 463:you 464:know 465:what 466:is 467:holy 468:and 469:what 470:is 471:not 472:So 473:tell 474:me 475:most 476:excellent 477:Euthyphro 478:and 479:do 480:not 481:conceal 482:your 483:thought 484:Some 485:other 486:time 487:Socrates 488:Now 489:I 490:am 491:in 492:a 493:hurry 494:and 495:it 496:is 497:time 498:for 499:me 500:to 501:go 502:Oh 503:my 504:friend 505:what 506:are 507:you 508:doing 509:You 510:go 511:away 512:and 513:leave 514:me 515:cast 516:down 517:from 518:the 519:high 520:hope 521:I 522:had 523:that 524:I 525:should 526:learn 527:from 528:you 529:what 530:is 531:holy 532:and 533:what 534:is 535:not 536:and 537:should 538:get 539:rid 540:of 541:Meletus’s 542:indictment 543:by 544:showing 545:him 546:that 547:I 548:have 549:been 550:made 551:wise 552:by 553:Euthyphro 554:about 555:divine 556:matters 557:and 558:am 559:no 560:longer 561:through 562:ignorance 563:acting 564:carelessly 565:and 566:making 567:innovations 568:in 569:respect 570:to 571:them 572:and 573:that 574:I 575:shall 576:live 577:a 578:better 579:life 580:henceforth
+</english_words>
