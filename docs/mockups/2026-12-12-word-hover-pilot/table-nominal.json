@@ -1366,7 +1366,7 @@
  {
   "id": "prep-phrase",
   "construction": "Preposition with its object",
-  "example": "ὑπὸ τῶν ἐμῶν κατηγόρων \"by my accusers\" (Apology 17a1); ἐν ᾧ \"when\" (Apology 17a5)",
+  "example": "ὑπὸ τῶν ἐμῶν κατηγόρων \"by my accusers\" (Apology 17a1); ἐν ᾧ \"when\" (Apology 17a5); διὰ τοῦτο \"for this reason\" (Euthyphro 10d5)",
   "renderings": [
    {
     "en": "the preposition's listed senses (by, in, about, for, through, with)",
@@ -1379,6 +1379,10 @@
    {
     "en": "a subject for ὑπό + agent when the English verb is active (\"they love it\")",
     "call": "Loose"
+   },
+   {
+    "en": "for this reason / for some other reason (διὰ τοῦτο, δι' ἄλλο τι): \"reason\" goes on the phrase",
+    "call": "Literal"
    }
   ],
   "level": "phrase",
@@ -1394,7 +1398,7 @@
   ],
   "gmt": [],
   "hard": true,
-  "john": "2026-12-14: a preposition with its whole object phrase is one unit (v6p unit rule 3); 2026-12-15: two levels, each word in the phrase keeps its own English.",
+  "john": "2026-12-14: a preposition with its whole object phrase is one unit (v6p unit rule 3); 2026-12-15: two levels, each word in the phrase keeps its own English. John, 2026-12-16: διὰ τοῦτο \"for this reason\" and δι' ἄλλο τι \"for some other reason\" are standard English for διά + accusative (LSJ 'by reason of'), so \"reason\" is Literal on the phrase, not Supplied (Euthyphro 10b2, 10b3, 10d4, 10d5).",
   "conflict": null,
   "check": "Every preposition is in a phrase with its object; every word of the object (except postpositive particles and τε καί) is in the same phrase."
  },

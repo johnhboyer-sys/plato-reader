@@ -1,0 +1,1000 @@
+{
+ "verdicts": [
+  {
+   "g": [
+    "10a1.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    4
+   ],
+   "sup": [],
+   "why": "βέλτιον 'better'; the translator writes \"know more\".",
+   "reason": "Middle Liddell βελτίων 'better'; Ast I (βέλτιον adv.) 'melius, rectius', 10a under no sense; no sense gives 'more'",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a1.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    0,
+    1,
+    3
+   ],
+   "loose": [],
+   "sup": [
+    5,
+    6
+   ],
+   "why": "The Greek has no object for εἰσόμεθα 'we shall know'; the translator adds \"about this\".",
+   "reason": "unit-supplied: an object the Greek leaves out",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a5.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    48,
+    49
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: πειράσομαι … φράσαι \"will try to speak\" (Smyth 1989)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a6.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    55,
+    56
+   ],
+   "loose": [
+    54
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive: being carried (gerund) Literal, \"of\" before it Loose (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a6.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    59
+   ],
+   "loose": [
+    58
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive: -ing gerund Literal, \"of\" Loose (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a6.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    61,
+    62
+   ],
+   "loose": [
+    60
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive: being led (gerund) Literal, \"of\" Loose (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a6.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    65
+   ],
+   "loose": [
+    64
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive: -ing gerund Literal, \"of\" Loose (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    67,
+    68
+   ],
+   "loose": [
+    66
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive: being seen (gerund) Literal, \"of\" Loose (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a7.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    71
+   ],
+   "loose": [
+    70
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive: -ing gerund Literal, \"of\" Loose (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a7.5",
+    "10a7.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    81
+   ],
+   "loose": [
+    79
+   ],
+   "sup": [
+    82
+   ],
+   "why": "τὰ τοιαῦτα 'such things' has no noun; the translator adds \"expressions\". The phrase is the object of μανθάνεις, anticipating the subject of the ὅτι clause (Smyth 2182), and \"in\" recasts that construction.",
+   "reason": "adj-subst-noart: \"expressions\" Supplied; prolepsis recast by \"in\" (Smyth 2182)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a7.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    73,
+    74
+   ],
+   "loose": [],
+   "sup": [
+    75,
+    76,
+    77
+   ],
+   "why": "The translator adds the tag \"do you not?\"; the Greek is a plain question.",
+   "reason": "unit-supplied: the tag has no Greek word behind it; verb-person-ending for \"you\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a8.0",
+    "10a8.2"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    83,
+    84,
+    85,
+    86
+   ],
+   "sup": [
+    91,
+    92
+   ],
+   "why": "ἕτερα ἐστί 'are different' is rendered \"differ\"; the translator names its subject \"the two parts\", which the Greek leaves to the ending, and adds \"in meaning\" (moved \"the two parts\" from Supplied to Loose).",
+   "reason": "verb-person-ending: a noun subject for the ending is Loose; τὰ τοιαῦτα anticipates the subject (Smyth 2182); unit-supplied for \"in meaning\"",
+   "sure": false
+  },
+  {
+   "g": [
+    "10a8.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    96
+   ],
+   "sup": [
+    95
+   ],
+   "why": "ᾗ ἕτερα 'in what way different' has no verb (sc. ἐστί); the translator adds \"they\" and turns the adjective into \"differ\".",
+   "reason": "unit-supplied (sc. ἐστί); ἕτερος Ast II.A 'diversus', adjective made a verb",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a9.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    99,
+    100
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: finite verb with no \"that\" (\"I think I understand\") (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a10.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    108,
+    109
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive: being loved (gerund) (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a10.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    103,
+    104,
+    105
+   ],
+   "sup": [],
+   "why": "ἐστιν 'there is' (something loved); the translator recasts it as \"we conceive of\".",
+   "reason": "Middle Liddell εἰμί A 'to be, exist'; Ast I.E 'exsto (es giebt)', 10a under no sense; \"we conceive of\" is the translator's recasting",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a10.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    110
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "καί joins the two members; the second \"and\" is the phrase's (Smyth 2868)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a10.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τούτου 'from this' refers to the thing loved; the English folds it into \"the two are different\".",
+   "reason": "unit-phrase-word: \"and the two are\" is phrase-level English for τούτου ἕτερον τὸ φιλοῦν (Smyth 1401)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a10.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    119
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "unit-phrase-word: \"different\" renders ἕτερον alone; \"are\" is the phrase's",
+   "sure": true
+  },
+  {
+   "g": [
+    "10a11.0",
+    "10a11.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    112,
+    113,
+    114
+   ],
+   "loose": [
+    111
+   ],
+   "sup": [],
+   "why": "\"of\" before \"a thing loving\" follows \"we conceive of\", which recasts ἐστιν.",
+   "reason": "art-subst-ptcp, ptc-substantive: \"a thing\" Literal, \"of\" Loose (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b1.4",
+    "10b1.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    126,
+    127,
+    128,
+    129,
+    130
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-ptcp: \"a thing which is carried\" (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b2.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    131,
+    132,
+    133
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-periphrastic, adj-subst-noart: \"a carried thing\" Literal (Smyth 1048)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b4.1",
+    "10b4.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    148,
+    149,
+    150,
+    151,
+    152
+   ],
+   "loose": [],
+   "sup": [
+    153,
+    154
+   ],
+   "why": "The Greek leaves the verb understood (sc. ἀγόμενόν ἐστιν); the translator writes \"is led\".",
+   "reason": "art-subst-ptcp; unit-supplied for the understood verb",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b4.7",
+    "10b4.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    160,
+    161,
+    162,
+    163,
+    164
+   ],
+   "loose": [],
+   "sup": [
+    165,
+    166
+   ],
+   "why": "The Greek leaves the verb understood (sc. ὁρώμενόν ἐστιν); the translator writes \"is so\".",
+   "reason": "art-subst-ptcp; unit-supplied for the understood verb",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    180,
+    181,
+    182
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-periphrastic: \"a … thing\" with a predicate participle (Smyth 1048)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b8.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    189,
+    190,
+    191
+   ],
+   "loose": [],
+   "sup": [
+    187,
+    188
+   ],
+   "why": "The Greek has no verb here (sc. ἐστιν); the translator writes \"it is\".",
+   "reason": "verb-periphrastic; unit-supplied (sc. ἐστιν)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b9.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    205,
+    206,
+    207
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-periphrastic: \"a … thing\" with a predicate participle (Smyth 1048)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b10.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    211,
+    212,
+    213
+   ],
+   "loose": [],
+   "sup": [
+    209,
+    210
+   ],
+   "why": "The Greek has no verb here (sc. ἐστιν); the translator writes \"it is\".",
+   "reason": "verb-periphrastic; unit-supplied (sc. ἐστιν)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b10.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    227,
+    228,
+    229
+   ],
+   "loose": [],
+   "sup": [
+    225,
+    226
+   ],
+   "why": "The Greek has no verb here (sc. ἐστιν); the translator writes \"it is\".",
+   "reason": "verb-periphrastic; unit-supplied (sc. ἐστιν)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10b11.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    233,
+    234,
+    235
+   ],
+   "loose": [],
+   "sup": [
+    231,
+    232
+   ],
+   "why": "The Greek has no verb here (sc. ἐστιν); the translator writes \"it is\".",
+   "reason": "verb-periphrastic; unit-supplied (sc. ἐστιν)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c1.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    248,
+    249
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-boulomai; inf-complementary \"to say\" (Smyth 1992)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c2.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    273
+   ],
+   "loose": [
+    269,
+    270,
+    271,
+    272
+   ],
+   "sup": [],
+   "why": "γιγνόμενόν ἐστι 'it is becoming'; the translator writes \"in a state of becoming\".",
+   "reason": "verb-periphrastic: \"in a state of\" Loose (Smyth 1961)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c3.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    281
+   ],
+   "loose": [
+    277,
+    278,
+    279,
+    280
+   ],
+   "sup": [],
+   "why": "γιγνόμενόν ἐστιν 'it is becoming'; the translator writes \"in a state of becoming\".",
+   "reason": "verb-periphrastic: \"in a state of\" Loose (Smyth 1961)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c3.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    293,
+    294,
+    295,
+    296
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-periphrastic, ptc-substantive: \"a thing which …\" Literal (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c4.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    303,
+    304,
+    305,
+    306
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-periphrastic, ptc-substantive: \"a thing which …\" Literal (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c6.2",
+    "10c6.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    318,
+    319,
+    320,
+    321
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-subst-ptcp, ptc-substantive: \"that which is beloved\" (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c6.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    324,
+    325,
+    327
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive: \"which is\" in a participle's unit is Literal (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    329
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-substantive: -ing participle Literal (Smyth 2050)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c10.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    351,
+    352,
+    353
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-periphrastic, adj-subst-noart: \"a beloved thing\" (Smyth 1048)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c10.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    340
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase: a subject for ὑπό + agent with the verb made active is Loose; cl-relative ruling item 8 (Smyth 2509)",
+   "sure": false
+  },
+  {
+   "g": [
+    "10c10.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    341
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "cl-relative: \"who\" for ὧν 'by whom' made subject is Loose (ruling item 8, Smyth 2509)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10c11.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    357,
+    358,
+    359
+   ],
+   "loose": [],
+   "sup": [
+    355,
+    356
+   ],
+   "why": "The Greek has no verb here (sc. ἐστιν); the translator writes \"it is\".",
+   "reason": "verb-periphrastic; unit-supplied (sc. ἐστιν)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d2.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    386,
+    387
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "Middle Liddell ὡς A.II.2 'according as'; pron-possessive for ὡς ὁ σὸς λόγος",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d9.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    441
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase: a subject for ὑπό + agent when the English verb is active is Loose (Smyth 1698)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d9.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    437
+   ],
+   "loose": [],
+   "sup": [
+    438,
+    439
+   ],
+   "why": "φιλούμενον 'loved' has no agent of its own; the translator adds \"by them\".",
+   "reason": "unit-supplied: an agent with no Greek word behind it",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d10.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    432
+   ],
+   "loose": [
+    425,
+    426,
+    427,
+    428,
+    429,
+    430,
+    431
+   ],
+   "sup": [],
+   "why": "ἐστι 'is' has only its ending for a subject; the translator names it \"that which is dear to the gods\" (moved from Supplied to Loose).",
+   "reason": "verb-person-ending and pron-subject: a noun subject the English names for the ending is Loose (Smyth 929)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d12.4",
+    "10d13.2"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    461
+   ],
+   "sup": [],
+   "why": "The translator folds two clauses, τὸ θεοφιλὲς ὅσιόν ἐστιν 'the god-beloved is holy' and τὸ ὅσιον θεοφιλές 'the holy is god-beloved', into \"identical\".",
+   "reason": "unit-omitted-clause: \"identical\" Loose for ὅσιόν … οὐδὲ … θεοφιλές; the note gives both clauses",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d12.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    459
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-periphrastic links: εἰμί takes is/are (Smyth 1961)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10d12.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    454
+   ],
+   "sup": [],
+   "why": "οὐδέ 'nor' joins the two denials; with one verb the English writes \"and\".",
+   "reason": "unit-omitted-clause; neg-ou-me (οὐδέ 'nor') (Smyth 2933)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e1.1"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    469
+   ],
+   "sup": [],
+   "why": "δή 'then' presses the question; the translator writes the English idiom \"How so\" (moved from Literal to Loose).",
+   "reason": "prt-connective: δή now/then/indeed; Ast V 'in interrog. nun vel denn', Middle Liddell II.1 'so' only in narrative; Smyth 2843a",
+   "sure": false
+  },
+  {
+   "g": [
+    "10e2.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    475,
+    478,
+    479
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: \"that\" + finite verb (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e3.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    484
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-connective ruling item 11: ἀλλ' \"and\" after an affirmative, with a negative (Smyth 2781b)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e3.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    485,
+    486,
+    487
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect, ptc-inf-subject: \"that it is\" (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e5.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    514
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "prep-phrase: a subject for ὑπό + agent when the English verb is active is Loose (Smyth 1698)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e5.8"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "αὐτῷ 'very' stresses τούτῳ; the English leaves it out.",
+   "reason": "pron-autos: 'very'; \"that is\" is in the free list (Smyth 1206)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e6.1",
+    "10e6.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    519,
+    520,
+    521
+   ],
+   "loose": [
+    523
+   ],
+   "sup": [],
+   "why": "τῷ φιλεῖσθαι 'by being loved'; the dative gives the cause, \"by reason of\", and the translator turns the infinitive into the noun \"love\".",
+   "reason": "art-subst-inf, case-dat-instr: \"by reason of\" for the dative of cause; noun for the infinitive Loose (Smyth 1517)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e6.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    502,
+    509
+   ],
+   "loose": [],
+   "sup": [
+    499,
+    500,
+    501
+   ],
+   "why": "εἶναι 'is' still depends on ὁμολογοῦμεν in the speech before; the translator repeats \"we are agreed\".",
+   "reason": "inf-indirect; unit-supplied for the repeated verb (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e6.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    532
+   ],
+   "loose": [],
+   "sup": [
+    530,
+    531
+   ],
+   "why": "θεοφιλές stands without a verb (sc. ἐστί); the translator writes \"it is\".",
+   "reason": "unit-supplied (sc. ἐστί)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e7.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    525
+   ],
+   "loose": [
+    526,
+    527,
+    528
+   ],
+   "sup": [],
+   "why": "φιλεῖσθαι 'is loved' is made active: \"they love it\".",
+   "reason": "verb-voice ruling item 14; inf-indirect \"that\" (Smyth 2016)",
+   "sure": true
+  },
+  {
+   "g": [
+    "10e8.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    534
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "unit-phrase-word: \"true\" renders ἀληθῆ alone; \"Very\" is the phrase's (Smyth 2680)",
+   "sure": true
+  }
+ ]
+}

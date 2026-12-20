@@ -17,7 +17,7 @@ What counts (John, 2026-12-15): English within a sense the LSJ or Ast lists for 
 Literal, figurative, special and extended senses included. Loose is the translator's own recasting.
 An entry that files this very passage under a sense is the strongest evidence.
 """
-import html, json, os, re, sys, time, unicodedata, urllib.request
+import fcntl, html, json, os, re, sys, time, unicodedata, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -44,6 +44,14 @@ def ast(word):
     f = CACHE / (unicodedata.normalize("NFC", word) + ".json")
     if f.exists():
         return json.loads(f.read_text())
+    with open(CACHE / ".lock", "w") as lock:   # one request at a time, across concurrent aligners
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        if f.exists():
+            return json.loads(f.read_text())
+        return fetch_ast(word, f)
+
+
+def fetch_ast(word, f):
     time.sleep(1.0)
     req = urllib.request.Request("https://lexeis.org/plato/api/getEntry.php",
                                  data=json.dumps({"searchQuery": word, "groupsAsNumbers": False}).encode(),
@@ -122,7 +130,7 @@ def main(a):
     if not a:
         sys.exit(__doc__)
     if a[0] in CUTS and len(a) == 2:                      # a token of a cut
-        morph = json.loads((HERE / f"morph-{a[0]}.json").read_text())
+        morph = json.loads((HERE / (f"morph-{a[0]}.json" if (HERE / f"morph-{a[0]}.json").exists() else "morph.json")).read_text())   # the Apology's is morph.json
         heads = list(dict.fromkeys(c["h"] for c in morph.get(a[1], []) if not c.get("u"))) or \
             list(dict.fromkeys(c["h"] for c in morph.get(a[1], [])))
         if not heads:

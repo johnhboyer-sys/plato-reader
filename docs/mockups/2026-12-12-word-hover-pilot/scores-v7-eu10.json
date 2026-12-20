@@ -1,0 +1,92 @@
+[
+ {
+  "run": "Opus v6",
+  "file": "out6-eu10-claude-opus-5-5.json",
+  "units": 285,
+  "as_saved": {
+   "lit_exact": 269,
+   "wrong_lit": 5,
+   "lit_missing": 11,
+   "exact": 255
+  },
+  "decided": {
+   "lit_exact": 230,
+   "wrong_lit": 20,
+   "lit_missing": 35,
+   "exact": 225
+  },
+  "phrase_english_left": 0
+ },
+ {
+  "run": "Sonnet v6",
+  "file": "out6-eu10-claude-sonnet-5-5.json",
+  "units": 285,
+  "as_saved": {
+   "lit_exact": 247,
+   "wrong_lit": 24,
+   "lit_missing": 16,
+   "exact": 217
+  },
+  "decided": {
+   "lit_exact": 218,
+   "wrong_lit": 33,
+   "lit_missing": 36,
+   "exact": 204
+  },
+  "phrase_english_left": 0
+ },
+ {
+  "run": "Opus v7",
+  "file": "out7-eu10-claude-opus-5-5.json",
+  "units": 285,
+  "as_saved": {
+   "lit_exact": 228,
+   "wrong_lit": 29,
+   "lit_missing": 30,
+   "exact": 222
+  },
+  "decided": {
+   "lit_exact": 267,
+   "wrong_lit": 5,
+   "lit_missing": 15,
+   "exact": 258
+  },
+  "phrase_english_left": 5
+ },
+ {
+  "run": "Sonnet v7",
+  "file": "out7-eu10-claude-sonnet-5-5.json",
+  "units": 285,
+  "as_saved": {
+   "lit_exact": 226,
+   "wrong_lit": 28,
+   "lit_missing": 32,
+   "exact": 218
+  },
+  "decided": {
+   "lit_exact": 262,
+   "wrong_lit": 5,
+   "lit_missing": 19,
+   "exact": 253
+  },
+  "phrase_english_left": 2
+ },
+ {
+  "run": "Opus v7 + judge",
+  "file": "out7j-eu10.json",
+  "units": 285,
+  "as_saved": {
+   "lit_exact": 227,
+   "wrong_lit": 29,
+   "lit_missing": 31,
+   "exact": 222
+  },
+  "decided": {
+   "lit_exact": 266,
+   "wrong_lit": 5,
+   "lit_missing": 16,
+   "exact": 258
+  },
+  "phrase_english_left": 5
+ }
+]

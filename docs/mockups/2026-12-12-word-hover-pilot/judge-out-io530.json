@@ -1,0 +1,1233 @@
+{
+ "verdicts": [
+  {
+   "g": [
+    "530a1.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    0
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-unit: Welcome Literal for the greeting infinitive (Ion 530a1)",
+   "sure": true
+  },
+  {
+   "g": [
+    "530a1.7"
+   ],
+   "verdict": "fix",
+   "lit": [
+    3,
+    4,
+    5,
+    8,
+    9,
+    11,
+    12
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἐπιδεδήμηκας 'you have come to stay among us'; the translator spreads it over \"have you come\" and \"to pay us this visit\", both within its sense.",
+   "reason": "Ast I.B cites Ion 530a: 'peregre advenio; hinc etiam in urbe commoror'; Middle Liddell III 'of foreigners, to stay in a place'",
+   "sure": false
+  },
+  {
+   "g": [
+    "530a3.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    18
+   ],
+   "loose": [
+    19
+   ],
+   "sup": [],
+   "why": "οὐδαμῶς 'in no way' is a strong denial; the translator doubles it as \"No, no\".",
+   "reason": "Smyth 2680c lists οὐδαμῶς for No; Middle Liddell and Ast 'in no wise'; the second \"no\" is Lamb's own emphasis",
+   "sure": true
+  },
+  {
+   "g": [
+    "530a3.6"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [],
+   "sup": [
+    23
+   ],
+   "why": "ἐκ 'from' repeats ἐξ, and the English gives \"from\" once; \"and\" has no Greek word behind it and joins the two places.",
+   "reason": "unit-one-word, unit-supplied: a repeated Greek word given once in English; \"and\" with no Greek is Supplied",
+   "sure": true
+  },
+  {
+   "g": [
+    "530a5.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    43,
+    44
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "case-gen-of: of Literal; ῥαψῳδῶν is the genitive plural of ῥαψῳδός",
+   "sure": true
+  },
+  {
+   "g": [
+    "530a5.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    41,
+    42
+   ],
+   "loose": [
+    40
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "noun-a: a Literal; \"with\" belongs to the recast \"honor the god with\" (phrase note)",
+   "sure": true
+  },
+  {
+   "g": [
+    "530a5.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    37
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "Middle Liddell V 'to establish, institute, ἀγῶνα', Ast I 'statuo, instituo'; neither gives 'honor'",
+   "sure": true
+  },
+  {
+   "g": [
+    "530a8.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    52
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "Τί 'why' opens the question; with οὖν it gives \"Why then\".",
+   "reason": "pron-interrog: why (τί) Literal, example Τί οὖν \"Why then\" (Ion 530a8); Smyth 1263",
+   "sure": true
+  },
+  {
+   "g": [
+    "530a8.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    54,
+    55,
+    56
+   ],
+   "loose": [
+    60,
+    61
+   ],
+   "sup": [],
+   "why": "ἠγωνίζου 'were you competing?' is a plain question; the translator writes a statement with the tag \"were you\".",
+   "reason": "verb-person-ending, verb-tense; the tag \"were you\" recasts the plain question as statement and tag",
+   "sure": true
+  },
+  {
+   "g": [
+    "530a8.3"
+   ],
+   "verdict": "fix",
+   "lit": [
+    57,
+    58
+   ],
+   "loose": [],
+   "sup": [
+    59
+   ],
+   "why": "τι 'something' is an internal accusative with ἠγωνίζου (Smyth 1573); \"in some\" renders it, and \"contest\" is a noun supplied from context.",
+   "reason": "case-acc-cognate, pron-indef; Smyth 1570d renders an internal accusative with \"in\" (τὴν ναυμαχίαν νικῆσαι 'be victorious in the sea-fight')",
+   "sure": false
+  },
+  {
+   "g": [
+    "530b2.6",
+    "530b2.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    83,
+    84,
+    85
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τὰ Παναθήναια is an internal accusative with νικήσομεν, as in Ὀλύμπια νικᾶν 'win at Olympia' (Smyth 1570); \"at\" renders the case.",
+   "reason": "case-acc-cognate; Smyth 1570d Ὀλύμπια νικᾶν, τὴν ναυμαχίαν νικῆσαι 'be victorious in the sea-fight'",
+   "sure": true
+  },
+  {
+   "g": [
+    "530b4.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    86
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἀλλά 'well' opens a reply of assent; the translator writes \"Why\".",
+   "reason": "prt-connective; Smyth 2784a-b ἀλλά 'well' in replies and assent; Ast I.L affirming in answers",
+   "sure": true
+  },
+  {
+   "g": [
+    "530b4.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    89
+   ],
+   "loose": [
+    88
+   ],
+   "sup": [],
+   "why": "ἔσται 'will be' has ταῦτα as its subject; \"shall\" gives the future, and \"we\" is a subject the translator adds.",
+   "reason": "verb-tense: shall Literal for the future; verb-person-ending: a new subject is Loose",
+   "sure": true
+  },
+  {
+   "g": [
+    "530b6.4",
+    "530b7.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    107,
+    108,
+    109
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "The article τό makes the whole clause a noun, 'the fact that'; with εἶναι it gives \"that it is\".",
+   "reason": "art-subst-inf, inf-articular: \"that\" and its subject Literal with an articular infinitive (Smyth 2031)",
+   "sure": true
+  },
+  {
+   "g": [
+    "530b6.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    106
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "prt-men-de; Ast VII ἅμα μὲν — ἅμα δέ 'partim—partim, quum—tum'; Ast II gives 'praeterea' only for καὶ ἅμα",
+   "sure": false
+  },
+  {
+   "g": [
+    "530b6.8"
+   ],
+   "verdict": "keep",
+   "lit": [
+    115
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "art-possessive: the article rendered \"your\" (Smyth 1121)",
+   "sure": true
+  },
+  {
+   "g": [
+    "530b6.10"
+   ],
+   "verdict": "keep",
+   "lit": [
+    114,
+    117,
+    118,
+    119
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-will, verb-voice: \"that\" + should + passive Literal (Smyth 1991)",
+   "sure": true
+  },
+  {
+   "g": [
+    "530b7.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    110
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "πρέπον 'fitting' Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "530b7.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    112
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "pron-possessive: ὑμῶν \"your\" with τῇ τέχνῃ",
+   "sure": true
+  },
+  {
+   "g": [
+    "530b7.4",
+    "530b7.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    111,
+    113
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "case-dat-to: to Literal; art-possessive",
+   "sure": true
+  },
+  {
+   "g": [
+    "530b7.9"
+   ],
+   "verdict": "keep",
+   "lit": [
+    121,
+    122,
+    123,
+    124
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-will, ptc-inf-subject: \"that you should look\" Literal (decisions item 6)",
+   "sure": true
+  },
+  {
+   "g": [
+    "530b8.2",
+    "530b8.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    129,
+    130
+   ],
+   "sup": [],
+   "why": "ἀναγκαῖον εἶναι 'to be necessary'; the translator makes it the noun \"the necessity\".",
+   "reason": "inf-complementary: a noun made from the construction is Loose",
+   "sure": true
+  },
+  {
+   "g": [
+    "530b8.8"
+   ],
+   "verdict": "fix",
+   "lit": [
+    132,
+    133
+   ],
+   "loose": [
+    131
+   ],
+   "sup": [],
+   "why": "διατρίβειν 'spend one's time, be engaged' (ἔν τινι) gives \"being conversant\"; \"of\" joins it to \"the necessity\" and has no Greek genitive behind it.",
+   "reason": "Ast I cites Ion 530b 'versor in aliqua re'; Middle Liddell II.2 'employ oneself in a thing'; ptc-substantive: \"of\" before a gerund with no τοῦ is Loose",
+   "sure": true
+  },
+  {
+   "g": [
+    "530b9.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    140
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-combination: τε … καὶ δὴ καί, the first καί gives \"and\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c1.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    153,
+    159,
+    160
+   ],
+   "loose": [
+    152
+   ],
+   "sup": [],
+   "why": "ἐκμανθάνειν 'learn thoroughly' governs both objects; the translator renders it twice, \"apprehending\" for the thought and \"learning off\" for the words, and \"of\" joins it to \"the necessity\".",
+   "reason": "prep-compound example ἐκμανθάνειν \"learning off\" (Ion 530c1); Ast I cites Ion 530c 'edisco', I.A 'disco, cognosco'",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c1.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    157
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "neg-ou-me: not Literal; the added \"and\" is in the free list",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c1.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    162
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ἔπη \"words\" Literal; art-possessive for τά \"his\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c1.7"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "neg-ou-me, unit-phrase-word: \"never\" renders οὐ … ποτε together and sits on the phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c2.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "neg-ou-me, unit-phrase-word: \"never\" renders οὐ … ποτε together and sits on the phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c2.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    171
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: can Literal, example Ion 530c2",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c2.9",
+    "530c3.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    179,
+    182
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "verb-voice, art-subst-ptcp: passive made active, verb and added object Loose (decisions item 14)",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c4.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    187
+   ],
+   "loose": [
+    188,
+    189
+   ],
+   "sup": [],
+   "why": "γίγνεσθαι 'to become'; the translator writes \"to make himself\".",
+   "reason": "Middle Liddell II 'to become', Ast I 'fio'; neither gives 'make oneself'",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c4.5",
+    "530c4.6"
+   ],
+   "verdict": "fix",
+   "lit": [
+    196,
+    197,
+    198
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τοῖς ἀκούουσι 'to those listening'; \"audience\" is a noun for the whole, the article gives \"his\" (Smyth 1121), and \"to\" renders the dative.",
+   "reason": "case-dat-to example τοῖς ἀκούουσι \"to his audience\" (Ion 530c4); art-subst-ptcp; art-possessive",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c5.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    200,
+    201
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: to Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c5.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    205
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "ptc-circumstantial: knowing Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c6.4"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    213,
+    216
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "verb-voice: passive made active, verb and added subject Loose (decisions item 14)",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c7.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    223
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer: \"true\" on Ἀληθῆ; \"What … is\" belong to the phrase",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c8.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    233
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "πλεῖστον 'most' gives \"most\".",
+   "reason": "adj-superl; art-the-no-greek: \"the\" goes to the noun's unit; moved \"the\" to ἔργον",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c8.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    232
+   ],
+   "loose": [
+    234,
+    235
+   ],
+   "sup": [],
+   "why": "ἔργον 'work, a hard task' becomes \"laborious part\"; \"the\" is Literal with a superlative and a genitive, moved here from πλεῖστον.",
+   "reason": "art-the-no-greek (Smyth 1085); Middle Liddell I.3 'a hard piece of work', IV.2 ἔργα παρέχειν 'give one trouble'; neither gives 'part'",
+   "sure": true
+  },
+  {
+   "g": [
+    "530c9.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    242,
+    243
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-indirect: finite verb with no \"that\", subject Literal (decisions item 6)",
+   "sure": true
+  },
+  {
+   "g": [
+    "530d2.3",
+    "530d2.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    263,
+    264,
+    265,
+    266,
+    268
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "Middle Liddell I.1 'to be born', Ast I 'nascor, exsisto'; \"the world has seen\" is Lamb's recasting",
+   "sure": true
+  },
+  {
+   "g": [
+    "530d2.6"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    269
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "ἔσχεν εἰπεῖν 'was able to say' (phrase note); \"had\" takes διανοίας as its object, a change of construction",
+   "sure": true
+  },
+  {
+   "g": [
+    "530d2.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    276
+   ],
+   "loose": [
+    277
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "Middle Liddell I 'to speak, say'; no sense gives 'offer'",
+   "sure": true
+  },
+  {
+   "g": [
+    "530d3.3"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    275
+   ],
+   "sup": [],
+   "why": "διανοίας 'thoughts', here views on Homer's meaning; the translator writes \"comments\".",
+   "reason": "Ast I.B 'cogitatum, sententia' cites Ion 530d; Middle Liddell I.2 'a thought, notion, opinion'; \"comments\" is near 'sententia' but not given",
+   "sure": false
+  },
+  {
+   "g": [
+    "530d4.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    285
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "Middle Liddell I 'well', Ast I 'bene, probe'; \"good\" in Lamb's recast formula",
+   "sure": true
+  },
+  {
+   "g": [
+    "530d5.1"
+   ],
+   "verdict": "fix",
+   "lit": [],
+   "loose": [
+    295,
+    296,
+    297
+   ],
+   "sup": [
+    298
+   ],
+   "why": "ἐπιδεῖξαι 'to make a display' becomes the noun \"an exhibition of\"; \"them\" has no Greek word (sc. τὰς διανοίας).",
+   "reason": "inf-complementary: a noun made from the infinitive is Loose; pron-oblique: an object with no Greek word is Supplied with sc.",
+   "sure": true
+  },
+  {
+   "g": [
+    "530d6.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    304
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary example ἄξιόν γε ἀκοῦσαι \"worth hearing\" (Ion 530d6)",
+   "sure": true
+  },
+  {
+   "g": [
+    "530d7.7",
+    "530d8.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    316,
+    317
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ἄξιος εἶναι 'to be worthy' with the infinitive gives \"I deserve\"; \"I\" is the subject of the infinitive after οἶμαι.",
+   "reason": "Middle Liddell II.2 ἄξιός εἰμι πληγὰς λαβεῖν 'I deserve a flogging', Ast K 'qui meret'; ptc-inf-subject (decisions item 6)",
+   "sure": true
+  },
+  {
+   "g": [
+    "530d8.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    318,
+    319,
+    320
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-voice, inf-complementary: to be crowned Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "530d9.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    329
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "prt-combination; Smyth 2921 καὶ μήν 'and verily', in replies hearty assent",
+   "sure": true
+  },
+  {
+   "g": [
+    "530d9.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    337,
+    338
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: to listen Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "531a1.1"
+   ],
+   "verdict": "fix",
+   "lit": [
+    342,
+    343,
+    344
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "νῦν 'now, at this moment', set against ἔτι, gives \"for the moment\".",
+   "reason": "Middle Liddell I 'now at this very time', Ast I 'nunc' (I.D with δέ)",
+   "sure": true
+  },
+  {
+   "g": [
+    "531a1.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    345
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "μοι is an ethical dative, which English can give as \"please\" (Smyth 1486).",
+   "reason": "case-dat-to; Smyth 1486b: the ethical dative may be translated \"please\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "531a1.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    347
+   ],
+   "loose": [
+    348
+   ],
+   "sup": [
+    349
+   ],
+   "why": "τοσόνδε 'this much'; the translator writes \"this little\" and adds \"question\".",
+   "reason": "Middle Liddell II 'so very, so much', Ast I 'tantum et hoc'; neither gives 'little'; adj-subst-noart: \"question\" Supplied",
+   "sure": true
+  },
+  {
+   "g": [
+    "531a1.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    346
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-imperative: answer Literal; \"please\" belongs to μοι (Smyth 1486b)",
+   "sure": true
+  },
+  {
+   "g": [
+    "531a1.7"
+   ],
+   "verdict": "fix",
+   "lit": [
+    353
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "περί 'about, as to' with δεινός gives \"skilled in\".",
+   "reason": "prep-phrase; Middle Liddell A.II.5 'about, as to, in reference to', Ast I 'quod attinet ad'",
+   "sure": true
+  },
+  {
+   "g": [
+    "531a2.5"
+   ],
+   "verdict": "fix",
+   "lit": [
+    357
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "περί 'about, as to' with δεινός gives \"in\", as in \"skilled in Homer\".",
+   "reason": "prep-phrase; Middle Liddell A.II.5 'about, as to, in reference to', Ast I 'quod attinet ad'",
+   "sure": true
+  },
+  {
+   "g": [
+    "531a3.0"
+   ],
+   "verdict": "keep",
+   "lit": [
+    363
+   ],
+   "loose": [
+    364
+   ],
+   "sup": [],
+   "why": "οὐδαμῶς 'in no way' is a strong denial; the translator doubles it as \"No, no\".",
+   "reason": "Smyth 2680c lists οὐδαμῶς for No; Middle Liddell and Ast 'in no wise'; the second \"no\" is Lamb's own emphasis",
+   "sure": true
+  },
+  {
+   "g": [
+    "531a3.2"
+   ],
+   "verdict": "fix",
+   "lit": [
+    366
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "περί 'about, as to', with δεινός understood, gives \"in\", as in the question.",
+   "reason": "prep-phrase; Middle Liddell A.II.5 'about, as to, in reference to', Ast I 'quod attinet ad'",
+   "sure": true
+  },
+  {
+   "g": [
+    "531a4.1"
+   ],
+   "verdict": "keep",
+   "lit": [
+    369,
+    370
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending: a pronoun from the ending is Literal; \"that\" is a demonstrative, not on the list",
+   "sure": false
+  },
+  {
+   "g": [
+    "531a4.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "εἶναι 'to be' after δοκεῖ has no English; the translator writes \"seems quite enough\".",
+   "reason": "inf-indirect: εἶναι with no English, with a note",
+   "sure": true
+  },
+  {
+   "g": [
+    "531a6.2"
+   ],
+   "verdict": "keep",
+   "lit": [
+    389
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "idiom-answer, decisions item 20: \"Yes\" for an emphatic pronoun is Literal (Smyth 2680b); it now sits Loose on the phrase Οἶμαι ἔγωγε καὶ πολλά and may belong here",
+   "sure": false
+  },
+  {
+   "g": [
+    "531a7.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    400
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: would Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "531a8.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    412
+   ],
+   "loose": [],
+   "sup": [
+    411,
+    413,
+    414
+   ],
+   "why": "ἄν 'would' stands without its verb (sc. ἐξηγησαίμην); the translator adds \"I\", \"do\" and \"it\".",
+   "reason": "an-potential: should Literal, \"do it\" Supplied sc. ἐξηγησαίμην (Ion 531a8)",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b1.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    422,
+    423
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending: they Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b1.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    427
+   ],
+   "loose": [
+    428
+   ],
+   "sup": [],
+   "why": "Τί δέ 'what then?' asks about the next case; the translator writes \"what of\".",
+   "reason": "pron-interrog: what Literal; Middle Liddell τίς I.3c τί δέ 'quid vero?' does not give \"of\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b1.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    429
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "cl-relative: an antecedent the Greek leaves out goes with the relative, Literal (Smyth 2509)",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b2.0"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    430
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "cl-relative: ὧν πέρι 'about which' rendered \"where\", as περὶ ὧν at 531b1",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b2.3"
+   ],
+   "verdict": "keep",
+   "lit": [
+    431,
+    432,
+    434
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending, neg-ou-me: they do say Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b2.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    439
+   ],
+   "loose": [],
+   "sup": [
+    443,
+    444
+   ],
+   "why": "περί 'about' comes once in the Greek; the translator repeats it as \"on which\".",
+   "reason": "unit-supplied: Lamb repeats περί as a relative clause, \"on which\"",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b2.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    449
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "verb-person-ending: say Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b5.7"
+   ],
+   "verdict": "keep",
+   "lit": [
+    455
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-potential: would Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b6.6",
+    "531b7.0"
+   ],
+   "verdict": "fix",
+   "lit": [
+    480,
+    481,
+    482
+   ],
+   "loose": [],
+   "sup": [
+    479
+   ],
+   "why": "Τῶν μάντεων 'of the seers' answers the question with τις understood; \"One\" carries it over from the question (sc. τις).",
+   "reason": "idiom-answer, decisions item 20: words an answer carries over from the question are Supplied with sc.; unit-supplied",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b8.0",
+    "531b8.2"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    497,
+    498,
+    499
+   ],
+   "sup": [],
+   "why": "",
+   "reason": "verb-voice: passive made active, verb and added subject Loose (decisions item 14)",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b8.3",
+    "531b8.4",
+    "531b8.5"
+   ],
+   "verdict": "keep",
+   "lit": [],
+   "loose": [
+    493,
+    494
+   ],
+   "sup": [],
+   "why": "οἷός τ' ἦσθα 'you were able'; the translator writes \"an ability\".",
+   "reason": "inf-complementary: a noun made from the construction is Loose",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b8.6"
+   ],
+   "verdict": "keep",
+   "lit": [
+    495,
+    496
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: to expound Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b8.8"
+   ],
+   "verdict": "fix",
+   "lit": [
+    509
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "περί 'about, concerning' gives \"on\" in \"the points on which\".",
+   "reason": "prep-phrase; Middle Liddell A.II.3 'about, concerning', Ast I 'de, quod attinet ad'",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b9.0",
+    "531b9.2"
+   ],
+   "verdict": "fix",
+   "lit": [
+    507
+   ],
+   "loose": [
+    510,
+    511
+   ],
+   "sup": [
+    508
+   ],
+   "why": "τῶν λεγομένων 'the things said'; the article gives \"the\", \"points\" is a noun from context, and the translator makes the passive active, \"which they differ\".",
+   "reason": "art-the; adj-subst-noart: a specific noun from context is Supplied; verb-voice (decisions item 14)",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b9.4"
+   ],
+   "verdict": "keep",
+   "lit": [
+    489
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "an-unreal: would Literal",
+   "sure": true
+  },
+  {
+   "g": [
+    "531b9.5"
+   ],
+   "verdict": "keep",
+   "lit": [
+    505,
+    506
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "reason": "inf-complementary: to expound Literal",
+   "sure": true
+  }
+ ]
+}

@@ -42,7 +42,8 @@ def agrees(art, cands):
 def main(cut_name, src, dst):
     cut = json.loads((HERE / f"{cut_name}.json").read_text())
     run = json.loads((HERE / src).read_text())
-    morph = json.loads((HERE / f"morph-{cut_name}.json").read_text())
+    mf = HERE / f"morph-{cut_name}.json"
+    morph = json.loads((mf if mf.exists() else HERE / "morph.json").read_text())   # the Apology's is morph.json
     ids = [t for t, _ in cut["greek"]]
     pos = {t: i for i, t in enumerate(ids)}
     form = dict(cut["greek"])
@@ -60,6 +61,8 @@ def main(cut_name, src, dst):
     for t in ids:
         if not is_art(t):
             continue
+        if t in unit_of and len(run["units"][unit_of[t]]["g"]) > 1:
+            continue   # the aligner already joined it (prompt v7 asks for this); searching again merged two whole units
         ph = phrase_of.get(t)
         window = [k for k in (sorted(ph["g"], key=pos.get) if ph else ids[pos[t] + 1: pos[t] + 9]) if pos[k] > pos[t]]
         art_p = [p for c in morph.get(t, []) for p in c.get("p", [])]

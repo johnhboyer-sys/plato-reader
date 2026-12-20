@@ -20,6 +20,9 @@ from build import greek_rows, clean_notes
 HERE = Path(__file__).parent
 BASE, OTHER = "Opus v6", "Sonnet v6"
 CUTS = {
+    "ap17": {"work": "Apology", "where": "Opening", "num": "", "title": "How you have been affected by my accusers",
+             "bekker": "17a1–18a6", "translator": "H. N. Fowler, 1914", "scheme": "stephanus",
+             "page": "Apology 17a–18a", "desc": "the opening of Plato's Apology"},
     "cr43": {"work": "Crito", "where": "Opening", "num": "", "title": "Crito at dawn: the ship and the dream",
              "bekker": "43a1–44b4", "translator": "H. N. Fowler, 1914", "scheme": "stephanus",
              "page": "Crito 43a–44b", "desc": "the opening of Plato's Crito"},
@@ -32,8 +35,13 @@ CUTS = {
 }
 
 
-V7 = lambda cut: {"Opus v7 + judge": f"out7ja-{cut}.json", "Sonnet v7": f"out7a-{cut}-claude-sonnet-5-5.json",
-                  "Opus v7": f"out7a-{cut}-claude-opus-5-5.json"}   # articles joined with their word (join_articles.py, John 2026-12-15)
+def V7(cut):
+    """Articles joined with their word (John 2026-12-15): the Crito runs predate the rule, so join_articles.py
+    made out7a/out7ja copies; later runs followed the rule themselves and are used as they are."""
+    a = lambda joined, plain: joined if (HERE / joined).exists() else plain
+    return {"Opus v7 + judge": a(f"out7ja-{cut}.json", f"out7j-{cut}.json"),
+            "Sonnet v7": a(f"out7a-{cut}-claude-sonnet-5-5.json", f"out7-{cut}-claude-sonnet-5-5.json"),
+            "Opus v7": a(f"out7a-{cut}-claude-opus-5-5.json", f"out7-{cut}-claude-opus-5-5.json")}
 
 
 def build(cut, files=None):
@@ -86,7 +94,7 @@ def build(cut, files=None):
             todo.extend(u)
     rows = greek_rows(d)
     sps = {}
-    for ln, o, lab in d["gturns"]:
+    for ln, o, lab in d.get("gturns", []):   # the Apology is one speech: no turns
         sps.setdefault(ln, []).append([o, lab])
     for r in rows:
         if r["id"] in sps:
@@ -95,10 +103,10 @@ def build(cut, files=None):
             r["sps"] = sorted([o - shift, lab] for o, lab in sps[r["id"]])
             assert all(0 <= o <= len(r["text"]) for o, _ in r["sps"]), (r["id"], r["sps"])
     order = [base] + [l for l in got if l != base]
-    data = {"head": HEAD, "greek": rows, "english": d["english"], "paras": [], "eturns": d["eturns"],
+    data = {"head": HEAD, "greek": rows, "english": d["english"], "paras": [], "eturns": d.get("eturns", []),
             "ticks": d["ticks"], "aligns": {l: aligns[l] for l in order}, "groups": {l: groups[l] for l in order},
             "units": [list(u) for u in bunits], "base": base, "sups": sups, "whys": whys, "free": free,
-            "correct": {"todo": todo}, "morph": json.loads((HERE / f"morph-{cut}.json").read_text()),
+            "correct": {"todo": todo}, "morph": json.loads((HERE / (f"morph-{cut}.json" if (HERE / f"morph-{cut}.json").exists() else "morph.json")).read_text()),
             "phrases": {l: phrases[l] for l in order}, "judged": judged[base]}
     out = HERE / (f"page-{cut}" + ("-v7" if "Opus v7 + judge" in got else "")); out.mkdir(exist_ok=True)
     html = (HERE / "template.html").read_text().replace("<title>Word Hover, NE I.1</title>", f"<title>Alignment Review, {C['page']}</title>\n<meta name=\"claude:search\" content=\"A word-by-word alignment review page for {C['desc']}, a dialogue in short speaker turns: Greek on the left, an English translation on the right. Pointing at a word lights its partners in the other language; a correction mode lets the editor mark English words as literal, loose or supplied for each Greek word, group words into phrases, and saves each click.\">")

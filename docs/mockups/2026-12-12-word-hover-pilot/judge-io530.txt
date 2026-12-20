@@ -1,0 +1,570 @@
+You are the judge for a word-by-word Greek–English alignment of Plato, Ion 530a1–531b10 (W. R. M. Lamb, 1925). An aligner marked each Greek unit's English as Literal (within the normal range of renderings a grammar lists for that form or construction, including English that spells out the form), Loose (the sense, by a rendering outside that range, including a passive made active) or Supplied (no Greek behind it, from context; always with a note). The units below were flagged for a second look. For each, decide against the construction table and the grammar, not against the other run: the other run is a second opinion and is often wrong too.
+
+Work in /home/user/plato-reader/docs/mockups/2026-12-12-word-hover-pilot/. Read the table index with `python3 -I table.py --index`, full entries with `python3 -I table.py <id>`, Smyth with `python3 -I gram.py smyth <N>`, Goodwin with `gram.py gmt <N>`, and the lexicon with `python3 -I lex.py io530 <token id> --short` (LSJ, Middle Liddell and Ast's Lexicon Platonicum; it says which sense, if any, cites this passage). English word numbers are in brackets after each word.
+
+Meaning counts as well as grammar: English within a sense the LSJ or Ast lists for the word is Literal, figurative, special and extended senses included; Loose is the translator's own recasting. For every unit whose English is Loose because of the word's meaning (not because of voice or construction), look the word up before you keep it Loose, and say in "reason" what the entry gives (e.g. "LSJ II.1, Ast I cite Cri. 43a"). Cite an entry only if you read it with lex.py.
+
+Rules you must keep: every English word in one place only (if you move a word, say where it came from); notes in the house style (Greek bare, its meaning in single quotes, the translator's words in double quotes, sc., (Smyth N)), a short plain sentence, never a bare tag; ἆρα has no English unless the translator writes a listed phrase.
+
+Return JSON only: {"verdicts": [{"g": [<the unit's ids>], "verdict": "keep" or "fix", "lit": [...], "loose": [...], "sup": [...], "why": "...", "reason": "<table id and/or Smyth section, one line>", "sure": true or false}]}, one per unit below. For "keep", copy the unit's lists and note. Set "sure": false when the table and grammar do not settle it; a person will review those.
+
+80 flagged units of 361:
+### χαίρειν  ['530a1.2']
+Why flagged: hard: χαίρω pres inf act (attic epic)
+Greek: 530a1: Τὸν Ἴωνα χαίρειν. πόθεν τὰ νῦν ἡμῖν ἐπιδεδήμηκας;
+English: Welcome[0] Ion[1] Where[2] have[3] you[4] come[5] from[6] now[7] to[8] pay[9] us[10] this[11] visit[12]
+This run: lit [0], loose [], sup [], why ""
+Other run (by token): {"530a1.2": {"lit": [0], "loose": [], "sup": []}}
+
+### ἐπιδεδήμηκας  ['530a1.7']
+Why flagged: aligner unsure
+Greek: 530a1: Τὸν Ἴωνα χαίρειν. πόθεν τὰ νῦν ἡμῖν ἐπιδεδήμηκας;
+English: Welcome[0] Ion[1] Where[2] have[3] you[4] come[5] from[6] now[7] to[8] pay[9] us[10] this[11] visit[12] From[13] your[14] home[15] in[16] Ephesus[17] No[18] no[19] Socrates[20] from[21] Epidaurus[22] and[23] the[24]
+This run: lit [3, 4, 5], loose [8, 9, 11, 12], sup [], why "ἐπιδεδήμηκας 'you have come to stay among us'; the translator spreads it over "have you come" and "to pay us this visit"."
+Other run (by token): {"530a1.7": {"lit": [3, 4, 5], "loose": [8, 9, 11, 12], "sup": []}}
+
+### Οὐδαμῶς  ['530a3.0']
+Why flagged: the other run differs
+Greek: 530a3: Οὐδαμῶς, ὦ Σώκρατες, ἀλλ' ἐξ Ἐπιδαύρου ἐκ τῶν
+English: from[6] now[7] to[8] pay[9] us[10] this[11] visit[12] From[13] your[14] home[15] in[16] Ephesus[17] No[18] no[19] Socrates[20] from[21] Epidaurus[22] and[23] the[24] festival[25] there[26] of[27] Asclepius[28] Do[29] you[30] mean[31]
+This run: lit [18], loose [19], sup [], why "οὐδαμῶς 'in no way' is a strong denial; the translator doubles it as "No, no"."
+Other run (by token): {"530a3.0": {"lit": [18, 19], "loose": [], "sup": []}}
+
+### ἐκ  ['530a3.6']
+Why flagged: the other run differs
+Greek: 530a3: Οὐδαμῶς, ὦ Σώκρατες, ἀλλ' ἐξ Ἐπιδαύρου ἐκ τῶν
+English: this[11] visit[12] From[13] your[14] home[15] in[16] Ephesus[17] No[18] no[19] Socrates[20] from[21] Epidaurus[22] and[23] the[24] festival[25] there[26] of[27] Asclepius[28] Do[29] you[30] mean[31] to[32] say[33] that[34] the[35]
+This run: lit [], loose [23], sup [], why "ἐκ 'from' repeats ἐξ; the translator joins the two places with "and"."
+Other run (by token): {"530a3.6": {"lit": [], "loose": [], "sup": [23]}}
+
+### ῥαψῳδῶν  ['530a5.2']
+Why flagged: hard: ῥαψῳδέω pres part act masc nom sg (attic epic doric)
+Greek: 530a5: Μῶν καὶ ῥαψῳδῶν ἀγῶνα τιθέασιν τῷ θεῷ οἱ
+English: mean[31] to[32] say[33] that[34] the[35] Epidaurians[36] honor[37] the[38] god[39] with[40] a[41] contest[42] of[43] rhapsodes[44] also[45] Certainly[46] and[47] of[48] music[49] in[50] general[51] Why[52] then[53] you[54] were[55] competing[56]
+This run: lit [43, 44], loose [], sup [], why ""
+Other run (by token): {"530a5.2": {"lit": [43, 44], "loose": [], "sup": []}}
+
+### ἀγῶνα  ['530a5.3']
+Why flagged: the other run differs
+Greek: 530a5: Μῶν καὶ ῥαψῳδῶν ἀγῶνα τιθέασιν τῷ θεῷ οἱ
+English: Asclepius[28] Do[29] you[30] mean[31] to[32] say[33] that[34] the[35] Epidaurians[36] honor[37] the[38] god[39] with[40] a[41] contest[42] of[43] rhapsodes[44] also[45] Certainly[46] and[47] of[48] music[49] in[50] general[51] Why[52] then[53] you[54]
+This run: lit [41, 42], loose [40], sup [], why ""
+Other run (by token): {"530a5.3": {"lit": [41, 42], "loose": [], "sup": []}}
+
+### τιθέασιν  ['530a5.4']
+Why flagged: the other run differs
+Greek: 530a5: Μῶν καὶ ῥαψῳδῶν ἀγῶνα τιθέασιν τῷ θεῷ οἱ
+English: festival[25] there[26] of[27] Asclepius[28] Do[29] you[30] mean[31] to[32] say[33] that[34] the[35] Epidaurians[36] honor[37] the[38] god[39] with[40] a[41] contest[42] of[43] rhapsodes[44] also[45] Certainly[46] and[47] of[48] music[49] in[50] general[51] Why[52]
+This run: lit [], loose [37], sup [], why ""
+Other run (by token): {"530a5.4": {"lit": [], "loose": [37, 40], "sup": []}}
+
+### Τί  ['530a8.0']
+Why flagged: the other run differs
+Greek: 530a8: Τί οὖν; ἠγωνίζου τι ἡμῖν; καὶ πῶς τι ἠγωνίσω;
+English: with[40] a[41] contest[42] of[43] rhapsodes[44] also[45] Certainly[46] and[47] of[48] music[49] in[50] general[51] Why[52] then[53] you[54] were[55] competing[56] in[57] some[58] contest[59] were[60] you[61] And[62] how[63] went[64]
+This run: lit [], loose [52], sup [], why ""
+Other run (by token): {"530a8.0": {"lit": [52], "loose": [], "sup": []}}
+
+### ἠγωνίζου  ['530a8.2']
+Why flagged: the other run differs
+Greek: 530a8: Τί οὖν; ἠγωνίζου τι ἡμῖν; καὶ πῶς τι ἠγωνίσω;
+English: contest[42] of[43] rhapsodes[44] also[45] Certainly[46] and[47] of[48] music[49] in[50] general[51] Why[52] then[53] you[54] were[55] competing[56] in[57] some[58] contest[59] were[60] you[61] And[62] how[63] went[64] your[65] competition[66] We[67] carried[68] off[69] the[70] first[71] prize[72] Socrates[73]
+This run: lit [54, 55, 56], loose [60, 61], sup [], why "ἠγωνίζου 'were you competing?' is a plain question; the translator writes a statement with the tag "were you"."
+Other run (by token): {"530a8.2": {"lit": [54, 55, 56], "loose": [], "sup": [60, 61]}}
+
+### τι  ['530a8.3']
+Why flagged: aligner unsure; the other run differs
+Greek: 530a8: Τί οὖν; ἠγωνίζου τι ἡμῖν; καὶ πῶς τι ἠγωνίσω;
+English: also[45] Certainly[46] and[47] of[48] music[49] in[50] general[51] Why[52] then[53] you[54] were[55] competing[56] in[57] some[58] contest[59] were[60] you[61] And[62] how[63] went[64] your[65] competition[66] We[67] carried[68] off[69] the[70] first[71]
+This run: lit [58], loose [], sup [57, 59], why "τι 'something' is an internal accusative with ἠγωνίζου; the translator writes "some" and adds "in" and "contest"."
+Other run (by token): {"530a8.3": {"lit": [58], "loose": [57], "sup": [59]}}
+
+### τὰ Παναθήναια  ['530b2.6', '530b2.7']
+Why flagged: the other run differs
+Greek: 530b2: Εὖ λέγεις· ἄγε δὴ ὅπως καὶ τὰ Παναθήναια νικήσομεν.
+English: first[71] prize[72] Socrates[73] Well[74] done[75] so[76] now[77] mind[78] that[79] we[80] win[81] too[82] at[83] the[84] Panathenaea[85] Why[86] so[87] we[88] shall[89] God[90] willing[91] I[92] must[93] say[94] I[95] have[96] often[97]
+This run: lit [83, 84, 85], loose [], sup [], why "τὰ Παναθήναια is an internal accusative with νικήσομεν, as in Ὀλύμπια νικᾶν 'win at Olympia' (Smyth 1570); "at" renders the case."
+Other run (by token): {"530b2.6": {"lit": [84, 85], "loose": [83], "sup": []}, "530b2.7": {"lit": [84, 85], "loose": [83], "sup": []}}
+
+### Ἀλλ'  ['530b4.0']
+Why flagged: the other run differs
+Greek: 530b4: Ἀλλ' ἔσται ταῦτα, ἐὰν θεὸς ἐθέλῃ.
+English: Well[74] done[75] so[76] now[77] mind[78] that[79] we[80] win[81] too[82] at[83] the[84] Panathenaea[85] Why[86] so[87] we[88] shall[89] God[90] willing[91] I[92] must[93] say[94] I[95] have[96] often[97] envied[98]
+This run: lit [], loose [86], sup [], why "ἀλλά 'well' opens the reply; the translator writes "Why"."
+Other run (by token): {"530b4.0": {"lit": [86], "loose": [], "sup": []}}
+
+### ἔσται  ['530b4.1']
+Why flagged: the other run differs
+Greek: 530b4: Ἀλλ' ἔσται ταῦτα, ἐὰν θεὸς ἐθέλῃ.
+English: so[76] now[77] mind[78] that[79] we[80] win[81] too[82] at[83] the[84] Panathenaea[85] Why[86] so[87] we[88] shall[89] God[90] willing[91] I[92] must[93] say[94] I[95] have[96] often[97] envied[98] you[99] rhapsodes[100] Ion[101]
+This run: lit [], loose [88, 89], sup [], why ""
+Other run (by token): {"530b4.1": {"lit": [89], "loose": [88], "sup": []}}
+
+### τὸ εἶναι  ['530b6.4', '530b7.3']
+Why flagged: aligner unsure; hard: εἰμί pres inf act; the other run differs
+Greek: 530b6: ὦ Ἴων, τῆς τέχνης· τὸ γὰρ ἅμα μὲν τὸ σῶμα κεκοσμῆσθαι / 530b7: ἀεὶ πρέπον ὑμῶν εἶναι τῇ τέχνῃ καὶ ὡς καλλίστοις φαίνεσθαι,
+English: I[95] have[96] often[97] envied[98] you[99] rhapsodes[100] Ion[101] for[102] your[103] art[104] for[105] besides[106] that[107] it[108] is[109] fitting[110] to[111] your[112] art[113] that[114] your[115] person[116] should[117] be[118] adorned[119] and[120] that[121] you[122] should[123] look[124] as[125] handsome[126] as[127] possible[128] the[129] necessity[130] of[131] being[132] conversant[133] with[134] a[135] number[136] of[137] good[138] poets[139] and[140] especially[141]
+This run: lit [107, 108, 109], loose [], sup [], why "The article τό makes the whole clause a noun, 'the fact that'; with εἶναι it gives "that it is"."
+Other run (by token): {"530b6.4": {"lit": [129], "loose": [], "sup": []}, "530b7.3": {"lit": [108, 109], "loose": [], "sup": []}}
+
+### ἅμα  ['530b6.6']
+Why flagged: the other run differs
+Greek: 530b6: ὦ Ἴων, τῆς τέχνης· τὸ γὰρ ἅμα μὲν τὸ σῶμα κεκοσμῆσθαι
+English: say[94] I[95] have[96] often[97] envied[98] you[99] rhapsodes[100] Ion[101] for[102] your[103] art[104] for[105] besides[106] that[107] it[108] is[109] fitting[110] to[111] your[112] art[113] that[114] your[115] person[116] should[117] be[118] adorned[119]
+This run: lit [], loose [106], sup [], why ""
+Other run (by token): {"530b6.6": {"lit": [], "loose": [106, 107], "sup": []}}
+
+### τὸ  ['530b6.8']
+Why flagged: the other run differs
+Greek: 530b6: ὦ Ἴων, τῆς τέχνης· τὸ γὰρ ἅμα μὲν τὸ σῶμα κεκοσμῆσθαι
+English: your[103] art[104] for[105] besides[106] that[107] it[108] is[109] fitting[110] to[111] your[112] art[113] that[114] your[115] person[116] should[117] be[118] adorned[119] and[120] that[121] you[122] should[123] look[124] as[125] handsome[126] as[127] possible[128]
+This run: lit [115], loose [], sup [], why ""
+Other run (by token): {"530b6.8": {"lit": [116], "loose": [], "sup": []}}
+
+### κεκοσμῆσθαι  ['530b6.10']
+Why flagged: hard: κοσμέω perf inf mp
+Greek: 530b6: ὦ Ἴων, τῆς τέχνης· τὸ γὰρ ἅμα μὲν τὸ σῶμα κεκοσμῆσθαι
+English: for[102] your[103] art[104] for[105] besides[106] that[107] it[108] is[109] fitting[110] to[111] your[112] art[113] that[114] your[115] person[116] should[117] be[118] adorned[119] and[120] that[121] you[122] should[123] look[124] as[125] handsome[126] as[127] possible[128] the[129] necessity[130] of[131]
+This run: lit [114, 117, 118, 119], loose [], sup [], why ""
+Other run (by token): {"530b6.10": {"lit": [114, 117, 118, 119], "loose": [], "sup": []}}
+
+### πρέπον  ['530b7.1']
+Why flagged: hard: πρέπω pres part act masc voc sg pres part act neut nom/voc/acc sg imperf ind act 3rd pl (homeric ionic) imperf ind act 1st sg (homeric ionic)
+Greek: 530b7: ἀεὶ πρέπον ὑμῶν εἶναι τῇ τέχνῃ καὶ ὡς καλλίστοις φαίνεσθαι,
+English: envied[98] you[99] rhapsodes[100] Ion[101] for[102] your[103] art[104] for[105] besides[106] that[107] it[108] is[109] fitting[110] to[111] your[112] art[113] that[114] your[115] person[116] should[117] be[118] adorned[119] and[120] that[121] you[122]
+This run: lit [110], loose [], sup [], why ""
+Other run (by token): {"530b7.1": {"lit": [110], "loose": [], "sup": []}}
+
+### ὑμῶν  ['530b7.2']
+Why flagged: the other run differs
+Greek: 530b7: ἀεὶ πρέπον ὑμῶν εἶναι τῇ τέχνῃ καὶ ὡς καλλίστοις φαίνεσθαι,
+English: rhapsodes[100] Ion[101] for[102] your[103] art[104] for[105] besides[106] that[107] it[108] is[109] fitting[110] to[111] your[112] art[113] that[114] your[115] person[116] should[117] be[118] adorned[119] and[120] that[121] you[122] should[123] look[124] as[125] handsome[126] as[127]
+This run: lit [112], loose [], sup [], why ""
+Other run (by token): {"530b7.2": {"lit": [115], "loose": [], "sup": []}}
+
+### τῇ τέχνῃ  ['530b7.4', '530b7.5']
+Why flagged: the other run differs
+Greek: 530b7: ἀεὶ πρέπον ὑμῶν εἶναι τῇ τέχνῃ καὶ ὡς καλλίστοις φαίνεσθαι,
+English: you[99] rhapsodes[100] Ion[101] for[102] your[103] art[104] for[105] besides[106] that[107] it[108] is[109] fitting[110] to[111] your[112] art[113] that[114] your[115] person[116] should[117] be[118] adorned[119] and[120] that[121] you[122] should[123] look[124] as[125]
+This run: lit [111, 113], loose [], sup [], why ""
+Other run (by token): {"530b7.4": {"lit": [112], "loose": [], "sup": []}, "530b7.5": {"lit": [111, 113], "loose": [], "sup": []}}
+
+### φαίνεσθαι  ['530b7.9']
+Why flagged: hard: φαίνω pres inf mp
+Greek: 530b7: ἀεὶ πρέπον ὑμῶν εἶναι τῇ τέχνῃ καὶ ὡς καλλίστοις φαίνεσθαι,
+English: is[109] fitting[110] to[111] your[112] art[113] that[114] your[115] person[116] should[117] be[118] adorned[119] and[120] that[121] you[122] should[123] look[124] as[125] handsome[126] as[127] possible[128] the[129] necessity[130] of[131] being[132] conversant[133] with[134] a[135] number[136]
+This run: lit [121, 122, 123, 124], loose [], sup [], why ""
+Other run (by token): {"530b7.9": {"lit": [121, 122, 123, 124], "loose": [], "sup": []}}
+
+### ἀναγκαῖον εἶναι  ['530b8.2', '530b8.3']
+Why flagged: hard: εἰμί pres inf act; the other run differs
+Greek: 530b8: ἅμα δὲ ἀναγκαῖον εἶναι ἔν τε ἄλλοις ποιηταῖς διατρίβειν
+English: should[117] be[118] adorned[119] and[120] that[121] you[122] should[123] look[124] as[125] handsome[126] as[127] possible[128] the[129] necessity[130] of[131] being[132] conversant[133] with[134] a[135] number[136] of[137] good[138] poets[139] and[140] especially[141] with[142] Homer[143] the[144]
+This run: lit [], loose [129, 130], sup [], why "ἀναγκαῖον εἶναι 'to be necessary'; the translator makes it the noun "the necessity"."
+Other run (by token): {"530b8.2": {"lit": [], "loose": [130], "sup": []}, "530b8.3": {"lit": [131, 132], "loose": [], "sup": []}}
+
+### διατρίβειν  ['530b8.8']
+Why flagged: hard: διατρίβω pres inf act (attic epic); the other run differs
+Greek: 530b8: ἅμα δὲ ἀναγκαῖον εἶναι ἔν τε ἄλλοις ποιηταῖς διατρίβειν
+English: adorned[119] and[120] that[121] you[122] should[123] look[124] as[125] handsome[126] as[127] possible[128] the[129] necessity[130] of[131] being[132] conversant[133] with[134] a[135] number[136] of[137] good[138] poets[139] and[140] especially[141] with[142] Homer[143] the[144] best[145]
+This run: lit [131, 132, 133], loose [], sup [], why ""
+Other run (by token): {"530b8.8": {"lit": [133], "loose": [], "sup": []}}
+
+### καὶ  ['530b9.3']
+Why flagged: the other run differs
+Greek: 530b9: πολλοῖς καὶ ἀγαθοῖς καὶ δὴ καὶ μάλιστα ἐν Ὁμήρῳ,
+English: possible[128] the[129] necessity[130] of[131] being[132] conversant[133] with[134] a[135] number[136] of[137] good[138] poets[139] and[140] especially[141] with[142] Homer[143] the[144] best[145] and[146] divinest[147] poet[148] of[149] all[150] and[151] of[152]
+This run: lit [140], loose [], sup [], why ""
+Other run (by token): {"530b9.3": {"lit": [], "loose": [], "sup": []}}
+
+### ἐκμανθάνειν  ['530c1.0']
+Why flagged: aligner unsure; hard: ἐκμανθάνω pres inf act (attic epic); the other run differs
+Greek: 530c1: ἐκμανθάνειν, μὴ μόνον τὰ ἔπη, ζηλωτόν ἐστιν. οὐ
+English: and[140] especially[141] with[142] Homer[143] the[144] best[145] and[146] divinest[147] poet[148] of[149] all[150] and[151] of[152] apprehending[153] his[154] thought[155] and[156] not[157] merely[158] learning[159] off[160] his[161] words[162] is[163] a[164] matter[165] for[166] envy[167] since[168] a[169] man[170] can[171] never[172]
+This run: lit [152, 153], loose [], sup [159, 160], why "ἐκμανθάνειν 'learn thoroughly' governs both objects; the translator gives it as "apprehending" for the thought and again as "learning off" for the words."
+Other run (by token): {"530c1.0": {"lit": [152, 153], "loose": [], "sup": []}}
+
+### μὴ  ['530c1.1']
+Why flagged: the other run differs
+Greek: 530c1: ἐκμανθάνειν, μὴ μόνον τὰ ἔπη, ζηλωτόν ἐστιν. οὐ
+English: the[144] best[145] and[146] divinest[147] poet[148] of[149] all[150] and[151] of[152] apprehending[153] his[154] thought[155] and[156] not[157] merely[158] learning[159] off[160] his[161] words[162] is[163] a[164] matter[165] for[166] envy[167] since[168] a[169]
+This run: lit [157], loose [], sup [], why ""
+Other run (by token): {"530c1.1": {"lit": [157], "loose": [], "sup": [156]}}
+
+### ἔπη  ['530c1.4']
+Why flagged: the other run differs
+Greek: 530c1: ἐκμανθάνειν, μὴ μόνον τὰ ἔπη, ζηλωτόν ἐστιν. οὐ
+English: divinest[147] poet[148] of[149] all[150] and[151] of[152] apprehending[153] his[154] thought[155] and[156] not[157] merely[158] learning[159] off[160] his[161] words[162] is[163] a[164] matter[165] for[166] envy[167] since[168] a[169] man[170] can[171] never[172] be[173] a[174]
+This run: lit [162], loose [], sup [], why ""
+Other run (by token): {"530c1.4": {"lit": [162], "loose": [], "sup": [159, 160]}}
+
+### οὐ  ['530c1.7']
+Why flagged: the other run differs
+Greek: 530c1: ἐκμανθάνειν, μὴ μόνον τὰ ἔπη, ζηλωτόν ἐστιν. οὐ
+English: off[160] his[161] words[162] is[163] a[164] matter[165] for[166] envy[167] since[168] a[169] man[170] can[171] never[172] be[173] a[174] good[175] rhapsode[176] without[177] understanding[178] what[179] the[180] poet[181] says[182] For[183] the[184]
+This run: lit [], loose [], sup [], why ""
+Other run (by token): {"530c1.7": {"lit": [172], "loose": [], "sup": []}}
+
+### ποτε  ['530c2.3']
+Why flagged: the other run differs
+Greek: 530c2: γὰρ ἂν γένοιτό ποτε ἀγαθὸς ῥαψῳδός, εἰ μὴ συνείη τὰ
+English: off[160] his[161] words[162] is[163] a[164] matter[165] for[166] envy[167] since[168] a[169] man[170] can[171] never[172] be[173] a[174] good[175] rhapsode[176] without[177] understanding[178] what[179] the[180] poet[181] says[182] For[183] the[184]
+This run: lit [], loose [], sup [], why ""
+Other run (by token): {"530c2.3": {"lit": [172], "loose": [], "sup": []}}
+
+### ἂν  ['530c2.1']
+Why flagged: hard: ἄν
+Greek: 530c2: γὰρ ἂν γένοιτό ποτε ἀγαθὸς ῥαψῳδός, εἰ μὴ συνείη τὰ
+English: learning[159] off[160] his[161] words[162] is[163] a[164] matter[165] for[166] envy[167] since[168] a[169] man[170] can[171] never[172] be[173] a[174] good[175] rhapsode[176] without[177] understanding[178] what[179] the[180] poet[181] says[182] For[183]
+This run: lit [171], loose [], sup [], why ""
+Other run (by token): {"530c2.1": {"lit": [171], "loose": [], "sup": []}}
+
+### τὰ λεγόμενα  ['530c2.9', '530c3.0']
+Why flagged: hard: λέγω pres part mp neut nom/voc/acc pl
+Greek: 530c2: γὰρ ἂν γένοιτό ποτε ἀγαθὸς ῥαψῳδός, εἰ μὴ συνείη τὰ / 530c3: λεγόμενα ὑπὸ τοῦ ποιητοῦ. τὸν γὰρ ῥαψῳδὸν ἑρμηνέα δεῖ
+English: envy[167] since[168] a[169] man[170] can[171] never[172] be[173] a[174] good[175] rhapsode[176] without[177] understanding[178] what[179] the[180] poet[181] says[182] For[183] the[184] rhapsode[185] ought[186] to[187] make[188] himself[189] an[190] interpreter[191] of[192] the[193] poet’s[194]
+This run: lit [], loose [179, 182], sup [], why ""
+Other run (by token): {"530c2.9": {"lit": [], "loose": [179, 182], "sup": []}, "530c3.0": {"lit": [], "loose": [179, 182], "sup": []}}
+
+### γίγνεσθαι  ['530c4.4']
+Why flagged: hard: γίγνομαι pres inf mp
+Greek: 530c4: τοῦ ποιητοῦ τῆς διανοίας γίγνεσθαι τοῖς ἀκούουσι· τοῦτο δὲ
+English: good[175] rhapsode[176] without[177] understanding[178] what[179] the[180] poet[181] says[182] For[183] the[184] rhapsode[185] ought[186] to[187] make[188] himself[189] an[190] interpreter[191] of[192] the[193] poet’s[194] thought[195] to[196] his[197] audience[198] and[199] to[200] do[201]
+This run: lit [187], loose [188, 189], sup [], why "γίγνεσθαι 'to become'; the translator writes "to make himself"."
+Other run (by token): {"530c4.4": {"lit": [187], "loose": [188, 189], "sup": []}}
+
+### τοῖς ἀκούουσι  ['530c4.5', '530c4.6']
+Why flagged: hard: ἀκούω pres part act masc/neut dat pl (attic epic doric ionic) pres ind act 3rd pl (attic epic doric ionic aeolic); the other run differs
+Greek: 530c4: τοῦ ποιητοῦ τῆς διανοίας γίγνεσθαι τοῖς ἀκούουσι· τοῦτο δὲ
+English: the[184] rhapsode[185] ought[186] to[187] make[188] himself[189] an[190] interpreter[191] of[192] the[193] poet’s[194] thought[195] to[196] his[197] audience[198] and[199] to[200] do[201] this[202] properly[203] without[204] knowing[205] what[206] the[207] poet[208] means[209] is[210]
+This run: lit [196, 198], loose [], sup [197], why "τοῖς ἀκούουσι 'to those listening' becomes the noun "audience"; the translator adds "his"."
+Other run (by token): {"530c4.5": {"lit": [197], "loose": [], "sup": []}, "530c4.6": {"lit": [196, 198], "loose": [], "sup": []}}
+
+### ποιεῖν  ['530c5.1']
+Why flagged: hard: ποιέω pres inf act (attic epic doric)
+Greek: 530c5: καλῶς ποιεῖν μὴ γιγνώσκοντα ὅτι λέγει ὁ ποιητὴς ἀδύνατον.
+English: make[188] himself[189] an[190] interpreter[191] of[192] the[193] poet’s[194] thought[195] to[196] his[197] audience[198] and[199] to[200] do[201] this[202] properly[203] without[204] knowing[205] what[206] the[207] poet[208] means[209] is[210] impossible[211] So[212] one[213]
+This run: lit [200, 201], loose [], sup [], why ""
+Other run (by token): {"530c5.1": {"lit": [200, 201], "loose": [], "sup": []}}
+
+### γιγνώσκοντα  ['530c5.3']
+Why flagged: hard: γιγνώσκω pres part act neut nom/voc/acc pl pres part act masc acc sg
+Greek: 530c5: καλῶς ποιεῖν μὴ γιγνώσκοντα ὅτι λέγει ὁ ποιητὴς ἀδύνατον.
+English: the[193] poet’s[194] thought[195] to[196] his[197] audience[198] and[199] to[200] do[201] this[202] properly[203] without[204] knowing[205] what[206] the[207] poet[208] means[209] is[210] impossible[211] So[212] one[213] cannot[214] but[215] envy[216] all[217]
+This run: lit [205], loose [], sup [], why ""
+Other run (by token): {"530c5.3": {"lit": [205], "loose": [], "sup": []}}
+
+### ζηλοῦσθαι  ['530c6.4']
+Why flagged: hard: ζηλόω pres inf mp
+Greek: 530c6: ταῦτα οὖν πάντα ἄξια ζηλοῦσθαι.
+English: do[201] this[202] properly[203] without[204] knowing[205] what[206] the[207] poet[208] means[209] is[210] impossible[211] So[212] one[213] cannot[214] but[215] envy[216] all[217] this[218] What[219] you[220] say[221] is[222] true[223] Socrates[224] I[225] at[226] any[227] rate[228]
+This run: lit [], loose [213, 216], sup [], why ""
+Other run (by token): {"530c6.4": {"lit": [], "loose": [213, 216], "sup": []}}
+
+### Ἀληθῆ  ['530c7.0']
+Why flagged: the other run differs
+Greek: 530c7: Ἀληθῆ λέγεις, ὦ Σώκρατες· ἐμοὶ γοῦν τοῦτο
+English: the[207] poet[208] means[209] is[210] impossible[211] So[212] one[213] cannot[214] but[215] envy[216] all[217] this[218] What[219] you[220] say[221] is[222] true[223] Socrates[224] I[225] at[226] any[227] rate[228] have[229] found[230] this[231] the[232] most[233] laborious[234] part[235]
+This run: lit [223], loose [], sup [], why ""
+Other run (by token): {"530c7.0": {"lit": [223], "loose": [219, 222], "sup": []}}
+
+### πλεῖστον  ['530c8.0']
+Why flagged: the other run differs
+Greek: 530c8: πλεῖστον ἔργον παρέσχεν τῆς τέχνης, καὶ οἶμαι κάλλιστα
+English: you[220] say[221] is[222] true[223] Socrates[224] I[225] at[226] any[227] rate[228] have[229] found[230] this[231] the[232] most[233] laborious[234] part[235] of[236] my[237] art[238] and[239] I[240] consider[241] I[242] speak[243] about[244] Homer[245]
+This run: lit [232, 233], loose [], sup [], why ""
+Other run (by token): {"530c8.0": {"lit": [233], "loose": [], "sup": []}}
+
+### ἔργον  ['530c8.1']
+Why flagged: the other run differs
+Greek: 530c8: πλεῖστον ἔργον παρέσχεν τῆς τέχνης, καὶ οἶμαι κάλλιστα
+English: you[220] say[221] is[222] true[223] Socrates[224] I[225] at[226] any[227] rate[228] have[229] found[230] this[231] the[232] most[233] laborious[234] part[235] of[236] my[237] art[238] and[239] I[240] consider[241] I[242] speak[243] about[244] Homer[245] better[246] than[247]
+This run: lit [], loose [234, 235], sup [], why ""
+Other run (by token): {"530c8.1": {"lit": [], "loose": [232, 234, 235], "sup": []}}
+
+### λέγειν  ['530c9.1']
+Why flagged: hard: λέγω pres inf act (attic epic)
+Greek: 530c9: ἀνθρώπων λέγειν περὶ Ὁμήρου, ὡς οὔτε Μητρόδωρος ὁ
+English: found[230] this[231] the[232] most[233] laborious[234] part[235] of[236] my[237] art[238] and[239] I[240] consider[241] I[242] speak[243] about[244] Homer[245] better[246] than[247] anybody[248] for[249] neither[250] Metrodorus[251] of[252] Lampsacus[253] nor[254] Stesimbrotus[255]
+This run: lit [242, 243], loose [], sup [], why ""
+Other run (by token): {"530c9.1": {"lit": [242, 243], "loose": [], "sup": []}}
+
+### τῶν γενομένων  ['530d2.3', '530d2.5']
+Why flagged: hard: γίγνομαι aor part mid fem gen pl aor part mid masc/neut gen pl
+Greek: 530d2: οὔτε ἄλλος οὐδεὶς τῶν πώποτε γενομένων ἔσχεν εἰπεῖν οὕτω
+English: Metrodorus[251] of[252] Lampsacus[253] nor[254] Stesimbrotus[255] of[256] Thasos[257] nor[258] Glaucon[259] nor[260] any[261] one[262] that[263] the[264] world[265] has[266] ever[267] seen[268] had[269] so[270] many[271] and[272] such[273] fine[274] comments[275] to[276] offer[277] on[278] Homer[279] as[280]
+This run: lit [], loose [263, 264, 265, 266, 268], sup [], why ""
+Other run (by token): {"530d2.3": {"lit": [], "loose": [263, 264, 265, 266, 268], "sup": []}, "530d2.5": {"lit": [], "loose": [263, 264, 265, 266, 268], "sup": []}}
+
+### ἔσχεν  ['530d2.6']
+Why flagged: the other run differs
+Greek: 530d2: οὔτε ἄλλος οὐδεὶς τῶν πώποτε γενομένων ἔσχεν εἰπεῖν οὕτω
+English: Thasos[257] nor[258] Glaucon[259] nor[260] any[261] one[262] that[263] the[264] world[265] has[266] ever[267] seen[268] had[269] so[270] many[271] and[272] such[273] fine[274] comments[275] to[276] offer[277] on[278] Homer[279] as[280] I[281]
+This run: lit [], loose [269], sup [], why ""
+Other run (by token): {"530d2.6": {"lit": [269], "loose": [], "sup": []}}
+
+### εἰπεῖν  ['530d2.7']
+Why flagged: hard: εἶπον aor inf act (attic epic doric)
+Greek: 530d2: οὔτε ἄλλος οὐδεὶς τῶν πώποτε γενομένων ἔσχεν εἰπεῖν οὕτω
+English: the[264] world[265] has[266] ever[267] seen[268] had[269] so[270] many[271] and[272] such[273] fine[274] comments[275] to[276] offer[277] on[278] Homer[279] as[280] I[281] have[282] That[283] is[284] good[285] news[286] Ion[287] for[288] obviously[289]
+This run: lit [276], loose [277], sup [], why ""
+Other run (by token): {"530d2.7": {"lit": [276], "loose": [277], "sup": []}}
+
+### διανοίας  ['530d3.3']
+Why flagged: aligner unsure
+Greek: 530d3: πολλὰς καὶ καλὰς διανοίας περὶ Ὁμήρου ὅσας ἐγώ.
+English: that[263] the[264] world[265] has[266] ever[267] seen[268] had[269] so[270] many[271] and[272] such[273] fine[274] comments[275] to[276] offer[277] on[278] Homer[279] as[280] I[281] have[282] That[283] is[284] good[285] news[286] Ion[287]
+This run: lit [], loose [275], sup [], why "διανοίας 'thoughts', here views on Homer's meaning; the translator writes "comments"."
+Other run (by token): {"530d3.3": {"lit": [], "loose": [275], "sup": []}}
+
+### Εὖ  ['530d4.0']
+Why flagged: the other run differs
+Greek: 530d4: Εὖ λέγεις, ὦ Ἴων· δῆλον γὰρ ὅτι οὐ φθονήσεις
+English: such[273] fine[274] comments[275] to[276] offer[277] on[278] Homer[279] as[280] I[281] have[282] That[283] is[284] good[285] news[286] Ion[287] for[288] obviously[289] you[290] will[291] not[292] grudge[293] me[294] an[295] exhibition[296] of[297]
+This run: lit [], loose [285], sup [], why ""
+Other run (by token): {"530d4.0": {"lit": [], "loose": [], "sup": []}}
+
+### ἐπιδεῖξαι  ['530d5.1']
+Why flagged: hard: ἐπιδείκνυμι aor inf act
+Greek: 530d5: μοι ἐπιδεῖξαι.
+English: That[283] is[284] good[285] news[286] Ion[287] for[288] obviously[289] you[290] will[291] not[292] grudge[293] me[294] an[295] exhibition[296] of[297] them[298] And[299] indeed[300] it[301] is[302] worth[303] hearing[304] Socrates[305] how[306] well[307] I[308] have[309] embellished[310]
+This run: lit [], loose [295, 296, 297], sup [298], why "ἐπιδεῖξαι 'to make a display' becomes the noun "an exhibition"; the translator adds "of them", meaning the comments."
+Other run (by token): {"530d5.1": {"lit": [], "loose": [295, 296, 297], "sup": [298]}}
+
+### ἀκοῦσαι  ['530d6.4']
+Why flagged: hard: ἀκούω aor inf act
+Greek: 530d6: Καὶ μὴν ἄξιόν γε ἀκοῦσαι, ὦ Σώκρατες, ὡς εὖ
+English: not[292] grudge[293] me[294] an[295] exhibition[296] of[297] them[298] And[299] indeed[300] it[301] is[302] worth[303] hearing[304] Socrates[305] how[306] well[307] I[308] have[309] embellished[310] Homer[311] so[312] that[313] I[314] think[315] I[316]
+This run: lit [304], loose [], sup [], why ""
+Other run (by token): {"530d6.4": {"lit": [304], "loose": [], "sup": []}}
+
+### ἄξιος εἶναι  ['530d7.7', '530d8.0']
+Why flagged: hard: εἰμί pres inf act; the other run differs
+Greek: 530d7: κεκόσμηκα τὸν Ὅμηρον· ὥστε οἶμαι ὑπὸ Ὁμηριδῶν ἄξιος / 530d8: εἶναι χρυσῷ στεφάνῳ στεφανωθῆναι.
+English: hearing[304] Socrates[305] how[306] well[307] I[308] have[309] embellished[310] Homer[311] so[312] that[313] I[314] think[315] I[316] deserve[317] to[318] be[319] crowned[320] with[321] a[322] golden[323] crown[324] by[325] the[326] Homeridae[327] Yes[328] and[329]
+This run: lit [316], loose [317], sup [], why "ἄξιος εἶναι 'to be worthy'; the translator writes "I deserve"."
+Other run (by token): {"530d7.7": {"lit": [], "loose": [317], "sup": []}, "530d8.0": {"lit": [316], "loose": [], "sup": []}}
+
+### στεφανωθῆναι  ['530d8.3']
+Why flagged: hard: στεφανόω aor inf pass
+Greek: 530d8: εἶναι χρυσῷ στεφάνῳ στεφανωθῆναι.
+English: how[306] well[307] I[308] have[309] embellished[310] Homer[311] so[312] that[313] I[314] think[315] I[316] deserve[317] to[318] be[319] crowned[320] with[321] a[322] golden[323] crown[324] by[325] the[326] Homeridae[327] Yes[328] and[329] I[330] must[331] find[332]
+This run: lit [318, 319, 320], loose [], sup [], why ""
+Other run (by token): {"530d8.3": {"lit": [318, 319, 320], "loose": [], "sup": []}}
+
+### Καὶ  ['530d9.0']
+Why flagged: the other run differs
+Greek: 530d9: Καὶ μὴν ἐγὼ ἔτι ποιήσομαι σχολὴν ἀκροάσασθαί
+English: deserve[317] to[318] be[319] crowned[320] with[321] a[322] golden[323] crown[324] by[325] the[326] Homeridae[327] Yes[328] and[329] I[330] must[331] find[332] myself[333] leisure[334] some[335] time[336] to[337] listen[338] to[339] you[340] but[341]
+This run: lit [329], loose [], sup [], why ""
+Other run (by token): {"530d9.0": {"lit": [], "loose": [], "sup": []}}
+
+### ἀκροάσασθαί  ['530d9.6']
+Why flagged: hard: ἀκροάομαι aor inf mid
+Greek: 530d9: Καὶ μὴν ἐγὼ ἔτι ποιήσομαι σχολὴν ἀκροάσασθαί
+English: by[325] the[326] Homeridae[327] Yes[328] and[329] I[330] must[331] find[332] myself[333] leisure[334] some[335] time[336] to[337] listen[338] to[339] you[340] but[341] for[342] the[343] moment[344] please[345] answer[346] this[347] little[348] question[349] are[350]
+This run: lit [337, 338], loose [], sup [], why ""
+Other run (by token): {"530d9.6": {"lit": [337, 338], "loose": [], "sup": []}}
+
+### νῦν  ['531a1.1']
+Why flagged: the other run differs
+Greek: 531a1: σου, νῦν δέ μοι τοσόνδε ἀπόκριναι· πότερον περὶ Ὁμήρου
+English: I[330] must[331] find[332] myself[333] leisure[334] some[335] time[336] to[337] listen[338] to[339] you[340] but[341] for[342] the[343] moment[344] please[345] answer[346] this[347] little[348] question[349] are[350] you[351] skilled[352] in[353] Homer[354] only[355] or[356]
+This run: lit [], loose [342, 343, 344], sup [], why ""
+Other run (by token): {"531a1.1": {"lit": [342, 343, 344], "loose": [], "sup": []}}
+
+### μοι  ['531a1.3']
+Why flagged: aligner unsure; the other run differs
+Greek: 531a1: σου, νῦν δέ μοι τοσόνδε ἀπόκριναι· πότερον περὶ Ὁμήρου
+English: myself[333] leisure[334] some[335] time[336] to[337] listen[338] to[339] you[340] but[341] for[342] the[343] moment[344] please[345] answer[346] this[347] little[348] question[349] are[350] you[351] skilled[352] in[353] Homer[354] only[355] or[356] in[357]
+This run: lit [345], loose [], sup [], why "μοι is an ethical dative, which English can give as "please" (Smyth 1486)."
+Other run (by token): {"531a1.3": {"lit": [], "loose": [], "sup": []}}
+
+### τοσόνδε  ['531a1.4']
+Why flagged: the other run differs
+Greek: 531a1: σου, νῦν δέ μοι τοσόνδε ἀπόκριναι· πότερον περὶ Ὁμήρου
+English: some[335] time[336] to[337] listen[338] to[339] you[340] but[341] for[342] the[343] moment[344] please[345] answer[346] this[347] little[348] question[349] are[350] you[351] skilled[352] in[353] Homer[354] only[355] or[356] in[357] Hesiod[358] and[359] Archilochus[360] as[361]
+This run: lit [347], loose [348], sup [349], why "τοσόνδε 'this much'; the translator writes "this little" and adds "question"."
+Other run (by token): {"531a1.4": {"lit": [347, 348], "loose": [], "sup": [349]}}
+
+### ἀπόκριναι  ['531a1.5']
+Why flagged: the other run differs
+Greek: 531a1: σου, νῦν δέ μοι τοσόνδε ἀπόκριναι· πότερον περὶ Ὁμήρου
+English: myself[333] leisure[334] some[335] time[336] to[337] listen[338] to[339] you[340] but[341] for[342] the[343] moment[344] please[345] answer[346] this[347] little[348] question[349] are[350] you[351] skilled[352] in[353] Homer[354] only[355] or[356] in[357] Hesiod[358]
+This run: lit [346], loose [], sup [], why ""
+Other run (by token): {"531a1.5": {"lit": [346], "loose": [], "sup": [345]}}
+
+### περὶ  ['531a1.7']
+Why flagged: the other run differs
+Greek: 531a1: σου, νῦν δέ μοι τοσόνδε ἀπόκριναι· πότερον περὶ Ὁμήρου
+English: but[341] for[342] the[343] moment[344] please[345] answer[346] this[347] little[348] question[349] are[350] you[351] skilled[352] in[353] Homer[354] only[355] or[356] in[357] Hesiod[358] and[359] Archilochus[360] as[361] well[362] No[363] no[364] only[365]
+This run: lit [], loose [353], sup [], why ""
+Other run (by token): {"531a1.7": {"lit": [353], "loose": [], "sup": []}}
+
+### περὶ  ['531a2.5']
+Why flagged: the other run differs
+Greek: 531a2: μόνον δεινὸς εἶ ἢ καὶ περὶ Ἡσιόδου καὶ Ἀρχιλόχου;
+English: please[345] answer[346] this[347] little[348] question[349] are[350] you[351] skilled[352] in[353] Homer[354] only[355] or[356] in[357] Hesiod[358] and[359] Archilochus[360] as[361] well[362] No[363] no[364] only[365] in[366] Homer[367] for[368] that[369]
+This run: lit [], loose [357], sup [], why ""
+Other run (by token): {"531a2.5": {"lit": [357], "loose": [], "sup": []}}
+
+### Οὐδαμῶς  ['531a3.0']
+Why flagged: the other run differs
+Greek: 531a3: Οὐδαμῶς, ἀλλὰ περὶ Ὁμήρου μόνον· ἱκανὸν γάρ
+English: you[351] skilled[352] in[353] Homer[354] only[355] or[356] in[357] Hesiod[358] and[359] Archilochus[360] as[361] well[362] No[363] no[364] only[365] in[366] Homer[367] for[368] that[369] seems[370] to[371] me[372] quite[373] enough[374] And[375] is[376]
+This run: lit [363], loose [364], sup [], why "οὐδαμῶς 'in no way' is a strong denial; the translator doubles it as "No, no"."
+Other run (by token): {"531a3.0": {"lit": [363, 364], "loose": [], "sup": []}}
+
+### περὶ  ['531a3.2']
+Why flagged: the other run differs
+Greek: 531a3: Οὐδαμῶς, ἀλλὰ περὶ Ὁμήρου μόνον· ἱκανὸν γάρ
+English: Homer[354] only[355] or[356] in[357] Hesiod[358] and[359] Archilochus[360] as[361] well[362] No[363] no[364] only[365] in[366] Homer[367] for[368] that[369] seems[370] to[371] me[372] quite[373] enough[374] And[375] is[376] there[377] anything[378]
+This run: lit [], loose [366], sup [], why ""
+Other run (by token): {"531a3.2": {"lit": [366], "loose": [], "sup": []}}
+
+### δοκεῖ  ['531a4.1']
+Why flagged: the other run differs
+Greek: 531a4: μοι δοκεῖ εἶναι.
+English: in[357] Hesiod[358] and[359] Archilochus[360] as[361] well[362] No[363] no[364] only[365] in[366] Homer[367] for[368] that[369] seems[370] to[371] me[372] quite[373] enough[374] And[375] is[376] there[377] anything[378] on[379] which[380] Homer[381] and[382]
+This run: lit [369, 370], loose [], sup [], why ""
+Other run (by token): {"531a4.1": {"lit": [370], "loose": [], "sup": [369]}}
+
+### εἶναι  ['531a4.2']
+Why flagged: hard: εἰμί pres inf act
+Greek: 531a4: μοι δοκεῖ εἶναι.
+English: Welcome[0] Ion[1] Where[2] have[3] you[4] come[5] from[6] now[7] to[8] pay[9] us[10] this[11] visit[12] From[13]
+This run: lit [], loose [], sup [], why "εἶναι 'to be' after δοκεῖ has no English; the translator writes "seems quite enough"."
+Other run (by token): {"531a4.2": {"lit": [], "loose": [], "sup": []}}
+
+### ἔγωγε  ['531a6.2']
+Why flagged: the other run differs
+Greek: 531a6: λέγετον; Οἶμαι ἔγωγε καὶ πολλά. Πότερον
+English: is[376] there[377] anything[378] on[379] which[380] Homer[381] and[382] Hesiod[383] both[384] say[385] the[386] same[387] Yes[388] I[389] think[390] there[391] are[392] many[393] such[394] cases[395] Then[396] in[397] those[398] cases[399] would[400] you[401]
+This run: lit [389], loose [], sup [], why ""
+Other run (by token): {"531a6.2": {"lit": [389], "loose": [], "sup": [388]}}
+
+### ἂν  ['531a7.4']
+Why flagged: hard: ἄν
+Greek: 531a7: οὖν περὶ τούτων κάλλιον ἂν ἐξηγήσαιο ἃ Ὅμηρος λέγει
+English: Yes[388] I[389] think[390] there[391] are[392] many[393] such[394] cases[395] Then[396] in[397] those[398] cases[399] would[400] you[401] expound[402] better[403] what[404] Homer[405] says[406] than[407] what[408] Hesiod[409] says[410] I[411] should[412]
+This run: lit [400], loose [], sup [], why ""
+Other run (by token): {"531a7.4": {"lit": [400], "loose": [], "sup": []}}
+
+### ἂν  ['531a8.4']
+Why flagged: hard: ἄν
+Greek: 531a8: ἢ ἃ Ἡσίοδος; Ὁμοίως ἂν περί γε τούτων, ὦ
+English: cases[399] would[400] you[401] expound[402] better[403] what[404] Homer[405] says[406] than[407] what[408] Hesiod[409] says[410] I[411] should[412] do[413] it[414] equally[415] well[416] in[417] those[418] cases[419] Socrates[420] where[421] they[422] say[423] the[424] same[425] But[426]
+This run: lit [412], loose [], sup [411, 413, 414], why "ἄν 'would' stands without its verb (sc. ἐξηγησαίμην); the translator adds "I", "do" and "it"."
+Other run (by token): {"531a8.4": {"lit": [412], "loose": [], "sup": [411, 413, 414]}}
+
+### λέγουσιν  ['531b1.4']
+Why flagged: hard: λέγω pres ind act 3rd pl (attic epic doric ionic) pres part act masc/neut dat pl (attic epic doric ionic)
+Greek: 531b1: Σώκρατες, περὶ ὧν ταὐτὰ λέγουσιν. Τί δὲ ὧν
+English: says[410] I[411] should[412] do[413] it[414] equally[415] well[416] in[417] those[418] cases[419] Socrates[420] where[421] they[422] say[423] the[424] same[425] But[426] what[427] of[428] those[429] where[430] they[431] do[432] not[433] say[434] the[435]
+This run: lit [422, 423], loose [], sup [], why ""
+Other run (by token): {"531b1.4": {"lit": [422, 423], "loose": [], "sup": []}}
+
+### Τί  ['531b1.5']
+Why flagged: the other run differs
+Greek: 531b1: Σώκρατες, περὶ ὧν ταὐτὰ λέγουσιν. Τί δὲ ὧν
+English: equally[415] well[416] in[417] those[418] cases[419] Socrates[420] where[421] they[422] say[423] the[424] same[425] But[426] what[427] of[428] those[429] where[430] they[431] do[432] not[433] say[434] the[435] same[436] For[437] example[438] about[439] the[440]
+This run: lit [427], loose [428], sup [], why "Τί δέ 'what then?' asks about the next case; the translator writes "what of"."
+Other run (by token): {"531b1.5": {"lit": [427], "loose": [], "sup": []}}
+
+### ὧν  ['531b1.7']
+Why flagged: the other run differs
+Greek: 531b1: Σώκρατες, περὶ ὧν ταὐτὰ λέγουσιν. Τί δὲ ὧν
+English: in[417] those[418] cases[419] Socrates[420] where[421] they[422] say[423] the[424] same[425] But[426] what[427] of[428] those[429] where[430] they[431] do[432] not[433] say[434] the[435] same[436] For[437] example[438] about[439] the[440] seer’s[441] art[442]
+This run: lit [429], loose [], sup [], why ""
+Other run (by token): {"531b1.7": {"lit": [429], "loose": [430], "sup": []}}
+
+### πέρι  ['531b2.0']
+Why flagged: the other run differs
+Greek: 531b2: πέρι μὴ ταὐτὰ λέγουσιν; οἷον περὶ μαντικῆς λέγει τι
+English: well[416] in[417] those[418] cases[419] Socrates[420] where[421] they[422] say[423] the[424] same[425] But[426] what[427] of[428] those[429] where[430] they[431] do[432] not[433] say[434] the[435] same[436] For[437] example[438] about[439] the[440] seer’s[441] art[442]
+This run: lit [], loose [430], sup [], why ""
+Other run (by token): {"531b2.0": {"lit": [428], "loose": [], "sup": []}}
+
+### λέγουσιν  ['531b2.3']
+Why flagged: hard: λέγω pres ind act 3rd pl (attic epic doric ionic) pres part act masc/neut dat pl (attic epic doric ionic)
+Greek: 531b2: πέρι μὴ ταὐτὰ λέγουσιν; οἷον περὶ μαντικῆς λέγει τι
+English: cases[419] Socrates[420] where[421] they[422] say[423] the[424] same[425] But[426] what[427] of[428] those[429] where[430] they[431] do[432] not[433] say[434] the[435] same[436] For[437] example[438] about[439] the[440] seer’s[441] art[442] on[443] which[444] both[445] Homer[446]
+This run: lit [431, 432, 434], loose [], sup [], why ""
+Other run (by token): {"531b2.3": {"lit": [431, 432, 434], "loose": [], "sup": []}}
+
+### περὶ  ['531b2.5']
+Why flagged: the other run differs
+Greek: 531b2: πέρι μὴ ταὐτὰ λέγουσιν; οἷον περὶ μαντικῆς λέγει τι
+English: what[427] of[428] those[429] where[430] they[431] do[432] not[433] say[434] the[435] same[436] For[437] example[438] about[439] the[440] seer’s[441] art[442] on[443] which[444] both[445] Homer[446] and[447] Hesiod[448] say[449] something[450] Quite[451] so[452] Well[453] then[454] would[455] you[456]
+This run: lit [439], loose [], sup [443, 444], why "περί 'about' comes once in the Greek; the translator repeats it as "on which"."
+Other run (by token): {"531b2.5": {"lit": [439], "loose": [], "sup": []}}
+
+### λέγει  ['531b2.7']
+Why flagged: the other run differs
+Greek: 531b2: πέρι μὴ ταὐτὰ λέγουσιν; οἷον περὶ μαντικῆς λέγει τι
+English: they[431] do[432] not[433] say[434] the[435] same[436] For[437] example[438] about[439] the[440] seer’s[441] art[442] on[443] which[444] both[445] Homer[446] and[447] Hesiod[448] say[449] something[450] Quite[451] so[452] Well[453] then[454] would[455] you[456] or[457] one[458] of[459] the[460] good[461]
+This run: lit [449], loose [], sup [], why ""
+Other run (by token): {"531b2.7": {"lit": [449], "loose": [], "sup": [443, 444]}}
+
+### ἂν  ['531b5.7']
+Why flagged: hard: ἄν
+Greek: 531b5: λέγετον τὼ ποιητὰ τούτω, πότερον σὺ κάλλιον ἂν ἐξηγήσαιο
+English: on[443] which[444] both[445] Homer[446] and[447] Hesiod[448] say[449] something[450] Quite[451] so[452] Well[453] then[454] would[455] you[456] or[457] one[458] of[459] the[460] good[461] seers[462] expound[463] better[464] what[465] these[466] two[467]
+This run: lit [455], loose [], sup [], why ""
+Other run (by token): {"531b5.7": {"lit": [455], "loose": [], "sup": []}}
+
+### Τῶν μάντεων  ['531b6.6', '531b7.0']
+Why flagged: the other run differs
+Greek: 531b6: ἢ τῶν μάντεών τις τῶν ἀγαθῶν; Τῶν / 531b7: μάντεων. Εἰ δὲ σὺ ἦσθα μάντις, οὐκ, εἴπερ περὶ
+English: two[467] poets[468] say[469] not[470] only[471] alike[472] but[473] differently[474] about[475] the[476] seer’s[477] art[478] One[479] of[480] the[481] seers[482] And[483] if[484] you[485] were[486] a[487] seer[488] would[489] you[490] not[491] with[492] an[493] ability[494]
+This run: lit [479, 480, 481, 482], loose [], sup [], why "The partitive genitive stands alone (sc. τις from the question); "One of" renders it."
+Other run (by token): {"531b6.6": {"lit": [480, 481, 482], "loose": [], "sup": [479]}, "531b7.0": {"lit": [480, 481, 482], "loose": [], "sup": [479]}}
+
+### τῶν λεγομένων  ['531b8.0', '531b8.2']
+Why flagged: hard: λέγω pres part mp masc/neut gen pl pres part mp fem gen pl
+Greek: 531b8: τῶν ὁμοίως λεγομένων οἷός τ' ἦσθα ἐξηγήσασθαι, καὶ περὶ
+English: you[485] were[486] a[487] seer[488] would[489] you[490] not[491] with[492] an[493] ability[494] to[495] expound[496] what[497] they[498] say[499] in[500] agreement[501] know[502] also[503] how[504] to[505] expound[506] the[507] points[508] on[509] which[510] they[511]
+This run: lit [], loose [497, 498, 499], sup [], why ""
+Other run (by token): {"531b8.0": {"lit": [], "loose": [497, 498, 499], "sup": []}, "531b8.2": {"lit": [], "loose": [497, 498, 499], "sup": []}}
+
+### οἷός τ' ἦσθα  ['531b8.3', '531b8.4', '531b8.5']
+Why flagged: the other run differs
+Greek: 531b8: τῶν ὁμοίως λεγομένων οἷός τ' ἦσθα ἐξηγήσασθαι, καὶ περὶ
+English: the[481] seers[482] And[483] if[484] you[485] were[486] a[487] seer[488] would[489] you[490] not[491] with[492] an[493] ability[494] to[495] expound[496] what[497] they[498] say[499] in[500] agreement[501] know[502] also[503] how[504] to[505] expound[506]
+This run: lit [], loose [493, 494], sup [], why "οἷός τ' ἦσθα 'you were able'; the translator writes "an ability"."
+Other run (by token): {"531b8.3": {"lit": [], "loose": [493, 494], "sup": []}, "531b8.4": {"lit": [], "loose": [493, 494], "sup": []}, "531b8.5": {"lit": [], "loose": [], "sup": []}}
+
+### ἐξηγήσασθαι  ['531b8.6']
+Why flagged: hard: ἐξηγέομαι aor inf mp aor inf mid
+Greek: 531b8: τῶν ὁμοίως λεγομένων οἷός τ' ἦσθα ἐξηγήσασθαι, καὶ περὶ
+English: And[483] if[484] you[485] were[486] a[487] seer[488] would[489] you[490] not[491] with[492] an[493] ability[494] to[495] expound[496] what[497] they[498] say[499] in[500] agreement[501] know[502] also[503] how[504] to[505] expound[506] the[507] points[508]
+This run: lit [495, 496], loose [], sup [], why ""
+Other run (by token): {"531b8.6": {"lit": [495, 496], "loose": [], "sup": []}}
+
+### περὶ  ['531b8.8']
+Why flagged: the other run differs
+Greek: 531b8: τῶν ὁμοίως λεγομένων οἷός τ' ἦσθα ἐξηγήσασθαι, καὶ περὶ
+English: what[497] they[498] say[499] in[500] agreement[501] know[502] also[503] how[504] to[505] expound[506] the[507] points[508] on[509] which[510] they[511] differ[512] Of[513] course[514]
+This run: lit [], loose [509], sup [], why ""
+Other run (by token): {"531b8.8": {"lit": [509], "loose": [], "sup": []}}
+
+### τῶν λεγομένων  ['531b9.0', '531b9.2']
+Why flagged: hard: λέγω pres part mp masc/neut gen pl pres part mp fem gen pl
+Greek: 531b9: τῶν διαφόρως λεγομένων ἠπίστω ἂν ἐξηγεῖσθαι; 
+English: to[495] expound[496] what[497] they[498] say[499] in[500] agreement[501] know[502] also[503] how[504] to[505] expound[506] the[507] points[508] on[509] which[510] they[511] differ[512] Of[513] course[514]
+This run: lit [], loose [507, 508, 510, 511], sup [], why ""
+Other run (by token): {"531b9.0": {"lit": [], "loose": [507, 508, 510, 511], "sup": []}, "531b9.2": {"lit": [], "loose": [507, 508, 510, 511], "sup": []}}
+
+### ἂν  ['531b9.4']
+Why flagged: hard: ἄν
+Greek: 531b9: τῶν διαφόρως λεγομένων ἠπίστω ἂν ἐξηγεῖσθαι; 
+English: seer’s[477] art[478] One[479] of[480] the[481] seers[482] And[483] if[484] you[485] were[486] a[487] seer[488] would[489] you[490] not[491] with[492] an[493] ability[494] to[495] expound[496] what[497] they[498] say[499] in[500] agreement[501]
+This run: lit [489], loose [], sup [], why ""
+Other run (by token): {"531b9.4": {"lit": [489], "loose": [], "sup": []}}
+
+### ἐξηγεῖσθαι  ['531b9.5']
+Why flagged: hard: ἐξηγέομαι pres inf mp (attic epic) pres inf mid (attic epic)
+Greek: 531b9: τῶν διαφόρως λεγομένων ἠπίστω ἂν ἐξηγεῖσθαι; 
+English: an[493] ability[494] to[495] expound[496] what[497] they[498] say[499] in[500] agreement[501] know[502] also[503] how[504] to[505] expound[506] the[507] points[508] on[509] which[510] they[511] differ[512] Of[513] course[514]
+This run: lit [505, 506], loose [], sup [], why ""
+Other run (by token): {"531b9.5": {"lit": [505, 506], "loose": [], "sup": []}}
