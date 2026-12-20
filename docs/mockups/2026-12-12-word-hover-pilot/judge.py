@@ -2,6 +2,8 @@
 
     python3 -I judge.py prompt cr43 out7-cr43-claude-opus-5-5.json out7-cr43-claude-sonnet-5-5.json > judge-cr43.txt
     python3 -I judge.py apply cr43 out7-cr43-claude-opus-5-5.json judge-out-cr43.json   # -> out7j-cr43.json, judge-unsure-cr43.md
+    python3 -I judge.py prompt eu2a out7-eu2a-claude-fable-5-2.json out7-eu2a-claude-opus-5-5.json out7-eu2a-claude-sonnet-5-5.json
+        # two other runs: a unit is flagged when either differs; a Fable base writes judge-unsure-<cut>-fable.md
 
 A unit is flagged when: the checker flags it (coverage flags aside); the aligner set "check";
 the second run reads any of its tokens differently; or a token in it is a participle, an
@@ -35,9 +37,9 @@ def reading(run):
     return r
 
 
-def flagged(cut_name, base_f, other_f):
+def flagged(cut_name, base_f, other_fs):
     cut, base = load(f"{cut_name}.json"), load(base_f)
-    other = load(other_f) if other_f else None
+    others = [load(f) for f in other_fs]
     morph = load(f"morph-{cut_name}.json") if (HERE / f"morph-{cut_name}.json").exists() else load("morph.json")
     flags = check(cut, base)[0]
     why = {}
@@ -51,10 +53,11 @@ def flagged(cut_name, base_f, other_f):
                 w.append(f"checker: {c} ({m})")
         if u.get("check"):
             w.append("aligner unsure")
-        if other:
-            ra, rb = reading(base), reading(other)
+        ra = reading(base)
+        for o in others:
+            rb = reading(o)
             if any(ra.get(t) != rb.get(t) for t in u["g"]):
-                w.append("the other run differs")
+                w.append("the other run differs" if len(others) == 1 else "another run differs")
         for t in u["g"]:
             for card in morph.get(t, [])[:1]:
                 ps = " ".join(card.get("p", []))
@@ -63,7 +66,7 @@ def flagged(cut_name, base_f, other_f):
                     break
         if w:
             why[n] = sorted(set(w))
-    return cut, base, other, why
+    return cut, base, others, why
 
 
 def context(cut, toks, ix):
@@ -74,22 +77,22 @@ def context(cut, toks, ix):
     return g, " ".join(f"{words[i]}[{i}]" for i in range(lo, hi))
 
 
-def prompt(cut_name, base_f, other_f):
-    cut, base, other, why = flagged(cut_name, base_f, other_f)
+def prompt(cut_name, base_f, other_fs):
+    cut, base, others, why = flagged(cut_name, base_f, other_fs)
     form = dict(cut["greek"])
-    rb = reading(other) if other else {}
+    rbs = [reading(o) for o in others]
     items = []
     for n, w in why.items():
         u = base["units"][n]
-        ix = u.get("lit", []) + u.get("loose", []) + u.get("sup", []) + [i for t in u["g"] for x in rb.get(t, ()) for i in x]
+        ix = u.get("lit", []) + u.get("loose", []) + u.get("sup", []) + [i for rb in rbs for t in u["g"] for x in rb.get(t, ()) for i in x]
         if not ix:  # no English either way: centre on the neighbours' English
             near = [i for v in reading(base).values() for x in v for i in x]
             ix = near[:1]
         g, e = context(cut, u["g"], ix)
-        oth = {t: dict(zip(("lit", "loose", "sup"), rb[t])) for t in u["g"] if t in rb}
+        oth = [{t: dict(zip(("lit", "loose", "sup"), rb[t])) for t in u["g"] if t in rb} for rb in rbs]
         items.append(f"### {' '.join(form[t] for t in u['g'])}  {u['g']}\nWhy flagged: {'; '.join(w)}\nGreek: {g}\nEnglish: {e}\n"
                      f"This run: lit {u.get('lit', [])}, loose {u.get('loose', [])}, sup {u.get('sup', [])}, why \"{u.get('why', '')}\"\n"
-                     f"Other run (by token): {json.dumps(oth, ensure_ascii=False)}")
+                     + "\n".join(f"Other run{'' if len(oth) == 1 else ' ' + str(j + 1)} (by token): {json.dumps(o, ensure_ascii=False)}" for j, o in enumerate(oth)))
     head = f"""You are the judge for a word-by-word Greek–English alignment of {cut.get('title', cut_name)} ({cut.get('translator', '')}). An aligner marked each Greek unit's English as Literal (within the normal range of renderings a grammar lists for that form or construction, including English that spells out the form), Loose (the sense, by a rendering outside that range, including a passive made active) or Supplied (no Greek behind it, from context; always with a note). The units below were flagged for a second look. For each, decide against the construction table and the grammar, not against the other run: the other run is a second opinion and is often wrong too.
 
 Work in /home/user/plato-reader/docs/mockups/2026-12-12-word-hover-pilot/. Read the table index with `python3 -I table.py --index`, full entries with `python3 -I table.py <id>`, Smyth with `python3 -I gram.py smyth <N>`, Goodwin with `gram.py gmt <N>`, and the lexicon with `python3 -I lex.py {cut_name} <token id> --short` (LSJ, Middle Liddell and Ast's Lexicon Platonicum; it says which sense, if any, cites this passage). English word numbers are in brackets after each word.
@@ -128,7 +131,7 @@ def apply(cut_name, base_f, verdict_f):
     for v in unsure:
         en = lambda L: " ".join(f"\"{W[i]}\"" for i in L) or "none"
         md.append(f"- **{' '.join(form[t] for t in v['g'])}** ({'+'.join(v['g'])}): Literal {en(v['lit'])}; Loose {en(v['loose'])}; Supplied {en(v['sup'])}. {v.get('why', '')} — {v.get('reason', '')}")
-    (HERE / f"judge-unsure-{cut_name}.md").write_text("\n".join(md) + "\n")
+    (HERE / f"judge-unsure-{cut_name}{'-fable' if 'fable' in base_f else ''}.md").write_text("\n".join(md) + "\n")
     flags = check(cut, out)[0]
     print(f"{name}: {len(vs)} judged, {fixed} fixed, {len(unsure)} unsure; checker after: {len(flags)} flags")
 
@@ -136,7 +139,7 @@ def apply(cut_name, base_f, verdict_f):
 if __name__ == "__main__":
     a = sys.argv[1:]
     if len(a) >= 3 and a[0] == "prompt":
-        print(prompt(a[1], a[2], a[3] if len(a) > 3 else None))
+        print(prompt(a[1], a[2], a[3:]))
     elif len(a) == 4 and a[0] == "apply":
         apply(a[1], a[2], a[3])
     else:

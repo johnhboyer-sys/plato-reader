@@ -1,0 +1,344 @@
+[
+ {
+  "n": 168,
+  "run": "fable-5-2",
+  "where": "10d4.1+10d4.2+10d4.3",
+  "cited": "2578",
+  "verdict": "wrong",
+  "right": "2240",
+  "reason": "2578 covers ὅτι 'that' in dependent statements; ὅτι 'because' after διὰ τοῦτο is a causal clause"
+ },
+ {
+  "n": 169,
+  "run": "fable-5-2",
+  "where": "10d6.7+10d7.1+10d7.2",
+  "cited": "2578",
+  "verdict": "wrong",
+  "right": "2240",
+  "reason": "2578 covers ὅτι 'that' in dependent statements; ὅτι 'because' with διὰ τοῦτο is a causal clause"
+ },
+ {
+  "n": 172,
+  "run": "fable-5-2",
+  "where": "10e2.5+10e2.6+10e3.0",
+  "cited": "2578",
+  "verdict": "wrong",
+  "right": "2240",
+  "reason": "2578 covers ὅτι 'that' in dependent statements; ὅτι 'because' after διὰ τοῦτο is a causal clause"
+ },
+ {
+  "n": 175,
+  "run": "fable-5-2",
+  "where": "10e6.7+10e7.0+10e7.1",
+  "cited": "2578",
+  "verdict": "wrong",
+  "right": "2240",
+  "reason": "2578 covers ὅτι 'that' in dependent statements; ὅτι 'because' with διὰ τοῦτο is a causal clause"
+ },
+ {
+  "n": 218,
+  "run": "fable-5-2",
+  "where": "13e1.0+13e1.1",
+  "cited": "2654",
+  "verdict": "wrong",
+  "right": "2836",
+  "reason": "2654 is ἀλλά opening a question; τί δέ passing to a new point is copulative δέ"
+ },
+ {
+  "n": 241,
+  "run": "opus-5-5",
+  "where": "12a7.8",
+  "cited": "1071",
+  "verdict": "wrong",
+  "right": "2863",
+  "reason": "1071 is about ὡς for ἤ; ἤ after ἐναντίον is treated under comparative ἤ"
+ },
+ {
+  "n": 243,
+  "run": "opus-5-5",
+  "where": "12d6.7+12d6.8",
+  "cited": "1341",
+  "verdict": "wrong",
+  "right": "2648",
+  "reason": "1341 is the partitive genitive with verbs; the article with ποῖος is treated in 2648"
+ },
+ {
+  "n": 246,
+  "run": "opus-5-5",
+  "where": "12e1.7+12e1.8",
+  "cited": "1341",
+  "verdict": "wrong",
+  "right": "2648",
+  "reason": "1341 is the partitive genitive with verbs; the article with ποῖος is treated in 2648"
+ },
+ {
+  "n": 331,
+  "run": "sonnet-5-5",
+  "where": "2b3.0+2b3.1+2b3.2",
+  "cited": "2901",
+  "verdict": "wrong",
+  "right": "2958",
+  "reason": "2901 is μὲν οὖν; οὐ γὰρ οὖν in replies is under γὰρ οὖν"
+ },
+ {
+  "n": 338,
+  "run": "sonnet-5-5",
+  "where": "3b6.4+3b6.6+3b7.0",
+  "cited": "2085",
+  "verdict": "wrong",
+  "right": "2086",
+  "reason": "2085 is ἅτε and οἷα with causal participles; ὡς is 2086"
+ },
+ {
+  "n": 343,
+  "run": "sonnet-5-5",
+  "where": "3c2.4+3c2.5",
+  "cited": "2085",
+  "verdict": "wrong",
+  "right": "2086",
+  "reason": "2085 is ἅτε and οἷα with causal participles; ὡς is 2086"
+ },
+ {
+  "n": 344,
+  "run": "sonnet-5-5",
+  "where": "3c7.6+3c7.7+3c7.8",
+  "cited": "2085",
+  "verdict": "wrong",
+  "right": "2992",
+  "reason": "2085 is ἅτε and οἷα with participles; parenthetic ὡς ἐμοὶ δοκεῖ is 2992"
+ },
+ {
+  "n": 345,
+  "run": "sonnet-5-5",
+  "where": "3d1.3+3d2.0",
+  "cited": "2675",
+  "verdict": "wrong",
+  "right": "2852",
+  "reason": "2675 is indirect alternative questions; εἴτε … εἴτε here is a disjunctive 'whether from envy or'"
+ },
+ {
+  "n": 351,
+  "run": "sonnet-5-5",
+  "where": "4b3.2+4b3.3",
+  "cited": "1687",
+  "verdict": "wrong",
+  "right": "1596b",
+  "reason": "1687 is the preposition ἐν; νή with the accusative in oaths is 1596b"
+ },
+ {
+  "n": 366,
+  "run": "sonnet-5-5",
+  "where": "4e2.6+4e2.7+4e2.9+4e2.11+4e3.0",
+  "cited": "1636",
+  "verdict": "wrong",
+  "right": "1665",
+  "reason": "1636 is the general introduction to prepositions; περί after its noun is 1665"
+ },
+ {
+  "n": 374,
+  "run": "sonnet-5-5",
+  "where": "8b7.4+8b7.6",
+  "cited": "1692",
+  "verdict": "wrong",
+  "right": "1693",
+  "reason": "1692 is παρά; the note is about περί"
+ },
+ {
+  "n": 376,
+  "run": "sonnet-5-5",
+  "where": "8b9.1+8b9.2+8b9.3",
+  "cited": "2509",
+  "verdict": "wrong",
+  "right": "2567",
+  "reason": "2509 is omission of the antecedent, but ἐκεῖνον is present; ὃς ἄν with the subjunctive is 2567"
+ },
+ {
+  "n": 381,
+  "run": "sonnet-5-5",
+  "where": "8d9.2+8d9.3+8d9.4+8d9.5+8d9.6",
+  "cited": "1692",
+  "verdict": "wrong",
+  "right": "1693",
+  "reason": "1692 is παρά; the note is about περί"
+ },
+ {
+  "n": 382,
+  "run": "sonnet-5-5",
+  "where": "8d9.8+8d9.9+8d10.0",
+  "cited": "1183",
+  "verdict": "wrong",
+  "right": "2992",
+  "reason": "1183 is about possessives without the article; ὡς ὁ σὸς λόγος is a parenthetic ὡς clause"
+ },
+ {
+  "n": 385,
+  "run": "sonnet-5-5",
+  "where": "8d11.7+8d11.8+8d11.9+8e1.0",
+  "cited": "2656",
+  "verdict": "wrong",
+  "right": "2942",
+  "reason": "2656 is direct alternative questions; οὔτε … οὔτε is 2942"
+ },
+ {
+  "n": 389,
+  "run": "sonnet-5-5",
+  "where": "8e5.3+8e5.4+8e6.0+8e6.1",
+  "cited": "2875",
+  "verdict": "wrong",
+  "right": "2877",
+  "reason": "2875 is καί 'as' after words of sameness; καὶ … καί 'both … and' is 2877"
+ },
+ {
+  "n": 392,
+  "run": "sonnet-5-5",
+  "where": "8e9.0+8e9.1",
+  "cited": "2901",
+  "verdict": "wrong",
+  "right": "2680",
+  "reason": "2901 is μὲν οὖν; πάνυ γε as an answer is 2680"
+ },
+ {
+  "n": 400,
+  "run": "sonnet-5-5",
+  "where": "9a6.2+9a6.3",
+  "cited": "1692",
+  "verdict": "wrong",
+  "right": "1693",
+  "reason": "1692 is παρά; the note is about περί"
+ },
+ {
+  "n": 402,
+  "run": "sonnet-5-5",
+  "where": "9a7.3+9a7.4",
+  "cited": "1960",
+  "verdict": "wrong",
+  "right": "1438",
+  "reason": "1960 is periphrastic ἔμελλον; ὀρθῶς ἔχει, adverb with ἔχω, is 1438"
+ },
+ {
+  "n": 404,
+  "run": "sonnet-5-5",
+  "where": "9a8.6+9a8.7",
+  "cited": "1692",
+  "verdict": "wrong",
+  "right": "1693",
+  "reason": "1692 is παρά; the note is about περί"
+ },
+ {
+  "n": 405,
+  "run": "sonnet-5-5",
+  "where": "9b2.0+9b2.1",
+  "cited": "1960",
+  "verdict": "wrong",
+  "right": "1438",
+  "reason": "1960 is periphrastic ἔμελλον; ὀρθῶς ἔχειν, adverb with ἔχω, is 1438"
+ },
+ {
+  "n": 416,
+  "run": "sonnet-5-5",
+  "where": "9d1.8+9d2.0",
+  "cited": "2509",
+  "verdict": "wrong",
+  "right": null,
+  "reason": "2509 is omission of the antecedent, but τοῦτο is present; no section covers the note"
+ },
+ {
+  "n": 420,
+  "run": "sonnet-5-5",
+  "where": "9d7.6+9d7.7",
+  "cited": "2839",
+  "verdict": "wrong",
+  "right": "2843",
+  "reason": "2839 is δέ with other particles; δή stressing a pronoun is 2843"
+ },
+ {
+  "n": 429,
+  "run": "sonnet-5-5",
+  "where": "12a4.0+12a4.1",
+  "cited": "2880",
+  "verdict": "wrong",
+  "right": "2921",
+  "reason": "2880 lists καί with μέντοι and τοίνυν; καὶ μήν is under μήν"
+ },
+ {
+  "n": 440,
+  "run": "sonnet-5-5",
+  "where": "12d6.4+12d6.5",
+  "cited": "2013",
+  "verdict": "wrong",
+  "right": "2992",
+  "reason": "2013 is the infinitive in commands; parenthetic ὡς ἔοικεν is 2992"
+ },
+ {
+  "n": 446,
+  "run": "sonnet-5-5",
+  "where": "12e6.8+12e6.9+12e6.10+12e6.11+12e7.0",
+  "cited": "1690",
+  "verdict": "wrong",
+  "right": "1693",
+  "reason": "1690 is κατά; the note is about περί with the accusative"
+ },
+ {
+  "n": 447,
+  "run": "sonnet-5-5",
+  "where": "12e7.3+12e7.4+12e7.5+12e7.6",
+  "cited": "1690",
+  "verdict": "wrong",
+  "right": "1693",
+  "reason": "1690 is κατά; the note is about περί with the accusative"
+ },
+ {
+  "n": 448,
+  "run": "sonnet-5-5",
+  "where": "13a3.1+13a3.2+13a3.3",
+  "cited": "1690",
+  "verdict": "wrong",
+  "right": "1693",
+  "reason": "1690 is κατά; the note is about περί with the accusative"
+ },
+ {
+  "n": 449,
+  "run": "sonnet-5-5",
+  "where": "13a3.8+13a3.9",
+  "cited": "1690",
+  "verdict": "wrong",
+  "right": "1693",
+  "reason": "1690 is κατά; the note is about περί with the accusative"
+ },
+ {
+  "n": 481,
+  "run": "sonnet-5-5",
+  "where": "15c6.4+15c6.5+15c6.6",
+  "cited": "2650",
+  "verdict": "wrong",
+  "right": "2652",
+  "reason": "2650 is ἦ and ἆρα; ἄλλο τι ἤ is 2652"
+ },
+ {
+  "n": 485,
+  "run": "sonnet-5-5",
+  "where": "15d5.1+15d5.2+15d5.3",
+  "cited": "1783",
+  "verdict": "wrong",
+  "right": "2515",
+  "reason": "1783 lists uses of the indicative without ἄν; οὐκ ἔστιν ὅπως is 2515"
+ },
+ {
+  "n": 491,
+  "run": "sonnet-5-5",
+  "where": "16a3.0+16a3.1",
+  "cited": "1692",
+  "verdict": "wrong",
+  "right": "1693",
+  "reason": "1692 is παρά; the note is about περί"
+ },
+ {
+  "n": 492,
+  "run": "sonnet-5-5",
+  "where": "16a3.2+16a3.3+16a3.4",
+  "cited": "2881",
+  "verdict": "wrong",
+  "right": "2890",
+  "reason": "2881 is adverbial καί 'also, even'; καὶ δὴ καί is 2890"
+ }
+]

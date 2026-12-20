@@ -1,0 +1,474 @@
+You are the judge for a word-by-word Greek–English alignment of Plato, Euthyphro 9b9–9e9 (H. N. Fowler, 1914). An aligner marked each Greek unit's English as Literal (within the normal range of renderings a grammar lists for that form or construction, including English that spells out the form), Loose (the sense, by a rendering outside that range, including a passive made active) or Supplied (no Greek behind it, from context; always with a note). The units below were flagged for a second look. For each, decide against the construction table and the grammar, not against the other run: the other run is a second opinion and is often wrong too.
+
+Work in /home/user/plato-reader/docs/mockups/2026-12-12-word-hover-pilot/. Read the table index with `python3 -I table.py --index`, full entries with `python3 -I table.py <id>`, Smyth with `python3 -I gram.py smyth <N>`, Goodwin with `gram.py gmt <N>`, and the lexicon with `python3 -I lex.py eu9b <token id> --short` (LSJ, Middle Liddell and Ast's Lexicon Platonicum; it says which sense, if any, cites this passage). English word numbers are in brackets after each word.
+
+Meaning counts as well as grammar: English within a sense the LSJ or Ast lists for the word is Literal, figurative, special and extended senses included; Loose is the translator's own recasting. For every unit whose English is Loose because of the word's meaning (not because of voice or construction), look the word up before you keep it Loose, and say in "reason" what the entry gives (e.g. "LSJ II.1, Ast I cite Cri. 43a"). Cite an entry only if you read it with lex.py.
+
+Rules you must keep: every English word in one place only (if you move a word, say where it came from); notes in the house style (Greek bare, its meaning in single quotes, the translator's words in double quotes, sc., (Smyth N)), a short plain sentence, never a bare tag; ἆρα has no English unless the translator writes a listed phrase.
+
+Return JSON only: {"verdicts": [{"g": [<the unit's ids>], "verdict": "keep" or "fix", "lit": [...], "loose": [...], "sup": [...], "why": "...", "reason": "<table id and/or Smyth section, one line>", "sure": true or false}]}, one per unit below. For "keep", copy the unit's lists and note. Set "sure": false when the table and grammar do not settle it; a person will review those.
+
+58 flagged units of 217:
+### ἐάνπερ  ['9b9.5']
+Why flagged: another run differs
+Greek: 9b9: Πάνυ γε σαφῶς, ὦ Σώκρατες, ἐάνπερ ἀκούωσί γέ
+English: Quite[0] clearly[1] Socrates[2] that[3] is[4] if[5] they[6] listen[7] to[8] me[9] They[10] will[11] listen[12] if[13] they[14] find[15] that[16] you[17]
+This run: lit [5], loose [], sup [], why ""
+Other run 1 (by token): {"9b9.5": {"lit": [5], "loose": [3, 4], "sup": []}}
+Other run 2 (by token): {"9b9.5": {"lit": [5], "loose": [], "sup": []}}
+
+### γέ  ['9b9.7']
+Why flagged: aligner unsure; another run differs
+Greek: 9b9: Πάνυ γε σαφῶς, ὦ Σώκρατες, ἐάνπερ ἀκούωσί γέ
+English: Quite[0] clearly[1] Socrates[2] that[3] is[4] if[5] they[6] listen[7] to[8] me[9] They[10] will[11] listen[12] if[13] they[14] find[15] that[16]
+This run: lit [], loose [3, 4], sup [], why "γε 'at least' limits the condition; Fowler spells the limit out as "that is"."
+Other run 1 (by token): {"9b9.7": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"9b9.7": {"lit": [], "loose": [], "sup": []}}
+
+### λέγοντος  ['9b10.1']
+Why flagged: hard: λέγω pres part act masc/neut gen sg
+Greek: 9b10: μου λέγοντος.
+English: Quite[0] clearly[1] Socrates[2] that[3] is[4] if[5] they[6] listen[7] to[8] me[9] They[10] will[11] listen[12]
+This run: lit [], loose [], sup [], why "λέγοντος 'speaking' goes with μου, 'hear me speaking'; the English has only "listen to me"."
+Other run 1 (by token): {"9b10.1": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"9b10.1": {"lit": [], "loose": [], "sup": []}}
+
+### δοκῇς  ['9c1.4']
+Why flagged: another run differs
+Greek: 9c1: Ἀλλ' ἀκούσονται. ἐάνπερ εὖ δοκῇς λέγειν. τόδε δέ
+English: Socrates[2] that[3] is[4] if[5] they[6] listen[7] to[8] me[9] They[10] will[11] listen[12] if[13] they[14] find[15] that[16] you[17] are[18] a[19] good[20] speaker[21] But[22] this[23] occurred[24] to[25] me[26] while[27] you[28] were[29] talking[30]
+This run: lit [17], loose [14, 15, 16], sup [], why "δοκῇς 'you seem' (sc. to them); Fowler turns it round as "they find that you"."
+Other run 1 (by token): {"9c1.4": {"lit": [], "loose": [14, 15, 16, 17, 18], "sup": []}}
+Other run 2 (by token): {"9c1.4": {"lit": [], "loose": [14, 15, 16, 17, 18], "sup": []}}
+
+### λέγειν  ['9c1.5']
+Why flagged: another run differs; hard: λέγω pres inf act (attic epic)
+Greek: 9c1: Ἀλλ' ἀκούσονται. ἐάνπερ εὖ δοκῇς λέγειν. τόδε δέ
+English: they[6] listen[7] to[8] me[9] They[10] will[11] listen[12] if[13] they[14] find[15] that[16] you[17] are[18] a[19] good[20] speaker[21] But[22] this[23] occurred[24] to[25] me[26] while[27] you[28] were[29] talking[30] and[31] I[32] said[33]
+This run: lit [], loose [18, 19, 21], sup [], why "εὖ λέγειν 'to speak well' becomes "are a good speaker", a noun made from the infinitive."
+Other run 1 (by token): {"9c1.5": {"lit": [], "loose": [19, 21], "sup": []}}
+Other run 2 (by token): {"9c1.5": {"lit": [], "loose": [19, 21], "sup": []}}
+
+### λέγοντος  ['9c2.3']
+Why flagged: hard: λέγω pres part act masc/neut gen sg
+Greek: 9c2: σου ἐνενόησα ἅμα λέγοντος καὶ πρὸς ἐμαυτὸν σκοπῶ· "Εἰ
+English: you[17] are[18] a[19] good[20] speaker[21] But[22] this[23] occurred[24] to[25] me[26] while[27] you[28] were[29] talking[30] and[31] I[32] said[33] to[34] myself[35] If[36] Euthyphro[37] should[38] prove[39] to[40] me[41] no[42]
+This run: lit [29, 30], loose [], sup [], why ""
+Other run 1 (by token): {"9c2.3": {"lit": [29, 30], "loose": [], "sup": []}}
+Other run 2 (by token): {"9c2.3": {"lit": [29, 30], "loose": [], "sup": []}}
+
+### σκοπῶ  ['9c2.7']
+Why flagged: another run differs
+Greek: 9c2: σου ἐνενόησα ἅμα λέγοντος καὶ πρὸς ἐμαυτὸν σκοπῶ· "Εἰ
+English: good[20] speaker[21] But[22] this[23] occurred[24] to[25] me[26] while[27] you[28] were[29] talking[30] and[31] I[32] said[33] to[34] myself[35] If[36] Euthyphro[37] should[38] prove[39] to[40] me[41] no[42] matter[43] how[44] clearly[45]
+This run: lit [32], loose [33], sup [], why "σκοπῶ 'I consider', a present; with πρὸς ἐμαυτόν 'with myself' Fowler writes "I said to myself"."
+Other run 1 (by token): {"9c2.7": {"lit": [], "loose": [32, 33], "sup": []}}
+Other run 2 (by token): {"9c2.7": {"lit": [], "loose": [32, 33], "sup": []}}
+
+### ὅτι μάλιστά  ['9c3.0', '9c3.1']
+Why flagged: aligner unsure; another run differs
+Greek: 9c3: ὅτι μάλιστά με Εὐθύφρων διδάξειεν ὡς οἱ θεοὶ ἅπαντες τὸν
+English: talking[30] and[31] I[32] said[33] to[34] myself[35] If[36] Euthyphro[37] should[38] prove[39] to[40] me[41] no[42] matter[43] how[44] clearly[45] that[46] all[47] the[48] gods[49] think[50] such[51] a[52] death[53] is[54] wrongful[55] what[56] have[57]
+This run: lit [], loose [42, 43, 44, 45], sup [], why "εἰ ὅτι μάλιστα 'if as much as possible', that is, 'however fully'; Fowler writes "no matter how clearly"."
+Other run 1 (by token): {"9c3.0": {"lit": [], "loose": [], "sup": []}, "9c3.1": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"9c3.0": {"lit": [], "loose": [42, 43, 44], "sup": []}, "9c3.1": {"lit": [], "loose": [45], "sup": []}}
+
+### διδάξειεν  ['9c3.4']
+Why flagged: another run differs
+Greek: 9c3: ὅτι μάλιστά με Εὐθύφρων διδάξειεν ὡς οἱ θεοὶ ἅπαντες τὸν
+English: me[26] while[27] you[28] were[29] talking[30] and[31] I[32] said[33] to[34] myself[35] If[36] Euthyphro[37] should[38] prove[39] to[40] me[41] no[42] matter[43] how[44] clearly[45] that[46] all[47] the[48] gods[49] think[50] such[51]
+This run: lit [38, 39], loose [], sup [], why ""
+Other run 1 (by token): {"9c3.4": {"lit": [38], "loose": [39], "sup": []}}
+Other run 2 (by token): {"9c3.4": {"lit": [38], "loose": [39], "sup": []}}
+
+### τὸν θάνατον  ['9c3.9', '9c4.1']
+Why flagged: another run differs
+Greek: 9c3: ὅτι μάλιστά με Εὐθύφρων διδάξειεν ὡς οἱ θεοὶ ἅπαντες τὸν / 9c4: τοιοῦτον θάνατον ἡγοῦνται ἄδικον εἶναι, τί μᾶλλον ἐγὼ
+English: to[40] me[41] no[42] matter[43] how[44] clearly[45] that[46] all[47] the[48] gods[49] think[50] such[51] a[52] death[53] is[54] wrongful[55] what[56] have[57] I[58] learned[59] from[60] Euthyphro[61] about[62] the[63] question[64] what[65]
+This run: lit [52, 53], loose [], sup [], why ""
+Other run 1 (by token): {"9c3.9": {"lit": [53], "loose": [], "sup": []}, "9c4.1": {"lit": [53], "loose": [], "sup": []}}
+Other run 2 (by token): {"9c3.9": {"lit": [53], "loose": [52], "sup": []}, "9c4.1": {"lit": [53], "loose": [52], "sup": []}}
+
+### τοιοῦτον  ['9c4.0']
+Why flagged: another run differs
+Greek: 9c4: τοιοῦτον θάνατον ἡγοῦνται ἄδικον εἶναι, τί μᾶλλον ἐγὼ
+English: prove[39] to[40] me[41] no[42] matter[43] how[44] clearly[45] that[46] all[47] the[48] gods[49] think[50] such[51] a[52] death[53] is[54] wrongful[55] what[56] have[57] I[58] learned[59] from[60] Euthyphro[61] about[62] the[63] question[64]
+This run: lit [51], loose [], sup [], why ""
+Other run 1 (by token): {"9c4.0": {"lit": [51, 52], "loose": [], "sup": []}}
+Other run 2 (by token): {"9c4.0": {"lit": [51], "loose": [], "sup": []}}
+
+### εἶναι  ['9c4.4']
+Why flagged: hard: εἰμί pres inf act
+Greek: 9c4: τοιοῦτον θάνατον ἡγοῦνται ἄδικον εἶναι, τί μᾶλλον ἐγὼ
+English: no[42] matter[43] how[44] clearly[45] that[46] all[47] the[48] gods[49] think[50] such[51] a[52] death[53] is[54] wrongful[55] what[56] have[57] I[58] learned[59] from[60] Euthyphro[61] about[62] the[63] question[64] what[65] is[66]
+This run: lit [54], loose [], sup [], why ""
+Other run 1 (by token): {"9c4.4": {"lit": [54], "loose": [], "sup": []}}
+Other run 2 (by token): {"9c4.4": {"lit": [54], "loose": [], "sup": []}}
+
+### τί  ['9c5.3']
+Why flagged: another run differs
+Greek: 9c5: μεμάθηκα παρ' Εὐθύφρονος τί ποτ' ἐστὶν τὸ ὅσιόν τε καὶ τὸ
+English: think[50] such[51] a[52] death[53] is[54] wrongful[55] what[56] have[57] I[58] learned[59] from[60] Euthyphro[61] about[62] the[63] question[64] what[65] is[66] holiness[67] and[68] what[69] is[70] unholiness[71] For[72] this[73] act[74] would[75] as[76] it[77]
+This run: lit [65], loose [], sup [], why ""
+Other run 1 (by token): {"9c5.3": {"lit": [65], "loose": [], "sup": [62, 63, 64]}}
+Other run 2 (by token): {"9c5.3": {"lit": [65], "loose": [], "sup": []}}
+
+### τὸ ἀνόσιον  ['9c5.10', '9c6.0']
+Why flagged: another run differs
+Greek: 9c5: μεμάθηκα παρ' Εὐθύφρονος τί ποτ' ἐστὶν τὸ ὅσιόν τε καὶ τὸ / 9c6: ἀνόσιον; θεομισὲς μὲν γὰρ τοῦτο τὸ ἔργον, ὡς ἔοικεν, εἴη
+English: have[57] I[58] learned[59] from[60] Euthyphro[61] about[62] the[63] question[64] what[65] is[66] holiness[67] and[68] what[69] is[70] unholiness[71] For[72] this[73] act[74] would[75] as[76] it[77] seems[78] be[79] hateful[80] to[81] the[82] gods[83]
+This run: lit [71], loose [], sup [], why ""
+Other run 1 (by token): {"9c5.10": {"lit": [71], "loose": [], "sup": [69, 70]}, "9c6.0": {"lit": [71], "loose": [], "sup": [69, 70]}}
+Other run 2 (by token): {"9c5.10": {"lit": [71], "loose": [], "sup": [69, 70]}, "9c6.0": {"lit": [71], "loose": [], "sup": [69, 70]}}
+
+### ἄν  ['9c7.0']
+Why flagged: hard: ἄν
+Greek: 9c7: ἄν. ἀλλὰ γὰρ οὐ τούτῳ ἐφάνη ἄρτι ὡρισμένα τὸ ὅσιον
+English: the[63] question[64] what[65] is[66] holiness[67] and[68] what[69] is[70] unholiness[71] For[72] this[73] act[74] would[75] as[76] it[77] seems[78] be[79] hateful[80] to[81] the[82] gods[83] but[84] we[85] saw[86] just[87]
+This run: lit [75], loose [], sup [], why ""
+Other run 1 (by token): {"9c7.0": {"lit": [75], "loose": [], "sup": []}}
+Other run 2 (by token): {"9c7.0": {"lit": [75], "loose": [], "sup": []}}
+
+### ἐφάνη  ['9c7.5']
+Why flagged: another run differs
+Greek: 9c7: ἄν. ἀλλὰ γὰρ οὐ τούτῳ ἐφάνη ἄρτι ὡρισμένα τὸ ὅσιον
+English: this[73] act[74] would[75] as[76] it[77] seems[78] be[79] hateful[80] to[81] the[82] gods[83] but[84] we[85] saw[86] just[87] now[88] that[89] holiness[90] and[91] its[92] opposite[93] are[94] not[95] defined[96] in[97] this[98] way[99] for[100] we[101]
+This run: lit [], loose [85, 86], sup [], why "ἐφάνη 'were shown, appeared', a passive; Fowler makes it active and adds the subject "we"."
+Other run 1 (by token): {"9c7.5": {"lit": [], "loose": [85, 86], "sup": []}}
+Other run 2 (by token): {"9c7.5": {"lit": [], "loose": [85, 86, 89], "sup": []}}
+
+### ὡρισμένα  ['9c7.7']
+Why flagged: another run differs; hard: ὁρίζω perf part mp neut nom/voc/acc pl perf part mp fem nom/voc/acc dual perf part mp fem nom/voc sg (doric aeolic)
+Greek: 9c7: ἄν. ἀλλὰ γὰρ οὐ τούτῳ ἐφάνη ἄρτι ὡρισμένα τὸ ὅσιον
+English: it[77] seems[78] be[79] hateful[80] to[81] the[82] gods[83] but[84] we[85] saw[86] just[87] now[88] that[89] holiness[90] and[91] its[92] opposite[93] are[94] not[95] defined[96] in[97] this[98] way[99] for[100] we[101] saw[102] that[103] what[104] is[105] hateful[106] to[107] the[108]
+This run: lit [89, 94, 96], loose [], sup [], why ""
+Other run 1 (by token): {"9c7.7": {"lit": [89, 94, 96], "loose": [], "sup": []}}
+Other run 2 (by token): {"9c7.7": {"lit": [94, 96], "loose": [], "sup": []}}
+
+### τὸ θεομισὲς  ['9c8.2', '9c8.4']
+Why flagged: another run differs
+Greek: 9c8: καὶ μή· τὸ γὰρ θεομισὲς ὂν καὶ θεοφιλὲς ἐφάνη." ὥστε
+English: its[92] opposite[93] are[94] not[95] defined[96] in[97] this[98] way[99] for[100] we[101] saw[102] that[103] what[104] is[105] hateful[106] to[107] the[108] gods[109] is[110] also[111] dear[112] to[113] them[114] and[115] so[116] I[117] let[118] you[119] off[120] any[121]
+This run: lit [104, 105, 106, 107, 108, 109], loose [], sup [], why ""
+Other run 1 (by token): {"9c8.2": {"lit": [104, 105], "loose": [], "sup": []}, "9c8.4": {"lit": [106, 107, 108, 109], "loose": [], "sup": []}}
+Other run 2 (by token): {"9c8.2": {"lit": [104, 105, 106, 107, 108, 109], "loose": [], "sup": []}, "9c8.4": {"lit": [104, 105, 106, 107, 108, 109], "loose": [], "sup": []}}
+
+### ὂν  ['9c8.5']
+Why flagged: another run differs; hard: εἰμί pres part act masc voc sg pres part act neut nom/voc/acc sg
+Greek: 9c8: καὶ μή· τὸ γὰρ θεομισὲς ὂν καὶ θεοφιλὲς ἐφάνη." ὥστε
+English: and[91] its[92] opposite[93] are[94] not[95] defined[96] in[97] this[98] way[99] for[100] we[101] saw[102] that[103] what[104] is[105] hateful[106] to[107] the[108] gods[109] is[110] also[111] dear[112] to[113] them[114] and[115] so[116] I[117] let[118] you[119] off[120] any[121] discussion[122]
+This run: lit [103, 110], loose [], sup [], why ""
+Other run 1 (by token): {"9c8.5": {"lit": [104, 105], "loose": [], "sup": []}}
+Other run 2 (by token): {"9c8.5": {"lit": [110], "loose": [], "sup": []}}
+
+### θεοφιλὲς  ['9c8.7']
+Why flagged: another run differs
+Greek: 9c8: καὶ μή· τὸ γὰρ θεομισὲς ὂν καὶ θεοφιλὲς ἐφάνη." ὥστε
+English: for[100] we[101] saw[102] that[103] what[104] is[105] hateful[106] to[107] the[108] gods[109] is[110] also[111] dear[112] to[113] them[114] and[115] so[116] I[117] let[118] you[119] off[120] any[121] discussion[122] of[123] this[124] point[125] Euthyphro[126]
+This run: lit [112, 113, 114], loose [], sup [], why ""
+Other run 1 (by token): {"9c8.7": {"lit": [112, 113], "loose": [114], "sup": []}}
+Other run 2 (by token): {"9c8.7": {"lit": [112, 113, 114], "loose": [], "sup": []}}
+
+### ἐφάνη  ['9c8.8']
+Why flagged: another run differs
+Greek: 9c8: καὶ μή· τὸ γὰρ θεομισὲς ὂν καὶ θεοφιλὲς ἐφάνη." ὥστε
+English: that[89] holiness[90] and[91] its[92] opposite[93] are[94] not[95] defined[96] in[97] this[98] way[99] for[100] we[101] saw[102] that[103] what[104] is[105] hateful[106] to[107] the[108] gods[109] is[110] also[111] dear[112] to[113] them[114] and[115] so[116] I[117] let[118] you[119] off[120] any[121] discussion[122]
+This run: lit [], loose [101, 102], sup [], why "ἐφάνη 'was shown, appeared', a passive; Fowler makes it active and adds the subject "we"."
+Other run 1 (by token): {"9c8.8": {"lit": [], "loose": [101, 102, 103, 110], "sup": []}}
+Other run 2 (by token): {"9c8.8": {"lit": [], "loose": [101, 102, 103], "sup": []}}
+
+### ἡγείσθων  ['9d1.0']
+Why flagged: aligner unsure
+Greek: 9d1: ἡγείσθων θεοὶ ἄδικον καὶ πάντες μισούντων. ἀλλ' ἆρα τοῦτο
+English: any[121] discussion[122] of[123] this[124] point[125] Euthyphro[126] If[127] you[128] like[129] all[130] the[131] gods[132] may[133] think[134] it[135] wrong[136] and[137] may[138] hate[139] it[140] But[141] shall[142] we[143] now[144] emend[145] our[146]
+This run: lit [133, 134], loose [], sup [], why "ἡγείσθων 'let them think', a third person imperative that grants the point; Fowler writes "may think"."
+Other run 1 (by token): {"9d1.0": {"lit": [133, 134], "loose": [], "sup": []}}
+Other run 2 (by token): {"9d1.0": {"lit": [133, 134], "loose": [], "sup": []}}
+
+### μισούντων  ['9d1.5']
+Why flagged: hard: μισέω pres part act masc/neut gen pl (attic epic doric) pres imperat act 3rd pl (attic epic doric)
+Greek: 9d1: ἡγείσθων θεοὶ ἄδικον καὶ πάντες μισούντων. ἀλλ' ἆρα τοῦτο
+English: Euthyphro[126] If[127] you[128] like[129] all[130] the[131] gods[132] may[133] think[134] it[135] wrong[136] and[137] may[138] hate[139] it[140] But[141] shall[142] we[143] now[144] emend[145] our[146] definition[147] and[148] say[149] that[150] whatever[151] all[152]
+This run: lit [138, 139], loose [], sup [140], why "μισούντων 'let them hate' has no object written; the translator adds "it"."
+Other run 1 (by token): {"9d1.5": {"lit": [138, 139], "loose": [], "sup": [140]}}
+Other run 2 (by token): {"9d1.5": {"lit": [138, 139], "loose": [], "sup": [140]}}
+
+### ἐπανορθούμεθα  ['9d2.2']
+Why flagged: another run differs
+Greek: 9d2: ὃ νῦν ἐπανορθούμεθα ἐν τῷ λόγῳ—ὡς ὃ μὲν ἂν πάντες οἱ
+English: all[130] the[131] gods[132] may[133] think[134] it[135] wrong[136] and[137] may[138] hate[139] it[140] But[141] shall[142] we[143] now[144] emend[145] our[146] definition[147] and[148] say[149] that[150] whatever[151] all[152] the[153] gods[154] hate[155] is[156] unholy[157] and[158] whatever[159] they[160] all[161]
+This run: lit [143, 145], loose [142], sup [], why "ἐπανορθούμεθα 'we are correcting', a present statement; Fowler makes it a question with "shall"."
+Other run 1 (by token): {"9d2.2": {"lit": [], "loose": [142, 143, 145], "sup": [148, 149]}}
+Other run 2 (by token): {"9d2.2": {"lit": [143, 145], "loose": [142], "sup": []}}
+
+### τῷ  ['9d2.4']
+Why flagged: another run differs
+Greek: 9d2: ὃ νῦν ἐπανορθούμεθα ἐν τῷ λόγῳ—ὡς ὃ μὲν ἂν πάντες οἱ
+English: think[134] it[135] wrong[136] and[137] may[138] hate[139] it[140] But[141] shall[142] we[143] now[144] emend[145] our[146] definition[147] and[148] say[149] that[150] whatever[151] all[152] the[153] gods[154] hate[155] is[156] unholy[157] and[158] whatever[159]
+This run: lit [146], loose [], sup [], why ""
+Other run 1 (by token): {"9d2.4": {"lit": [146], "loose": [], "sup": []}}
+Other run 2 (by token): {"9d2.4": {"lit": [], "loose": [146, 147], "sup": []}}
+
+### λόγῳ  ['9d2.5']
+Why flagged: another run differs
+Greek: 9d2: ὃ νῦν ἐπανορθούμεθα ἐν τῷ λόγῳ—ὡς ὃ μὲν ἂν πάντες οἱ
+English: think[134] it[135] wrong[136] and[137] may[138] hate[139] it[140] But[141] shall[142] we[143] now[144] emend[145] our[146] definition[147] and[148] say[149] that[150] whatever[151] all[152] the[153] gods[154] hate[155] is[156] unholy[157] and[158] whatever[159]
+This run: lit [147], loose [], sup [], why ""
+Other run 1 (by token): {"9d2.5": {"lit": [147], "loose": [], "sup": []}}
+Other run 2 (by token): {"9d2.5": {"lit": [], "loose": [146, 147], "sup": []}}
+
+### ὡς  ['9d2.6']
+Why flagged: another run differs
+Greek: 9d2: ὃ νῦν ἐπανορθούμεθα ἐν τῷ λόγῳ—ὡς ὃ μὲν ἂν πάντες οἱ
+English: wrong[136] and[137] may[138] hate[139] it[140] But[141] shall[142] we[143] now[144] emend[145] our[146] definition[147] and[148] say[149] that[150] whatever[151] all[152] the[153] gods[154] hate[155] is[156] unholy[157] and[158] whatever[159] they[160] all[161] love[162]
+This run: lit [150], loose [], sup [], why ""
+Other run 1 (by token): {"9d2.6": {"lit": [150], "loose": [], "sup": []}}
+Other run 2 (by token): {"9d2.6": {"lit": [150], "loose": [], "sup": [148, 149]}}
+
+### ὃ ἂν  ['9d2.7', '9d2.9']
+Why flagged: another run differs; hard: ἄν
+Greek: 9d2: ὃ νῦν ἐπανορθούμεθα ἐν τῷ λόγῳ—ὡς ὃ μὲν ἂν πάντες οἱ
+English: hate[139] it[140] But[141] shall[142] we[143] now[144] emend[145] our[146] definition[147] and[148] say[149] that[150] whatever[151] all[152] the[153] gods[154] hate[155] is[156] unholy[157] and[158] whatever[159] they[160] all[161] love[162] is[163]
+This run: lit [151], loose [], sup [], why "ὃ ἄν with the subjunctive is a general relative, "whatever" (Smyth 2567)."
+Other run 1 (by token): {"9d2.7": {"lit": [151], "loose": [], "sup": []}, "9d2.9": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"9d2.7": {"lit": [151], "loose": [], "sup": []}, "9d2.9": {"lit": [], "loose": [], "sup": []}}
+
+### ὃ ἂν  ['9d3.4', '9d3.6']
+Why flagged: another run differs; hard: ἄν
+Greek: 9d3: θεοὶ μισῶσιν ἀνόσιόν ἐστιν, ὃ δ' ἂν φιλῶσιν, ὅσιον· ὃ δ' ἂν
+English: definition[147] and[148] say[149] that[150] whatever[151] all[152] the[153] gods[154] hate[155] is[156] unholy[157] and[158] whatever[159] they[160] all[161] love[162] is[163] holy[164] and[165] what[166] some[167] love[168] and[169] others[170] hate[171]
+This run: lit [159], loose [], sup [], why "ὃ ἄν with the subjunctive is a general relative, "whatever" (Smyth 2567)."
+Other run 1 (by token): {"9d3.4": {"lit": [159], "loose": [], "sup": []}, "9d3.6": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"9d3.4": {"lit": [159], "loose": [], "sup": []}, "9d3.6": {"lit": [], "loose": [], "sup": []}}
+
+### ὃ ἂν  ['9d3.9', '9d3.11']
+Why flagged: another run differs; hard: ἄν
+Greek: 9d3: θεοὶ μισῶσιν ἀνόσιόν ἐστιν, ὃ δ' ἂν φιλῶσιν, ὅσιον· ὃ δ' ἂν
+English: gods[154] hate[155] is[156] unholy[157] and[158] whatever[159] they[160] all[161] love[162] is[163] holy[164] and[165] what[166] some[167] love[168] and[169] others[170] hate[171] is[172] neither[173] or[174] both[175] Do[176] you[177] wish[178]
+This run: lit [166], loose [], sup [], why "ὃ ἄν with the subjunctive is a general relative; here Fowler writes plain "what"."
+Other run 1 (by token): {"9d3.9": {"lit": [166], "loose": [], "sup": []}, "9d3.11": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"9d3.9": {"lit": [166], "loose": [], "sup": []}, "9d3.11": {"lit": [], "loose": [], "sup": []}}
+
+### οὕτω  ['9d4.10']
+Why flagged: another run differs
+Greek: 9d4: οἱ μὲν φιλῶσιν οἱ δὲ μισῶσιν, οὐδέτερα ἢ ἀμφότερα—ἆρ' οὕτω
+English: some[167] love[168] and[169] others[170] hate[171] is[172] neither[173] or[174] both[175] Do[176] you[177] wish[178] this[179] now[180] to[181] be[182] our[183] definition[184] of[185] holiness[186] and[187] unholiness[188] What[189] is[190] to[191]
+This run: lit [179], loose [], sup [], why "οὕτω 'thus, in this way'; Fowler writes the pronoun "this"."
+Other run 1 (by token): {"9d4.10": {"lit": [], "loose": [179], "sup": []}}
+Other run 2 (by token): {"9d4.10": {"lit": [], "loose": [179], "sup": []}}
+
+### ὡρίσθαι  ['9d5.2']
+Why flagged: aligner unsure; another run differs; hard: ὁρίζω perf inf mp
+Greek: 9d5: βούλει ἡμῖν ὡρίσθαι νῦν περὶ τοῦ ὁσίου καὶ τοῦ ἀνοσίου;
+English: and[169] others[170] hate[171] is[172] neither[173] or[174] both[175] Do[176] you[177] wish[178] this[179] now[180] to[181] be[182] our[183] definition[184] of[185] holiness[186] and[187] unholiness[188] What[189] is[190] to[191] hinder[192] Socrates[193] Nothing[194] so[195] far[196]
+This run: lit [181, 182, 184], loose [], sup [], why "ὡρίσθαι 'to have been defined', a perfect passive infinitive; Fowler writes "to be … definition", verb and noun."
+Other run 1 (by token): {"9d5.2": {"lit": [], "loose": [181, 182, 184], "sup": []}}
+Other run 2 (by token): {"9d5.2": {"lit": [], "loose": [181, 182, 184], "sup": []}}
+
+### κωλύει  ['9d6.2']
+Why flagged: another run differs
+Greek: 9d6: Τί γὰρ κωλύει, ὦ Σώκρατες;
+English: wish[178] this[179] now[180] to[181] be[182] our[183] definition[184] of[185] holiness[186] and[187] unholiness[188] What[189] is[190] to[191] hinder[192] Socrates[193] Nothing[194] so[195] far[196] as[197] I[198] am[199] concerned[200] Euthyphro[201] but[202] consider[203] your[204]
+This run: lit [192], loose [190, 191], sup [], why "κωλύει 'hinders', a plain present; Fowler writes "is to hinder"."
+Other run 1 (by token): {"9d6.2": {"lit": [192], "loose": [190, 191], "sup": []}}
+Other run 2 (by token): {"9d6.2": {"lit": [], "loose": [190, 191, 192], "sup": []}}
+
+### ἐμέ  ['9d7.1']
+Why flagged: another run differs
+Greek: 9d7: Οὐδὲν ἐμέ γε, ὦ Εὐθύφρων, ἀλλὰ σὺ δὴ τὸ σὸν σκόπει,
+English: holiness[186] and[187] unholiness[188] What[189] is[190] to[191] hinder[192] Socrates[193] Nothing[194] so[195] far[196] as[197] I[198] am[199] concerned[200] Euthyphro[201] but[202] consider[203] your[204] own[205] position[206] whether[207] by[208] adopting[209] this[210] definition[211] you[212]
+This run: lit [198], loose [], sup [], why "ἐμέ 'me' is the object of κωλύει understood, 'nothing hinders me'; Fowler makes it the subject "I"."
+Other run 1 (by token): {"9d7.1": {"lit": [], "loose": [198, 199, 200], "sup": []}}
+Other run 2 (by token): {"9d7.1": {"lit": [], "loose": [198, 199, 200], "sup": []}}
+
+### γε  ['9d7.2']
+Why flagged: another run differs
+Greek: 9d7: Οὐδὲν ἐμέ γε, ὦ Εὐθύφρων, ἀλλὰ σὺ δὴ τὸ σὸν σκόπει,
+English: our[183] definition[184] of[185] holiness[186] and[187] unholiness[188] What[189] is[190] to[191] hinder[192] Socrates[193] Nothing[194] so[195] far[196] as[197] I[198] am[199] concerned[200] Euthyphro[201] but[202] consider[203] your[204] own[205] position[206] whether[207] by[208] adopting[209] this[210] definition[211] you[212]
+This run: lit [], loose [195, 196, 197, 199, 200], sup [], why "γε 'at least' limits ἐμέ, 'me at any rate'; Fowler spells it out as "so far as … am concerned"."
+Other run 1 (by token): {"9d7.2": {"lit": [], "loose": [195, 196, 197], "sup": []}}
+Other run 2 (by token): {"9d7.2": {"lit": [], "loose": [195, 196, 197], "sup": []}}
+
+### τὸ σὸν  ['9d7.8', '9d7.9']
+Why flagged: another run differs
+Greek: 9d7: Οὐδὲν ἐμέ γε, ὦ Εὐθύφρων, ἀλλὰ σὺ δὴ τὸ σὸν σκόπει,
+English: hinder[192] Socrates[193] Nothing[194] so[195] far[196] as[197] I[198] am[199] concerned[200] Euthyphro[201] but[202] consider[203] your[204] own[205] position[206] whether[207] by[208] adopting[209] this[210] definition[211] you[212] will[213] most[214] easily[215] teach[216] me[217] what[218]
+This run: lit [204, 205], loose [], sup [206], why "τὸ σόν 'what is yours, your own part'; the translator adds the noun "position"."
+Other run 1 (by token): {"9d7.8": {"lit": [204, 205], "loose": [], "sup": [206]}, "9d7.9": {"lit": [204, 205], "loose": [], "sup": [206]}}
+Other run 2 (by token): {"9d7.8": {"lit": [204], "loose": [205], "sup": [206]}, "9d7.9": {"lit": [204], "loose": [205], "sup": [206]}}
+
+### ὑποθέμενος  ['9d8.2']
+Why flagged: hard: ὑποτίθημι aor part mid masc nom sg
+Greek: 9d8: εἰ τοῦτο ὑποθέμενος οὕτω ῥᾷστά με διδάξεις ὃ ὑπέσχου.
+English: far[196] as[197] I[198] am[199] concerned[200] Euthyphro[201] but[202] consider[203] your[204] own[205] position[206] whether[207] by[208] adopting[209] this[210] definition[211] you[212] will[213] most[214] easily[215] teach[216] me[217] what[218] you[219] promised[220] Well[221]
+This run: lit [208, 209], loose [], sup [], why ""
+Other run 1 (by token): {"9d8.2": {"lit": [208, 209], "loose": [], "sup": []}}
+Other run 2 (by token): {"9d8.2": {"lit": [208, 209], "loose": [], "sup": []}}
+
+### ἂν  ['9e1.3']
+Why flagged: hard: ἄν
+Greek: 9e1: Ἀλλ' ἔγωγε φαίην ἂν τοῦτο εἶναι τὸ ὅσιον ὃ ἂν
+English: definition[211] you[212] will[213] most[214] easily[215] teach[216] me[217] what[218] you[219] promised[220] Well[221] I[222] should[223] say[224] that[225] what[226] all[227] the[228] gods[229] love[230] is[231] holy[232] and[233] on[234] the[235]
+This run: lit [223], loose [], sup [], why ""
+Other run 1 (by token): {"9e1.3": {"lit": [223], "loose": [], "sup": []}}
+Other run 2 (by token): {"9e1.3": {"lit": [223], "loose": [], "sup": []}}
+
+### εἶναι  ['9e1.5']
+Why flagged: hard: εἰμί pres inf act
+Greek: 9e1: Ἀλλ' ἔγωγε φαίην ἂν τοῦτο εἶναι τὸ ὅσιον ὃ ἂν
+English: will[213] most[214] easily[215] teach[216] me[217] what[218] you[219] promised[220] Well[221] I[222] should[223] say[224] that[225] what[226] all[227] the[228] gods[229] love[230] is[231] holy[232] and[233] on[234] the[235] other[236] hand[237] what[238] they[239] all[240] hate[241] is[242] unholy[243]
+This run: lit [225, 231], loose [], sup [], why ""
+Other run 1 (by token): {"9e1.5": {"lit": [225, 231], "loose": [], "sup": []}}
+Other run 2 (by token): {"9e1.5": {"lit": [225, 231], "loose": [], "sup": []}}
+
+### ὃ ἂν  ['9e1.8', '9e1.9']
+Why flagged: another run differs; hard: ἄν
+Greek: 9e1: Ἀλλ' ἔγωγε φαίην ἂν τοῦτο εἶναι τὸ ὅσιον ὃ ἂν
+English: most[214] easily[215] teach[216] me[217] what[218] you[219] promised[220] Well[221] I[222] should[223] say[224] that[225] what[226] all[227] the[228] gods[229] love[230] is[231] holy[232] and[233] on[234] the[235] other[236] hand[237] what[238]
+This run: lit [226], loose [], sup [], why "ὃ ἄν with the subjunctive is a general relative, 'whatever' (Smyth 2567); Fowler writes "what"."
+Other run 1 (by token): {"9e1.8": {"lit": [226], "loose": [], "sup": []}, "9e1.9": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"9e1.8": {"lit": [226], "loose": [], "sup": []}, "9e1.9": {"lit": [], "loose": [], "sup": []}}
+
+### τὸ ἐναντίον  ['9e2.5', '9e2.6']
+Why flagged: aligner unsure; another run differs
+Greek: 9e2: πάντες οἱ θεοὶ φιλῶσιν, καὶ τὸ ἐναντίον, ὃ ἂν πάντες θεοὶ
+English: I[222] should[223] say[224] that[225] what[226] all[227] the[228] gods[229] love[230] is[231] holy[232] and[233] on[234] the[235] other[236] hand[237] what[238] they[239] all[240] hate[241] is[242] unholy[243] Then[244] shall[245] we[246] examine[247] this[248] again[249]
+This run: lit [234, 235, 236, 237], loose [], sup [], why "τὸ ἐναντίον 'the opposite', used as an adverb, 'on the contrary'; Fowler writes "on the other hand"."
+Other run 1 (by token): {"9e2.5": {"lit": [234, 235, 236, 237], "loose": [], "sup": []}, "9e2.6": {"lit": [234, 235, 236, 237], "loose": [], "sup": []}}
+Other run 2 (by token): {"9e2.5": {"lit": [], "loose": [234, 235, 236, 237], "sup": []}, "9e2.6": {"lit": [], "loose": [234, 235, 236, 237], "sup": []}}
+
+### ὃ ἂν  ['9e2.7', '9e2.8']
+Why flagged: another run differs; hard: ἄν
+Greek: 9e2: πάντες οἱ θεοὶ φιλῶσιν, καὶ τὸ ἐναντίον, ὃ ἂν πάντες θεοὶ
+English: what[226] all[227] the[228] gods[229] love[230] is[231] holy[232] and[233] on[234] the[235] other[236] hand[237] what[238] they[239] all[240] hate[241] is[242] unholy[243] Then[244] shall[245] we[246] examine[247] this[248] again[249] Euthyphro[250]
+This run: lit [238], loose [], sup [], why "ὃ ἄν with the subjunctive is a general relative, 'whatever' (Smyth 2567); Fowler writes "what"."
+Other run 1 (by token): {"9e2.7": {"lit": [238], "loose": [], "sup": []}, "9e2.8": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"9e2.7": {"lit": [238], "loose": [], "sup": []}, "9e2.8": {"lit": [], "loose": [], "sup": []}}
+
+### εἰ  ['9e4.6']
+Why flagged: another run differs
+Greek: 9e4: Οὐκοῦν ἐπισκοπῶμεν αὖ τοῦτο, ὦ Εὐθύφρων, εἰ
+English: they[239] all[240] hate[241] is[242] unholy[243] Then[244] shall[245] we[246] examine[247] this[248] again[249] Euthyphro[250] to[251] see[252] if[253] it[254] is[255] correct[256] or[257] shall[258] we[259] let[260] it[261] go[262] and[263] accept[264] our[265]
+This run: lit [253], loose [], sup [], why ""
+Other run 1 (by token): {"9e4.6": {"lit": [253], "loose": [], "sup": [251, 252]}}
+Other run 2 (by token): {"9e4.6": {"lit": [253], "loose": [], "sup": [251, 252]}}
+
+### καλῶς  ['9e5.0']
+Why flagged: another run differs
+Greek: 9e5: καλῶς λέγεται, ἢ ἐῶμεν καὶ οὕτω ἡμῶν τε αὐτῶν ἀποδεχώμεθα
+English: Then[244] shall[245] we[246] examine[247] this[248] again[249] Euthyphro[250] to[251] see[252] if[253] it[254] is[255] correct[256] or[257] shall[258] we[259] let[260] it[261] go[262] and[263] accept[264] our[265] own[266] statement[267] and[268]
+This run: lit [256], loose [], sup [], why ""
+Other run 1 (by token): {"9e5.0": {"lit": [256], "loose": [], "sup": []}}
+Other run 2 (by token): {"9e5.0": {"lit": [], "loose": [256], "sup": []}}
+
+### λέγεται  ['9e5.1']
+Why flagged: another run differs
+Greek: 9e5: καλῶς λέγεται, ἢ ἐῶμεν καὶ οὕτω ἡμῶν τε αὐτῶν ἀποδεχώμεθα
+English: is[242] unholy[243] Then[244] shall[245] we[246] examine[247] this[248] again[249] Euthyphro[250] to[251] see[252] if[253] it[254] is[255] correct[256] or[257] shall[258] we[259] let[260] it[261] go[262] and[263] accept[264] our[265] own[266] statement[267]
+This run: lit [254], loose [255], sup [], why "καλῶς λέγεται 'it is well said'; Fowler writes "it is correct", so "is" stands for 'is said'."
+Other run 1 (by token): {"9e5.1": {"lit": [], "loose": [254, 255], "sup": []}}
+Other run 2 (by token): {"9e5.1": {"lit": [], "loose": [254, 255], "sup": []}}
+
+### αὐτῶν  ['9e5.8']
+Why flagged: another run differs
+Greek: 9e5: καλῶς λέγεται, ἢ ἐῶμεν καὶ οὕτω ἡμῶν τε αὐτῶν ἀποδεχώμεθα
+English: it[254] is[255] correct[256] or[257] shall[258] we[259] let[260] it[261] go[262] and[263] accept[264] our[265] own[266] statement[267] and[268] those[269] of[270] others[271] agreeing[272] that[273] it[274] is[275] so[276] if[277] anyone[278] merely[279]
+This run: lit [266], loose [], sup [267], why "ἡμῶν αὐτῶν 'from ourselves', a genitive with ἀποδέχομαι 'accept from'; Fowler writes "our own" and adds the noun "statement"."
+Other run 1 (by token): {"9e5.8": {"lit": [266], "loose": [], "sup": []}}
+Other run 2 (by token): {"9e5.8": {"lit": [266], "loose": [], "sup": [267]}}
+
+### ἀποδεχώμεθα  ['9e5.9']
+Why flagged: another run differs
+Greek: 9e5: καλῶς λέγεται, ἢ ἐῶμεν καὶ οὕτω ἡμῶν τε αὐτῶν ἀποδεχώμεθα
+English: see[252] if[253] it[254] is[255] correct[256] or[257] shall[258] we[259] let[260] it[261] go[262] and[263] accept[264] our[265] own[266] statement[267] and[268] those[269] of[270] others[271] agreeing[272] that[273] it[274] is[275] so[276] if[277] anyone[278] merely[279]
+This run: lit [264], loose [], sup [], why ""
+Other run 1 (by token): {"9e5.9": {"lit": [264], "loose": [], "sup": [267]}}
+Other run 2 (by token): {"9e5.9": {"lit": [264], "loose": [], "sup": []}}
+
+### τῶν ἄλλων  ['9e6.1', '9e6.2']
+Why flagged: another run differs
+Greek: 9e6: καὶ τῶν ἄλλων, ἐὰν μόνον φῇ τίς τι ἔχειν οὕτω
+English: or[257] shall[258] we[259] let[260] it[261] go[262] and[263] accept[264] our[265] own[266] statement[267] and[268] those[269] of[270] others[271] agreeing[272] that[273] it[274] is[275] so[276] if[277] anyone[278] merely[279] says[280] that[281] it[282] is[283]
+This run: lit [270, 271], loose [], sup [269], why "τῶν ἄλλων 'from the others', a genitive with ἀποδέχομαι; the translator adds "those", standing for 'statements'."
+Other run 1 (by token): {"9e6.1": {"lit": [270, 271], "loose": [], "sup": [269]}, "9e6.2": {"lit": [270, 271], "loose": [], "sup": [269]}}
+Other run 2 (by token): {"9e6.1": {"lit": [269, 270, 271], "loose": [], "sup": []}, "9e6.2": {"lit": [269, 270, 271], "loose": [], "sup": []}}
+
+### τι  ['9e6.7']
+Why flagged: another run differs
+Greek: 9e6: καὶ τῶν ἄλλων, ἐὰν μόνον φῇ τίς τι ἔχειν οὕτω
+English: of[270] others[271] agreeing[272] that[273] it[274] is[275] so[276] if[277] anyone[278] merely[279] says[280] that[281] it[282] is[283] Or[284] ought[285] we[286] to[287] inquire[288] into[289] the[290] correctness[291] of[292] the[293] statement[294]
+This run: lit [], loose [282], sup [], why "τι 'something' is the subject of ἔχειν, 'that something is so'; Fowler writes "it"."
+Other run 1 (by token): {"9e6.7": {"lit": [], "loose": [282], "sup": []}}
+Other run 2 (by token): {"9e6.7": {"lit": [282], "loose": [], "sup": []}}
+
+### ἔχειν  ['9e6.8']
+Why flagged: hard: ἔχω pres inf act (attic epic)
+Greek: 9e6: καὶ τῶν ἄλλων, ἐὰν μόνον φῇ τίς τι ἔχειν οὕτω
+English: those[269] of[270] others[271] agreeing[272] that[273] it[274] is[275] so[276] if[277] anyone[278] merely[279] says[280] that[281] it[282] is[283] Or[284] ought[285] we[286] to[287] inquire[288] into[289] the[290] correctness[291] of[292] the[293] statement[294] We[295]
+This run: lit [281, 283], loose [], sup [], why ""
+Other run 1 (by token): {"9e6.8": {"lit": [281, 283], "loose": [], "sup": []}}
+Other run 2 (by token): {"9e6.8": {"lit": [281, 283], "loose": [], "sup": []}}
+
+### οὕτω  ['9e6.9']
+Why flagged: aligner unsure
+Greek: 9e6: καὶ τῶν ἄλλων, ἐὰν μόνον φῇ τίς τι ἔχειν οὕτω
+English: accept[264] our[265] own[266] statement[267] and[268] those[269] of[270] others[271] agreeing[272] that[273] it[274] is[275] so[276] if[277] anyone[278] merely[279] says[280] that[281] it[282] is[283] Or[284] ought[285] we[286] to[287] inquire[288]
+This run: lit [276], loose [], sup [], why "οὕτω 'so' stands with the first ἔχειν and is understood with the second; Fowler writes "so" once, with "agreeing that it is"."
+Other run 1 (by token): {"9e6.9": {"lit": [276], "loose": [], "sup": []}}
+Other run 2 (by token): {"9e6.9": {"lit": [276], "loose": [], "sup": []}}
+
+### συγχωροῦντες  ['9e7.0']
+Why flagged: hard: συγχωρέω pres part act masc nom/voc pl (attic epic doric)
+Greek: 9e7: συγχωροῦντες ἔχειν; ἢ σκεπτέον τί λέγει ὁ λέγων;
+English: let[260] it[261] go[262] and[263] accept[264] our[265] own[266] statement[267] and[268] those[269] of[270] others[271] agreeing[272] that[273] it[274] is[275] so[276] if[277] anyone[278] merely[279] says[280] that[281] it[282] is[283] Or[284]
+This run: lit [272], loose [], sup [], why ""
+Other run 1 (by token): {"9e7.0": {"lit": [272], "loose": [], "sup": []}}
+Other run 2 (by token): {"9e7.0": {"lit": [272], "loose": [], "sup": []}}
+
+### ἔχειν  ['9e7.1']
+Why flagged: hard: ἔχω pres inf act (attic epic)
+Greek: 9e7: συγχωροῦντες ἔχειν; ἢ σκεπτέον τί λέγει ὁ λέγων;
+English: it[261] go[262] and[263] accept[264] our[265] own[266] statement[267] and[268] those[269] of[270] others[271] agreeing[272] that[273] it[274] is[275] so[276] if[277] anyone[278] merely[279] says[280] that[281] it[282] is[283] Or[284] ought[285] we[286] to[287]
+This run: lit [273, 274, 275], loose [], sup [], why ""
+Other run 1 (by token): {"9e7.1": {"lit": [273, 274, 275], "loose": [], "sup": []}}
+Other run 2 (by token): {"9e7.1": {"lit": [273, 274, 275], "loose": [], "sup": []}}
+
+### σκεπτέον  ['9e7.3']
+Why flagged: another run differs
+Greek: 9e7: συγχωροῦντες ἔχειν; ἢ σκεπτέον τί λέγει ὁ λέγων;
+English: that[273] it[274] is[275] so[276] if[277] anyone[278] merely[279] says[280] that[281] it[282] is[283] Or[284] ought[285] we[286] to[287] inquire[288] into[289] the[290] correctness[291] of[292] the[293] statement[294] We[295] ought[296] to[297] inquire[298] However[299] I[300] think[301]
+This run: lit [285, 286, 287, 288, 289], loose [], sup [], why ""
+Other run 1 (by token): {"9e7.3": {"lit": [285, 287, 288], "loose": [286], "sup": []}}
+Other run 2 (by token): {"9e7.3": {"lit": [285, 286, 287, 288], "loose": [], "sup": []}}
+
+### τί λέγει ὁ λέγων  ['9e7.4', '9e7.5', '9e7.6', '9e7.7']
+Why flagged: aligner unsure; another run differs; hard: λέγω pres part act masc nom sg
+Greek: 9e7: συγχωροῦντες ἔχειν; ἢ σκεπτέον τί λέγει ὁ λέγων;
+English: if[277] anyone[278] merely[279] says[280] that[281] it[282] is[283] Or[284] ought[285] we[286] to[287] inquire[288] into[289] the[290] correctness[291] of[292] the[293] statement[294] We[295] ought[296] to[297] inquire[298] However[299] I[300] think[301] this[302] is[303] now[304] correct[305]
+This run: lit [], loose [290, 291, 292, 293, 294], sup [], why "τί λέγει ὁ λέγων 'what the speaker says', or 'means'; Fowler recasts the clause as "the correctness of the statement"."
+Other run 1 (by token): {"9e7.4": {"lit": [], "loose": [289, 290, 291, 292, 293, 294], "sup": []}, "9e7.5": {"lit": [], "loose": [289, 290, 291, 292, 293, 294], "sup": []}, "9e7.6": {"lit": [], "loose": [289, 290, 291, 292, 293, 294], "sup": []}, "9e7.7": {"lit": [], "loose": [289, 290, 291, 292, 293, 294], "sup": []}}
+Other run 2 (by token): {"9e7.4": {"lit": [], "loose": [], "sup": []}, "9e7.5": {"lit": [], "loose": [], "sup": []}, "9e7.6": {"lit": [], "loose": [], "sup": []}, "9e7.7": {"lit": [], "loose": [], "sup": []}}
+
+### Σκεπτέον  ['9e8.0']
+Why flagged: another run differs
+Greek: 9e8: Σκεπτέον· οἶμαι μέντοι ἔγωγε τοῦτο νυνὶ καλῶς
+English: is[283] Or[284] ought[285] we[286] to[287] inquire[288] into[289] the[290] correctness[291] of[292] the[293] statement[294] We[295] ought[296] to[297] inquire[298] However[299] I[300] think[301] this[302] is[303] now[304] correct[305]
+This run: lit [295, 296, 297, 298], loose [], sup [], why ""
+Other run 1 (by token): {"9e8.0": {"lit": [296, 297, 298], "loose": [295], "sup": []}}
+Other run 2 (by token): {"9e8.0": {"lit": [295, 296, 297, 298], "loose": [], "sup": []}}
+
+### καλῶς  ['9e8.6']
+Why flagged: another run differs
+Greek: 9e8: Σκεπτέον· οἶμαι μέντοι ἔγωγε τοῦτο νυνὶ καλῶς
+English: the[293] statement[294] We[295] ought[296] to[297] inquire[298] However[299] I[300] think[301] this[302] is[303] now[304] correct[305]
+This run: lit [305], loose [], sup [], why ""
+Other run 1 (by token): {"9e8.6": {"lit": [305], "loose": [], "sup": []}}
+Other run 2 (by token): {"9e8.6": {"lit": [], "loose": [305], "sup": []}}
+
+### λέγεσθαι  ['9e9.0']
+Why flagged: hard: λέγω pres inf mp
+Greek: 9e9: λέγεσθαι.
+English: correctness[291] of[292] the[293] statement[294] We[295] ought[296] to[297] inquire[298] However[299] I[300] think[301] this[302] is[303] now[304] correct[305]
+This run: lit [], loose [303], sup [], why "καλῶς λέγεσθαι 'is well said'; Fowler writes "is correct", so "is" stands for 'is said'."
+Other run 1 (by token): {"9e9.0": {"lit": [], "loose": [303], "sup": []}}
+Other run 2 (by token): {"9e9.0": {"lit": [], "loose": [303], "sup": []}}

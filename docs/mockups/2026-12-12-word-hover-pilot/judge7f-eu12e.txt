@@ -1,0 +1,842 @@
+You are the judge for a word-by-word Greek–English alignment of Plato, Euthyphro 12e5–13e8 (H. N. Fowler, 1914). An aligner marked each Greek unit's English as Literal (within the normal range of renderings a grammar lists for that form or construction, including English that spells out the form), Loose (the sense, by a rendering outside that range, including a passive made active) or Supplied (no Greek behind it, from context; always with a note). The units below were flagged for a second look. For each, decide against the construction table and the grammar, not against the other run: the other run is a second opinion and is often wrong too.
+
+Work in /home/user/plato-reader/docs/mockups/2026-12-12-word-hover-pilot/. Read the table index with `python3 -I table.py --index`, full entries with `python3 -I table.py <id>`, Smyth with `python3 -I gram.py smyth <N>`, Goodwin with `gram.py gmt <N>`, and the lexicon with `python3 -I lex.py eu12e <token id> --short` (LSJ, Middle Liddell and Ast's Lexicon Platonicum; it says which sense, if any, cites this passage). English word numbers are in brackets after each word.
+
+Meaning counts as well as grammar: English within a sense the LSJ or Ast lists for the word is Literal, figurative, special and extended senses included; Loose is the translator's own recasting. For every unit whose English is Loose because of the word's meaning (not because of voice or construction), look the word up before you keep it Loose, and say in "reason" what the entry gives (e.g. "LSJ II.1, Ast I cite Cri. 43a"). Cite an entry only if you read it with lex.py.
+
+Rules you must keep: every English word in one place only (if you move a word, say where it came from); notes in the house style (Greek bare, its meaning in single quotes, the translator's words in double quotes, sc., (Smyth N)), a short plain sentence, never a bare tag; ἆρα has no English unless the translator writes a listed phrase.
+
+Return JSON only: {"verdicts": [{"g": [<the unit's ids>], "verdict": "keep" or "fix", "lit": [...], "loose": [...], "sup": [...], "why": "...", "reason": "<table id and/or Smyth section, one line>", "sure": true or false}]}, one per unit below. For "keep", copy the unit's lists and note. Set "sure": false when the table and grammar do not settle it; a person will review those.
+
+104 flagged units of 339:
+### Τοῦτο  ['12e5.0']
+Why flagged: aligner unsure; another run differs
+Greek: 12e5: Τοῦτο τοίνυν ἔμοιγε δοκεῖ, ὦ Σώκρατες, τὸ μέρος
+English: This[0] then[1] is[2] my[3] opinion[4] Socrates[5] that[6] the[7] part[8] of[9] the[10] right[11] which[12]
+This run: lit [0], loose [], sup [], why "Τοῦτο 'this' agrees with τὸ μέρος 'this part'; Fowler makes "This" the subject of "is my opinion"."
+Other run 1 (by token): {"12e5.0": {"lit": [], "loose": [0], "sup": []}}
+Other run 2 (by token): {"12e5.0": {"lit": [0], "loose": [], "sup": []}}
+
+### ἔμοιγε  ['12e5.2']
+Why flagged: another run differs
+Greek: 12e5: Τοῦτο τοίνυν ἔμοιγε δοκεῖ, ὦ Σώκρατες, τὸ μέρος
+English: This[0] then[1] is[2] my[3] opinion[4] Socrates[5] that[6] the[7] part[8] of[9] the[10] right[11] which[12] has[13] to[14] do[15]
+This run: lit [3], loose [], sup [], why "ἔμοιγε 'to me at least': the dative with δοκεῖ becomes "my", and γε is left unsaid."
+Other run 1 (by token): {"12e5.2": {"lit": [], "loose": [3], "sup": []}}
+Other run 2 (by token): {"12e5.2": {"lit": [], "loose": [3], "sup": []}}
+
+### δοκεῖ  ['12e5.3']
+Why flagged: another run differs
+Greek: 12e5: Τοῦτο τοίνυν ἔμοιγε δοκεῖ, ὦ Σώκρατες, τὸ μέρος
+English: This[0] then[1] is[2] my[3] opinion[4] Socrates[5] that[6] the[7] part[8] of[9] the[10] right[11] which[12] has[13] to[14] do[15] with[16]
+This run: lit [2, 4], loose [], sup [], why "δοκεῖ 'it seems' is given as verb and noun, "is … opinion"."
+Other run 1 (by token): {"12e5.3": {"lit": [], "loose": [2, 4], "sup": []}}
+Other run 2 (by token): {"12e5.3": {"lit": [], "loose": [2, 4], "sup": []}}
+
+### εἶναι  ['12e6.2']
+Why flagged: hard: εἰμί pres inf act
+Greek: 12e6: τοῦ δικαίου εἶναι εὐσεβές τε καὶ ὅσιον, τὸ περὶ τὴν τῶν θεῶν
+English: This[0] then[1] is[2] my[3] opinion[4] Socrates[5] that[6] the[7] part[8] of[9] the[10] right[11] which[12] has[13] to[14] do[15] with[16] attention[17] to[18] the[19] gods[20] constitutes[21] piety[22] and[23] holiness[24] and[25] that[26] the[27] remaining[28] part[29] of[30] the[31] right[32] is[33]
+This run: lit [6], loose [21], sup [], why "εἶναι 'to be' after δοκεῖ gives "that"; Fowler writes "constitutes" for 'is'."
+Other run 1 (by token): {"12e6.2": {"lit": [6], "loose": [21], "sup": []}}
+Other run 2 (by token): {"12e6.2": {"lit": [6], "loose": [21], "sup": []}}
+
+### περὶ  ['12e6.8']
+Why flagged: another run differs
+Greek: 12e6: τοῦ δικαίου εἶναι εὐσεβές τε καὶ ὅσιον, τὸ περὶ τὴν τῶν θεῶν
+English: then[1] is[2] my[3] opinion[4] Socrates[5] that[6] the[7] part[8] of[9] the[10] right[11] which[12] has[13] to[14] do[15] with[16] attention[17] to[18] the[19] gods[20] constitutes[21] piety[22] and[23] holiness[24] and[25] that[26] the[27] remaining[28]
+This run: lit [13, 14, 15, 16], loose [], sup [], why "περί with the accusative 'concerned with' is rendered "has to do with"."
+Other run 1 (by token): {"12e6.8": {"lit": [], "loose": [13, 14, 15, 16], "sup": []}}
+Other run 2 (by token): {"12e6.8": {"lit": [], "loose": [13, 14, 15, 16], "sup": []}}
+
+### περὶ  ['12e7.3']
+Why flagged: another run differs
+Greek: 12e7: θεραπείαν, τὸ δὲ περὶ τὴν τῶν ἀνθρώπων τὸ λοιπὸν εἶναι
+English: holiness[24] and[25] that[26] the[27] remaining[28] part[29] of[30] the[31] right[32] is[33] that[34] which[35] has[36] to[37] do[38] with[39] the[40] service[41] of[42] men[43] I[44] think[45] you[46] are[47] correct[48] Euthyphro[49] but[50] there[51]
+This run: lit [36, 37, 38, 39], loose [], sup [], why "περί with the accusative 'concerned with' is rendered "has to do with"."
+Other run 1 (by token): {"12e7.3": {"lit": [], "loose": [36, 37, 38, 39], "sup": []}}
+Other run 2 (by token): {"12e7.3": {"lit": [], "loose": [36, 37, 38, 39], "sup": []}}
+
+### τὸ μέρος  ['12e7.7', '12e8.2']
+Why flagged: another run differs
+Greek: 12e7: θεραπείαν, τὸ δὲ περὶ τὴν τῶν ἀνθρώπων τὸ λοιπὸν εἶναι / 12e8: τοῦ δικαίου μέρος.
+English: do[15] with[16] attention[17] to[18] the[19] gods[20] constitutes[21] piety[22] and[23] holiness[24] and[25] that[26] the[27] remaining[28] part[29] of[30] the[31] right[32] is[33] that[34] which[35] has[36] to[37] do[38] with[39] the[40] service[41]
+This run: lit [27, 29], loose [], sup [], why ""
+Other run 1 (by token): {"12e7.7": {"lit": [27, 29], "loose": [], "sup": []}, "12e8.2": {"lit": [27, 29], "loose": [], "sup": []}}
+Other run 2 (by token): {"12e7.7": {"lit": [27, 28], "loose": [], "sup": []}, "12e8.2": {"lit": [29], "loose": [], "sup": []}}
+
+### λοιπὸν  ['12e7.8']
+Why flagged: another run differs
+Greek: 12e7: θεραπείαν, τὸ δὲ περὶ τὴν τῶν ἀνθρώπων τὸ λοιπὸν εἶναι
+English: do[15] with[16] attention[17] to[18] the[19] gods[20] constitutes[21] piety[22] and[23] holiness[24] and[25] that[26] the[27] remaining[28] part[29] of[30] the[31] right[32] is[33] that[34] which[35] has[36] to[37] do[38] with[39] the[40]
+This run: lit [28], loose [], sup [], why ""
+Other run 1 (by token): {"12e7.8": {"lit": [28], "loose": [], "sup": []}}
+Other run 2 (by token): {"12e7.8": {"lit": [27, 28], "loose": [], "sup": []}}
+
+### εἶναι  ['12e7.9']
+Why flagged: hard: εἰμί pres inf act
+Greek: 12e7: θεραπείαν, τὸ δὲ περὶ τὴν τῶν ἀνθρώπων τὸ λοιπὸν εἶναι
+English: to[14] do[15] with[16] attention[17] to[18] the[19] gods[20] constitutes[21] piety[22] and[23] holiness[24] and[25] that[26] the[27] remaining[28] part[29] of[30] the[31] right[32] is[33] that[34] which[35] has[36] to[37] do[38] with[39] the[40] service[41] of[42] men[43] I[44] think[45]
+This run: lit [26, 33], loose [], sup [], why "εἶναι 'to be' still depends on δοκεῖ: "that … is"."
+Other run 1 (by token): {"12e7.9": {"lit": [26, 33], "loose": [], "sup": []}}
+Other run 2 (by token): {"12e7.9": {"lit": [26, 33], "loose": [], "sup": []}}
+
+### φαίνῃ  ['12e9.6']
+Why flagged: another run differs
+Greek: 12e9: Καὶ καλῶς γέ μοι, ὦ Εὐθύφρων, φαίνῃ λέγειν, ἀλλὰ
+English: is[33] that[34] which[35] has[36] to[37] do[38] with[39] the[40] service[41] of[42] men[43] I[44] think[45] you[46] are[47] correct[48] Euthyphro[49] but[50] there[51] is[52] one[53] little[54] point[55] about[56] which[57] I[58]
+This run: lit [45, 46], loose [], sup [], why "φαίνῃ 'you appear' (to me) is turned round into "think you"."
+Other run 1 (by token): {"12e9.6": {"lit": [45, 46], "loose": [], "sup": []}}
+Other run 2 (by token): {"12e9.6": {"lit": [46], "loose": [45], "sup": []}}
+
+### λέγειν  ['12e9.7']
+Why flagged: aligner unsure; hard: λέγω pres inf act (attic epic)
+Greek: 12e9: Καὶ καλῶς γέ μοι, ὦ Εὐθύφρων, φαίνῃ λέγειν, ἀλλὰ
+English: which[35] has[36] to[37] do[38] with[39] the[40] service[41] of[42] men[43] I[44] think[45] you[46] are[47] correct[48] Euthyphro[49] but[50] there[51] is[52] one[53] little[54] point[55] about[56] which[57] I[58] still[59]
+This run: lit [], loose [47], sup [], why "λέγειν 'to speak'; Fowler writes "are" with "correct" for 'to speak well'."
+Other run 1 (by token): {"12e9.7": {"lit": [], "loose": [47], "sup": []}}
+Other run 2 (by token): {"12e9.7": {"lit": [], "loose": [47], "sup": []}}
+
+### σμικροῦ  ['13a1.0']
+Why flagged: another run differs
+Greek: 13a1: σμικροῦ τινος ἔτι ἐνδεής εἰμι· τὴν γὰρ θεραπείαν οὔπω
+English: of[42] men[43] I[44] think[45] you[46] are[47] correct[48] Euthyphro[49] but[50] there[51] is[52] one[53] little[54] point[55] about[56] which[57] I[58] still[59] want[60] information[61] for[62] I[63] do[64] not[65] yet[66] understand[67]
+This run: lit [54], loose [], sup [55], why "σμικροῦ 'a small (thing)' has no noun; Fowler adds "point"."
+Other run 1 (by token): {"13a1.0": {"lit": [54], "loose": [], "sup": []}}
+Other run 2 (by token): {"13a1.0": {"lit": [54], "loose": [], "sup": []}}
+
+### τινος  ['13a1.1']
+Why flagged: another run differs
+Greek: 13a1: σμικροῦ τινος ἔτι ἐνδεής εἰμι· τὴν γὰρ θεραπείαν οὔπω
+English: service[41] of[42] men[43] I[44] think[45] you[46] are[47] correct[48] Euthyphro[49] but[50] there[51] is[52] one[53] little[54] point[55] about[56] which[57] I[58] still[59] want[60] information[61] for[62] I[63] do[64] not[65] yet[66] understand[67]
+This run: lit [53], loose [], sup [], why "τινος 'a certain' is rendered "one"."
+Other run 1 (by token): {"13a1.1": {"lit": [53], "loose": [], "sup": [55]}}
+Other run 2 (by token): {"13a1.1": {"lit": [53], "loose": [], "sup": [55]}}
+
+### ἐνδεής  ['13a1.3']
+Why flagged: another run differs
+Greek: 13a1: σμικροῦ τινος ἔτι ἐνδεής εἰμι· τὴν γὰρ θεραπείαν οὔπω
+English: correct[48] Euthyphro[49] but[50] there[51] is[52] one[53] little[54] point[55] about[56] which[57] I[58] still[59] want[60] information[61] for[62] I[63] do[64] not[65] yet[66] understand[67] what[68] you[69] mean[70] by[71] attention[72] I[73]
+This run: lit [60], loose [], sup [], why "ἐνδεής 'lacking, in want of' is an adjective; Fowler gives the verb "want"."
+Other run 1 (by token): {"13a1.3": {"lit": [60], "loose": [61], "sup": []}}
+Other run 2 (by token): {"13a1.3": {"lit": [60], "loose": [], "sup": [61]}}
+
+### τὴν θεραπείαν  ['13a1.5', '13a1.7']
+Why flagged: another run differs
+Greek: 13a1: σμικροῦ τινος ἔτι ἐνδεής εἰμι· τὴν γὰρ θεραπείαν οὔπω
+English: still[59] want[60] information[61] for[62] I[63] do[64] not[65] yet[66] understand[67] what[68] you[69] mean[70] by[71] attention[72] I[73] don’t[74] suppose[75] you[76] mean[77] the[78] same[79] kind[80] of[81] attention[82] to[83] the[84]
+This run: lit [72], loose [71], sup [], why "τὴν θεραπείαν 'the care' is the object of συνίημι, set ahead of its clause; Fowler moves it into the question with "by"."
+Other run 1 (by token): {"13a1.5": {"lit": [72], "loose": [71], "sup": []}, "13a1.7": {"lit": [72], "loose": [71], "sup": []}}
+Other run 2 (by token): {"13a1.5": {"lit": [72], "loose": [], "sup": []}, "13a1.7": {"lit": [72], "loose": [], "sup": []}}
+
+### ὀνομάζεις  ['13a2.2']
+Why flagged: another run differs
+Greek: 13a2: συνίημι ἥντινα ὀνομάζεις. οὐ γάρ που λέγεις γε, οἷαίπερ καὶ
+English: which[57] I[58] still[59] want[60] information[61] for[62] I[63] do[64] not[65] yet[66] understand[67] what[68] you[69] mean[70] by[71] attention[72] I[73] don’t[74] suppose[75] you[76] mean[77] the[78] same[79] kind[80] of[81] attention[82] to[83]
+This run: lit [69, 70], loose [], sup [], why "ὀνομάζεις 'you name', here 'you mean' (Ast: indico vel significo)."
+Other run 1 (by token): {"13a2.2": {"lit": [], "loose": [69, 70], "sup": []}}
+Other run 2 (by token): {"13a2.2": {"lit": [69], "loose": [70, 71], "sup": []}}
+
+### αἱ θεραπεῖαί  ['13a3.0', '13a3.4']
+Why flagged: aligner unsure
+Greek: 13a3: αἱ περὶ τὰ ἄλλα θεραπεῖαί εἰσιν, τοιαύτην καὶ περὶ θεούς—
+English: mean[70] by[71] attention[72] I[73] don’t[74] suppose[75] you[76] mean[77] the[78] same[79] kind[80] of[81] attention[82] to[83] the[84] gods[85] which[86] is[87] paid[88] to[89] other[90] things[91] We[92] say[93] for[94]
+This run: lit [82], loose [], sup [], why "αἱ θεραπεῖαι 'the kinds of care' stands in the οἷαίπερ clause; Fowler has "attention" once, in the main clause."
+Other run 1 (by token): {"13a3.0": {"lit": [82], "loose": [], "sup": []}, "13a3.4": {"lit": [82], "loose": [], "sup": []}}
+Other run 2 (by token): {"13a3.0": {"lit": [82], "loose": [], "sup": []}, "13a3.4": {"lit": [82], "loose": [], "sup": []}}
+
+### περὶ  ['13a3.1']
+Why flagged: another run differs
+Greek: 13a3: αἱ περὶ τὰ ἄλλα θεραπεῖαί εἰσιν, τοιαύτην καὶ περὶ θεούς—
+English: mean[77] the[78] same[79] kind[80] of[81] attention[82] to[83] the[84] gods[85] which[86] is[87] paid[88] to[89] other[90] things[91] We[92] say[93] for[94] example[95] that[96] not[97] everyone[98] knows[99] how[100] to[101]
+This run: lit [89], loose [], sup [], why ""
+Other run 1 (by token): {"13a3.1": {"lit": [], "loose": [89], "sup": []}}
+Other run 2 (by token): {"13a3.1": {"lit": [], "loose": [89], "sup": []}}
+
+### εἰσιν  ['13a3.5']
+Why flagged: another run differs
+Greek: 13a3: αἱ περὶ τὰ ἄλλα θεραπεῖαί εἰσιν, τοιαύτην καὶ περὶ θεούς—
+English: suppose[75] you[76] mean[77] the[78] same[79] kind[80] of[81] attention[82] to[83] the[84] gods[85] which[86] is[87] paid[88] to[89] other[90] things[91] We[92] say[93] for[94] example[95] that[96] not[97] everyone[98] knows[99] how[100]
+This run: lit [87], loose [88], sup [], why "εἰσιν 'are'; Fowler writes "is paid"."
+Other run 1 (by token): {"13a3.5": {"lit": [], "loose": [87, 88], "sup": []}}
+Other run 2 (by token): {"13a3.5": {"lit": [], "loose": [87, 88], "sup": []}}
+
+### τοιαύτην  ['13a3.6']
+Why flagged: another run differs
+Greek: 13a3: αἱ περὶ τὰ ἄλλα θεραπεῖαί εἰσιν, τοιαύτην καὶ περὶ θεούς—
+English: yet[66] understand[67] what[68] you[69] mean[70] by[71] attention[72] I[73] don’t[74] suppose[75] you[76] mean[77] the[78] same[79] kind[80] of[81] attention[82] to[83] the[84] gods[85] which[86] is[87] paid[88] to[89] other[90] things[91] We[92] say[93]
+This run: lit [78, 79, 80, 81], loose [], sup [], why "τοιαύτην 'of such a kind' (sc. θεραπείαν) answers οἷαίπερ: "the same kind of"."
+Other run 1 (by token): {"13a3.6": {"lit": [], "loose": [78, 79, 80, 81], "sup": []}}
+Other run 2 (by token): {"13a3.6": {"lit": [], "loose": [78, 79, 80, 81], "sup": []}}
+
+### περὶ  ['13a3.8']
+Why flagged: another run differs
+Greek: 13a3: αἱ περὶ τὰ ἄλλα θεραπεῖαί εἰσιν, τοιαύτην καὶ περὶ θεούς—
+English: by[71] attention[72] I[73] don’t[74] suppose[75] you[76] mean[77] the[78] same[79] kind[80] of[81] attention[82] to[83] the[84] gods[85] which[86] is[87] paid[88] to[89] other[90] things[91] We[92] say[93] for[94] example[95]
+This run: lit [83], loose [], sup [], why ""
+Other run 1 (by token): {"13a3.8": {"lit": [], "loose": [83], "sup": []}}
+Other run 2 (by token): {"13a3.8": {"lit": [], "loose": [83], "sup": []}}
+
+### λέγομεν γάρ που  ['13a4.0', '13a4.1', '13a4.2']
+Why flagged: aligner unsure; another run differs
+Greek: 13a4: λέγομεν γάρ που—οἷόν φαμεν ἵππους οὐ πᾶς ἐπίσταται
+English: kind[80] of[81] attention[82] to[83] the[84] gods[85] which[86] is[87] paid[88] to[89] other[90] things[91] We[92] say[93] for[94] example[95] that[96] not[97] everyone[98] knows[99] how[100] to[101] attend[102] to[103] horses[104] but[105]
+This run: lit [], loose [], sup [], why "λέγομεν γάρ που 'for we say, I suppose' breaks off and is begun again with οἷόν φαμεν; Fowler gives "We say" once."
+Other run 1 (by token): {"13a4.0": {"lit": [92, 93], "loose": [], "sup": []}, "13a4.1": {"lit": [], "loose": [], "sup": []}, "13a4.2": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"13a4.0": {"lit": [92, 93], "loose": [], "sup": []}, "13a4.1": {"lit": [], "loose": [], "sup": []}, "13a4.2": {"lit": [], "loose": [], "sup": []}}
+
+### φαμεν  ['13a4.4']
+Why flagged: another run differs
+Greek: 13a4: λέγομεν γάρ που—οἷόν φαμεν ἵππους οὐ πᾶς ἐπίσταται
+English: kind[80] of[81] attention[82] to[83] the[84] gods[85] which[86] is[87] paid[88] to[89] other[90] things[91] We[92] say[93] for[94] example[95] that[96] not[97] everyone[98] knows[99] how[100] to[101] attend[102] to[103] horses[104] but[105] only[106] he[107] who[108]
+This run: lit [92, 93], loose [], sup [96], why "φαμεν 'we say' is followed by a plain statement with no ὅτι; Fowler adds "that"."
+Other run 1 (by token): {"13a4.4": {"lit": [], "loose": [96], "sup": []}}
+Other run 2 (by token): {"13a4.4": {"lit": [], "loose": [], "sup": [96]}}
+
+### θεραπεύειν  ['13a5.0']
+Why flagged: hard: θεραπεύω pres inf act (attic epic)
+Greek: 13a5: θεραπεύειν ἀλλὰ ὁ ἱππικός· ἦ γάρ;
+English: to[89] other[90] things[91] We[92] say[93] for[94] example[95] that[96] not[97] everyone[98] knows[99] how[100] to[101] attend[102] to[103] horses[104] but[105] only[106] he[107] who[108] is[109] skilled[110] in[111] horsemanship[112] do[113] we[114] not[115]
+This run: lit [101, 102, 103], loose [], sup [], why ""
+Other run 1 (by token): {"13a5.0": {"lit": [101, 102, 103], "loose": [], "sup": []}}
+Other run 2 (by token): {"13a5.0": {"lit": [101, 102, 103], "loose": [], "sup": []}}
+
+### γάρ  ['13a7.1']
+Why flagged: aligner unsure; another run differs
+Greek: 13a7: Ἡ γάρ που ἱππικὴ ἵππων θεραπεία.
+English: but[105] only[106] he[107] who[108] is[109] skilled[110] in[111] horsemanship[112] do[113] we[114] not[115] Certainly[116] Then[117] horsemanship[118] is[119] the[120] art[121] of[122] attending[123] to[124] horses[125] Yes[126] And[127] not[128] everyone[129]
+This run: lit [117], loose [], sup [], why "γάρ in a question that draws a conclusion, 'then' (Smyth 2805)."
+Other run 1 (by token): {"13a7.1": {"lit": [117], "loose": [], "sup": []}}
+Other run 2 (by token): {"13a7.1": {"lit": [], "loose": [117], "sup": []}}
+
+### θεραπεία  ['13a7.5']
+Why flagged: another run differs
+Greek: 13a7: Ἡ γάρ που ἱππικὴ ἵππων θεραπεία.
+English: he[107] who[108] is[109] skilled[110] in[111] horsemanship[112] do[113] we[114] not[115] Certainly[116] Then[117] horsemanship[118] is[119] the[120] art[121] of[122] attending[123] to[124] horses[125] Yes[126] And[127] not[128] everyone[129] knows[130] how[131] to[132] attend[133] to[134] dogs[135]
+This run: lit [123], loose [120, 121, 122], sup [119], why "θεραπεία 'care, attendance'; Fowler writes "the art of attending" because ἡ ἱππική is an art (sc. τέχνη), and supplies "is" (sc. ἐστί)."
+Other run 1 (by token): {"13a7.5": {"lit": [123], "loose": [], "sup": [119, 120, 121, 122]}}
+Other run 2 (by token): {"13a7.5": {"lit": [], "loose": [120, 122, 123], "sup": [119, 121]}}
+
+### θεραπεύειν  ['13a9.5']
+Why flagged: hard: θεραπεύω pres inf act (attic epic)
+Greek: 13a9: Οὐδέ γε κύνας πᾶς ἐπίσταται θεραπεύειν ἀλλὰ ὁ
+English: the[120] art[121] of[122] attending[123] to[124] horses[125] Yes[126] And[127] not[128] everyone[129] knows[130] how[131] to[132] attend[133] to[134] dogs[135] but[136] only[137] the[138] huntsman[139] That[140] is[141] so[142] Then[143] the[144] huntsman’s[145] art[146]
+This run: lit [132, 133, 134], loose [], sup [], why ""
+Other run 1 (by token): {"13a9.5": {"lit": [132, 133, 134], "loose": [], "sup": []}}
+Other run 2 (by token): {"13a9.5": {"lit": [132, 133, 134], "loose": [], "sup": []}}
+
+### Οὕτω  ['13a11.0']
+Why flagged: another run differs
+Greek: 13a11: Οὕτω.
+English: not[128] everyone[129] knows[130] how[131] to[132] attend[133] to[134] dogs[135] but[136] only[137] the[138] huntsman[139] That[140] is[141] so[142] Then[143] the[144] huntsman’s[145] art[146] is[147] the[148] art[149] of[150] attending[151] to[152] dogs[153] Yes[154]
+This run: lit [142], loose [], sup [140, 141], why "οὕτω 'so' stands alone as an answer (sc. ἔχει); Fowler adds "That is"."
+Other run 1 (by token): {"13a11.0": {"lit": [142], "loose": [], "sup": [140, 141]}}
+Other run 2 (by token): {"13a11.0": {"lit": [], "loose": [140, 141, 142], "sup": []}}
+
+### Ἡ κυνηγετικὴ  ['13a12.0', '13a12.3']
+Why flagged: another run differs
+Greek: 13a12: Ἡ γάρ που κυνηγετικὴ κυνῶν θεραπεία.
+English: to[132] attend[133] to[134] dogs[135] but[136] only[137] the[138] huntsman[139] That[140] is[141] so[142] Then[143] the[144] huntsman’s[145] art[146] is[147] the[148] art[149] of[150] attending[151] to[152] dogs[153] Yes[154] And[155] the[156] oxherd’s[157] art[158]
+This run: lit [144, 145, 146], loose [], sup [], why "ἡ κυνηγετική (sc. τέχνη) 'the art of hunting'."
+Other run 1 (by token): {"13a12.0": {"lit": [144, 145], "loose": [], "sup": [146]}, "13a12.3": {"lit": [144, 145], "loose": [], "sup": [146]}}
+Other run 2 (by token): {"13a12.0": {"lit": [144], "loose": [145], "sup": [146]}, "13a12.3": {"lit": [144], "loose": [145], "sup": [146]}}
+
+### γάρ  ['13a12.1']
+Why flagged: aligner unsure; another run differs
+Greek: 13a12: Ἡ γάρ που κυνηγετικὴ κυνῶν θεραπεία.
+English: how[131] to[132] attend[133] to[134] dogs[135] but[136] only[137] the[138] huntsman[139] That[140] is[141] so[142] Then[143] the[144] huntsman’s[145] art[146] is[147] the[148] art[149] of[150] attending[151] to[152] dogs[153] Yes[154] And[155]
+This run: lit [143], loose [], sup [], why "γάρ in a question that draws a conclusion, 'then' (Smyth 2805)."
+Other run 1 (by token): {"13a12.1": {"lit": [143], "loose": [], "sup": []}}
+Other run 2 (by token): {"13a12.1": {"lit": [], "loose": [143], "sup": []}}
+
+### θεραπεία  ['13a12.5']
+Why flagged: another run differs
+Greek: 13a12: Ἡ γάρ που κυνηγετικὴ κυνῶν θεραπεία.
+English: dogs[135] but[136] only[137] the[138] huntsman[139] That[140] is[141] so[142] Then[143] the[144] huntsman’s[145] art[146] is[147] the[148] art[149] of[150] attending[151] to[152] dogs[153] Yes[154] And[155] the[156] oxherd’s[157] art[158] is[159] that[160] of[161] attending[162] to[163]
+This run: lit [151], loose [148, 149, 150], sup [147], why "θεραπεία 'care, attendance'; Fowler writes "the art of attending" because ἡ κυνηγετική is an art (sc. τέχνη), and supplies "is" (sc. ἐστί)."
+Other run 1 (by token): {"13a12.5": {"lit": [151], "loose": [], "sup": [147, 148, 149, 150]}}
+Other run 2 (by token): {"13a12.5": {"lit": [], "loose": [148, 150, 151], "sup": [147, 149]}}
+
+### Ἡ βοηλατικὴ  ['13b2.0', '13b2.3']
+Why flagged: another run differs
+Greek: 13b2: Ἡ δέ γε βοηλατικὴ βοῶν.
+English: the[144] huntsman’s[145] art[146] is[147] the[148] art[149] of[150] attending[151] to[152] dogs[153] Yes[154] And[155] the[156] oxherd’s[157] art[158] is[159] that[160] of[161] attending[162] to[163] oxen[164] Certainly[165] And[166] holiness[167] and[168] piety[169] is[170]
+This run: lit [156, 157, 158], loose [], sup [], why "ἡ βοηλατική (sc. τέχνη) 'the art of driving oxen'."
+Other run 1 (by token): {"13b2.0": {"lit": [156, 157], "loose": [], "sup": [158]}, "13b2.3": {"lit": [156, 157], "loose": [], "sup": [158]}}
+Other run 2 (by token): {"13b2.0": {"lit": [156], "loose": [157], "sup": [158]}, "13b2.3": {"lit": [156], "loose": [157], "sup": [158]}}
+
+### βοῶν  ['13b2.4']
+Why flagged: another run differs
+Greek: 13b2: Ἡ δέ γε βοηλατικὴ βοῶν.
+English: is[147] the[148] art[149] of[150] attending[151] to[152] dogs[153] Yes[154] And[155] the[156] oxherd’s[157] art[158] is[159] that[160] of[161] attending[162] to[163] oxen[164] Certainly[165] And[166] holiness[167] and[168] piety[169] is[170] the[171] art[172] of[173] attending[174] to[175] the[176]
+This run: lit [163, 164], loose [], sup [159, 160, 161, 162], why "βοῶν 'of oxen' depends on θεραπεία understood from the line before; Fowler supplies "is that of attending"."
+Other run 1 (by token): {"13b2.4": {"lit": [163, 164], "loose": [], "sup": []}}
+Other run 2 (by token): {"13b2.4": {"lit": [163, 164], "loose": [], "sup": [159, 160, 161, 162]}}
+
+### θεῶν  ['13b4.7']
+Why flagged: another run differs
+Greek: 13b4: Ἡ δὲ δὴ ὁσιότης τε καὶ εὐσέβεια θεῶν, ὦ Εὐθύφρων;
+English: art[158] is[159] that[160] of[161] attending[162] to[163] oxen[164] Certainly[165] And[166] holiness[167] and[168] piety[169] is[170] the[171] art[172] of[173] attending[174] to[175] the[176] gods[177] Is[178] that[179] what[180] you[181] mean[182] Euthyphro[183] Yes[184] Now[185] does[186] attention[187] always[188] aim[189]
+This run: lit [175, 176, 177], loose [], sup [170, 171, 172, 173, 174], why "θεῶν 'of gods' depends on θεραπεία understood from above; Fowler supplies "is the art of attending"."
+Other run 1 (by token): {"13b4.7": {"lit": [175, 176, 177], "loose": [], "sup": []}}
+Other run 2 (by token): {"13b4.7": {"lit": [175, 176, 177], "loose": [], "sup": [170, 171, 172, 173, 174]}}
+
+### οὕτω  ['13b5.0']
+Why flagged: another run differs
+Greek: 13b5: οὕτω λέγεις;
+English: And[166] holiness[167] and[168] piety[169] is[170] the[171] art[172] of[173] attending[174] to[175] the[176] gods[177] Is[178] that[179] what[180] you[181] mean[182] Euthyphro[183] Yes[184] Now[185] does[186] attention[187] always[188] aim[189] to[190] accomplish[191] the[192]
+This run: lit [], loose [179], sup [], why "οὕτω 'so, in this way'; Fowler writes the pronoun "that"."
+Other run 1 (by token): {"13b5.0": {"lit": [], "loose": [178, 179, 180], "sup": []}}
+Other run 2 (by token): {"13b5.0": {"lit": [], "loose": [178, 179, 180], "sup": []}}
+
+### Οὐκοῦν  ['13b7.0']
+Why flagged: aligner unsure; another run differs
+Greek: 13b7: Οὐκοῦν θεραπεία γε πᾶσα ταὐτὸν διαπράττεται;
+English: of[173] attending[174] to[175] the[176] gods[177] Is[178] that[179] what[180] you[181] mean[182] Euthyphro[183] Yes[184] Now[185] does[186] attention[187] always[188] aim[189] to[190] accomplish[191] the[192] same[193] end[194] I[195] mean[196] something[197]
+This run: lit [185], loose [], sup [], why "οὐκοῦν 'well then' leads on to the next question; Fowler writes "Now"."
+Other run 1 (by token): {"13b7.0": {"lit": [185], "loose": [], "sup": []}}
+Other run 2 (by token): {"13b7.0": {"lit": [], "loose": [185], "sup": []}}
+
+### διαπράττεται  ['13b7.5']
+Why flagged: aligner unsure; another run differs
+Greek: 13b7: Οὐκοῦν θεραπεία γε πᾶσα ταὐτὸν διαπράττεται;
+English: attending[174] to[175] the[176] gods[177] Is[178] that[179] what[180] you[181] mean[182] Euthyphro[183] Yes[184] Now[185] does[186] attention[187] always[188] aim[189] to[190] accomplish[191] the[192] same[193] end[194] I[195] mean[196] something[197] like[198] this[199] It[200] aims[201] at[202] some[203]
+This run: lit [186, 191], loose [189, 190], sup [], why "διαπράττεται 'brings about, accomplishes'; Fowler adds "aim to"."
+Other run 1 (by token): {"13b7.5": {"lit": [186, 191], "loose": [189, 190], "sup": []}}
+Other run 2 (by token): {"13b7.5": {"lit": [186, 190, 191], "loose": [], "sup": [189]}}
+
+### οἷον  ['13b8.0']
+Why flagged: another run differs
+Greek: 13b8: οἷον τοιόνδε· ἐπ' ἀγαθῷ τινί ἐστι καὶ ὠφελίᾳ τοῦ θεραπευομένου,
+English: Now[185] does[186] attention[187] always[188] aim[189] to[190] accomplish[191] the[192] same[193] end[194] I[195] mean[196] something[197] like[198] this[199] It[200] aims[201] at[202] some[203] good[204] or[205] benefit[206] to[207] the[208] one[209] to[210]
+This run: lit [198], loose [], sup [], why ""
+Other run 1 (by token): {"13b8.0": {"lit": [198], "loose": [], "sup": []}}
+Other run 2 (by token): {"13b8.0": {"lit": [197, 198], "loose": [], "sup": []}}
+
+### τοιόνδε  ['13b8.1']
+Why flagged: another run differs
+Greek: 13b8: οἷον τοιόνδε· ἐπ' ἀγαθῷ τινί ἐστι καὶ ὠφελίᾳ τοῦ θεραπευομένου,
+English: Now[185] does[186] attention[187] always[188] aim[189] to[190] accomplish[191] the[192] same[193] end[194] I[195] mean[196] something[197] like[198] this[199] It[200] aims[201] at[202] some[203] good[204] or[205] benefit[206] to[207] the[208] one[209] to[210] whom[211]
+This run: lit [197, 199], loose [], sup [], why "τοιόνδε 'a thing such as this', looking forward."
+Other run 1 (by token): {"13b8.1": {"lit": [197, 199], "loose": [], "sup": []}}
+Other run 2 (by token): {"13b8.1": {"lit": [199], "loose": [], "sup": []}}
+
+### τοῦ θεραπευομένου  ['13b8.8', '13b8.9']
+Why flagged: another run differs; hard: θεραπεύω pres part mp masc/neut gen sg
+Greek: 13b8: οἷον τοιόνδε· ἐπ' ἀγαθῷ τινί ἐστι καὶ ὠφελίᾳ τοῦ θεραπευομένου,
+English: I[195] mean[196] something[197] like[198] this[199] It[200] aims[201] at[202] some[203] good[204] or[205] benefit[206] to[207] the[208] one[209] to[210] whom[211] it[212] is[213] given[214] as[215] you[216] see[217] that[218] horses[219] when[220] attended[221] to[222] by[223] the[224] horseman’s[225] art[226]
+This run: lit [207, 208, 209], loose [210, 211, 212, 213, 214], sup [], why "τοῦ θεραπευομένου 'of the one who is cared for'; Fowler writes "to" for the genitive and turns the participle into "to whom it is given"."
+Other run 1 (by token): {"13b8.8": {"lit": [207, 208, 209], "loose": [210, 211, 212, 213, 214], "sup": []}, "13b8.9": {"lit": [207, 208, 209], "loose": [210, 211, 212, 213, 214], "sup": []}}
+Other run 2 (by token): {"13b8.8": {"lit": [], "loose": [207, 208, 209, 210, 211, 212, 213, 214], "sup": []}, "13b8.9": {"lit": [], "loose": [207, 208, 209, 210, 211, 212, 213, 214], "sup": []}}
+
+### τῆς ἱππικῆς  ['13b9.7', '13b9.8']
+Why flagged: another run differs
+Greek: 13b9: ὥσπερ ὁρᾷς δὴ ὅτι οἱ ἵπποι ὑπὸ τῆς ἱππικῆς θεραπευόμενοι
+English: it[212] is[213] given[214] as[215] you[216] see[217] that[218] horses[219] when[220] attended[221] to[222] by[223] the[224] horseman’s[225] art[226] are[227] benefited[228] and[229] made[230] better[231] or[232] don’t[233] you[234] think[235] so[236] Yes[237] I[238]
+This run: lit [224, 225, 226], loose [], sup [], why "ἡ ἱππική (sc. τέχνη) 'the art of horsemanship'."
+Other run 1 (by token): {"13b9.7": {"lit": [224, 225], "loose": [], "sup": [226]}, "13b9.8": {"lit": [224, 225], "loose": [], "sup": [226]}}
+Other run 2 (by token): {"13b9.7": {"lit": [224], "loose": [225], "sup": [226]}, "13b9.8": {"lit": [224], "loose": [225], "sup": [226]}}
+
+### θεραπευόμενοι  ['13b9.9']
+Why flagged: hard: θεραπεύω pres part mp masc nom/voc pl
+Greek: 13b9: ὥσπερ ὁρᾷς δὴ ὅτι οἱ ἵπποι ὑπὸ τῆς ἱππικῆς θεραπευόμενοι
+English: the[208] one[209] to[210] whom[211] it[212] is[213] given[214] as[215] you[216] see[217] that[218] horses[219] when[220] attended[221] to[222] by[223] the[224] horseman’s[225] art[226] are[227] benefited[228] and[229] made[230] better[231] or[232] don’t[233] you[234]
+This run: lit [220, 221, 222], loose [], sup [], why ""
+Other run 1 (by token): {"13b9.9": {"lit": [220, 221, 222], "loose": [], "sup": []}}
+Other run 2 (by token): {"13b9.9": {"lit": [220, 221, 222], "loose": [], "sup": []}}
+
+### γίγνονται  ['13b10.3']
+Why flagged: another run differs
+Greek: 13b10: ὠφελοῦνται καὶ βελτίους γίγνονται· ἢ οὐ δοκοῦσί
+English: that[218] horses[219] when[220] attended[221] to[222] by[223] the[224] horseman’s[225] art[226] are[227] benefited[228] and[229] made[230] better[231] or[232] don’t[233] you[234] think[235] so[236] Yes[237] I[238] do[239] And[240] dogs[241] are[242]
+This run: lit [230], loose [], sup [], why "γίγνονται 'become', which serves as the passive of ποιέω: "made"."
+Other run 1 (by token): {"13b10.3": {"lit": [], "loose": [230], "sup": []}}
+Other run 2 (by token): {"13b10.3": {"lit": [], "loose": [230], "sup": []}}
+
+### δοκοῦσί  ['13b10.6']
+Why flagged: another run differs; hard: δοκέω pres part act masc/neut dat pl (attic epic doric) pres ind act 3rd pl (attic epic doric)
+Greek: 13b10: ὠφελοῦνται καὶ βελτίους γίγνονται· ἢ οὐ δοκοῦσί
+English: by[223] the[224] horseman’s[225] art[226] are[227] benefited[228] and[229] made[230] better[231] or[232] don’t[233] you[234] think[235] so[236] Yes[237] I[238] do[239] And[240] dogs[241] are[242] benefited[243] by[244] the[245] huntsman’s[246] art[247] and[248]
+This run: lit [235, 236], loose [], sup [], why "δοκοῦσι 'they seem' (to you) is turned round into "think so"."
+Other run 1 (by token): {"13b10.6": {"lit": [235], "loose": [], "sup": [236]}}
+Other run 2 (by token): {"13b10.6": {"lit": [], "loose": [235], "sup": [236]}}
+
+### Ἔμοιγε  ['13b12.0']
+Why flagged: another run differs
+Greek: 13b12: Ἔμοιγε.
+English: horseman’s[225] art[226] are[227] benefited[228] and[229] made[230] better[231] or[232] don’t[233] you[234] think[235] so[236] Yes[237] I[238] do[239] And[240] dogs[241] are[242] benefited[243] by[244] the[245] huntsman’s[246] art[247] and[248] oxen[249] by[250] the[251]
+This run: lit [237, 238, 239], loose [], sup [], why "ἔμοιγε 'to me at least' (sc. δοκοῦσι), a full answer in one word."
+Other run 1 (by token): {"13b12.0": {"lit": [238], "loose": [237, 239], "sup": []}}
+Other run 2 (by token): {"13b12.0": {"lit": [], "loose": [237, 238, 239], "sup": []}}
+
+### οἱ κύνες  ['13b13.1', '13b13.2']
+Why flagged: another run differs
+Greek: 13b13: Καὶ οἱ κύνες γέ που ὑπὸ τῆς κυνηγετικῆς, καὶ οἱ
+English: and[229] made[230] better[231] or[232] don’t[233] you[234] think[235] so[236] Yes[237] I[238] do[239] And[240] dogs[241] are[242] benefited[243] by[244] the[245] huntsman’s[246] art[247] and[248] oxen[249] by[250] the[251] oxherd’s[252] and[253] everything[254] else[255]
+This run: lit [241], loose [], sup [], why ""
+Other run 1 (by token): {"13b13.1": {"lit": [241], "loose": [], "sup": []}, "13b13.2": {"lit": [241], "loose": [], "sup": []}}
+Other run 2 (by token): {"13b13.1": {"lit": [241], "loose": [], "sup": [242, 243]}, "13b13.2": {"lit": [241], "loose": [], "sup": [242, 243]}}
+
+### τῆς κυνηγετικῆς  ['13b13.6', '13b13.7']
+Why flagged: another run differs
+Greek: 13b13: Καὶ οἱ κύνες γέ που ὑπὸ τῆς κυνηγετικῆς, καὶ οἱ
+English: don’t[233] you[234] think[235] so[236] Yes[237] I[238] do[239] And[240] dogs[241] are[242] benefited[243] by[244] the[245] huntsman’s[246] art[247] and[248] oxen[249] by[250] the[251] oxherd’s[252] and[253] everything[254] else[255] in[256] the[257] same[258] way[259]
+This run: lit [245, 246, 247], loose [], sup [], why "ἡ κυνηγετική (sc. τέχνη) 'the art of hunting'."
+Other run 1 (by token): {"13b13.6": {"lit": [245, 246], "loose": [], "sup": [247]}, "13b13.7": {"lit": [245, 246], "loose": [], "sup": [247]}}
+Other run 2 (by token): {"13b13.6": {"lit": [245], "loose": [246], "sup": [247]}, "13b13.7": {"lit": [245], "loose": [246], "sup": [247]}}
+
+### τῆς βοηλατικῆς  ['13c1.2', '13c1.3']
+Why flagged: another run differs
+Greek: 13c1: βόες ὑπὸ τῆς βοηλατικῆς, καὶ τἆλλα πάντα ὡσαύτως· ἢ ἐπὶ
+English: do[239] And[240] dogs[241] are[242] benefited[243] by[244] the[245] huntsman’s[246] art[247] and[248] oxen[249] by[250] the[251] oxherd’s[252] and[253] everything[254] else[255] in[256] the[257] same[258] way[259] Or[260] do[261] you[262] think[263] care[264]
+This run: lit [251, 252], loose [], sup [], why "ἡ βοηλατική (sc. τέχνη) 'the art of driving oxen'."
+Other run 1 (by token): {"13c1.2": {"lit": [251, 252], "loose": [], "sup": []}, "13c1.3": {"lit": [251, 252], "loose": [], "sup": []}}
+Other run 2 (by token): {"13c1.2": {"lit": [251], "loose": [252], "sup": []}, "13c1.3": {"lit": [251], "loose": [252], "sup": []}}
+
+### τοῦ θεραπευομένου  ['13c2.2', '13c2.3']
+Why flagged: hard: θεραπεύω pres part mp masc/neut gen sg
+Greek: 13c2: βλάβῃ οἴει τοῦ θεραπευομένου τὴν θεραπείαν εἶναι;
+English: do[261] you[262] think[263] care[264] and[265] attention[266] are[267] ever[268] meant[269] for[270] the[271] injury[272] of[273] that[274] which[275] is[276] cared[277] for[278] No[279] by[280] Zeus[281] I[282] do[283] not[284] But[285] for[286] its[287] benefit[288] Of[289] course[290]
+This run: lit [273, 274, 275, 276, 277, 278], loose [], sup [], why ""
+Other run 1 (by token): {"13c2.2": {"lit": [273, 274, 275, 276, 277, 278], "loose": [], "sup": []}, "13c2.3": {"lit": [273, 274, 275, 276, 277, 278], "loose": [], "sup": []}}
+Other run 2 (by token): {"13c2.2": {"lit": [273, 274, 275, 276, 277, 278], "loose": [], "sup": []}, "13c2.3": {"lit": [273, 274, 275, 276, 277, 278], "loose": [], "sup": []}}
+
+### τὴν θεραπείαν  ['13c2.4', '13c2.5']
+Why flagged: another run differs
+Greek: 13c2: βλάβῃ οἴει τοῦ θεραπευομένου τὴν θεραπείαν εἶναι;
+English: oxherd’s[252] and[253] everything[254] else[255] in[256] the[257] same[258] way[259] Or[260] do[261] you[262] think[263] care[264] and[265] attention[266] are[267] ever[268] meant[269] for[270] the[271] injury[272] of[273] that[274] which[275] is[276] cared[277] for[278]
+This run: lit [264, 265, 266], loose [], sup [], why "τὴν θεραπείαν is one word; Fowler gives it two, "care and attention"."
+Other run 1 (by token): {"13c2.4": {"lit": [264, 266], "loose": [265], "sup": []}, "13c2.5": {"lit": [264, 266], "loose": [265], "sup": []}}
+Other run 2 (by token): {"13c2.4": {"lit": [264, 266], "loose": [265], "sup": []}, "13c2.5": {"lit": [264, 266], "loose": [265], "sup": []}}
+
+### εἶναι  ['13c2.6']
+Why flagged: hard: εἰμί pres inf act
+Greek: 13c2: βλάβῃ οἴει τοῦ θεραπευομένου τὴν θεραπείαν εἶναι;
+English: else[255] in[256] the[257] same[258] way[259] Or[260] do[261] you[262] think[263] care[264] and[265] attention[266] are[267] ever[268] meant[269] for[270] the[271] injury[272] of[273] that[274] which[275] is[276] cared[277] for[278] No[279] by[280] Zeus[281]
+This run: lit [267], loose [269], sup [268], why "εἶναι 'to be' with ἐπί 'is for'; Fowler writes "are … meant" and adds "ever"."
+Other run 1 (by token): {"13c2.6": {"lit": [267], "loose": [269], "sup": [268]}}
+Other run 2 (by token): {"13c2.6": {"lit": [267], "loose": [269], "sup": [268]}}
+
+### οὐκ  ['13c3.2']
+Why flagged: another run differs
+Greek: 13c3: Μὰ Δί' οὐκ ἔγωγε.
+English: are[267] ever[268] meant[269] for[270] the[271] injury[272] of[273] that[274] which[275] is[276] cared[277] for[278] No[279] by[280] Zeus[281] I[282] do[283] not[284] But[285] for[286] its[287] benefit[288] Of[289] course[290] Then[291] holiness[292] since[293] it[294] is[295] the[296]
+This run: lit [284], loose [], sup [], why ""
+Other run 1 (by token): {"13c3.2": {"lit": [279, 284], "loose": [], "sup": []}}
+Other run 2 (by token): {"13c3.2": {"lit": [279, 284], "loose": [], "sup": []}}
+
+### ἔγωγε  ['13c3.3']
+Why flagged: another run differs
+Greek: 13c3: Μὰ Δί' οὐκ ἔγωγε.
+English: for[270] the[271] injury[272] of[273] that[274] which[275] is[276] cared[277] for[278] No[279] by[280] Zeus[281] I[282] do[283] not[284] But[285] for[286] its[287] benefit[288] Of[289] course[290] Then[291] holiness[292] since[293] it[294] is[295]
+This run: lit [282, 283], loose [], sup [], why ""
+Other run 1 (by token): {"13c3.3": {"lit": [282], "loose": [], "sup": [283]}}
+Other run 2 (by token): {"13c3.3": {"lit": [282], "loose": [], "sup": [283]}}
+
+### θεραπεία  ['13c6.5']
+Why flagged: another run differs
+Greek: 13c6: Ἦ οὖν καὶ ἡ ὁσιότης θεραπεία οὖσα θεῶν ὠφελία
+English: not[284] But[285] for[286] its[287] benefit[288] Of[289] course[290] Then[291] holiness[292] since[293] it[294] is[295] the[296] art[297] of[298] attending[299] to[300] the[301] gods[302] is[303] a[304] benefit[305] to[306] the[307] gods[308] and[309] makes[310] them[311]
+This run: lit [299], loose [296, 297, 298], sup [], why "θεραπεία 'care, attendance'; Fowler writes "the art of attending", as he did for the arts above."
+Other run 1 (by token): {"13c6.5": {"lit": [299], "loose": [], "sup": [296, 297, 298]}}
+Other run 2 (by token): {"13c6.5": {"lit": [], "loose": [296, 298, 299], "sup": [297]}}
+
+### οὖσα  ['13c6.6']
+Why flagged: hard: εἰμί pres part act fem nom/voc sg (attic epic doric ionic)
+Greek: 13c6: Ἦ οὖν καὶ ἡ ὁσιότης θεραπεία οὖσα θεῶν ὠφελία
+English: Zeus[281] I[282] do[283] not[284] But[285] for[286] its[287] benefit[288] Of[289] course[290] Then[291] holiness[292] since[293] it[294] is[295] the[296] art[297] of[298] attending[299] to[300] the[301] gods[302] is[303] a[304] benefit[305] to[306] the[307]
+This run: lit [293, 294, 295], loose [], sup [], why ""
+Other run 1 (by token): {"13c6.6": {"lit": [293, 294, 295], "loose": [], "sup": []}}
+Other run 2 (by token): {"13c6.6": {"lit": [293, 294, 295], "loose": [], "sup": []}}
+
+### συγχωρήσαις  ['13c8.0']
+Why flagged: hard: συγχωρέω aor opt act 2nd sg aor part act masc nom/voc sg (doric aeolic)
+Greek: 13c8: συγχωρήσαις ἄν, ὡς ἐπειδάν τι ὅσιον ποιῇς, βελτίω τινὰ
+English: a[304] benefit[305] to[306] the[307] gods[308] and[309] makes[310] them[311] better[312] And[313] you[314] would[315] agree[316] that[317] when[318] you[319] do[320] a[321] holy[322] or[323] pious[324] act[325] you[326] are[327] making[328]
+This run: lit [316], loose [], sup [], why ""
+Other run 1 (by token): {"13c8.0": {"lit": [316], "loose": [], "sup": []}}
+Other run 2 (by token): {"13c8.0": {"lit": [316], "loose": [], "sup": []}}
+
+### ἄν  ['13c8.1']
+Why flagged: hard: ἄν
+Greek: 13c8: συγχωρήσαις ἄν, ὡς ἐπειδάν τι ὅσιον ποιῇς, βελτίω τινὰ
+English: is[303] a[304] benefit[305] to[306] the[307] gods[308] and[309] makes[310] them[311] better[312] And[313] you[314] would[315] agree[316] that[317] when[318] you[319] do[320] a[321] holy[322] or[323] pious[324] act[325] you[326] are[327]
+This run: lit [315], loose [], sup [], why ""
+Other run 1 (by token): {"13c8.1": {"lit": [315], "loose": [], "sup": []}}
+Other run 2 (by token): {"13c8.1": {"lit": [315], "loose": [], "sup": []}}
+
+### τι  ['13c8.4']
+Why flagged: another run differs
+Greek: 13c8: συγχωρήσαις ἄν, ὡς ἐπειδάν τι ὅσιον ποιῇς, βελτίω τινὰ
+English: and[309] makes[310] them[311] better[312] And[313] you[314] would[315] agree[316] that[317] when[318] you[319] do[320] a[321] holy[322] or[323] pious[324] act[325] you[326] are[327] making[328] one[329] of[330] the[331] gods[332] better[333] No[334] by[335] Zeus[336] not[337]
+This run: lit [321], loose [], sup [325], why "τι 'something' with ὅσιον; Fowler writes "a" and adds the noun "act"."
+Other run 1 (by token): {"13c8.4": {"lit": [321], "loose": [], "sup": [325]}}
+Other run 2 (by token): {"13c8.4": {"lit": [321], "loose": [], "sup": []}}
+
+### ὅσιον  ['13c8.5']
+Why flagged: another run differs
+Greek: 13c8: συγχωρήσαις ἄν, ὡς ἐπειδάν τι ὅσιον ποιῇς, βελτίω τινὰ
+English: makes[310] them[311] better[312] And[313] you[314] would[315] agree[316] that[317] when[318] you[319] do[320] a[321] holy[322] or[323] pious[324] act[325] you[326] are[327] making[328] one[329] of[330] the[331] gods[332] better[333] No[334] by[335] Zeus[336] not[337]
+This run: lit [322, 323, 324], loose [], sup [], why "ὅσιον is one word; Fowler gives it two, "holy or pious"."
+Other run 1 (by token): {"13c8.5": {"lit": [322], "loose": [], "sup": [323, 324]}}
+Other run 2 (by token): {"13c8.5": {"lit": [322], "loose": [], "sup": [323, 324, 325]}}
+
+### οὐκ  ['13c10.2']
+Why flagged: another run differs
+Greek: 13c10: Μὰ Δί' οὐκ ἔγωγε.
+English: holy[322] or[323] pious[324] act[325] you[326] are[327] making[328] one[329] of[330] the[331] gods[332] better[333] No[334] by[335] Zeus[336] not[337] I[338] Nor[339] do[340] I[341] Euthyphro[342] think[343] that[344] is[345] what[346] you[347] meant[348] Far[349]
+This run: lit [337], loose [], sup [], why ""
+Other run 1 (by token): {"13c10.2": {"lit": [334, 337], "loose": [], "sup": []}}
+Other run 2 (by token): {"13c10.2": {"lit": [334, 337], "loose": [], "sup": []}}
+
+### τοῦτο  ['13c11.7']
+Why flagged: another run differs
+Greek: 13c11: Οὐδὲ γὰρ ἐγώ, ὦ Εὐθύφρων, οἶμαί σε τοῦτο λέγειν
+English: gods[332] better[333] No[334] by[335] Zeus[336] not[337] I[338] Nor[339] do[340] I[341] Euthyphro[342] think[343] that[344] is[345] what[346] you[347] meant[348] Far[349] from[350] it[351] But[352] I[353] asked[354] what[355] you[356] meant[357] by[358]
+This run: lit [344], loose [], sup [], why ""
+Other run 1 (by token): {"13c11.7": {"lit": [344], "loose": [345, 346], "sup": []}}
+Other run 2 (by token): {"13c11.7": {"lit": [344], "loose": [], "sup": []}}
+
+### λέγειν  ['13c11.8']
+Why flagged: another run differs; hard: λέγω pres inf act (attic epic)
+Greek: 13c11: Οὐδὲ γὰρ ἐγώ, ὦ Εὐθύφρων, οἶμαί σε τοῦτο λέγειν
+English: better[333] No[334] by[335] Zeus[336] not[337] I[338] Nor[339] do[340] I[341] Euthyphro[342] think[343] that[344] is[345] what[346] you[347] meant[348] Far[349] from[350] it[351] But[352] I[353] asked[354] what[355] you[356] meant[357] by[358] attention[359] to[360]
+This run: lit [348], loose [345, 346], sup [], why "λέγειν 'that you mean'; Fowler recasts σε τοῦτο λέγειν 'that you mean this' as "that is what you meant"."
+Other run 1 (by token): {"13c11.8": {"lit": [348], "loose": [], "sup": []}}
+Other run 2 (by token): {"13c11.8": {"lit": [348], "loose": [345, 346], "sup": []}}
+
+### πολλοῦ  ['13c12.0']
+Why flagged: another run differs
+Greek: 13c12: —πολλοῦ καὶ δέω—ἀλλὰ τούτου δὴ ἕνεκα καὶ ἀνηρόμην
+English: not[337] I[338] Nor[339] do[340] I[341] Euthyphro[342] think[343] that[344] is[345] what[346] you[347] meant[348] Far[349] from[350] it[351] But[352] I[353] asked[354] what[355] you[356] meant[357] by[358] attention[359] to[360] the[361]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"13c12.0": {"lit": [349], "loose": [], "sup": []}}
+Other run 2 (by token): {"13c12.0": {"lit": [349], "loose": [], "sup": []}}
+
+### δέω  ['13c12.2']
+Why flagged: another run differs
+Greek: 13c12: —πολλοῦ καὶ δέω—ἀλλὰ τούτου δὴ ἕνεκα καὶ ἀνηρόμην
+English: I[338] Nor[339] do[340] I[341] Euthyphro[342] think[343] that[344] is[345] what[346] you[347] meant[348] Far[349] from[350] it[351] But[352] I[353] asked[354] what[355] you[356] meant[357] by[358] attention[359] to[360] the[361] gods[362] just[363]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"13c12.2": {"lit": [], "loose": [350, 351], "sup": []}}
+Other run 2 (by token): {"13c12.2": {"lit": [], "loose": [350, 351], "sup": []}}
+
+### λέγοις  ['13d1.2']
+Why flagged: another run differs
+Greek: 13d1: τίνα ποτὲ λέγοις τὴν θεραπείαν τῶν θεῶν, οὐχ ἡγούμενός σε
+English: that[344] is[345] what[346] you[347] meant[348] Far[349] from[350] it[351] But[352] I[353] asked[354] what[355] you[356] meant[357] by[358] attention[359] to[360] the[361] gods[362] just[363] because[364] I[365] did[366] not[367] think[368] you[369] meant[370]
+This run: lit [356, 357], loose [], sup [], why ""
+Other run 1 (by token): {"13d1.2": {"lit": [356, 357], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d1.2": {"lit": [356, 357], "loose": [358], "sup": []}}
+
+### τὴν θεραπείαν  ['13d1.3', '13d1.4']
+Why flagged: another run differs
+Greek: 13d1: τίνα ποτὲ λέγοις τὴν θεραπείαν τῶν θεῶν, οὐχ ἡγούμενός σε
+English: what[346] you[347] meant[348] Far[349] from[350] it[351] But[352] I[353] asked[354] what[355] you[356] meant[357] by[358] attention[359] to[360] the[361] gods[362] just[363] because[364] I[365] did[366] not[367] think[368] you[369] meant[370] anything[371]
+This run: lit [359], loose [358], sup [], why "τὴν θεραπείαν is the object of λέγοις, 'what you called the care'; Fowler writes "by attention"."
+Other run 1 (by token): {"13d1.3": {"lit": [359], "loose": [358], "sup": []}, "13d1.4": {"lit": [359], "loose": [358], "sup": []}}
+Other run 2 (by token): {"13d1.3": {"lit": [359], "loose": [], "sup": []}, "13d1.4": {"lit": [359], "loose": [], "sup": []}}
+
+### ἡγούμενός  ['13d1.8']
+Why flagged: hard: ἡγέομαι pres part mid masc nom sg (attic epic doric)
+Greek: 13d1: τίνα ποτὲ λέγοις τὴν θεραπείαν τῶν θεῶν, οὐχ ἡγούμενός σε
+English: But[352] I[353] asked[354] what[355] you[356] meant[357] by[358] attention[359] to[360] the[361] gods[362] just[363] because[364] I[365] did[366] not[367] think[368] you[369] meant[370] anything[371] like[372] that[373] You[374] are[375] right[376] Socrates[377] that[378] is[379] not[380]
+This run: lit [364, 365, 366, 368], loose [], sup [], why ""
+Other run 1 (by token): {"13d1.8": {"lit": [364, 365, 366, 368], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d1.8": {"lit": [364, 365, 366, 368], "loose": [], "sup": []}}
+
+### τοιαύτην  ['13d2.0']
+Why flagged: another run differs
+Greek: 13d2: τοιαύτην λέγειν.
+English: attention[359] to[360] the[361] gods[362] just[363] because[364] I[365] did[366] not[367] think[368] you[369] meant[370] anything[371] like[372] that[373] You[374] are[375] right[376] Socrates[377] that[378] is[379] not[380] what[381] I[382] mean[383] Well[384] what[385]
+This run: lit [371, 372, 373], loose [], sup [], why "τοιαύτην 'such' (sc. θεραπείαν), 'a care of that kind'."
+Other run 1 (by token): {"13d2.0": {"lit": [371, 372, 373], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d2.0": {"lit": [], "loose": [371, 372, 373], "sup": []}}
+
+### λέγειν  ['13d2.1']
+Why flagged: hard: λέγω pres inf act (attic epic)
+Greek: 13d2: τοιαύτην λέγειν.
+English: by[358] attention[359] to[360] the[361] gods[362] just[363] because[364] I[365] did[366] not[367] think[368] you[369] meant[370] anything[371] like[372] that[373] You[374] are[375] right[376] Socrates[377] that[378] is[379] not[380] what[381] I[382]
+This run: lit [370], loose [], sup [], why ""
+Other run 1 (by token): {"13d2.1": {"lit": [370], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d2.1": {"lit": [370], "loose": [], "sup": []}}
+
+### τοιαύτην  ['13d3.7']
+Why flagged: another run differs
+Greek: 13d3: Καὶ ὀρθῶς γε, ὦ Σώκρατες· οὐ γὰρ τοιαύτην λέγω.
+English: did[366] not[367] think[368] you[369] meant[370] anything[371] like[372] that[373] You[374] are[375] right[376] Socrates[377] that[378] is[379] not[380] what[381] I[382] mean[383] Well[384] what[385] kind[386] of[387] attention[388] to[389] the[390] gods[391] is[392] holiness[393]
+This run: lit [], loose [378, 379, 381], sup [], why "τοιαύτην 'such' (sc. θεραπείαν) is the object of λέγω, 'I do not mean that kind'; Fowler recasts it as "that is … what"."
+Other run 1 (by token): {"13d3.7": {"lit": [378], "loose": [379, 381], "sup": []}}
+Other run 2 (by token): {"13d3.7": {"lit": [], "loose": [378, 379, 381], "sup": []}}
+
+### τίς  ['13d4.2']
+Why flagged: another run differs
+Greek: 13d4: Εἶεν· ἀλλὰ τίς δὴ θεῶν θεραπεία εἴη ἂν ἡ ὁσιότης;
+English: that[373] You[374] are[375] right[376] Socrates[377] that[378] is[379] not[380] what[381] I[382] mean[383] Well[384] what[385] kind[386] of[387] attention[388] to[389] the[390] gods[391] is[392] holiness[393] The[394] kind[395] Socrates[396] that[397] servants[398] pay[399]
+This run: lit [385, 386, 387], loose [], sup [], why "τίς 'what', asking the kind: "what kind of"."
+Other run 1 (by token): {"13d4.2": {"lit": [385], "loose": [386, 387], "sup": []}}
+Other run 2 (by token): {"13d4.2": {"lit": [385], "loose": [386, 387], "sup": []}}
+
+### εἴη  ['13d4.6']
+Why flagged: another run differs
+Greek: 13d4: Εἶεν· ἀλλὰ τίς δὴ θεῶν θεραπεία εἴη ἂν ἡ ὁσιότης;
+English: not[380] what[381] I[382] mean[383] Well[384] what[385] kind[386] of[387] attention[388] to[389] the[390] gods[391] is[392] holiness[393] The[394] kind[395] Socrates[396] that[397] servants[398] pay[399] to[400] their[401] masters[402] I[403] understand[404]
+This run: lit [392], loose [], sup [], why ""
+Other run 1 (by token): {"13d4.6": {"lit": [392], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d4.6": {"lit": [], "loose": [392], "sup": []}}
+
+### ἂν  ['13d4.7']
+Why flagged: hard: ἄν
+Greek: 13d4: Εἶεν· ἀλλὰ τίς δὴ θεῶν θεραπεία εἴη ἂν ἡ ὁσιότης;
+English: This[0] then[1] is[2] my[3] opinion[4] Socrates[5] that[6] the[7] part[8] of[9] the[10] right[11] which[12]
+This run: lit [], loose [], sup [], why "ἄν with the optative εἴη, 'would be' (Smyth 1824); Fowler writes plain "is"."
+Other run 1 (by token): {"13d4.7": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d4.7": {"lit": [], "loose": [], "sup": []}}
+
+### Ἥνπερ  ['13d5.0']
+Why flagged: another run differs
+Greek: 13d5: Ἥνπερ, ὦ Σώκρατες, οἱ δοῦλοι τοὺς δεσπότας
+English: I[382] mean[383] Well[384] what[385] kind[386] of[387] attention[388] to[389] the[390] gods[391] is[392] holiness[393] The[394] kind[395] Socrates[396] that[397] servants[398] pay[399] to[400] their[401] masters[402] I[403] understand[404] It[405] is[406] you[407] mean[408] a[409]
+This run: lit [394, 395, 397], loose [], sup [], why "ἥνπερ 'the very one which' has its antecedent left out (sc. θεραπείαν); Fowler writes "The kind … that"."
+Other run 1 (by token): {"13d5.0": {"lit": [397], "loose": [], "sup": [394, 395]}}
+Other run 2 (by token): {"13d5.0": {"lit": [397], "loose": [], "sup": [394, 395]}}
+
+### θεραπεύουσιν  ['13d6.0']
+Why flagged: hard: θεραπεύω pres part act masc/neut dat pl (attic epic doric ionic) pres ind act 3rd pl (attic epic doric ionic)
+Greek: 13d6: θεραπεύουσιν.
+English: of[387] attention[388] to[389] the[390] gods[391] is[392] holiness[393] The[394] kind[395] Socrates[396] that[397] servants[398] pay[399] to[400] their[401] masters[402] I[403] understand[404] It[405] is[406] you[407] mean[408] a[409] kind[410] of[411] service[412]
+This run: lit [], loose [399, 400], sup [], why "θεραπεύουσιν 'attend, serve' takes ἥνπερ as an inner object, 'the service they serve'; Fowler writes "pay to"."
+Other run 1 (by token): {"13d6.0": {"lit": [], "loose": [399, 400], "sup": []}}
+Other run 2 (by token): {"13d6.0": {"lit": [], "loose": [399, 400], "sup": []}}
+
+### ἄν  ['13d7.3']
+Why flagged: hard: ἄν
+Greek: 13d7: Μανθάνω· ὑπηρετική τις ἄν, ὡς ἔοικεν, εἴη θεοῖς.
+English: This[0] then[1] is[2] my[3] opinion[4] Socrates[5] that[6] the[7] part[8] of[9] the[10] right[11] which[12]
+This run: lit [], loose [], sup [], why "ἄν with the optative εἴη, 'it would be' (Smyth 1824); Fowler writes plain "is"."
+Other run 1 (by token): {"13d7.3": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d7.3": {"lit": [], "loose": [], "sup": []}}
+
+### ἔοικεν  ['13d7.5']
+Why flagged: another run differs
+Greek: 13d7: Μανθάνω· ὑπηρετική τις ἄν, ὡς ἔοικεν, εἴη θεοῖς.
+English: kind[395] Socrates[396] that[397] servants[398] pay[399] to[400] their[401] masters[402] I[403] understand[404] It[405] is[406] you[407] mean[408] a[409] kind[410] of[411] service[412] to[413] the[414] gods[415] Exactly[416] Now[417] can[418] you[419] tell[420]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"13d7.5": {"lit": [], "loose": [407, 408], "sup": []}}
+Other run 2 (by token): {"13d7.5": {"lit": [], "loose": [], "sup": []}}
+
+### εἴη  ['13d7.6']
+Why flagged: another run differs
+Greek: 13d7: Μανθάνω· ὑπηρετική τις ἄν, ὡς ἔοικεν, εἴη θεοῖς.
+English: holiness[393] The[394] kind[395] Socrates[396] that[397] servants[398] pay[399] to[400] their[401] masters[402] I[403] understand[404] It[405] is[406] you[407] mean[408] a[409] kind[410] of[411] service[412] to[413] the[414] gods[415] Exactly[416] Now[417] can[418]
+This run: lit [405, 406], loose [], sup [], why ""
+Other run 1 (by token): {"13d7.6": {"lit": [405, 406], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d7.6": {"lit": [], "loose": [405, 406], "sup": []}}
+
+### Ἔχοις  ['13d9.0']
+Why flagged: aligner unsure; another run differs
+Greek: 13d9: Ἔχοις ἂν οὖν εἰπεῖν ἡ ἰατροῖς ὑπηρετικὴ εἰς τίνος
+English: is[406] you[407] mean[408] a[409] kind[410] of[411] service[412] to[413] the[414] gods[415] Exactly[416] Now[417] can[418] you[419] tell[420] me[421] what[422] result[423] the[424] art[425] that[426] serves[427] the[428] physician[429] serves[430] to[431]
+This run: lit [418, 419], loose [], sup [], why "ἔχω with an infinitive, 'be able': "can you"."
+Other run 1 (by token): {"13d9.0": {"lit": [418, 419], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d9.0": {"lit": [419], "loose": [], "sup": []}}
+
+### ἂν  ['13d9.1']
+Why flagged: another run differs; hard: ἄν
+Greek: 13d9: Ἔχοις ἂν οὖν εἰπεῖν ἡ ἰατροῖς ὑπηρετικὴ εἰς τίνος
+English: is[406] you[407] mean[408] a[409] kind[410] of[411] service[412] to[413] the[414] gods[415] Exactly[416] Now[417] can[418] you[419] tell[420] me[421] what[422] result[423] the[424] art[425] that[426] serves[427] the[428] physician[429] serves[430]
+This run: lit [], loose [], sup [], why "ἄν with the optative ἔχοις, 'would you be able' (Smyth 1824); Fowler writes plain "can"."
+Other run 1 (by token): {"13d9.1": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d9.1": {"lit": [418], "loose": [], "sup": []}}
+
+### οὖν  ['13d9.2']
+Why flagged: another run differs
+Greek: 13d9: Ἔχοις ἂν οὖν εἰπεῖν ἡ ἰατροῖς ὑπηρετικὴ εἰς τίνος
+English: It[405] is[406] you[407] mean[408] a[409] kind[410] of[411] service[412] to[413] the[414] gods[415] Exactly[416] Now[417] can[418] you[419] tell[420] me[421] what[422] result[423] the[424] art[425] that[426] serves[427] the[428] physician[429]
+This run: lit [417], loose [], sup [], why ""
+Other run 1 (by token): {"13d9.2": {"lit": [417], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d9.2": {"lit": [], "loose": [417], "sup": []}}
+
+### εἰπεῖν  ['13d9.3']
+Why flagged: hard: εἶπον aor inf act (attic epic doric)
+Greek: 13d9: Ἔχοις ἂν οὖν εἰπεῖν ἡ ἰατροῖς ὑπηρετικὴ εἰς τίνος
+English: mean[408] a[409] kind[410] of[411] service[412] to[413] the[414] gods[415] Exactly[416] Now[417] can[418] you[419] tell[420] me[421] what[422] result[423] the[424] art[425] that[426] serves[427] the[428] physician[429] serves[430] to[431] produce[432] Is[433]
+This run: lit [420], loose [], sup [421], why "εἰπεῖν 'to say' has no object pronoun; Fowler adds "me"."
+Other run 1 (by token): {"13d9.3": {"lit": [420], "loose": [], "sup": [421]}}
+Other run 2 (by token): {"13d9.3": {"lit": [420], "loose": [], "sup": [421]}}
+
+### ἡ ὑπηρετικὴ  ['13d9.4', '13d9.6']
+Why flagged: another run differs
+Greek: 13d9: Ἔχοις ἂν οὖν εἰπεῖν ἡ ἰατροῖς ὑπηρετικὴ εἰς τίνος
+English: service[412] to[413] the[414] gods[415] Exactly[416] Now[417] can[418] you[419] tell[420] me[421] what[422] result[423] the[424] art[425] that[426] serves[427] the[428] physician[429] serves[430] to[431] produce[432] Is[433] it[434] not[435] health[436] Yes[437] Well[438] then[439]
+This run: lit [424, 425, 426, 427], loose [], sup [], why "ἡ ὑπηρετική (sc. τέχνη) 'the serving art'."
+Other run 1 (by token): {"13d9.4": {"lit": [424, 426, 427], "loose": [], "sup": [425]}, "13d9.6": {"lit": [424, 426, 427], "loose": [], "sup": [425]}}
+Other run 2 (by token): {"13d9.4": {"lit": [424], "loose": [426, 427], "sup": [425]}, "13d9.6": {"lit": [424], "loose": [426, 427], "sup": [425]}}
+
+### ἰατροῖς  ['13d9.5']
+Why flagged: another run differs
+Greek: 13d9: Ἔχοις ἂν οὖν εἰπεῖν ἡ ἰατροῖς ὑπηρετικὴ εἰς τίνος
+English: Exactly[416] Now[417] can[418] you[419] tell[420] me[421] what[422] result[423] the[424] art[425] that[426] serves[427] the[428] physician[429] serves[430] to[431] produce[432] Is[433] it[434] not[435] health[436] Yes[437] Well[438] then[439] what[440] is[441]
+This run: lit [428, 429], loose [], sup [], why "ἰατροῖς 'to physicians' is plural; Fowler writes the singular."
+Other run 1 (by token): {"13d9.5": {"lit": [428, 429], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d9.5": {"lit": [], "loose": [428, 429], "sup": []}}
+
+### ἀπεργασίαν  ['13d10.1']
+Why flagged: another run differs
+Greek: 13d10: ἔργου ἀπεργασίαν τυγχάνει οὖσα ὑπηρετική; οὐκ εἰς ὑγιείας
+English: tell[420] me[421] what[422] result[423] the[424] art[425] that[426] serves[427] the[428] physician[429] serves[430] to[431] produce[432] Is[433] it[434] not[435] health[436] Yes[437] Well[438] then[439] what[440] is[441] it[442] which[443] the[444]
+This run: lit [432], loose [], sup [], why "ἀπεργασίαν 'the producing' is a noun; Fowler gives the verb "produce"."
+Other run 1 (by token): {"13d10.1": {"lit": [432], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d10.1": {"lit": [], "loose": [432], "sup": []}}
+
+### οὖσα ὑπηρετική  ['13d10.3', '13d10.4']
+Why flagged: another run differs; hard: εἰμί pres part act fem nom/voc sg (attic epic doric ionic)
+Greek: 13d10: ἔργου ἀπεργασίαν τυγχάνει οὖσα ὑπηρετική; οὐκ εἰς ὑγιείας
+English: can[418] you[419] tell[420] me[421] what[422] result[423] the[424] art[425] that[426] serves[427] the[428] physician[429] serves[430] to[431] produce[432] Is[433] it[434] not[435] health[436] Yes[437] Well[438] then[439] what[440] is[441] it[442]
+This run: lit [430], loose [], sup [], why "οὖσα ὑπηρετική 'being of service'; Fowler writes the one verb "serves"."
+Other run 1 (by token): {"13d10.3": {"lit": [], "loose": [], "sup": []}, "13d10.4": {"lit": [430], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d10.3": {"lit": [], "loose": [], "sup": []}, "13d10.4": {"lit": [], "loose": [430], "sup": []}}
+
+### ὑγιείας  ['13d10.7']
+Why flagged: another run differs
+Greek: 13d10: ἔργου ἀπεργασίαν τυγχάνει οὖσα ὑπηρετική; οὐκ εἰς ὑγιείας
+English: me[421] what[422] result[423] the[424] art[425] that[426] serves[427] the[428] physician[429] serves[430] to[431] produce[432] Is[433] it[434] not[435] health[436] Yes[437] Well[438] then[439] what[440] is[441] it[442] which[443] the[444] art[445] that[446] serves[447] shipbuilders[448]
+This run: lit [436], loose [], sup [], why ""
+Other run 1 (by token): {"13d10.7": {"lit": [436], "loose": [], "sup": [433, 434]}}
+Other run 2 (by token): {"13d10.7": {"lit": [436], "loose": [], "sup": []}}
+
+### οἴει  ['13d11.0']
+Why flagged: another run differs
+Greek: 13d11: οἴει;
+English: me[421] what[422] result[423] the[424] art[425] that[426] serves[427] the[428] physician[429] serves[430] to[431] produce[432] Is[433] it[434] not[435] health[436] Yes[437] Well[438] then[439] what[440] is[441] it[442] which[443] the[444] art[445] that[446]
+This run: lit [], loose [], sup [], why "οἴει 'do you think' is left unsaid; Fowler asks "Is it not health?" outright."
+Other run 1 (by token): {"13d11.0": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"13d11.0": {"lit": [], "loose": [433, 434], "sup": []}}
+
+### Τί  ['13e1.0']
+Why flagged: another run differs
+Greek: 13e1: Τί δὲ ἡ ναυπηγοῖς ὑπηρετική; εἰς τίνος ἔργου
+English: the[428] physician[429] serves[430] to[431] produce[432] Is[433] it[434] not[435] health[436] Yes[437] Well[438] then[439] what[440] is[441] it[442] which[443] the[444] art[445] that[446] serves[447] shipbuilders[448] serves[449] to[450] produce[451] Evidently[452]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"13e1.0": {"lit": [440], "loose": [], "sup": []}}
+Other run 2 (by token): {"13e1.0": {"lit": [], "loose": [], "sup": []}}
+
+### δὲ  ['13e1.1']
+Why flagged: another run differs
+Greek: 13e1: Τί δὲ ἡ ναυπηγοῖς ὑπηρετική; εἰς τίνος ἔργου
+English: that[426] serves[427] the[428] physician[429] serves[430] to[431] produce[432] Is[433] it[434] not[435] health[436] Yes[437] Well[438] then[439] what[440] is[441] it[442] which[443] the[444] art[445] that[446] serves[447] shipbuilders[448] serves[449] to[450] produce[451]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"13e1.1": {"lit": [], "loose": [438, 439], "sup": []}}
+Other run 2 (by token): {"13e1.1": {"lit": [], "loose": [], "sup": []}}
+
+### ἡ ὑπηρετική  ['13e1.2', '13e1.4']
+Why flagged: another run differs
+Greek: 13e1: Τί δὲ ἡ ναυπηγοῖς ὑπηρετική; εἰς τίνος ἔργου
+English: produce[432] Is[433] it[434] not[435] health[436] Yes[437] Well[438] then[439] what[440] is[441] it[442] which[443] the[444] art[445] that[446] serves[447] shipbuilders[448] serves[449] to[450] produce[451] Evidently[452] Socrates[453] a[454] ship[455] And[456] that[457] which[458] serves[459]
+This run: lit [444, 445, 446, 447], loose [], sup [], why "ἡ ὑπηρετική (sc. τέχνη) 'the serving art'."
+Other run 1 (by token): {"13e1.2": {"lit": [444, 446, 447], "loose": [], "sup": [445]}, "13e1.4": {"lit": [444, 446, 447], "loose": [], "sup": [445]}}
+Other run 2 (by token): {"13e1.2": {"lit": [444], "loose": [446, 447], "sup": [445]}, "13e1.4": {"lit": [444], "loose": [446, 447], "sup": [445]}}
+
+### τίνος  ['13e1.6']
+Why flagged: another run differs
+Greek: 13e1: Τί δὲ ἡ ναυπηγοῖς ὑπηρετική; εἰς τίνος ἔργου
+English: the[428] physician[429] serves[430] to[431] produce[432] Is[433] it[434] not[435] health[436] Yes[437] Well[438] then[439] what[440] is[441] it[442] which[443] the[444] art[445] that[446] serves[447] shipbuilders[448] serves[449] to[450] produce[451] Evidently[452] Socrates[453] a[454] ship[455]
+This run: lit [440], loose [441, 442, 443], sup [], why "τίνος 'of what'; Fowler recasts the question with "is it which"."
+Other run 1 (by token): {"13e1.6": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"13e1.6": {"lit": [440], "loose": [], "sup": []}}
+
+### ἀπεργασίαν  ['13e2.0']
+Why flagged: another run differs
+Greek: 13e2: ἀπεργασίαν ὑπηρετική ἐστιν;
+English: then[439] what[440] is[441] it[442] which[443] the[444] art[445] that[446] serves[447] shipbuilders[448] serves[449] to[450] produce[451] Evidently[452] Socrates[453] a[454] ship[455] And[456] that[457] which[458] serves[459] housebuilders[460] serves[461] to[462] build[463]
+This run: lit [451], loose [], sup [], why "ἀπεργασίαν 'the producing' is a noun; Fowler gives the verb "produce"."
+Other run 1 (by token): {"13e2.0": {"lit": [451], "loose": [], "sup": []}}
+Other run 2 (by token): {"13e2.0": {"lit": [], "loose": [451], "sup": []}}
+
+### ὑπηρετική ἐστιν  ['13e2.1', '13e2.2']
+Why flagged: another run differs
+Greek: 13e2: ἀπεργασίαν ὑπηρετική ἐστιν;
+English: Yes[437] Well[438] then[439] what[440] is[441] it[442] which[443] the[444] art[445] that[446] serves[447] shipbuilders[448] serves[449] to[450] produce[451] Evidently[452] Socrates[453] a[454] ship[455] And[456] that[457] which[458] serves[459] housebuilders[460] serves[461]
+This run: lit [449], loose [], sup [], why "ὑπηρετική ἐστιν 'is of service'; Fowler writes the one verb "serves"."
+Other run 1 (by token): {"13e2.1": {"lit": [449], "loose": [], "sup": []}, "13e2.2": {"lit": [449], "loose": [], "sup": []}}
+Other run 2 (by token): {"13e2.1": {"lit": [], "loose": [449], "sup": []}, "13e2.2": {"lit": [], "loose": [], "sup": []}}
+
+### εἰς  ['13e4.5']
+Why flagged: another run differs
+Greek: 13e4: Καὶ ἡ οἰκοδόμοις γέ που εἰς οἰκίας;
+English: serves[449] to[450] produce[451] Evidently[452] Socrates[453] a[454] ship[455] And[456] that[457] which[458] serves[459] housebuilders[460] serves[461] to[462] build[463] a[464] house[465] Yes[466] Then[467] tell[468] me[469] my[470] friend[471] what[472] would[473] the[474] art[475]
+This run: lit [462], loose [], sup [], why ""
+Other run 1 (by token): {"13e4.5": {"lit": [462], "loose": [], "sup": [461, 463]}}
+Other run 2 (by token): {"13e4.5": {"lit": [462], "loose": [], "sup": [461, 463]}}
+
+### ἄριστε  ['13e6.3']
+Why flagged: aligner unsure; another run differs
+Greek: 13e6: Εἰπὲ δή, ὦ ἄριστε· ἡ δὲ θεοῖς ὑπηρετικὴ εἰς τίνος
+English: which[458] serves[459] housebuilders[460] serves[461] to[462] build[463] a[464] house[465] Yes[466] Then[467] tell[468] me[469] my[470] friend[471] what[472] would[473] the[474] art[475] which[476] serves[477] the[478] gods[479] serve[480] to[481] accomplish[482] For[483]
+This run: lit [470, 471], loose [], sup [], why "ἄριστε 'best of men', a polite address; Fowler writes "my friend"."
+Other run 1 (by token): {"13e6.3": {"lit": [470], "loose": [471], "sup": []}}
+Other run 2 (by token): {"13e6.3": {"lit": [], "loose": [470, 471], "sup": []}}
+
+### ἡ ὑπηρετικὴ  ['13e6.4', '13e6.7']
+Why flagged: another run differs
+Greek: 13e6: Εἰπὲ δή, ὦ ἄριστε· ἡ δὲ θεοῖς ὑπηρετικὴ εἰς τίνος
+English: to[462] build[463] a[464] house[465] Yes[466] Then[467] tell[468] me[469] my[470] friend[471] what[472] would[473] the[474] art[475] which[476] serves[477] the[478] gods[479] serve[480] to[481] accomplish[482] For[483] it[484] is[485] evident[486] that[487] you[488] know[489]
+This run: lit [474, 475, 476, 477], loose [], sup [], why "ἡ ὑπηρετική (sc. τέχνη) 'the serving art'."
+Other run 1 (by token): {"13e6.4": {"lit": [474, 476, 477], "loose": [], "sup": [475]}, "13e6.7": {"lit": [474, 476, 477], "loose": [], "sup": [475]}}
+Other run 2 (by token): {"13e6.4": {"lit": [474], "loose": [476, 477], "sup": [475]}, "13e6.7": {"lit": [474], "loose": [476, 477], "sup": [475]}}
+
+### ἀπεργασίαν  ['13e7.1']
+Why flagged: another run differs
+Greek: 13e7: ἔργου ἀπεργασίαν ὑπηρετικὴ ἂν εἴη; δῆλον γὰρ ὅτι σὺ
+English: my[470] friend[471] what[472] would[473] the[474] art[475] which[476] serves[477] the[478] gods[479] serve[480] to[481] accomplish[482] For[483] it[484] is[485] evident[486] that[487] you[488] know[489] since[490] you[491] say[492] you[493] know[494]
+This run: lit [482], loose [], sup [], why "ἀπεργασίαν 'the producing' is a noun; Fowler gives the verb "accomplish"."
+Other run 1 (by token): {"13e7.1": {"lit": [482], "loose": [], "sup": []}}
+Other run 2 (by token): {"13e7.1": {"lit": [], "loose": [482], "sup": []}}
+
+### ὑπηρετικὴ εἴη  ['13e7.2', '13e7.4']
+Why flagged: another run differs
+Greek: 13e7: ἔργου ἀπεργασίαν ὑπηρετικὴ ἂν εἴη; δῆλον γὰρ ὅτι σὺ
+English: tell[468] me[469] my[470] friend[471] what[472] would[473] the[474] art[475] which[476] serves[477] the[478] gods[479] serve[480] to[481] accomplish[482] For[483] it[484] is[485] evident[486] that[487] you[488] know[489] since[490] you[491] say[492]
+This run: lit [480], loose [], sup [], why "ὑπηρετικὴ … εἴη 'be of service'; Fowler writes the one verb "serve"."
+Other run 1 (by token): {"13e7.2": {"lit": [480], "loose": [], "sup": []}, "13e7.4": {"lit": [480], "loose": [], "sup": []}}
+Other run 2 (by token): {"13e7.2": {"lit": [], "loose": [480], "sup": []}, "13e7.4": {"lit": [], "loose": [], "sup": []}}
+
+### ἂν  ['13e7.3']
+Why flagged: hard: ἄν
+Greek: 13e7: ἔργου ἀπεργασίαν ὑπηρετικὴ ἂν εἴη; δῆλον γὰρ ὅτι σὺ
+English: serves[461] to[462] build[463] a[464] house[465] Yes[466] Then[467] tell[468] me[469] my[470] friend[471] what[472] would[473] the[474] art[475] which[476] serves[477] the[478] gods[479] serve[480] to[481] accomplish[482] For[483] it[484] is[485]
+This run: lit [473], loose [], sup [], why ""
+Other run 1 (by token): {"13e7.3": {"lit": [473], "loose": [], "sup": []}}
+Other run 2 (by token): {"13e7.3": {"lit": [473], "loose": [], "sup": []}}
+
+### δῆλον  ['13e7.5']
+Why flagged: another run differs
+Greek: 13e7: ἔργου ἀπεργασίαν ὑπηρετικὴ ἂν εἴη; δῆλον γὰρ ὅτι σὺ
+English: what[472] would[473] the[474] art[475] which[476] serves[477] the[478] gods[479] serve[480] to[481] accomplish[482] For[483] it[484] is[485] evident[486] that[487] you[488] know[489] since[490] you[491] say[492] you[493] know[494] more[495] than[496] any[497] other[498]
+This run: lit [486], loose [], sup [484, 485], why "δῆλον 'clear' stands without a verb (sc. ἐστί); Fowler adds "it is"."
+Other run 1 (by token): {"13e7.5": {"lit": [486], "loose": [], "sup": [484, 485]}}
+Other run 2 (by token): {"13e7.5": {"lit": [484, 485, 486], "loose": [], "sup": []}}
+
+### τά θεῖα  ['13e8.2', '13e8.4']
+Why flagged: another run differs
+Greek: 13e8: οἶσθα, ἐπειδήπερ τά γε θεῖα κάλλιστα φῂς εἰδέναι ἀνθρώπων.
+English: you[488] know[489] since[490] you[491] say[492] you[493] know[494] more[495] than[496] any[497] other[498] man[499] about[500] matters[501] which[502] have[503] to[504] do[505] with[506] the[507] gods[508]
+This run: lit [501, 502, 503, 504, 505, 506, 507, 508], loose [500], sup [], why "τὰ θεῖα 'divine matters' is the object of εἰδέναι; Fowler adds "about"."
+Other run 1 (by token): {"13e8.2": {"lit": [], "loose": [500, 501, 502, 503, 504, 505, 506, 507, 508], "sup": []}, "13e8.4": {"lit": [], "loose": [500, 501, 502, 503, 504, 505, 506, 507, 508], "sup": []}}
+Other run 2 (by token): {"13e8.2": {"lit": [], "loose": [500, 501, 502, 503, 504, 505, 506, 507, 508], "sup": []}, "13e8.4": {"lit": [], "loose": [500, 501, 502, 503, 504, 505, 506, 507, 508], "sup": []}}
+
+### εἰδέναι  ['13e8.7']
+Why flagged: hard: οἶδα perf inf act
+Greek: 13e8: οἶσθα, ἐπειδήπερ τά γε θεῖα κάλλιστα φῂς εἰδέναι ἀνθρώπων.
+English: to[481] accomplish[482] For[483] it[484] is[485] evident[486] that[487] you[488] know[489] since[490] you[491] say[492] you[493] know[494] more[495] than[496] any[497] other[498] man[499] about[500] matters[501] which[502] have[503] to[504] do[505] with[506]
+This run: lit [493, 494], loose [], sup [], why ""
+Other run 1 (by token): {"13e8.7": {"lit": [493, 494], "loose": [], "sup": []}}
+Other run 2 (by token): {"13e8.7": {"lit": [493, 494], "loose": [], "sup": []}}
+
+### ἀνθρώπων  ['13e8.8']
+Why flagged: another run differs
+Greek: 13e8: οἶσθα, ἐπειδήπερ τά γε θεῖα κάλλιστα φῂς εἰδέναι ἀνθρώπων.
+English: it[484] is[485] evident[486] that[487] you[488] know[489] since[490] you[491] say[492] you[493] know[494] more[495] than[496] any[497] other[498] man[499] about[500] matters[501] which[502] have[503] to[504] do[505] with[506] the[507] gods[508]
+This run: lit [496, 497, 498, 499], loose [], sup [], why "ἀνθρώπων 'of men' with the superlative: "than any other man" (Smyth 1434)."
+Other run 1 (by token): {"13e8.8": {"lit": [496, 497, 498, 499], "loose": [], "sup": []}}
+Other run 2 (by token): {"13e8.8": {"lit": [], "loose": [496, 497, 498, 499], "sup": []}}

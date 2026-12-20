@@ -1,0 +1,778 @@
+You are the judge for a word-by-word Greek–English alignment of Plato, Euthyphro 13e9–14e5 (H. N. Fowler, 1914). An aligner marked each Greek unit's English as Literal (within the normal range of renderings a grammar lists for that form or construction, including English that spells out the form), Loose (the sense, by a rendering outside that range, including a passive made active) or Supplied (no Greek behind it, from context; always with a note). The units below were flagged for a second look. For each, decide against the construction table and the grammar, not against the other run: the other run is a second opinion and is often wrong too.
+
+Work in /home/user/plato-reader/docs/mockups/2026-12-12-word-hover-pilot/. Read the table index with `python3 -I table.py --index`, full entries with `python3 -I table.py <id>`, Smyth with `python3 -I gram.py smyth <N>`, Goodwin with `gram.py gmt <N>`, and the lexicon with `python3 -I lex.py eu13e <token id> --short` (LSJ, Middle Liddell and Ast's Lexicon Platonicum; it says which sense, if any, cites this passage). English word numbers are in brackets after each word.
+
+Meaning counts as well as grammar: English within a sense the LSJ or Ast lists for the word is Literal, figurative, special and extended senses included; Loose is the translator's own recasting. For every unit whose English is Loose because of the word's meaning (not because of voice or construction), look the word up before you keep it Loose, and say in "reason" what the entry gives (e.g. "LSJ II.1, Ast I cite Cri. 43a"). Cite an entry only if you read it with lex.py.
+
+Rules you must keep: every English word in one place only (if you move a word, say where it came from); notes in the house style (Greek bare, its meaning in single quotes, the translator's words in double quotes, sc., (Smyth N)), a short plain sentence, never a bare tag; ἆρα has no English unless the translator writes a listed phrase.
+
+Return JSON only: {"verdicts": [{"g": [<the unit's ids>], "verdict": "keep" or "fix", "lit": [...], "loose": [...], "sup": [...], "why": "...", "reason": "<table id and/or Smyth section, one line>", "sure": true or false}]}, one per unit below. For "keep", copy the unit's lists and note. Set "sure": false when the table and grammar do not settle it; a person will review those.
+
+96 flagged units of 324:
+### ἀληθῆ  ['13e9.1']
+Why flagged: another run differs
+Greek: 13e9: Καὶ ἀληθῆ γε λέγω, ὦ Σώκρατες.
+English: And[0] what[1] I[2] say[3] is[4] true[5] Socrates[6] Then[7] in[8] the[9] name[10] of[11] Zeus[12] tell[13] me[14] what[15] is[16] that[17]
+This run: lit [5], loose [], sup [], why ""
+Other run 1 (by token): {"13e9.1": {"lit": [5], "loose": [], "sup": []}}
+Other run 2 (by token): {"13e9.1": {"lit": [5], "loose": [1, 4], "sup": []}}
+
+### πρὸς  ['13e10.2']
+Why flagged: another run differs
+Greek: 13e10: Εἰπὲ δὴ πρὸς Διὸς τί ποτέ ἐστιν ἐκεῖνο τὸ πάγκαλον
+English: And[0] what[1] I[2] say[3] is[4] true[5] Socrates[6] Then[7] in[8] the[9] name[10] of[11] Zeus[12] tell[13] me[14] what[15] is[16] that[17] glorious[18] result[19] which[20] the[21] gods[22] accomplish[23]
+This run: lit [8, 9, 10, 11], loose [], sup [], why "πρός with the genitive in an oath, 'by', here "in the name of"."
+Other run 1 (by token): {"13e10.2": {"lit": [8, 9, 10], "loose": [], "sup": []}}
+Other run 2 (by token): {"13e10.2": {"lit": [8], "loose": [], "sup": []}}
+
+### Διὸς  ['13e10.3']
+Why flagged: another run differs
+Greek: 13e10: Εἰπὲ δὴ πρὸς Διὸς τί ποτέ ἐστιν ἐκεῖνο τὸ πάγκαλον
+English: And[0] what[1] I[2] say[3] is[4] true[5] Socrates[6] Then[7] in[8] the[9] name[10] of[11] Zeus[12] tell[13] me[14] what[15] is[16] that[17] glorious[18] result[19] which[20] the[21] gods[22] accomplish[23] by[24]
+This run: lit [12], loose [], sup [], why ""
+Other run 1 (by token): {"13e10.3": {"lit": [11, 12], "loose": [], "sup": []}}
+Other run 2 (by token): {"13e10.3": {"lit": [11, 12], "loose": [], "sup": []}}
+
+### χρώμενοι  ['13e11.7']
+Why flagged: hard: χράομαι pres part mp masc nom/voc pl (attic) pres part mp masc nom/voc pl (ionic)
+Greek: 13e11: ἔργον ὃ οἱ θεοὶ ἀπεργάζονται ἡμῖν ὑπηρέταις χρώμενοι;
+English: Zeus[12] tell[13] me[14] what[15] is[16] that[17] glorious[18] result[19] which[20] the[21] gods[22] accomplish[23] by[24] using[25] us[26] as[27] servants[28] They[29] accomplish[30] many[31] fine[32] results[33] Socrates[34] Yes[35] and[36] so[37]
+This run: lit [24, 25], loose [], sup [], why ""
+Other run 1 (by token): {"13e11.7": {"lit": [24, 25], "loose": [], "sup": []}}
+Other run 2 (by token): {"13e11.7": {"lit": [24, 25], "loose": [], "sup": []}}
+
+### Πολλὰ  ['13e12.0']
+Why flagged: another run differs
+Greek: 13e12: Πολλὰ καὶ καλά, ὦ Σώκρατες.
+English: that[17] glorious[18] result[19] which[20] the[21] gods[22] accomplish[23] by[24] using[25] us[26] as[27] servants[28] They[29] accomplish[30] many[31] fine[32] results[33] Socrates[34] Yes[35] and[36] so[37] do[38] generals[39] my[40] friend[41] but[42] nevertheless[43]
+This run: lit [31], loose [], sup [29, 30], why "The answer has no verb; "They accomplish" is carried over from ἀπεργάζονται in the question."
+Other run 1 (by token): {"13e12.0": {"lit": [31], "loose": [], "sup": [29, 30]}}
+Other run 2 (by token): {"13e12.0": {"lit": [31], "loose": [], "sup": []}}
+
+### καλά  ['13e12.2']
+Why flagged: another run differs
+Greek: 13e12: Πολλὰ καὶ καλά, ὦ Σώκρατες.
+English: which[20] the[21] gods[22] accomplish[23] by[24] using[25] us[26] as[27] servants[28] They[29] accomplish[30] many[31] fine[32] results[33] Socrates[34] Yes[35] and[36] so[37] do[38] generals[39] my[40] friend[41] but[42] nevertheless[43] you[44] could[45]
+This run: lit [32], loose [], sup [33], why "καλά 'fine things' has no noun; the translator adds "results" from ἔργον in the question."
+Other run 1 (by token): {"13e12.2": {"lit": [32], "loose": [], "sup": [33]}}
+Other run 2 (by token): {"13e12.2": {"lit": [32], "loose": [], "sup": []}}
+
+### Καὶ  ['14a1.0']
+Why flagged: aligner unsure; another run differs
+Greek: 14a1: Καὶ γὰρ οἱ στρατηγοί, ὦ φίλε· ἀλλ' ὅμως τὸ κεφάλαιον
+English: by[24] using[25] us[26] as[27] servants[28] They[29] accomplish[30] many[31] fine[32] results[33] Socrates[34] Yes[35] and[36] so[37] do[38] generals[39] my[40] friend[41] but[42] nevertheless[43] you[44] could[45] easily[46] tell[47] the[48] chief[49]
+This run: lit [36, 37], loose [], sup [], why "καί 'also': the generals too; the translator writes "and so"."
+Other run 1 (by token): {"14a1.0": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14a1.0": {"lit": [36, 37], "loose": [], "sup": []}}
+
+### γὰρ  ['14a1.1']
+Why flagged: another run differs
+Greek: 14a1: Καὶ γὰρ οἱ στρατηγοί, ὦ φίλε· ἀλλ' ὅμως τὸ κεφάλαιον
+English: accomplish[23] by[24] using[25] us[26] as[27] servants[28] They[29] accomplish[30] many[31] fine[32] results[33] Socrates[34] Yes[35] and[36] so[37] do[38] generals[39] my[40] friend[41] but[42] nevertheless[43] you[44] could[45] easily[46] tell[47]
+This run: lit [35], loose [], sup [], why "γάρ in a reply assents and gives the ground, 'yes, for'; the translator writes "Yes"."
+Other run 1 (by token): {"14a1.1": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14a1.1": {"lit": [], "loose": [35], "sup": []}}
+
+### οἱ στρατηγοί  ['14a1.2', '14a1.3']
+Why flagged: another run differs
+Greek: 14a1: Καὶ γὰρ οἱ στρατηγοί, ὦ φίλε· ἀλλ' ὅμως τὸ κεφάλαιον
+English: using[25] us[26] as[27] servants[28] They[29] accomplish[30] many[31] fine[32] results[33] Socrates[34] Yes[35] and[36] so[37] do[38] generals[39] my[40] friend[41] but[42] nevertheless[43] you[44] could[45] easily[46] tell[47] the[48] chief[49] of[50] them[51]
+This run: lit [39], loose [], sup [38], why "The Greek has no verb, sc. πολλὰ καὶ καλὰ ἀπεργάζονται; "do" stands for it. The generic article is unrendered."
+Other run 1 (by token): {"14a1.2": {"lit": [39], "loose": [], "sup": [37, 38]}, "14a1.3": {"lit": [39], "loose": [], "sup": [37, 38]}}
+Other run 2 (by token): {"14a1.2": {"lit": [39], "loose": [], "sup": [38]}, "14a1.3": {"lit": [39], "loose": [], "sup": [38]}}
+
+### ἂν  ['14a2.2']
+Why flagged: hard: ἄν
+Greek: 14a2: αὐτῶν ῥᾳδίως ἂν εἴποις, ὅτι νίκην ἐν τῷ πολέμῳ
+English: results[33] Socrates[34] Yes[35] and[36] so[37] do[38] generals[39] my[40] friend[41] but[42] nevertheless[43] you[44] could[45] easily[46] tell[47] the[48] chief[49] of[50] them[51] namely[52] that[53] they[54] bring[55] about[56] victory[57]
+This run: lit [45], loose [], sup [], why ""
+Other run 1 (by token): {"14a2.2": {"lit": [45], "loose": [], "sup": []}}
+Other run 2 (by token): {"14a2.2": {"lit": [45], "loose": [], "sup": []}}
+
+### ἢ  ['14a3.1']
+Why flagged: another run differs
+Greek: 14a3: ἀπεργάζονται· ἢ οὔ;
+English: the[48] chief[49] of[50] them[51] namely[52] that[53] they[54] bring[55] about[56] victory[57] in[58] war[59] Is[60] that[61] not[62] the[63] case[64] Of[65] course[66] And[67] farmers[68] also[69] I[70] think[71] accomplish[72]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"14a3.1": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14a3.1": {"lit": [], "loose": [60], "sup": []}}
+
+### Πῶς  ['14a4.0']
+Why flagged: another run differs
+Greek: 14a4: Πῶς δ' οὔ;
+English: that[53] they[54] bring[55] about[56] victory[57] in[58] war[59] Is[60] that[61] not[62] the[63] case[64] Of[65] course[66] And[67] farmers[68] also[69] I[70] think[71] accomplish[72] many[73] fine[74] results[75] but[76] still[77] the[78]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"14a4.0": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14a4.0": {"lit": [], "loose": [65, 66], "sup": []}}
+
+### δ'  ['14a4.1']
+Why flagged: another run differs
+Greek: 14a4: Πῶς δ' οὔ;
+English: that[53] they[54] bring[55] about[56] victory[57] in[58] war[59] Is[60] that[61] not[62] the[63] case[64] Of[65] course[66] And[67] farmers[68] also[69] I[70] think[71] accomplish[72] many[73] fine[74] results[75] but[76] still[77] the[78]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"14a4.1": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14a4.1": {"lit": [], "loose": [65, 66], "sup": []}}
+
+### οὔ  ['14a4.2']
+Why flagged: another run differs
+Greek: 14a4: Πῶς δ' οὔ;
+English: that[53] they[54] bring[55] about[56] victory[57] in[58] war[59] Is[60] that[61] not[62] the[63] case[64] Of[65] course[66] And[67] farmers[68] also[69] I[70] think[71] accomplish[72] many[73] fine[74] results[75] but[76] still[77] the[78]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"14a4.2": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14a4.2": {"lit": [], "loose": [65, 66], "sup": []}}
+
+### Πολλὰ  ['14a5.0']
+Why flagged: another run differs
+Greek: 14a5: Πολλὰ δέ γ', οἶμαι, καὶ καλὰ καὶ οἱ γεωργοί· ἀλλ'
+English: Is[60] that[61] not[62] the[63] case[64] Of[65] course[66] And[67] farmers[68] also[69] I[70] think[71] accomplish[72] many[73] fine[74] results[75] but[76] still[77] the[78] chief[79] result[80] of[81] their[82] work[83] is[84] food[85]
+This run: lit [73], loose [], sup [72], why "The clause has no verb; "accomplish" is carried over from ἀπεργάζονται above."
+Other run 1 (by token): {"14a5.0": {"lit": [73], "loose": [], "sup": [72]}}
+Other run 2 (by token): {"14a5.0": {"lit": [73], "loose": [], "sup": []}}
+
+### καλὰ  ['14a5.5']
+Why flagged: another run differs
+Greek: 14a5: Πολλὰ δέ γ', οἶμαι, καὶ καλὰ καὶ οἱ γεωργοί· ἀλλ'
+English: not[62] the[63] case[64] Of[65] course[66] And[67] farmers[68] also[69] I[70] think[71] accomplish[72] many[73] fine[74] results[75] but[76] still[77] the[78] chief[79] result[80] of[81] their[82] work[83] is[84] food[85] from[86] the[87]
+This run: lit [74], loose [], sup [75], why "καλά 'fine things' has no noun; the translator adds "results"."
+Other run 1 (by token): {"14a5.5": {"lit": [74], "loose": [], "sup": [75]}}
+Other run 2 (by token): {"14a5.5": {"lit": [74], "loose": [], "sup": []}}
+
+### Πάνυ  ['14a8.0']
+Why flagged: another run differs
+Greek: 14a8: Πάνυ γε.
+English: still[77] the[78] chief[79] result[80] of[81] their[82] work[83] is[84] food[85] from[86] the[87] land[88] Certainly[89] But[90] how[91] about[92] the[93] many[94] fine[95] results[96] the[97] gods[98] accomplish[99] What[100] is[101]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"14a8.0": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14a8.0": {"lit": [89], "loose": [], "sup": []}}
+
+### Τί  ['14a9.0']
+Why flagged: aligner unsure; another run differs
+Greek: 14a9: Τί δὲ δὴ τῶν πολλῶν καὶ καλῶν ἃ οἱ θεοὶ ἀπεργάζονται;
+English: chief[79] result[80] of[81] their[82] work[83] is[84] food[85] from[86] the[87] land[88] Certainly[89] But[90] how[91] about[92] the[93] many[94] fine[95] results[96] the[97] gods[98] accomplish[99] What[100] is[101] the[102] chief[103] result[104]
+This run: lit [91], loose [], sup [], why "τί δέ with the genitive, 'and what of'; the translator writes "how about"."
+Other run 1 (by token): {"14a9.0": {"lit": [], "loose": [91, 92], "sup": []}}
+Other run 2 (by token): {"14a9.0": {"lit": [], "loose": [91, 92], "sup": []}}
+
+### τῶν πολλῶν  ['14a9.3', '14a9.4']
+Why flagged: another run differs
+Greek: 14a9: Τί δὲ δὴ τῶν πολλῶν καὶ καλῶν ἃ οἱ θεοὶ ἀπεργάζονται;
+English: result[80] of[81] their[82] work[83] is[84] food[85] from[86] the[87] land[88] Certainly[89] But[90] how[91] about[92] the[93] many[94] fine[95] results[96] the[97] gods[98] accomplish[99] What[100] is[101] the[102] chief[103] result[104] of[105] their[106]
+This run: lit [92, 93, 94], loose [], sup [], why "The genitive τῶν πολλῶν depends on τί, 'what of the many'; "about" renders the case."
+Other run 1 (by token): {"14a9.3": {"lit": [93, 94], "loose": [], "sup": []}, "14a9.4": {"lit": [93, 94], "loose": [], "sup": []}}
+Other run 2 (by token): {"14a9.3": {"lit": [93, 94], "loose": [], "sup": []}, "14a9.4": {"lit": [93, 94], "loose": [], "sup": []}}
+
+### καλῶν  ['14a9.6']
+Why flagged: another run differs
+Greek: 14a9: Τί δὲ δὴ τῶν πολλῶν καὶ καλῶν ἃ οἱ θεοὶ ἀπεργάζονται;
+English: work[83] is[84] food[85] from[86] the[87] land[88] Certainly[89] But[90] how[91] about[92] the[93] many[94] fine[95] results[96] the[97] gods[98] accomplish[99] What[100] is[101] the[102] chief[103] result[104] of[105] their[106] work[107] I[108]
+This run: lit [95], loose [], sup [96], why "καλῶν 'fine things' has no noun; the translator adds "results"."
+Other run 1 (by token): {"14a9.6": {"lit": [95], "loose": [], "sup": [96]}}
+Other run 2 (by token): {"14a9.6": {"lit": [95], "loose": [], "sup": []}}
+
+### ὀλίγον  ['14a11.1']
+Why flagged: another run differs
+Greek: 14a11: Καὶ ὀλίγον σοι πρότερον εἶπον, ὦ Σώκρατες, ὅτι
+English: accomplish[99] What[100] is[101] the[102] chief[103] result[104] of[105] their[106] work[107] I[108] told[109] you[110] a[111] while[112] ago[113] Socrates[114] that[115] it[116] is[117] a[118] long[119] task[120] to[121] learn[122] accurately[123] all[124]
+This run: lit [111, 112], loose [], sup [], why ""
+Other run 1 (by token): {"14a11.1": {"lit": [], "loose": [111, 112], "sup": []}}
+Other run 2 (by token): {"14a11.1": {"lit": [111, 112], "loose": [], "sup": []}}
+
+### πλείονος  ['14b1.0']
+Why flagged: another run differs
+Greek: 14b1: πλείονος ἔργου ἐστὶν ἀκριβῶς πάντα ταῦτα ὡς ἔχει μαθεῖν·
+English: their[106] work[107] I[108] told[109] you[110] a[111] while[112] ago[113] Socrates[114] that[115] it[116] is[117] a[118] long[119] task[120] to[121] learn[122] accurately[123] all[124] about[125] these[126] things[127] However[128] I[129] say[130] simply[131]
+This run: lit [], loose [119], sup [], why "πλείονος 'greater, more' is a comparative; πλείονος ἔργου ἐστίν 'it is a matter of more work' becomes "it is a long task"."
+Other run 1 (by token): {"14b1.0": {"lit": [], "loose": [119], "sup": []}}
+Other run 2 (by token): {"14b1.0": {"lit": [118, 119], "loose": [], "sup": []}}
+
+### ἔργου  ['14b1.1']
+Why flagged: another run differs
+Greek: 14b1: πλείονος ἔργου ἐστὶν ἀκριβῶς πάντα ταῦτα ὡς ἔχει μαθεῖν·
+English: their[106] work[107] I[108] told[109] you[110] a[111] while[112] ago[113] Socrates[114] that[115] it[116] is[117] a[118] long[119] task[120] to[121] learn[122] accurately[123] all[124] about[125] these[126] things[127] However[128] I[129] say[130] simply[131] that[132]
+This run: lit [118, 120], loose [], sup [], why ""
+Other run 1 (by token): {"14b1.1": {"lit": [118, 120], "loose": [], "sup": []}}
+Other run 2 (by token): {"14b1.1": {"lit": [120], "loose": [], "sup": []}}
+
+### ἐστὶν  ['14b1.2']
+Why flagged: another run differs
+Greek: 14b1: πλείονος ἔργου ἐστὶν ἀκριβῶς πάντα ταῦτα ὡς ἔχει μαθεῖν·
+English: result[104] of[105] their[106] work[107] I[108] told[109] you[110] a[111] while[112] ago[113] Socrates[114] that[115] it[116] is[117] a[118] long[119] task[120] to[121] learn[122] accurately[123] all[124] about[125] these[126] things[127] However[128] I[129]
+This run: lit [116, 117], loose [], sup [], why ""
+Other run 1 (by token): {"14b1.2": {"lit": [116, 117], "loose": [], "sup": []}}
+Other run 2 (by token): {"14b1.2": {"lit": [117], "loose": [], "sup": [116]}}
+
+### μαθεῖν  ['14b1.8']
+Why flagged: hard: μανθάνω aor inf act (attic epic doric)
+Greek: 14b1: πλείονος ἔργου ἐστὶν ἀκριβῶς πάντα ταῦτα ὡς ἔχει μαθεῖν·
+English: told[109] you[110] a[111] while[112] ago[113] Socrates[114] that[115] it[116] is[117] a[118] long[119] task[120] to[121] learn[122] accurately[123] all[124] about[125] these[126] things[127] However[128] I[129] say[130] simply[131] that[132] when[133] one[134]
+This run: lit [121, 122], loose [], sup [], why ""
+Other run 1 (by token): {"14b1.8": {"lit": [121, 122], "loose": [], "sup": []}}
+Other run 2 (by token): {"14b1.8": {"lit": [121, 122], "loose": [], "sup": []}}
+
+### κεχαρισμένα  ['14b2.8']
+Why flagged: hard: χαρίζω perf part mp neut nom/voc/acc pl perf part mp fem nom/voc/acc dual perf part mp fem nom/voc sg (doric aeolic)
+Greek: 14b2: τόδε μέντοι σοι ἁπλῶς λέγω, ὅτι ἐὰν μὲν κεχαρισμένα τις
+English: I[129] say[130] simply[131] that[132] when[133] one[134] knows[135] how[136] to[137] say[138] and[139] do[140] what[141] is[142] gratifying[143] to[144] the[145] gods[146] in[147] praying[148] and[149] sacrificing[150] that[151] is[152] holiness[153] and[154] such[155]
+This run: lit [141, 142, 143], loose [], sup [], why ""
+Other run 1 (by token): {"14b2.8": {"lit": [141, 142, 143], "loose": [], "sup": []}}
+Other run 2 (by token): {"14b2.8": {"lit": [141, 142, 143], "loose": [], "sup": []}}
+
+### λέγειν  ['14b3.3']
+Why flagged: hard: λέγω pres inf act (attic epic)
+Greek: 14b3: ἐπίστηται τοῖς θεοῖς λέγειν τε καὶ πράττειν εὐχόμενός τε
+English: about[125] these[126] things[127] However[128] I[129] say[130] simply[131] that[132] when[133] one[134] knows[135] how[136] to[137] say[138] and[139] do[140] what[141] is[142] gratifying[143] to[144] the[145] gods[146] in[147] praying[148] and[149] sacrificing[150]
+This run: lit [137, 138], loose [], sup [], why ""
+Other run 1 (by token): {"14b3.3": {"lit": [137, 138], "loose": [], "sup": []}}
+Other run 2 (by token): {"14b3.3": {"lit": [137, 138], "loose": [], "sup": []}}
+
+### πράττειν  ['14b3.6']
+Why flagged: hard: πράσσω pres inf act (attic epic)
+Greek: 14b3: ἐπίστηται τοῖς θεοῖς λέγειν τε καὶ πράττειν εὐχόμενός τε
+English: However[128] I[129] say[130] simply[131] that[132] when[133] one[134] knows[135] how[136] to[137] say[138] and[139] do[140] what[141] is[142] gratifying[143] to[144] the[145] gods[146] in[147] praying[148] and[149] sacrificing[150] that[151] is[152]
+This run: lit [140], loose [], sup [], why ""
+Other run 1 (by token): {"14b3.6": {"lit": [140], "loose": [], "sup": []}}
+Other run 2 (by token): {"14b3.6": {"lit": [140], "loose": [], "sup": []}}
+
+### εὐχόμενός  ['14b3.7']
+Why flagged: hard: εὔχομαι pres part mp masc nom sg
+Greek: 14b3: ἐπίστηται τοῖς θεοῖς λέγειν τε καὶ πράττειν εὐχόμενός τε
+English: knows[135] how[136] to[137] say[138] and[139] do[140] what[141] is[142] gratifying[143] to[144] the[145] gods[146] in[147] praying[148] and[149] sacrificing[150] that[151] is[152] holiness[153] and[154] such[155] things[156] bring[157] salvation[158] to[159] individual[160]
+This run: lit [147, 148], loose [], sup [], why ""
+Other run 1 (by token): {"14b3.7": {"lit": [147, 148], "loose": [], "sup": []}}
+Other run 2 (by token): {"14b3.7": {"lit": [147, 148], "loose": [], "sup": []}}
+
+### σῴζει  ['14b4.7']
+Why flagged: another run differs
+Greek: 14b4: καὶ θύων, ταῦτ' ἔστι τὰ ὅσια, καὶ σῴζει τὰ τοιαῦτα τούς τε
+English: the[145] gods[146] in[147] praying[148] and[149] sacrificing[150] that[151] is[152] holiness[153] and[154] such[155] things[156] bring[157] salvation[158] to[159] individual[160] families[161] and[162] to[163] states[164] and[165] the[166] opposite[167] of[168] what[169] is[170] gratifying[171] to[172] the[173] gods[174] is[175]
+This run: lit [157, 158, 159, 163], loose [], sup [], why "σῴζει 'saves, preserves' becomes verb and noun, "bring salvation to"; the second "to" repeats the first before the second object."
+Other run 1 (by token): {"14b4.7": {"lit": [157, 158], "loose": [], "sup": []}}
+Other run 2 (by token): {"14b4.7": {"lit": [157, 158, 159], "loose": [], "sup": []}}
+
+### τούς οἴκους  ['14b4.10', '14b5.1']
+Why flagged: another run differs
+Greek: 14b4: καὶ θύων, ταῦτ' ἔστι τὰ ὅσια, καὶ σῴζει τὰ τοιαῦτα τούς τε / 14b5: ἰδίους οἴκους καὶ τὰ κοινὰ τῶν πόλεων· τὰ δ' ἐναντία τῶν
+English: in[147] praying[148] and[149] sacrificing[150] that[151] is[152] holiness[153] and[154] such[155] things[156] bring[157] salvation[158] to[159] individual[160] families[161] and[162] to[163] states[164] and[165] the[166] opposite[167] of[168] what[169] is[170] gratifying[171] to[172] the[173]
+This run: lit [161], loose [], sup [], why ""
+Other run 1 (by token): {"14b4.10": {"lit": [161], "loose": [159], "sup": []}, "14b5.1": {"lit": [161], "loose": [159], "sup": []}}
+Other run 2 (by token): {"14b4.10": {"lit": [161], "loose": [], "sup": []}, "14b5.1": {"lit": [161], "loose": [], "sup": []}}
+
+### τὰ κοινὰ  ['14b5.3', '14b5.4']
+Why flagged: aligner unsure; another run differs
+Greek: 14b5: ἰδίους οἴκους καὶ τὰ κοινὰ τῶν πόλεων· τὰ δ' ἐναντία τῶν
+English: that[151] is[152] holiness[153] and[154] such[155] things[156] bring[157] salvation[158] to[159] individual[160] families[161] and[162] to[163] states[164] and[165] the[166] opposite[167] of[168] what[169] is[170] gratifying[171] to[172] the[173] gods[174] is[175]
+This run: lit [], loose [], sup [], why "τὰ κοινά 'the common interests'; the translator gives only "states" for τὰ κοινὰ τῶν πόλεων."
+Other run 1 (by token): {"14b5.3": {"lit": [], "loose": [163], "sup": []}, "14b5.4": {"lit": [], "loose": [163], "sup": []}}
+Other run 2 (by token): {"14b5.3": {"lit": [], "loose": [], "sup": []}, "14b5.4": {"lit": [], "loose": [], "sup": []}}
+
+### τῶν κεχαρισμένων  ['14b5.10', '14b6.0']
+Why flagged: hard: χαρίζω perf part mp fem gen pl perf part mp masc/neut gen pl
+Greek: 14b5: ἰδίους οἴκους καὶ τὰ κοινὰ τῶν πόλεων· τὰ δ' ἐναντία τῶν / 14b6: κεχαρισμένων ἀσεβῆ, ἃ δὴ καὶ ἀνατρέπει ἅπαντα καὶ
+English: things[156] bring[157] salvation[158] to[159] individual[160] families[161] and[162] to[163] states[164] and[165] the[166] opposite[167] of[168] what[169] is[170] gratifying[171] to[172] the[173] gods[174] is[175] impious[176] and[177] that[178] overturns[179] and[180] destroys[181] everything[182] You[183] might[184] if[185] you[186]
+This run: lit [168, 169, 170, 171], loose [], sup [172, 173, 174], why "τῶν κεχαρισμένων 'of the gratifying things'; the translator repeats "to the gods" from τοῖς θεοῖς above."
+Other run 1 (by token): {"14b5.10": {"lit": [168, 169, 170, 171], "loose": [], "sup": [172, 173, 174]}, "14b6.0": {"lit": [168, 169, 170, 171], "loose": [], "sup": [172, 173, 174]}}
+Other run 2 (by token): {"14b5.10": {"lit": [168, 169, 170, 171], "loose": [], "sup": [172, 173, 174]}, "14b6.0": {"lit": [168, 169, 170, 171], "loose": [], "sup": [172, 173, 174]}}
+
+### ἀσεβῆ  ['14b6.1']
+Why flagged: another run differs
+Greek: 14b6: κεχαρισμένων ἀσεβῆ, ἃ δὴ καὶ ἀνατρέπει ἅπαντα καὶ
+English: to[163] states[164] and[165] the[166] opposite[167] of[168] what[169] is[170] gratifying[171] to[172] the[173] gods[174] is[175] impious[176] and[177] that[178] overturns[179] and[180] destroys[181] everything[182] You[183] might[184] if[185] you[186] wished[187] Euthyphro[188]
+This run: lit [176], loose [], sup [175], why "The Greek leaves the verb understood, sc. ἐστί; the translator adds "is"."
+Other run 1 (by token): {"14b6.1": {"lit": [176], "loose": [], "sup": [175]}}
+Other run 2 (by token): {"14b6.1": {"lit": [175, 176], "loose": [], "sup": []}}
+
+### ἃ  ['14b6.2']
+Why flagged: another run differs
+Greek: 14b6: κεχαρισμένων ἀσεβῆ, ἃ δὴ καὶ ἀνατρέπει ἅπαντα καὶ
+English: and[165] the[166] opposite[167] of[168] what[169] is[170] gratifying[171] to[172] the[173] gods[174] is[175] impious[176] and[177] that[178] overturns[179] and[180] destroys[181] everything[182] You[183] might[184] if[185] you[186] wished[187] Euthyphro[188] have[189] answered[190]
+This run: lit [177, 178], loose [], sup [], why "ἅ 'which' carries the sentence on, and the translator writes "and that"."
+Other run 1 (by token): {"14b6.2": {"lit": [178], "loose": [177], "sup": []}}
+Other run 2 (by token): {"14b6.2": {"lit": [177, 178], "loose": [], "sup": []}}
+
+### βραχυτέρων  ['14b8.4']
+Why flagged: another run differs
+Greek: 14b8: Ἦ πολύ μοι διὰ βραχυτέρων, ὦ Εὐθύφρων, εἰ
+English: and[180] destroys[181] everything[182] You[183] might[184] if[185] you[186] wished[187] Euthyphro[188] have[189] answered[190] much[191] more[192] briefly[193] the[194] chief[195] part[196] of[197] my[198] question[199] But[200] it[201] is[202] plain[203] that[204] you[205]
+This run: lit [192, 193], loose [], sup [], why ""
+Other run 1 (by token): {"14b8.4": {"lit": [], "loose": [192, 193], "sup": []}}
+Other run 2 (by token): {"14b8.4": {"lit": [], "loose": [], "sup": []}}
+
+### εἶπες  ['14b9.1']
+Why flagged: another run differs
+Greek: 14b9: ἐβούλου, εἶπες ἂν τὸ κεφάλαιον ὧν ἠρώτων· ἀλλὰ γὰρ οὐ
+English: gratifying[171] to[172] the[173] gods[174] is[175] impious[176] and[177] that[178] overturns[179] and[180] destroys[181] everything[182] You[183] might[184] if[185] you[186] wished[187] Euthyphro[188] have[189] answered[190] much[191] more[192] briefly[193] the[194] chief[195] part[196] of[197] my[198] question[199] But[200] it[201] is[202]
+This run: lit [183, 189], loose [190], sup [], why "εἶπες 'you said, told'; with ἄν, 'you would have told'. The translator writes "answered"."
+Other run 1 (by token): {"14b9.1": {"lit": [183, 189], "loose": [190], "sup": []}}
+Other run 2 (by token): {"14b9.1": {"lit": [183, 189, 190], "loose": [], "sup": []}}
+
+### ἂν  ['14b9.2']
+Why flagged: hard: ἄν
+Greek: 14b9: ἐβούλου, εἶπες ἂν τὸ κεφάλαιον ὧν ἠρώτων· ἀλλὰ γὰρ οὐ
+English: to[172] the[173] gods[174] is[175] impious[176] and[177] that[178] overturns[179] and[180] destroys[181] everything[182] You[183] might[184] if[185] you[186] wished[187] Euthyphro[188] have[189] answered[190] much[191] more[192] briefly[193] the[194] chief[195] part[196]
+This run: lit [184], loose [], sup [], why ""
+Other run 1 (by token): {"14b9.2": {"lit": [184], "loose": [], "sup": []}}
+Other run 2 (by token): {"14b9.2": {"lit": [184], "loose": [], "sup": []}}
+
+### τὸ κεφάλαιον  ['14b9.3', '14b9.4']
+Why flagged: another run differs
+Greek: 14b9: ἐβούλου, εἶπες ἂν τὸ κεφάλαιον ὧν ἠρώτων· ἀλλὰ γὰρ οὐ
+English: everything[182] You[183] might[184] if[185] you[186] wished[187] Euthyphro[188] have[189] answered[190] much[191] more[192] briefly[193] the[194] chief[195] part[196] of[197] my[198] question[199] But[200] it[201] is[202] plain[203] that[204] you[205] do[206] not[207] care[208]
+This run: lit [194, 195, 196], loose [], sup [], why "τὸ κεφάλαιον 'the chief point', here "the chief part"."
+Other run 1 (by token): {"14b9.3": {"lit": [194, 195], "loose": [], "sup": [196]}, "14b9.4": {"lit": [194, 195], "loose": [], "sup": [196]}}
+Other run 2 (by token): {"14b9.3": {"lit": [194, 195, 196], "loose": [], "sup": []}, "14b9.4": {"lit": [194, 195, 196], "loose": [], "sup": []}}
+
+### ἠρώτων  ['14b9.6']
+Why flagged: aligner unsure; another run differs
+Greek: 14b9: ἐβούλου, εἶπες ἂν τὸ κεφάλαιον ὧν ἠρώτων· ἀλλὰ γὰρ οὐ
+English: you[186] wished[187] Euthyphro[188] have[189] answered[190] much[191] more[192] briefly[193] the[194] chief[195] part[196] of[197] my[198] question[199] But[200] it[201] is[202] plain[203] that[204] you[205] do[206] not[207] care[208] to[209] instruct[210] me[211]
+This run: lit [198, 199], loose [], sup [], why "ἠρώτων 'I was asking'; the translator turns the verb into a noun, "my question"."
+Other run 1 (by token): {"14b9.6": {"lit": [], "loose": [198, 199], "sup": []}}
+Other run 2 (by token): {"14b9.6": {"lit": [], "loose": [198, 199], "sup": []}}
+
+### πρόθυμός  ['14c1.0']
+Why flagged: aligner unsure; another run differs
+Greek: 14c1: πρόθυμός με εἶ διδάξαι—δῆλος εἶ. καὶ γὰρ νῦν ἐπειδὴ ἐπ'
+English: part[196] of[197] my[198] question[199] But[200] it[201] is[202] plain[203] that[204] you[205] do[206] not[207] care[208] to[209] instruct[210] me[211] For[212] now[213] when[214] you[215] were[216] close[217] upon[218] it[219] you[220]
+This run: lit [208], loose [], sup [], why "πρόθυμος 'eager, willing'; with εἶ, 'you are eager', here "you do … care"."
+Other run 1 (by token): {"14c1.0": {"lit": [], "loose": [208], "sup": []}}
+Other run 2 (by token): {"14c1.0": {"lit": [], "loose": [208], "sup": []}}
+
+### διδάξαι  ['14c1.3']
+Why flagged: hard: διδάσκω aor inf act aor opt act 3rd sg
+Greek: 14c1: πρόθυμός με εἶ διδάξαι—δῆλος εἶ. καὶ γὰρ νῦν ἐπειδὴ ἐπ'
+English: of[197] my[198] question[199] But[200] it[201] is[202] plain[203] that[204] you[205] do[206] not[207] care[208] to[209] instruct[210] me[211] For[212] now[213] when[214] you[215] were[216] close[217] upon[218] it[219] you[220] turned[221] aside[222]
+This run: lit [209, 210], loose [], sup [], why ""
+Other run 1 (by token): {"14c1.3": {"lit": [209, 210], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c1.3": {"lit": [209, 210], "loose": [], "sup": []}}
+
+### δῆλος  ['14c1.4']
+Why flagged: another run differs
+Greek: 14c1: πρόθυμός με εἶ διδάξαι—δῆλος εἶ. καὶ γὰρ νῦν ἐπειδὴ ἐπ'
+English: much[191] more[192] briefly[193] the[194] chief[195] part[196] of[197] my[198] question[199] But[200] it[201] is[202] plain[203] that[204] you[205] do[206] not[207] care[208] to[209] instruct[210] me[211] For[212] now[213] when[214] you[215] were[216]
+This run: lit [203, 204], loose [], sup [], why ""
+Other run 1 (by token): {"14c1.4": {"lit": [], "loose": [203], "sup": []}}
+Other run 2 (by token): {"14c1.4": {"lit": [203], "loose": [], "sup": []}}
+
+### εἶ  ['14c1.5']
+Why flagged: another run differs
+Greek: 14c1: πρόθυμός με εἶ διδάξαι—δῆλος εἶ. καὶ γὰρ νῦν ἐπειδὴ ἐπ'
+English: have[189] answered[190] much[191] more[192] briefly[193] the[194] chief[195] part[196] of[197] my[198] question[199] But[200] it[201] is[202] plain[203] that[204] you[205] do[206] not[207] care[208] to[209] instruct[210] me[211] For[212] now[213] when[214] you[215] were[216]
+This run: lit [201, 202], loose [], sup [], why ""
+Other run 1 (by token): {"14c1.5": {"lit": [], "loose": [201, 202, 204], "sup": []}}
+Other run 2 (by token): {"14c1.5": {"lit": [201, 202, 204], "loose": [], "sup": []}}
+
+### ἐπ'  ['14c1.10']
+Why flagged: another run differs
+Greek: 14c1: πρόθυμός με εἶ διδάξαι—δῆλος εἶ. καὶ γὰρ νῦν ἐπειδὴ ἐπ'
+English: you[205] do[206] not[207] care[208] to[209] instruct[210] me[211] For[212] now[213] when[214] you[215] were[216] close[217] upon[218] it[219] you[220] turned[221] aside[222] and[223] if[224] you[225] had[226] answered[227] it[228] I[229] should[230]
+This run: lit [217, 218], loose [], sup [], why ""
+Other run 1 (by token): {"14c1.10": {"lit": [218], "loose": [217], "sup": []}}
+Other run 2 (by token): {"14c1.10": {"lit": [217, 218], "loose": [], "sup": []}}
+
+### ὃ  ['14c2.3']
+Why flagged: another run differs
+Greek: 14c2: αὐτῷ ἦσθα ἀπετράπου, ὃ εἰ ἀπεκρίνω, ἱκανῶς ἂν ἤδη παρὰ
+English: me[211] For[212] now[213] when[214] you[215] were[216] close[217] upon[218] it[219] you[220] turned[221] aside[222] and[223] if[224] you[225] had[226] answered[227] it[228] I[229] should[230] already[231] have[232] obtained[233] from[234] you[235] all[236] the[237] instruction[238] I[239] need[240]
+This run: lit [223, 228], loose [], sup [], why "ὅ 'which' is the object of ἀπεκρίνω and carries the sentence on; the translator writes "and … it"."
+Other run 1 (by token): {"14c2.3": {"lit": [], "loose": [223, 228], "sup": []}}
+Other run 2 (by token): {"14c2.3": {"lit": [223, 228], "loose": [], "sup": []}}
+
+### ἂν  ['14c2.7']
+Why flagged: hard: ἄν
+Greek: 14c2: αὐτῷ ἦσθα ἀπετράπου, ὃ εἰ ἀπεκρίνω, ἱκανῶς ἂν ἤδη παρὰ
+English: upon[218] it[219] you[220] turned[221] aside[222] and[223] if[224] you[225] had[226] answered[227] it[228] I[229] should[230] already[231] have[232] obtained[233] from[234] you[235] all[236] the[237] instruction[238] I[239] need[240] about[241] holiness[242]
+This run: lit [230], loose [], sup [], why ""
+Other run 1 (by token): {"14c2.7": {"lit": [230], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c2.7": {"lit": [230], "loose": [], "sup": []}}
+
+### ἐμεμαθήκη  ['14c3.3']
+Why flagged: another run differs
+Greek: 14c3: σοῦ τὴν ὁσιότητα ἐμεμαθήκη. νῦν δὲ ἀνάγκη γὰρ τὸν ἐρῶντα
+English: close[217] upon[218] it[219] you[220] turned[221] aside[222] and[223] if[224] you[225] had[226] answered[227] it[228] I[229] should[230] already[231] have[232] obtained[233] from[234] you[235] all[236] the[237] instruction[238] I[239] need[240] about[241] holiness[242] But[243] as[244] things[245] are[246] the[247] questioner[248] must[249] follow[250]
+This run: lit [229, 232, 233, 237, 238], loose [], sup [], why "ἐμεμαθήκη 'I had learned', with ἄν 'I should have learned'; the translator makes verb and noun of it, "have obtained the instruction"."
+Other run 1 (by token): {"14c3.3": {"lit": [229, 232], "loose": [233, 237, 238], "sup": []}}
+Other run 2 (by token): {"14c3.3": {"lit": [229, 232], "loose": [233, 237, 238], "sup": []}}
+
+### νῦν  ['14c3.4']
+Why flagged: another run differs
+Greek: 14c3: σοῦ τὴν ὁσιότητα ἐμεμαθήκη. νῦν δὲ ἀνάγκη γὰρ τὸν ἐρῶντα
+English: have[232] obtained[233] from[234] you[235] all[236] the[237] instruction[238] I[239] need[240] about[241] holiness[242] But[243] as[244] things[245] are[246] the[247] questioner[248] must[249] follow[250] the[251] one[252] questioned[253] wherever[254] he[255] leads[256] What[257] do[258]
+This run: lit [244, 245, 246], loose [], sup [], why "νῦν δέ after an unreal condition, 'but as it is'."
+Other run 1 (by token): {"14c3.4": {"lit": [244, 245, 246], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c3.4": {"lit": [], "loose": [244, 245, 246], "sup": []}}
+
+### τὸν ἐρῶντα  ['14c3.8', '14c3.9']
+Why flagged: aligner unsure; another run differs; hard: ἐράω pres part act neut nom/voc/acc pl pres part act masc acc sg
+Greek: 14c3: σοῦ τὴν ὁσιότητα ἐμεμαθήκη. νῦν δὲ ἀνάγκη γὰρ τὸν ἐρῶντα
+English: you[235] all[236] the[237] instruction[238] I[239] need[240] about[241] holiness[242] But[243] as[244] things[245] are[246] the[247] questioner[248] must[249] follow[250] the[251] one[252] questioned[253] wherever[254] he[255] leads[256] What[257] do[258] you[259] say[260]
+This run: lit [], loose [247, 248], sup [], why "The Greek text here has ἐρῶντα 'the lover'; Fowler translates another reading, ἐρωτῶντα 'the questioner'."
+Other run 1 (by token): {"14c3.8": {"lit": [247], "loose": [248], "sup": []}, "14c3.9": {"lit": [247], "loose": [248], "sup": []}}
+Other run 2 (by token): {"14c3.8": {"lit": [], "loose": [247, 248], "sup": []}, "14c3.9": {"lit": [], "loose": [247, 248], "sup": []}}
+
+### τῷ ἐρωμένῳ  ['14c4.0', '14c4.1']
+Why flagged: aligner unsure; another run differs; hard: ἐράω pres part mp masc/neut dat sg pres part pass masc/neut dat sg
+Greek: 14c4: τῷ ἐρωμένῳ ἀκολουθεῖν ὅπῃ ἂν ἐκεῖνος ὑπάγῃ, τί δὴ αὖ
+English: I[239] need[240] about[241] holiness[242] But[243] as[244] things[245] are[246] the[247] questioner[248] must[249] follow[250] the[251] one[252] questioned[253] wherever[254] he[255] leads[256] What[257] do[258] you[259] say[260] the[261] holy[262] or[263] holiness[264] is[265]
+This run: lit [], loose [251, 252, 253], sup [], why "The Greek text here has ἐρωμένῳ 'the beloved'; Fowler translates another reading, ἐρωτωμένῳ 'the one questioned'."
+Other run 1 (by token): {"14c4.0": {"lit": [251, 252], "loose": [253], "sup": []}, "14c4.1": {"lit": [251, 252], "loose": [253], "sup": []}}
+Other run 2 (by token): {"14c4.0": {"lit": [], "loose": [251, 252, 253], "sup": []}, "14c4.1": {"lit": [], "loose": [251, 252, 253], "sup": []}}
+
+### ἀκολουθεῖν  ['14c4.2']
+Why flagged: hard: ἀκολουθέω pres inf act (attic epic doric)
+Greek: 14c4: τῷ ἐρωμένῳ ἀκολουθεῖν ὅπῃ ἂν ἐκεῖνος ὑπάγῃ, τί δὴ αὖ
+English: instruction[238] I[239] need[240] about[241] holiness[242] But[243] as[244] things[245] are[246] the[247] questioner[248] must[249] follow[250] the[251] one[252] questioned[253] wherever[254] he[255] leads[256] What[257] do[258] you[259] say[260] the[261] holy[262]
+This run: lit [250], loose [], sup [], why ""
+Other run 1 (by token): {"14c4.2": {"lit": [250], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c4.2": {"lit": [250], "loose": [], "sup": []}}
+
+### ἂν  ['14c4.4']
+Why flagged: hard: ἄν
+Greek: 14c4: τῷ ἐρωμένῳ ἀκολουθεῖν ὅπῃ ἂν ἐκεῖνος ὑπάγῃ, τί δὴ αὖ
+English: And[0] what[1] I[2] say[3] is[4] true[5] Socrates[6] Then[7] in[8] the[9] name[10] of[11] Zeus[12]
+This run: lit [], loose [], sup [], why "ἄν with the subjunctive makes ὅπῃ general, "wherever"; it has no English of its own."
+Other run 1 (by token): {"14c4.4": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c4.4": {"lit": [], "loose": [], "sup": []}}
+
+### εἶναι  ['14c5.3']
+Why flagged: hard: εἰμί pres inf act
+Greek: 14c5: λέγεις τὸ ὅσιον εἶναι καὶ τὴν ὁσιότητα; οὐχὶ ἐπιστήμην
+English: questioned[253] wherever[254] he[255] leads[256] What[257] do[258] you[259] say[260] the[261] holy[262] or[263] holiness[264] is[265] Do[266] you[267] not[268] say[269] that[270] it[271] is[272] a[273] kind[274] of[275] science[276] of[277]
+This run: lit [265], loose [], sup [], why ""
+Other run 1 (by token): {"14c5.3": {"lit": [265], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c5.3": {"lit": [265], "loose": [], "sup": []}}
+
+### οὐχὶ  ['14c5.7']
+Why flagged: another run differs
+Greek: 14c5: λέγεις τὸ ὅσιον εἶναι καὶ τὴν ὁσιότητα; οὐχὶ ἐπιστήμην
+English: wherever[254] he[255] leads[256] What[257] do[258] you[259] say[260] the[261] holy[262] or[263] holiness[264] is[265] Do[266] you[267] not[268] say[269] that[270] it[271] is[272] a[273] kind[274] of[275] science[276] of[277] sacrificing[278] and[279] praying[280] Yes[281] And[282] sacrificing[283] is[284]
+This run: lit [268], loose [], sup [266, 267, 269, 270, 271, 272], why "The Greek has only οὐχί 'not' and the accusatives; "Do you … say that it is" is carried over from λέγεις … εἶναι."
+Other run 1 (by token): {"14c5.7": {"lit": [268], "loose": [], "sup": [266, 267, 269, 270, 271, 272]}}
+Other run 2 (by token): {"14c5.7": {"lit": [266, 268], "loose": [], "sup": [267, 269, 270, 271, 272]}}
+
+### ἐπιστήμην  ['14c5.8']
+Why flagged: another run differs
+Greek: 14c5: λέγεις τὸ ὅσιον εἶναι καὶ τὴν ὁσιότητα; οὐχὶ ἐπιστήμην
+English: the[261] holy[262] or[263] holiness[264] is[265] Do[266] you[267] not[268] say[269] that[270] it[271] is[272] a[273] kind[274] of[275] science[276] of[277] sacrificing[278] and[279] praying[280] Yes[281] And[282] sacrificing[283] is[284] making[285] gifts[286] to[287] the[288]
+This run: lit [273, 276], loose [], sup [], why ""
+Other run 1 (by token): {"14c5.8": {"lit": [276], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c5.8": {"lit": [276], "loose": [], "sup": []}}
+
+### τινὰ  ['14c6.0']
+Why flagged: another run differs
+Greek: 14c6: τινὰ τοῦ θύειν τε καὶ εὔχεσθαι;
+English: the[261] holy[262] or[263] holiness[264] is[265] Do[266] you[267] not[268] say[269] that[270] it[271] is[272] a[273] kind[274] of[275] science[276] of[277] sacrificing[278] and[279] praying[280] Yes[281] And[282] sacrificing[283] is[284] making[285] gifts[286] to[287]
+This run: lit [274, 275], loose [], sup [], why ""
+Other run 1 (by token): {"14c6.0": {"lit": [273, 274, 275], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c6.0": {"lit": [273, 274, 275], "loose": [], "sup": []}}
+
+### τοῦ θύειν  ['14c6.1', '14c6.2']
+Why flagged: hard: θύω pres inf act (attic epic)
+Greek: 14c6: τινὰ τοῦ θύειν τε καὶ εὔχεσθαι;
+English: is[265] Do[266] you[267] not[268] say[269] that[270] it[271] is[272] a[273] kind[274] of[275] science[276] of[277] sacrificing[278] and[279] praying[280] Yes[281] And[282] sacrificing[283] is[284] making[285] gifts[286] to[287] the[288] gods[289] and[290]
+This run: lit [277, 278], loose [], sup [], why ""
+Other run 1 (by token): {"14c6.1": {"lit": [277, 278], "loose": [], "sup": []}, "14c6.2": {"lit": [277, 278], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c6.1": {"lit": [277, 278], "loose": [], "sup": []}, "14c6.2": {"lit": [277, 278], "loose": [], "sup": []}}
+
+### εὔχεσθαι  ['14c6.5']
+Why flagged: hard: εὔχομαι pres inf mp
+Greek: 14c6: τινὰ τοῦ θύειν τε καὶ εὔχεσθαι;
+English: not[268] say[269] that[270] it[271] is[272] a[273] kind[274] of[275] science[276] of[277] sacrificing[278] and[279] praying[280] Yes[281] And[282] sacrificing[283] is[284] making[285] gifts[286] to[287] the[288] gods[289] and[290] praying[291] is[292]
+This run: lit [280], loose [], sup [], why "εὔχεσθαι shares the article τοῦ with θύειν."
+Other run 1 (by token): {"14c6.5": {"lit": [280], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c6.5": {"lit": [280], "loose": [], "sup": []}}
+
+### Ἔγωγε  ['14c7.0']
+Why flagged: another run differs
+Greek: 14c7: Ἔγωγε.
+English: say[269] that[270] it[271] is[272] a[273] kind[274] of[275] science[276] of[277] sacrificing[278] and[279] praying[280] Yes[281] And[282] sacrificing[283] is[284] making[285] gifts[286] to[287] the[288] gods[289] and[290] praying[291] is[292] asking[293]
+This run: lit [281], loose [], sup [], why "ἔγωγε 'I do'; the translator gives the assent as "Yes"."
+Other run 1 (by token): {"14c7.0": {"lit": [281], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c7.0": {"lit": [], "loose": [281], "sup": []}}
+
+### τὸ θύειν  ['14c8.1', '14c8.2']
+Why flagged: hard: θύω pres inf act (attic epic)
+Greek: 14c8: Οὐκοῦν τὸ θύειν δωρεῖσθαί ἐστι τοῖς θεοῖς, τὸ δ'
+English: it[271] is[272] a[273] kind[274] of[275] science[276] of[277] sacrificing[278] and[279] praying[280] Yes[281] And[282] sacrificing[283] is[284] making[285] gifts[286] to[287] the[288] gods[289] and[290] praying[291] is[292] asking[293] from[294] them[295]
+This run: lit [283], loose [], sup [], why ""
+Other run 1 (by token): {"14c8.1": {"lit": [283], "loose": [], "sup": []}, "14c8.2": {"lit": [283], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c8.1": {"lit": [283], "loose": [], "sup": []}, "14c8.2": {"lit": [283], "loose": [], "sup": []}}
+
+### δωρεῖσθαί  ['14c8.3']
+Why flagged: hard: δωρέω pres inf mp (attic epic)
+Greek: 14c8: Οὐκοῦν τὸ θύειν δωρεῖσθαί ἐστι τοῖς θεοῖς, τὸ δ'
+English: a[273] kind[274] of[275] science[276] of[277] sacrificing[278] and[279] praying[280] Yes[281] And[282] sacrificing[283] is[284] making[285] gifts[286] to[287] the[288] gods[289] and[290] praying[291] is[292] asking[293] from[294] them[295] Exactly[296] Socrates[297] Then[298]
+This run: lit [285, 286], loose [], sup [], why ""
+Other run 1 (by token): {"14c8.3": {"lit": [285, 286], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c8.3": {"lit": [285, 286], "loose": [], "sup": []}}
+
+### τὸ εὔχεσθαι  ['14c8.7', '14c9.0']
+Why flagged: another run differs; hard: εὔχομαι pres inf mp
+Greek: 14c8: Οὐκοῦν τὸ θύειν δωρεῖσθαί ἐστι τοῖς θεοῖς, τὸ δ' / 14c9: εὔχεσθαι αἰτεῖν τοὺς θεούς;
+English: and[279] praying[280] Yes[281] And[282] sacrificing[283] is[284] making[285] gifts[286] to[287] the[288] gods[289] and[290] praying[291] is[292] asking[293] from[294] them[295] Exactly[296] Socrates[297] Then[298] holiness[299] according[300] to[301] this[302] definition[303] would[304]
+This run: lit [291], loose [], sup [], why ""
+Other run 1 (by token): {"14c8.7": {"lit": [291], "loose": [], "sup": []}, "14c9.0": {"lit": [291], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c8.7": {"lit": [291], "loose": [], "sup": [292]}, "14c9.0": {"lit": [291], "loose": [], "sup": [292]}}
+
+### αἰτεῖν  ['14c9.1']
+Why flagged: another run differs; hard: αἰτέω pres inf act (attic epic doric)
+Greek: 14c9: εὔχεσθαι αἰτεῖν τοὺς θεούς;
+English: praying[280] Yes[281] And[282] sacrificing[283] is[284] making[285] gifts[286] to[287] the[288] gods[289] and[290] praying[291] is[292] asking[293] from[294] them[295] Exactly[296] Socrates[297] Then[298] holiness[299] according[300] to[301] this[302] definition[303] would[304] be[305]
+This run: lit [293], loose [], sup [292], why "The Greek leaves the verb understood from ἐστι in the first half; the translator repeats "is"."
+Other run 1 (by token): {"14c9.1": {"lit": [293], "loose": [], "sup": [292]}}
+Other run 2 (by token): {"14c9.1": {"lit": [293], "loose": [], "sup": []}}
+
+### τοὺς θεούς  ['14c9.2', '14c9.3']
+Why flagged: another run differs
+Greek: 14c9: εὔχεσθαι αἰτεῖν τοὺς θεούς;
+English: And[282] sacrificing[283] is[284] making[285] gifts[286] to[287] the[288] gods[289] and[290] praying[291] is[292] asking[293] from[294] them[295] Exactly[296] Socrates[297] Then[298] holiness[299] according[300] to[301] this[302] definition[303] would[304] be[305] a[306] science[307]
+This run: lit [], loose [294, 295], sup [], why "τοὺς θεούς 'the gods', the object of αἰτεῖν; the translator writes "from them" rather than repeat the noun."
+Other run 1 (by token): {"14c9.2": {"lit": [294], "loose": [295], "sup": []}, "14c9.3": {"lit": [294], "loose": [295], "sup": []}}
+Other run 2 (by token): {"14c9.2": {"lit": [294], "loose": [295], "sup": []}, "14c9.3": {"lit": [294], "loose": [295], "sup": []}}
+
+### Καὶ  ['14c10.0']
+Why flagged: another run differs
+Greek: 14c10: Καὶ μάλα, ὦ Σώκρατες.
+English: is[284] making[285] gifts[286] to[287] the[288] gods[289] and[290] praying[291] is[292] asking[293] from[294] them[295] Exactly[296] Socrates[297] Then[298] holiness[299] according[300] to[301] this[302] definition[303] would[304] be[305] a[306] science[307] of[308]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"14c10.0": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c10.0": {"lit": [], "loose": [296], "sup": []}}
+
+### μάλα  ['14c10.1']
+Why flagged: another run differs
+Greek: 14c10: Καὶ μάλα, ὦ Σώκρατες.
+English: is[284] making[285] gifts[286] to[287] the[288] gods[289] and[290] praying[291] is[292] asking[293] from[294] them[295] Exactly[296] Socrates[297] Then[298] holiness[299] according[300] to[301] this[302] definition[303] would[304] be[305] a[306] science[307] of[308]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"14c10.1": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14c10.1": {"lit": [], "loose": [296], "sup": []}}
+
+### ἂν  ['14d2.0']
+Why flagged: hard: ἄν
+Greek: 14d2: ἂν εἴη ἐκ τούτου τοῦ λόγου.
+English: is[292] asking[293] from[294] them[295] Exactly[296] Socrates[297] Then[298] holiness[299] according[300] to[301] this[302] definition[303] would[304] be[305] a[306] science[307] of[308] giving[309] and[310] asking[311] You[312] understand[313] perfectly[314] what[315] I[316]
+This run: lit [304], loose [], sup [], why ""
+Other run 1 (by token): {"14d2.0": {"lit": [304], "loose": [], "sup": []}}
+Other run 2 (by token): {"14d2.0": {"lit": [304], "loose": [], "sup": []}}
+
+### Πάνυ καλῶς  ['14d3.0', '14d3.1']
+Why flagged: another run differs
+Greek: 14d3: Πάνυ καλῶς, ὦ Σώκρατες, συνῆκας ὃ εἶπον.
+English: this[302] definition[303] would[304] be[305] a[306] science[307] of[308] giving[309] and[310] asking[311] You[312] understand[313] perfectly[314] what[315] I[316] said[317] Socrates[318] Yes[319] my[320] friend[321] for[322] I[323] am[324] eager[325] for[326]
+This run: lit [314], loose [], sup [], why "πάνυ καλῶς 'very well'; "perfectly" renders the two words together."
+Other run 1 (by token): {"14d3.0": {"lit": [], "loose": [314], "sup": []}, "14d3.1": {"lit": [], "loose": [314], "sup": []}}
+Other run 2 (by token): {"14d3.0": {"lit": [], "loose": [314], "sup": []}, "14d3.1": {"lit": [], "loose": [314], "sup": []}}
+
+### γάρ  ['14d4.1']
+Why flagged: another run differs
+Greek: 14d4: Ἐπιθυμητὴς γάρ εἰμι, ὦ φίλε, τῆς σῆς σοφίας καὶ
+English: science[307] of[308] giving[309] and[310] asking[311] You[312] understand[313] perfectly[314] what[315] I[316] said[317] Socrates[318] Yes[319] my[320] friend[321] for[322] I[323] am[324] eager[325] for[326] your[327] wisdom[328] and[329] give[330] my[331] mind[332] to[333] it[334]
+This run: lit [319, 322], loose [], sup [], why "γάρ in a reply assents and gives the ground, 'yes, for'; the translator writes both words."
+Other run 1 (by token): {"14d4.1": {"lit": [322], "loose": [], "sup": [319]}}
+Other run 2 (by token): {"14d4.1": {"lit": [322], "loose": [], "sup": []}}
+
+### οὐ  ['14d5.5']
+Why flagged: another run differs
+Greek: 14d5: προσέχω τὸν νοῦν αὐτῇ, ὥστε οὐ χαμαὶ πεσεῖται ὅτι ἂν
+English: eager[325] for[326] your[327] wisdom[328] and[329] give[330] my[331] mind[332] to[333] it[334] so[335] that[336] nothing[337] you[338] say[339] shall[340] fall[341] to[342] the[343] ground[344] But[345] tell[346] me[347] what[348] is[349]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"14d5.5": {"lit": [], "loose": [337], "sup": []}}
+Other run 2 (by token): {"14d5.5": {"lit": [], "loose": [337], "sup": []}}
+
+### ἂν  ['14d5.9']
+Why flagged: hard: ἄν
+Greek: 14d5: προσέχω τὸν νοῦν αὐτῇ, ὥστε οὐ χαμαὶ πεσεῖται ὅτι ἂν
+English: And[0] what[1] I[2] say[3] is[4] true[5] Socrates[6] Then[7] in[8] the[9] name[10] of[11] Zeus[12]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"14d5.9": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14d5.9": {"lit": [], "loose": [], "sup": []}}
+
+### λέξον  ['14d6.3']
+Why flagged: hard: λέγω aor imperat act 2nd sg fut part act masc voc sg fut part act neut nom/voc/acc sg
+Greek: 14d6: εἴπῃς. ἀλλά μοι λέξον τίς αὕτη ἡ ὑπηρεσία ἐστὶ τοῖς θεοῖς;
+English: it[334] so[335] that[336] nothing[337] you[338] say[339] shall[340] fall[341] to[342] the[343] ground[344] But[345] tell[346] me[347] what[348] is[349] this[350] service[351] of[352] the[353] gods[354] Do[355] you[356] say[357] that[358]
+This run: lit [346], loose [], sup [], why ""
+Other run 1 (by token): {"14d6.3": {"lit": [346], "loose": [], "sup": []}}
+Other run 2 (by token): {"14d6.3": {"lit": [346], "loose": [], "sup": []}}
+
+### αἰτεῖν  ['14d7.0']
+Why flagged: another run differs; hard: αἰτέω pres inf act (attic epic doric)
+Greek: 14d7: αἰτεῖν τε φῂς αὐτοὺς καὶ διδόναι ἐκείνοις;
+English: tell[346] me[347] what[348] is[349] this[350] service[351] of[352] the[353] gods[354] Do[355] you[356] say[357] that[358] it[359] consists[360] in[361] asking[362] from[363] them[364] and[365] giving[366] to[367] them[368] Yes[369] Would[370] not[371] the[372] right[373] way[374]
+This run: lit [362], loose [], sup [], why ""
+Other run 1 (by token): {"14d7.0": {"lit": [358, 362], "loose": [], "sup": [359, 360, 361]}}
+Other run 2 (by token): {"14d7.0": {"lit": [362], "loose": [358, 359, 360, 361], "sup": []}}
+
+### φῂς  ['14d7.2']
+Why flagged: another run differs
+Greek: 14d7: αἰτεῖν τε φῂς αὐτοὺς καὶ διδόναι ἐκείνοις;
+English: the[343] ground[344] But[345] tell[346] me[347] what[348] is[349] this[350] service[351] of[352] the[353] gods[354] Do[355] you[356] say[357] that[358] it[359] consists[360] in[361] asking[362] from[363] them[364] and[365] giving[366] to[367] them[368] Yes[369] Would[370] not[371] the[372] right[373]
+This run: lit [355, 356, 357], loose [], sup [358, 359, 360, 361], why "The Greek has only the infinitives after φῄς, sc. αὐτὴν εἶναι 'that it is'; the translator writes "that it consists in"."
+Other run 1 (by token): {"14d7.2": {"lit": [355, 356, 357], "loose": [], "sup": []}}
+Other run 2 (by token): {"14d7.2": {"lit": [355, 356, 357], "loose": [], "sup": []}}
+
+### αὐτοὺς  ['14d7.3']
+Why flagged: another run differs
+Greek: 14d7: αἰτεῖν τε φῂς αὐτοὺς καὶ διδόναι ἐκείνοις;
+English: service[351] of[352] the[353] gods[354] Do[355] you[356] say[357] that[358] it[359] consists[360] in[361] asking[362] from[363] them[364] and[365] giving[366] to[367] them[368] Yes[369] Would[370] not[371] the[372] right[373] way[374] of[375] asking[376]
+This run: lit [363, 364], loose [], sup [], why ""
+Other run 1 (by token): {"14d7.3": {"lit": [363, 364], "loose": [], "sup": []}}
+Other run 2 (by token): {"14d7.3": {"lit": [], "loose": [363, 364], "sup": []}}
+
+### διδόναι  ['14d7.5']
+Why flagged: hard: δίδωμι pres inf act
+Greek: 14d7: αἰτεῖν τε φῂς αὐτοὺς καὶ διδόναι ἐκείνοις;
+English: gods[354] Do[355] you[356] say[357] that[358] it[359] consists[360] in[361] asking[362] from[363] them[364] and[365] giving[366] to[367] them[368] Yes[369] Would[370] not[371] the[372] right[373] way[374] of[375] asking[376] be[377] to[378]
+This run: lit [366], loose [], sup [], why ""
+Other run 1 (by token): {"14d7.5": {"lit": [366], "loose": [], "sup": []}}
+Other run 2 (by token): {"14d7.5": {"lit": [366], "loose": [], "sup": []}}
+
+### Ἔγωγε  ['14d8.0']
+Why flagged: another run differs
+Greek: 14d8: Ἔγωγε.
+English: say[357] that[358] it[359] consists[360] in[361] asking[362] from[363] them[364] and[365] giving[366] to[367] them[368] Yes[369] Would[370] not[371] the[372] right[373] way[374] of[375] asking[376] be[377] to[378] ask[379] of[380] them[381]
+This run: lit [369], loose [], sup [], why "ἔγωγε 'I do'; the translator gives the assent as "Yes"."
+Other run 1 (by token): {"14d8.0": {"lit": [369], "loose": [], "sup": []}}
+Other run 2 (by token): {"14d8.0": {"lit": [], "loose": [369], "sup": []}}
+
+### τό αἰτεῖν  ['14d9.3', '14d9.6']
+Why flagged: another run differs; hard: αἰτέω pres inf act (attic epic doric)
+Greek: 14d9: Ἆρ' οὖν οὐ τό γε ὀρθῶς αἰτεῖν ἂν εἴη ὧν δεόμεθα
+English: consists[360] in[361] asking[362] from[363] them[364] and[365] giving[366] to[367] them[368] Yes[369] Would[370] not[371] the[372] right[373] way[374] of[375] asking[376] be[377] to[378] ask[379] of[380] them[381] what[382] we[383] need[384] from[385] them[386] What[387] else[388]
+This run: lit [372, 376], loose [], sup [], why ""
+Other run 1 (by token): {"14d9.3": {"lit": [372, 376], "loose": [374, 375], "sup": []}, "14d9.6": {"lit": [372, 376], "loose": [374, 375], "sup": []}}
+Other run 2 (by token): {"14d9.3": {"lit": [372, 376], "loose": [375], "sup": []}, "14d9.6": {"lit": [372, 376], "loose": [375], "sup": []}}
+
+### ὀρθῶς  ['14d9.5']
+Why flagged: another run differs
+Greek: 14d9: Ἆρ' οὖν οὐ τό γε ὀρθῶς αἰτεῖν ἂν εἴη ὧν δεόμεθα
+English: in[361] asking[362] from[363] them[364] and[365] giving[366] to[367] them[368] Yes[369] Would[370] not[371] the[372] right[373] way[374] of[375] asking[376] be[377] to[378] ask[379] of[380] them[381] what[382] we[383] need[384] from[385] them[386] What[387]
+This run: lit [373, 374, 375], loose [], sup [], why "ὀρθῶς 'rightly': τὸ ὀρθῶς αἰτεῖν 'asking rightly' becomes "the right way of asking"."
+Other run 1 (by token): {"14d9.5": {"lit": [373], "loose": [], "sup": []}}
+Other run 2 (by token): {"14d9.5": {"lit": [373], "loose": [], "sup": [374]}}
+
+### ἂν  ['14d9.7']
+Why flagged: hard: ἄν
+Greek: 14d9: Ἆρ' οὖν οὐ τό γε ὀρθῶς αἰτεῖν ἂν εἴη ὧν δεόμεθα
+English: that[358] it[359] consists[360] in[361] asking[362] from[363] them[364] and[365] giving[366] to[367] them[368] Yes[369] Would[370] not[371] the[372] right[373] way[374] of[375] asking[376] be[377] to[378] ask[379] of[380] them[381] what[382]
+This run: lit [370], loose [], sup [], why ""
+Other run 1 (by token): {"14d9.7": {"lit": [370], "loose": [], "sup": []}}
+Other run 2 (by token): {"14d9.7": {"lit": [370], "loose": [], "sup": []}}
+
+### αὐτοὺς  ['14d10.3']
+Why flagged: another run differs
+Greek: 14d10: παρ' ἐκείνων, ταῦτα αὐτοὺς αἰτεῖν;
+English: them[368] Yes[369] Would[370] not[371] the[372] right[373] way[374] of[375] asking[376] be[377] to[378] ask[379] of[380] them[381] what[382] we[383] need[384] from[385] them[386] What[387] else[388] And[389] the[390] right[391] way[392] of[393]
+This run: lit [380, 381], loose [], sup [], why ""
+Other run 1 (by token): {"14d10.3": {"lit": [380, 381], "loose": [], "sup": []}}
+Other run 2 (by token): {"14d10.3": {"lit": [], "loose": [380, 381], "sup": []}}
+
+### αἰτεῖν  ['14d10.4']
+Why flagged: hard: αἰτέω pres inf act (attic epic doric)
+Greek: 14d10: παρ' ἐκείνων, ταῦτα αὐτοὺς αἰτεῖν;
+English: giving[366] to[367] them[368] Yes[369] Would[370] not[371] the[372] right[373] way[374] of[375] asking[376] be[377] to[378] ask[379] of[380] them[381] what[382] we[383] need[384] from[385] them[386] What[387] else[388] And[389] the[390] right[391]
+This run: lit [378, 379], loose [], sup [], why ""
+Other run 1 (by token): {"14d10.4": {"lit": [378, 379], "loose": [], "sup": []}}
+Other run 2 (by token): {"14d10.4": {"lit": [378, 379], "loose": [], "sup": []}}
+
+### Ἀλλὰ  ['14d11.0']
+Why flagged: another run differs
+Greek: 14d11: Ἀλλὰ τί;
+English: asking[376] be[377] to[378] ask[379] of[380] them[381] what[382] we[383] need[384] from[385] them[386] What[387] else[388] And[389] the[390] right[391] way[392] of[393] giving[394] to[395] present[396] them[397] with[398] what[399] they[400]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"14d11.0": {"lit": [], "loose": [388], "sup": []}}
+Other run 2 (by token): {"14d11.0": {"lit": [], "loose": [388], "sup": []}}
+
+### τὸ διδόναι  ['14e1.2', '14e1.3']
+Why flagged: another run differs; hard: δίδωμι pres inf act
+Greek: 14e1: Καὶ αὖ τὸ διδόναι ὀρθῶς, ὧν ἐκεῖνοι τυγχάνουσιν
+English: to[378] ask[379] of[380] them[381] what[382] we[383] need[384] from[385] them[386] What[387] else[388] And[389] the[390] right[391] way[392] of[393] giving[394] to[395] present[396] them[397] with[398] what[399] they[400] need[401] from[402] us[403] For[404] it[405] would[406]
+This run: lit [390, 394], loose [], sup [], why ""
+Other run 1 (by token): {"14e1.2": {"lit": [390, 394], "loose": [392, 393], "sup": []}, "14e1.3": {"lit": [390, 394], "loose": [392, 393], "sup": []}}
+Other run 2 (by token): {"14e1.2": {"lit": [390, 394], "loose": [393], "sup": []}, "14e1.3": {"lit": [390, 394], "loose": [393], "sup": []}}
+
+### ὀρθῶς  ['14e1.4']
+Why flagged: another run differs
+Greek: 14e1: Καὶ αὖ τὸ διδόναι ὀρθῶς, ὧν ἐκεῖνοι τυγχάνουσιν
+English: ask[379] of[380] them[381] what[382] we[383] need[384] from[385] them[386] What[387] else[388] And[389] the[390] right[391] way[392] of[393] giving[394] to[395] present[396] them[397] with[398] what[399] they[400] need[401] from[402] us[403] For[404] it[405]
+This run: lit [391, 392, 393], loose [], sup [], why "ὀρθῶς 'rightly': τὸ διδόναι ὀρθῶς 'giving rightly' becomes "the right way of giving"."
+Other run 1 (by token): {"14e1.4": {"lit": [391], "loose": [], "sup": []}}
+Other run 2 (by token): {"14e1.4": {"lit": [391], "loose": [], "sup": [392]}}
+
+### τυγχάνουσιν  ['14e1.7']
+Why flagged: hard: τυγχάνω pres part act masc/neut dat pl (attic epic doric ionic) pres ind act 3rd pl (attic epic doric ionic)
+Greek: 14e1: Καὶ αὖ τὸ διδόναι ὀρθῶς, ὧν ἐκεῖνοι τυγχάνουσιν
+English: And[0] what[1] I[2] say[3] is[4] true[5] Socrates[6] Then[7] in[8] the[9] name[10] of[11] Zeus[12]
+This run: lit [], loose [], sup [], why "τυγχάνουσιν 'they happen' with δεόμενοι, 'happen to need'; the English leaves it unsaid."
+Other run 1 (by token): {"14e1.7": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14e1.7": {"lit": [], "loose": [], "sup": []}}
+
+### δεόμενοι  ['14e2.0']
+Why flagged: hard: δέω pres part mp masc nom/voc pl pres part mid masc nom/voc pl (epic doric ionic aeolic)
+Greek: 14e2: δεόμενοι παρ' ἡμῶν, ταῦτα ἐκείνοις αὖ ἀντιδωρεῖσθαι; οὐ
+English: And[389] the[390] right[391] way[392] of[393] giving[394] to[395] present[396] them[397] with[398] what[399] they[400] need[401] from[402] us[403] For[404] it[405] would[406] not[407] be[408] scientific[409] giving[410] to[411] give[412] anyone[413]
+This run: lit [401], loose [], sup [], why ""
+Other run 1 (by token): {"14e2.0": {"lit": [401], "loose": [], "sup": []}}
+Other run 2 (by token): {"14e2.0": {"lit": [401], "loose": [], "sup": []}}
+
+### ἀντιδωρεῖσθαι  ['14e2.6']
+Why flagged: another run differs; hard: ἀντιδωρέομαι pres inf mp (attic epic)
+Greek: 14e2: δεόμενοι παρ' ἡμῶν, ταῦτα ἐκείνοις αὖ ἀντιδωρεῖσθαι; οὐ
+English: we[383] need[384] from[385] them[386] What[387] else[388] And[389] the[390] right[391] way[392] of[393] giving[394] to[395] present[396] them[397] with[398] what[399] they[400] need[401] from[402] us[403] For[404] it[405] would[406] not[407] be[408] scientific[409] giving[410]
+This run: lit [395, 396, 398], loose [], sup [], why "ἀντιδωρεῖσθαι 'to give as a gift in return'; "present … with" leaves the ἀντι- 'in return' unsaid."
+Other run 1 (by token): {"14e2.6": {"lit": [395, 396, 398], "loose": [], "sup": []}}
+Other run 2 (by token): {"14e2.6": {"lit": [395], "loose": [396, 398], "sup": []}}
+
+### ἂν  ['14e3.4']
+Why flagged: hard: ἄν
+Greek: 14e3: γάρ που τεχνικόν γ' ἂν εἴη δωροφορεῖν διδόντα τῳ ταῦτα ὧν
+English: giving[394] to[395] present[396] them[397] with[398] what[399] they[400] need[401] from[402] us[403] For[404] it[405] would[406] not[407] be[408] scientific[409] giving[410] to[411] give[412] anyone[413] what[414] he[415] does[416] not[417] need[418]
+This run: lit [406], loose [], sup [], why ""
+Other run 1 (by token): {"14e3.4": {"lit": [406], "loose": [], "sup": []}}
+Other run 2 (by token): {"14e3.4": {"lit": [406], "loose": [], "sup": []}}
+
+### εἴη  ['14e3.5']
+Why flagged: another run differs
+Greek: 14e3: γάρ που τεχνικόν γ' ἂν εἴη δωροφορεῖν διδόντα τῳ ταῦτα ὧν
+English: of[393] giving[394] to[395] present[396] them[397] with[398] what[399] they[400] need[401] from[402] us[403] For[404] it[405] would[406] not[407] be[408] scientific[409] giving[410] to[411] give[412] anyone[413] what[414] he[415] does[416] not[417] need[418] You[419] are[420]
+This run: lit [405, 408], loose [], sup [], why ""
+Other run 1 (by token): {"14e3.5": {"lit": [405, 408], "loose": [], "sup": []}}
+Other run 2 (by token): {"14e3.5": {"lit": [408], "loose": [], "sup": [405]}}
+
+### δωροφορεῖν  ['14e3.6']
+Why flagged: hard: δωροφορέω pres inf act (attic epic doric)
+Greek: 14e3: γάρ που τεχνικόν γ' ἂν εἴη δωροφορεῖν διδόντα τῳ ταῦτα ὧν
+English: with[398] what[399] they[400] need[401] from[402] us[403] For[404] it[405] would[406] not[407] be[408] scientific[409] giving[410] to[411] give[412] anyone[413] what[414] he[415] does[416] not[417] need[418] You[419] are[420] right[421] Socrates[422]
+This run: lit [410], loose [], sup [], why "δωροφορεῖν 'to bring gifts', here "giving"."
+Other run 1 (by token): {"14e3.6": {"lit": [410], "loose": [], "sup": []}}
+Other run 2 (by token): {"14e3.6": {"lit": [410], "loose": [], "sup": []}}
+
+### διδόντα  ['14e3.7']
+Why flagged: aligner unsure; hard: δίδωμι pres part act neut nom/voc/acc pl pres part act masc acc sg
+Greek: 14e3: γάρ που τεχνικόν γ' ἂν εἴη δωροφορεῖν διδόντα τῳ ταῦτα ὧν
+English: what[399] they[400] need[401] from[402] us[403] For[404] it[405] would[406] not[407] be[408] scientific[409] giving[410] to[411] give[412] anyone[413] what[414] he[415] does[416] not[417] need[418] You[419] are[420] right[421] Socrates[422]
+This run: lit [], loose [411, 412], sup [], why "διδόντα 'giving' is a participle with the understood subject of δωροφορεῖν, 'for one to bring gifts by giving'; the translator makes it an infinitive."
+Other run 1 (by token): {"14e3.7": {"lit": [], "loose": [411, 412], "sup": []}}
+Other run 2 (by token): {"14e3.7": {"lit": [], "loose": [411, 412], "sup": []}}
+
+### οὐδὲν  ['14e4.0']
+Why flagged: another run differs
+Greek: 14e4: οὐδὲν δεῖται.
+English: it[405] would[406] not[407] be[408] scientific[409] giving[410] to[411] give[412] anyone[413] what[414] he[415] does[416] not[417] need[418] You[419] are[420] right[421] Socrates[422]
+This run: lit [417], loose [], sup [], why "οὐδέν is adverbial here, 'not at all'."
+Other run 1 (by token): {"14e4.0": {"lit": [417], "loose": [], "sup": []}}
+Other run 2 (by token): {"14e4.0": {"lit": [], "loose": [417], "sup": []}}
+
+### Ἀληθῆ  ['14e5.0']
+Why flagged: another run differs
+Greek: 14e5: Ἀληθῆ λέγεις, ὦ Σώκρατες.
+English: be[408] scientific[409] giving[410] to[411] give[412] anyone[413] what[414] he[415] does[416] not[417] need[418] You[419] are[420] right[421] Socrates[422]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"14e5.0": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14e5.0": {"lit": [], "loose": [420, 421], "sup": []}}
+
+### λέγεις  ['14e5.1']
+Why flagged: another run differs
+Greek: 14e5: Ἀληθῆ λέγεις, ὦ Σώκρατες.
+English: not[407] be[408] scientific[409] giving[410] to[411] give[412] anyone[413] what[414] he[415] does[416] not[417] need[418] You[419] are[420] right[421] Socrates[422]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"14e5.1": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"14e5.1": {"lit": [419], "loose": [], "sup": []}}

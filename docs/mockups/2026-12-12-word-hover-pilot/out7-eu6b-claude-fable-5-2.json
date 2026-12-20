@@ -2047,11 +2047,14 @@
    "g": [
     "6d11.1"
    ],
-   "lit": [],
+   "lit": [
+    229,
+    230
+   ],
    "loose": [],
    "sup": [],
-   "why": "ᾧ 'by which', a dative of means; its English \"by which\" is entered on the phrase.",
-   "check": true
+   "why": "ᾧ 'by which', the relative in the dative of means (Smyth 1507).",
+   "check": false
   },
   {
    "g": [
@@ -4502,19 +4505,6 @@
    "loose": [],
    "sup": [],
    "why": "ἐκεῖνο αὐτὸ τὸ εἶδος 'that form itself'."
-  },
-  {
-   "g": [
-    "6d11.1"
-   ],
-   "kind": "pron-rel",
-   "lit": [
-    229,
-    230
-   ],
-   "loose": [],
-   "sup": [],
-   "why": "ᾧ 'by which', the relative in the dative of means (Smyth 1507)."
   },
   {
    "g": [

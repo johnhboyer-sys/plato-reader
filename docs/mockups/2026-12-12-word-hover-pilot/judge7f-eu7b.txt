@@ -1,0 +1,818 @@
+You are the judge for a word-by-word Greek–English alignment of Plato, Euthyphro 7b5–8b6 (H. N. Fowler, 1914). An aligner marked each Greek unit's English as Literal (within the normal range of renderings a grammar lists for that form or construction, including English that spells out the form), Loose (the sense, by a rendering outside that range, including a passive made active) or Supplied (no Greek behind it, from context; always with a note). The units below were flagged for a second look. For each, decide against the construction table and the grammar, not against the other run: the other run is a second opinion and is often wrong too.
+
+Work in /home/user/plato-reader/docs/mockups/2026-12-12-word-hover-pilot/. Read the table index with `python3 -I table.py --index`, full entries with `python3 -I table.py <id>`, Smyth with `python3 -I gram.py smyth <N>`, Goodwin with `gram.py gmt <N>`, and the lexicon with `python3 -I lex.py eu7b <token id> --short` (LSJ, Middle Liddell and Ast's Lexicon Platonicum; it says which sense, if any, cites this passage). English word numbers are in brackets after each word.
+
+Meaning counts as well as grammar: English within a sense the LSJ or Ast lists for the word is Literal, figurative, special and extended senses included; Loose is the translator's own recasting. For every unit whose English is Loose because of the word's meaning (not because of voice or construction), look the word up before you keep it Loose, and say in "reason" what the entry gives (e.g. "LSJ II.1, Ast I cite Cri. 43a"). Cite an entry only if you read it with lex.py.
+
+Rules you must keep: every English word in one place only (if you move a word, say where it came from); notes in the house style (Greek bare, its meaning in single quotes, the translator's words in double quotes, sc., (Smyth N)), a short plain sentence, never a bare tag; ἆρα has no English unless the translator writes a listed phrase.
+
+Return JSON only: {"verdicts": [{"g": [<the unit's ids>], "verdict": "keep" or "fix", "lit": [...], "loose": [...], "sup": [...], "why": "...", "reason": "<table id and/or Smyth section, one line>", "sure": true or false}]}, one per unit below. For "keep", copy the unit's lists and note. Set "sure": false when the table and grammar do not settle it; a person will review those.
+
+101 flagged units of 358:
+### γάρ  ['7b5.1']
+Why flagged: another run differs
+Greek: 7b5: Εἴρηται γάρ.
+English: Yes[0] we[1] have[2] said[3] that[4] But[5] what[6] things[7] is[8] the[9] disagreement[10] about[11] which[12]
+This run: lit [0], loose [], sup [], why "γάρ in an answer marks assent, 'yes, for' (Smyth 2806); Fowler writes "Yes"."
+Other run 1 (by token): {"7b5.1": {"lit": [0], "loose": [], "sup": []}}
+Other run 2 (by token): {"7b5.1": {"lit": [], "loose": [0], "sup": []}}
+
+### ἡ διαφορὰ  ['7b6.6', '7b7.0']
+Why flagged: another run differs
+Greek: 7b6: Ἔχθραν δὲ καὶ ὀργάς, ὦ ἄριστε, ἡ περὶ τίνων / 7b7: διαφορὰ ποιεῖ; ὧδε δὲ σκοπῶμεν. ἆρ' ἂν εἰ διαφεροίμεθα
+English: Yes[0] we[1] have[2] said[3] that[4] But[5] what[6] things[7] is[8] the[9] disagreement[10] about[11] which[12] causes[13] enmity[14] and[15] anger[16] Let[17] us[18] look[19] at[20] it[21] in[22]
+This run: lit [9, 10], loose [], sup [], why ""
+Other run 1 (by token): {"7b6.6": {"lit": [9, 10], "loose": [], "sup": []}, "7b7.0": {"lit": [9, 10], "loose": [], "sup": []}}
+Other run 2 (by token): {"7b6.6": {"lit": [9, 10], "loose": [], "sup": [8]}, "7b7.0": {"lit": [9, 10], "loose": [], "sup": [8]}}
+
+### ποιεῖ  ['7b7.1']
+Why flagged: another run differs
+Greek: 7b7: διαφορὰ ποιεῖ; ὧδε δὲ σκοπῶμεν. ἆρ' ἂν εἰ διαφεροίμεθα
+English: Yes[0] we[1] have[2] said[3] that[4] But[5] what[6] things[7] is[8] the[9] disagreement[10] about[11] which[12] causes[13] enmity[14] and[15] anger[16] Let[17] us[18] look[19] at[20] it[21] in[22] this[23] way[24] If[25]
+This run: lit [13], loose [], sup [], why ""
+Other run 1 (by token): {"7b7.1": {"lit": [13], "loose": [8, 12], "sup": []}}
+Other run 2 (by token): {"7b7.1": {"lit": [13], "loose": [12], "sup": []}}
+
+### ἂν  ['7b7.6']
+Why flagged: hard: ἄν
+Greek: 7b7: διαφορὰ ποιεῖ; ὧδε δὲ σκοπῶμεν. ἆρ' ἂν εἰ διαφεροίμεθα
+English: disagree[31] about[32] number[33] for[34] instance[35] which[36] of[37] two[38] numbers[39] were[40] the[41] greater[42] would[43] the[44] disagreement[45] about[46] these[47] matters[48] make[49] us[50] enemies[51] and[52] make[53] us[54] angry[55]
+This run: lit [43], loose [], sup [], why "ἄν goes with ποιοῖ and is said early, then repeated at ἐχθροὺς ἄν (Smyth 1765); "would" is given once."
+Other run 1 (by token): {"7b7.6": {"lit": [43], "loose": [], "sup": []}}
+Other run 2 (by token): {"7b7.6": {"lit": [43], "loose": [], "sup": []}}
+
+### ὁπότερα  ['7b8.6']
+Why flagged: another run differs
+Greek: 7b8: ἐγώ τε καὶ σὺ περὶ ἀριθμοῦ ὁπότερα πλείω, ἡ περὶ τούτων
+English: in[22] this[23] way[24] If[25] you[26] and[27] I[28] were[29] to[30] disagree[31] about[32] number[33] for[34] instance[35] which[36] of[37] two[38] numbers[39] were[40] the[41] greater[42] would[43] the[44] disagreement[45] about[46] these[47] matters[48] make[49] us[50] enemies[51]
+This run: lit [36, 37, 38], loose [], sup [39], why "ὁπότερα 'which of two' has no noun; Fowler adds "numbers" from ἀριθμοῦ."
+Other run 1 (by token): {"7b8.6": {"lit": [36, 37, 38], "loose": [], "sup": [34, 35, 39]}}
+Other run 2 (by token): {"7b8.6": {"lit": [36, 37, 38], "loose": [], "sup": [39]}}
+
+### πλείω  ['7b8.7']
+Why flagged: another run differs
+Greek: 7b8: ἐγώ τε καὶ σὺ περὶ ἀριθμοῦ ὁπότερα πλείω, ἡ περὶ τούτων
+English: I[28] were[29] to[30] disagree[31] about[32] number[33] for[34] instance[35] which[36] of[37] two[38] numbers[39] were[40] the[41] greater[42] would[43] the[44] disagreement[45] about[46] these[47] matters[48] make[49] us[50] enemies[51] and[52] make[53] us[54]
+This run: lit [41, 42], loose [], sup [40], why "πλείω 'more' stands without a verb (sc. ἐστί); Fowler adds "were"."
+Other run 1 (by token): {"7b8.7": {"lit": [41, 42], "loose": [], "sup": [40]}}
+Other run 2 (by token): {"7b8.7": {"lit": [42], "loose": [41], "sup": [40]}}
+
+### τούτων  ['7b8.10']
+Why flagged: another run differs
+Greek: 7b8: ἐγώ τε καὶ σὺ περὶ ἀριθμοῦ ὁπότερα πλείω, ἡ περὶ τούτων
+English: instance[35] which[36] of[37] two[38] numbers[39] were[40] the[41] greater[42] would[43] the[44] disagreement[45] about[46] these[47] matters[48] make[49] us[50] enemies[51] and[52] make[53] us[54] angry[55] with[56] each[57] other[58] or[59] should[60]
+This run: lit [47, 48], loose [], sup [], why ""
+Other run 1 (by token): {"7b8.10": {"lit": [47], "loose": [], "sup": [48]}}
+Other run 2 (by token): {"7b8.10": {"lit": [47, 48], "loose": [], "sup": []}}
+
+### ἂν  ['7b9.2']
+Why flagged: hard: ἄν
+Greek: 7b9: διαφορὰ ἐχθροὺς ἂν ἡμᾶς ποιοῖ καὶ ὀργίζεσθαι ἀλλήλοις,
+English: Yes[0] we[1] have[2] said[3] that[4] But[5] what[6] things[7] is[8] the[9] disagreement[10] about[11] which[12] causes[13]
+This run: lit [], loose [], sup [], why "ἄν is said a second time here; its "would" is given at the first ἄν."
+Other run 1 (by token): {"7b9.2": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"7b9.2": {"lit": [], "loose": [], "sup": []}}
+
+### ὀργίζεσθαι  ['7b9.6']
+Why flagged: hard: ὀργίζω pres inf mp
+Greek: 7b9: διαφορὰ ἐχθροὺς ἂν ἡμᾶς ποιοῖ καὶ ὀργίζεσθαι ἀλλήλοις,
+English: the[41] greater[42] would[43] the[44] disagreement[45] about[46] these[47] matters[48] make[49] us[50] enemies[51] and[52] make[53] us[54] angry[55] with[56] each[57] other[58] or[59] should[60] we[61] not[62] quickly[63] settle[64] it[65] by[66] resorting[67]
+This run: lit [55], loose [], sup [53, 54], why "ὀργίζεσθαι 'to be angry' depends on ποιοῖ, and its subject is ἡμᾶς; Fowler repeats "make us", which the Greek says once."
+Other run 1 (by token): {"7b9.6": {"lit": [55], "loose": [], "sup": [53, 54]}}
+Other run 2 (by token): {"7b9.6": {"lit": [55], "loose": [], "sup": [53, 54]}}
+
+### ἐλθόντες  ['7b10.3']
+Why flagged: hard: ἔρχομαι aor part act masc nom/voc pl
+Greek: 7b10: ἢ ἐπὶ λογισμὸν ἐλθόντες περί γε τῶν τοιούτων ταχὺ ἂν
+English: us[54] angry[55] with[56] each[57] other[58] or[59] should[60] we[61] not[62] quickly[63] settle[64] it[65] by[66] resorting[67] to[68] arithmetic[69] Of[70] course[71] we[72] should[73] Then[74] too[75] if[76] we[77] were[78] to[79]
+This run: lit [66, 67], loose [], sup [], why ""
+Other run 1 (by token): {"7b10.3": {"lit": [66, 67], "loose": [], "sup": []}}
+Other run 2 (by token): {"7b10.3": {"lit": [66, 67], "loose": [], "sup": []}}
+
+### περί  ['7b10.4']
+Why flagged: another run differs
+Greek: 7b10: ἢ ἐπὶ λογισμὸν ἐλθόντες περί γε τῶν τοιούτων ταχὺ ἂν
+English: make[53] us[54] angry[55] with[56] each[57] other[58] or[59] should[60] we[61] not[62] quickly[63] settle[64] it[65] by[66] resorting[67] to[68] arithmetic[69] Of[70] course[71] we[72] should[73] Then[74] too[75] if[76] we[77]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"7b10.4": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"7b10.4": {"lit": [], "loose": [65], "sup": []}}
+
+### γε  ['7b10.5']
+Why flagged: another run differs
+Greek: 7b10: ἢ ἐπὶ λογισμὸν ἐλθόντες περί γε τῶν τοιούτων ταχὺ ἂν
+English: make[53] us[54] angry[55] with[56] each[57] other[58] or[59] should[60] we[61] not[62] quickly[63] settle[64] it[65] by[66] resorting[67] to[68] arithmetic[69] Of[70] course[71] we[72] should[73] Then[74] too[75] if[76] we[77]
+This run: lit [], loose [], sup [], why "γε 'at least' limits the claim to matters of this kind; Fowler leaves it unsaid."
+Other run 1 (by token): {"7b10.5": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"7b10.5": {"lit": [], "loose": [65], "sup": []}}
+
+### τῶν τοιούτων  ['7b10.6', '7b10.7']
+Why flagged: another run differs
+Greek: 7b10: ἢ ἐπὶ λογισμὸν ἐλθόντες περί γε τῶν τοιούτων ταχὺ ἂν
+English: make[53] us[54] angry[55] with[56] each[57] other[58] or[59] should[60] we[61] not[62] quickly[63] settle[64] it[65] by[66] resorting[67] to[68] arithmetic[69] Of[70] course[71] we[72] should[73] Then[74] too[75] if[76] we[77]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"7b10.6": {"lit": [], "loose": [65], "sup": []}, "7b10.7": {"lit": [], "loose": [65], "sup": []}}
+Other run 2 (by token): {"7b10.6": {"lit": [], "loose": [65], "sup": []}, "7b10.7": {"lit": [], "loose": [65], "sup": []}}
+
+### ἂν  ['7b10.9']
+Why flagged: hard: ἄν
+Greek: 7b10: ἢ ἐπὶ λογισμὸν ἐλθόντες περί γε τῶν τοιούτων ταχὺ ἂν
+English: matters[48] make[49] us[50] enemies[51] and[52] make[53] us[54] angry[55] with[56] each[57] other[58] or[59] should[60] we[61] not[62] quickly[63] settle[64] it[65] by[66] resorting[67] to[68] arithmetic[69] Of[70] course[71] we[72]
+This run: lit [60], loose [], sup [], why ""
+Other run 1 (by token): {"7b10.9": {"lit": [60], "loose": [], "sup": []}}
+Other run 2 (by token): {"7b10.9": {"lit": [60], "loose": [], "sup": []}}
+
+### ἀπαλλαγεῖμεν  ['7c1.0']
+Why flagged: another run differs
+Greek: 7c1: ἀπαλλαγεῖμεν;
+English: make[49] us[50] enemies[51] and[52] make[53] us[54] angry[55] with[56] each[57] other[58] or[59] should[60] we[61] not[62] quickly[63] settle[64] it[65] by[66] resorting[67] to[68] arithmetic[69] Of[70] course[71] we[72] should[73] Then[74] too[75] if[76] we[77]
+This run: lit [61, 64], loose [], sup [65], why "ἀπαλλαγεῖμεν 'we should part reconciled', said of people who settle a dispute; it has no object, and Fowler adds "it"."
+Other run 1 (by token): {"7c1.0": {"lit": [61, 64], "loose": [], "sup": [62]}}
+Other run 2 (by token): {"7c1.0": {"lit": [61, 64], "loose": [], "sup": []}}
+
+### τὸ μετρεῖν  ['7c4.2', '7c4.3']
+Why flagged: hard: μετρέω pres inf act (attic epic doric)
+Greek: 7c4: διαφεροίμεθα, ἐπὶ τὸ μετρεῖν ἐλθόντες ταχὺ παυσαίμεθ' ἂν
+English: of[85] things[86] we[87] should[88] quickly[89] put[90] an[91] end[92] to[93] the[94] disagreement[95] by[96] measuring[97] Yes[98] And[99] we[100] should[101] I[102] suppose[103] come[104] to[105] terms[106] about[107] relative[108] weights[109]
+This run: lit [97], loose [], sup [], why ""
+Other run 1 (by token): {"7c4.2": {"lit": [97], "loose": [], "sup": []}, "7c4.3": {"lit": [97], "loose": [], "sup": []}}
+Other run 2 (by token): {"7c4.2": {"lit": [97], "loose": [], "sup": []}, "7c4.3": {"lit": [97], "loose": [], "sup": []}}
+
+### ἐλθόντες  ['7c4.4']
+Why flagged: another run differs; hard: ἔρχομαι aor part act masc nom/voc pl
+Greek: 7c4: διαφεροίμεθα, ἐπὶ τὸ μετρεῖν ἐλθόντες ταχὺ παυσαίμεθ' ἂν
+English: size[84] of[85] things[86] we[87] should[88] quickly[89] put[90] an[91] end[92] to[93] the[94] disagreement[95] by[96] measuring[97] Yes[98] And[99] we[100] should[101] I[102] suppose[103] come[104] to[105] terms[106] about[107] relative[108]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"7c4.4": {"lit": [], "loose": [96], "sup": []}}
+Other run 2 (by token): {"7c4.4": {"lit": [96], "loose": [], "sup": []}}
+
+### παυσαίμεθ'  ['7c4.6']
+Why flagged: another run differs
+Greek: 7c4: διαφεροίμεθα, ἐπὶ τὸ μετρεῖν ἐλθόντες ταχὺ παυσαίμεθ' ἂν
+English: too[75] if[76] we[77] were[78] to[79] disagree[80] about[81] the[82] relative[83] size[84] of[85] things[86] we[87] should[88] quickly[89] put[90] an[91] end[92] to[93] the[94] disagreement[95] by[96] measuring[97] Yes[98] And[99] we[100] should[101] I[102] suppose[103] come[104] to[105]
+This run: lit [87, 90, 91, 92], loose [], sup [], why "παυσαίμεθα 'we should cease' takes the genitive of what one ceases from; Fowler writes "put an end to"."
+Other run 1 (by token): {"7c4.6": {"lit": [87], "loose": [90, 91, 92, 93], "sup": []}}
+Other run 2 (by token): {"7c4.6": {"lit": [87], "loose": [90, 91, 92, 93], "sup": []}}
+
+### ἂν  ['7c4.7']
+Why flagged: hard: ἄν
+Greek: 7c4: διαφεροίμεθα, ἐπὶ τὸ μετρεῖν ἐλθόντες ταχὺ παυσαίμεθ' ἂν
+English: if[76] we[77] were[78] to[79] disagree[80] about[81] the[82] relative[83] size[84] of[85] things[86] we[87] should[88] quickly[89] put[90] an[91] end[92] to[93] the[94] disagreement[95] by[96] measuring[97] Yes[98] And[99] we[100]
+This run: lit [88], loose [], sup [], why ""
+Other run 1 (by token): {"7c4.7": {"lit": [88], "loose": [], "sup": []}}
+Other run 2 (by token): {"7c4.7": {"lit": [88], "loose": [], "sup": []}}
+
+### τῆς διαφορᾶς  ['7c5.0', '7c5.1']
+Why flagged: another run differs
+Greek: 7c5: τῆς διαφορᾶς;
+English: about[81] the[82] relative[83] size[84] of[85] things[86] we[87] should[88] quickly[89] put[90] an[91] end[92] to[93] the[94] disagreement[95] by[96] measuring[97] Yes[98] And[99] we[100] should[101] I[102] suppose[103] come[104] to[105] terms[106] about[107]
+This run: lit [93, 94, 95], loose [], sup [], why ""
+Other run 1 (by token): {"7c5.0": {"lit": [94, 95], "loose": [], "sup": []}, "7c5.1": {"lit": [94, 95], "loose": [], "sup": []}}
+Other run 2 (by token): {"7c5.0": {"lit": [94, 95], "loose": [], "sup": []}, "7c5.1": {"lit": [94, 95], "loose": [], "sup": []}}
+
+### τὸ ἱστάναι  ['7c7.3', '7c7.4']
+Why flagged: hard: ἵστημι pres inf act
+Greek: 7c7: Καὶ ἐπί γε τὸ ἱστάναι ἐλθόντες, ὡς ἐγᾦμαι, περὶ
+English: And[99] we[100] should[101] I[102] suppose[103] come[104] to[105] terms[106] about[107] relative[108] weights[109] by[110] weighing[111] Of[112] course[113] But[114] about[115] what[116] would[117] a[118] disagreement[119] be[120] which[121] we[122] could[123]
+This run: lit [111], loose [], sup [], why ""
+Other run 1 (by token): {"7c7.3": {"lit": [111], "loose": [], "sup": []}, "7c7.4": {"lit": [111], "loose": [], "sup": []}}
+Other run 2 (by token): {"7c7.3": {"lit": [111], "loose": [], "sup": []}, "7c7.4": {"lit": [111], "loose": [], "sup": []}}
+
+### ἐλθόντες  ['7c7.5']
+Why flagged: another run differs; hard: ἔρχομαι aor part act masc nom/voc pl
+Greek: 7c7: Καὶ ἐπί γε τὸ ἱστάναι ἐλθόντες, ὡς ἐγᾦμαι, περὶ
+English: Yes[98] And[99] we[100] should[101] I[102] suppose[103] come[104] to[105] terms[106] about[107] relative[108] weights[109] by[110] weighing[111] Of[112] course[113] But[114] about[115] what[116] would[117] a[118] disagreement[119] be[120] which[121] we[122]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"7c7.5": {"lit": [], "loose": [110], "sup": []}}
+Other run 2 (by token): {"7c7.5": {"lit": [110], "loose": [], "sup": []}}
+
+### ἄν  ['7c8.6']
+Why flagged: hard: ἄν
+Greek: 7c8: τοῦ βαρυτέρου τε καὶ κουφοτέρου διακριθεῖμεν ἄν;
+English: quickly[89] put[90] an[91] end[92] to[93] the[94] disagreement[95] by[96] measuring[97] Yes[98] And[99] we[100] should[101] I[102] suppose[103] come[104] to[105] terms[106] about[107] relative[108] weights[109] by[110] weighing[111] Of[112] course[113]
+This run: lit [101], loose [], sup [], why ""
+Other run 1 (by token): {"7c8.6": {"lit": [101], "loose": [], "sup": []}}
+Other run 2 (by token): {"7c8.6": {"lit": [101], "loose": [], "sup": []}}
+
+### διενεχθέντες  ['7c10.4']
+Why flagged: hard: διαφέρω aor part pass masc nom/voc pl
+Greek: 7c10: Περὶ τίνος δὲ δὴ διενεχθέντες καὶ ἐπὶ τίνα κρίσιν
+English: to[105] terms[106] about[107] relative[108] weights[109] by[110] weighing[111] Of[112] course[113] But[114] about[115] what[116] would[117] a[118] disagreement[119] be[120] which[121] we[122] could[123] not[124] settle[125] and[126] which[127] would[128] cause[129] us[130] to[131] be[132]
+This run: lit [], loose [117, 118, 119, 120], sup [], why "διενεχθέντες 'having differed' is a participle with 'we' as its subject; Fowler makes it a clause of its own, "would a disagreement be"."
+Other run 1 (by token): {"7c10.4": {"lit": [], "loose": [117, 118, 119, 120], "sup": []}}
+Other run 2 (by token): {"7c10.4": {"lit": [], "loose": [117, 118, 119, 120], "sup": []}}
+
+### ἐπὶ  ['7c10.6']
+Why flagged: another run differs
+Greek: 7c10: Περὶ τίνος δὲ δὴ διενεχθέντες καὶ ἐπὶ τίνα κρίσιν
+English: weights[109] by[110] weighing[111] Of[112] course[113] But[114] about[115] what[116] would[117] a[118] disagreement[119] be[120] which[121] we[122] could[123] not[124] settle[125] and[126] which[127] would[128] cause[129] us[130] to[131] be[132] enemies[133] and[134] be[135] angry[136] with[137]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"7c10.6": {"lit": [], "loose": [121, 125], "sup": []}}
+Other run 2 (by token): {"7c10.6": {"lit": [], "loose": [125], "sup": []}}
+
+### τίνα  ['7c10.7']
+Why flagged: another run differs
+Greek: 7c10: Περὶ τίνος δὲ δὴ διενεχθέντες καὶ ἐπὶ τίνα κρίσιν
+English: weights[109] by[110] weighing[111] Of[112] course[113] But[114] about[115] what[116] would[117] a[118] disagreement[119] be[120] which[121] we[122] could[123] not[124] settle[125] and[126] which[127] would[128] cause[129] us[130] to[131] be[132] enemies[133] and[134] be[135] angry[136] with[137]
+This run: lit [], loose [121], sup [], why "τίνα 'what' is a second question word, with κρίσιν; Fowler makes it the relative "which"."
+Other run 1 (by token): {"7c10.7": {"lit": [], "loose": [121, 125], "sup": []}}
+Other run 2 (by token): {"7c10.7": {"lit": [], "loose": [121], "sup": []}}
+
+### κρίσιν  ['7c10.8']
+Why flagged: another run differs
+Greek: 7c10: Περὶ τίνος δὲ δὴ διενεχθέντες καὶ ἐπὶ τίνα κρίσιν
+English: weights[109] by[110] weighing[111] Of[112] course[113] But[114] about[115] what[116] would[117] a[118] disagreement[119] be[120] which[121] we[122] could[123] not[124] settle[125] and[126] which[127] would[128] cause[129] us[130] to[131] be[132] enemies[133] and[134] be[135] angry[136] with[137]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"7c10.8": {"lit": [], "loose": [121, 125], "sup": []}}
+Other run 2 (by token): {"7c10.8": {"lit": [], "loose": [125], "sup": []}}
+
+### δυνάμενοι  ['7c11.1']
+Why flagged: another run differs; hard: δύναμαι pres part mp masc nom/voc pl
+Greek: 7c11: οὐ δυνάμενοι ἀφικέσθαι ἐχθροί γε ἂν ἀλλήλοις εἶμεν καὶ
+English: by[110] weighing[111] Of[112] course[113] But[114] about[115] what[116] would[117] a[118] disagreement[119] be[120] which[121] we[122] could[123] not[124] settle[125] and[126] which[127] would[128] cause[129] us[130] to[131] be[132] enemies[133] and[134] be[135]
+This run: lit [122, 123], loose [], sup [], why ""
+Other run 1 (by token): {"7c11.1": {"lit": [], "loose": [122, 123], "sup": []}}
+Other run 2 (by token): {"7c11.1": {"lit": [122, 123], "loose": [], "sup": []}}
+
+### ἀφικέσθαι  ['7c11.2']
+Why flagged: another run differs; hard: ἀφικνέομαι aor inf mid
+Greek: 7c11: οὐ δυνάμενοι ἀφικέσθαι ἐχθροί γε ἂν ἀλλήλοις εἶμεν καὶ
+English: weights[109] by[110] weighing[111] Of[112] course[113] But[114] about[115] what[116] would[117] a[118] disagreement[119] be[120] which[121] we[122] could[123] not[124] settle[125] and[126] which[127] would[128] cause[129] us[130] to[131] be[132] enemies[133] and[134] be[135] angry[136] with[137]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"7c11.2": {"lit": [], "loose": [121, 125], "sup": []}}
+Other run 2 (by token): {"7c11.2": {"lit": [], "loose": [125], "sup": []}}
+
+### ἂν  ['7c11.5']
+Why flagged: hard: ἄν
+Greek: 7c11: οὐ δυνάμενοι ἀφικέσθαι ἐχθροί γε ἂν ἀλλήλοις εἶμεν καὶ
+English: what[116] would[117] a[118] disagreement[119] be[120] which[121] we[122] could[123] not[124] settle[125] and[126] which[127] would[128] cause[129] us[130] to[131] be[132] enemies[133] and[134] be[135] angry[136] with[137] each[138] other[139] Perhaps[140]
+This run: lit [128], loose [], sup [], why ""
+Other run 1 (by token): {"7c11.5": {"lit": [128], "loose": [], "sup": []}}
+Other run 2 (by token): {"7c11.5": {"lit": [128], "loose": [], "sup": []}}
+
+### εἶμεν  ['7c11.7']
+Why flagged: another run differs
+Greek: 7c11: οὐ δυνάμενοι ἀφικέσθαι ἐχθροί γε ἂν ἀλλήλοις εἶμεν καὶ
+English: about[115] what[116] would[117] a[118] disagreement[119] be[120] which[121] we[122] could[123] not[124] settle[125] and[126] which[127] would[128] cause[129] us[130] to[131] be[132] enemies[133] and[134] be[135] angry[136] with[137] each[138] other[139] Perhaps[140] you[141] cannot[142] give[143] an[144]
+This run: lit [132], loose [130, 131], sup [], why "εἶμεν 'we should be'; Fowler makes the disagreement the cause, so 'we' becomes "us to be"."
+Other run 1 (by token): {"7c11.7": {"lit": [], "loose": [127, 129, 130, 131, 132], "sup": []}}
+Other run 2 (by token): {"7c11.7": {"lit": [], "loose": [127, 129, 130, 131, 132], "sup": []}}
+
+### οὐ  ['7c12.2']
+Why flagged: another run differs
+Greek: 7c12: ὀργιζοίμεθα; ἴσως οὐ πρόχειρόν σοί ἐστιν, ἀλλ' ἐμοῦ λέγοντος
+English: us[130] to[131] be[132] enemies[133] and[134] be[135] angry[136] with[137] each[138] other[139] Perhaps[140] you[141] cannot[142] give[143] an[144] answer[145] offhand[146] but[147] let[148] me[149] suggest[150] it[151] Is[152] it[153] not[154]
+This run: lit [142], loose [], sup [], why "οὐ 'not' is the negative in "cannot"; the "can" comes from Fowler's recasting."
+Other run 1 (by token): {"7c12.2": {"lit": [], "loose": [142], "sup": []}}
+Other run 2 (by token): {"7c12.2": {"lit": [], "loose": [142], "sup": []}}
+
+### πρόχειρόν  ['7c12.3']
+Why flagged: another run differs
+Greek: 7c12: ὀργιζοίμεθα; ἴσως οὐ πρόχειρόν σοί ἐστιν, ἀλλ' ἐμοῦ λέγοντος
+English: and[134] be[135] angry[136] with[137] each[138] other[139] Perhaps[140] you[141] cannot[142] give[143] an[144] answer[145] offhand[146] but[147] let[148] me[149] suggest[150] it[151] Is[152] it[153] not[154] about[155] right[156] and[157] wrong[158]
+This run: lit [146], loose [], sup [], why ""
+Other run 1 (by token): {"7c12.3": {"lit": [], "loose": [146], "sup": []}}
+Other run 2 (by token): {"7c12.3": {"lit": [146], "loose": [], "sup": []}}
+
+### ἐστιν  ['7c12.5']
+Why flagged: another run differs
+Greek: 7c12: ὀργιζοίμεθα; ἴσως οὐ πρόχειρόν σοί ἐστιν, ἀλλ' ἐμοῦ λέγοντος
+English: to[131] be[132] enemies[133] and[134] be[135] angry[136] with[137] each[138] other[139] Perhaps[140] you[141] cannot[142] give[143] an[144] answer[145] offhand[146] but[147] let[148] me[149] suggest[150] it[151] Is[152] it[153] not[154] about[155] right[156] and[157]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"7c12.5": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"7c12.5": {"lit": [], "loose": [143, 144, 145], "sup": []}}
+
+### ἐμοῦ  ['7c12.7']
+Why flagged: another run differs
+Greek: 7c12: ὀργιζοίμεθα; ἴσως οὐ πρόχειρόν σοί ἐστιν, ἀλλ' ἐμοῦ λέγοντος
+English: with[137] each[138] other[139] Perhaps[140] you[141] cannot[142] give[143] an[144] answer[145] offhand[146] but[147] let[148] me[149] suggest[150] it[151] Is[152] it[153] not[154] about[155] right[156] and[157] wrong[158] and[159] noble[160] and[161]
+This run: lit [149], loose [], sup [], why ""
+Other run 1 (by token): {"7c12.7": {"lit": [149], "loose": [], "sup": []}}
+Other run 2 (by token): {"7c12.7": {"lit": [], "loose": [149], "sup": []}}
+
+### λέγοντος  ['7c12.8']
+Why flagged: hard: λέγω pres part act masc/neut gen sg
+Greek: 7c12: ὀργιζοίμεθα; ἴσως οὐ πρόχειρόν σοί ἐστιν, ἀλλ' ἐμοῦ λέγοντος
+English: angry[136] with[137] each[138] other[139] Perhaps[140] you[141] cannot[142] give[143] an[144] answer[145] offhand[146] but[147] let[148] me[149] suggest[150] it[151] Is[152] it[153] not[154] about[155] right[156] and[157] wrong[158] and[159] noble[160] and[161] disgraceful[162] and[163]
+This run: lit [], loose [148, 150], sup [151], why "λέγοντος 'speaking'; Fowler turns the genitive absolute into a request, "let me suggest", and adds "it"."
+Other run 1 (by token): {"7c12.8": {"lit": [], "loose": [148, 150], "sup": [151]}}
+Other run 2 (by token): {"7c12.8": {"lit": [], "loose": [148, 150], "sup": [151]}}
+
+### εἰ  ['7d1.1']
+Why flagged: another run differs
+Greek: 7d1: σκόπει εἰ τάδε ἐστὶ τό τε δίκαιον καὶ τὸ ἄδικον καὶ
+English: cannot[142] give[143] an[144] answer[145] offhand[146] but[147] let[148] me[149] suggest[150] it[151] Is[152] it[153] not[154] about[155] right[156] and[157] wrong[158] and[159] noble[160] and[161] disgraceful[162] and[163] good[164] and[165] bad[166]
+This run: lit [], loose [154], sup [], why "εἰ 'whether' depends on σκόπει, 'consider whether'; Fowler makes a direct question, "Is it not"."
+Other run 1 (by token): {"7d1.1": {"lit": [], "loose": [154], "sup": []}}
+Other run 2 (by token): {"7d1.1": {"lit": [], "loose": [], "sup": []}}
+
+### τάδε  ['7d1.2']
+Why flagged: another run differs
+Greek: 7d1: σκόπει εἰ τάδε ἐστὶ τό τε δίκαιον καὶ τὸ ἄδικον καὶ
+English: you[141] cannot[142] give[143] an[144] answer[145] offhand[146] but[147] let[148] me[149] suggest[150] it[151] Is[152] it[153] not[154] about[155] right[156] and[157] wrong[158] and[159] noble[160] and[161] disgraceful[162] and[163] good[164] and[165] bad[166] Are[167]
+This run: lit [], loose [153], sup [], why "τάδε 'these', pointing forward to the list; Fowler writes "it"."
+Other run 1 (by token): {"7d1.2": {"lit": [], "loose": [153], "sup": [155]}}
+Other run 2 (by token): {"7d1.2": {"lit": [], "loose": [153], "sup": []}}
+
+### ἐστὶ  ['7d1.3']
+Why flagged: another run differs
+Greek: 7d1: σκόπει εἰ τάδε ἐστὶ τό τε δίκαιον καὶ τὸ ἄδικον καὶ
+English: Perhaps[140] you[141] cannot[142] give[143] an[144] answer[145] offhand[146] but[147] let[148] me[149] suggest[150] it[151] Is[152] it[153] not[154] about[155] right[156] and[157] wrong[158] and[159] noble[160] and[161] disgraceful[162] and[163] good[164] and[165] bad[166] Are[167]
+This run: lit [152], loose [], sup [], why ""
+Other run 1 (by token): {"7d1.3": {"lit": [], "loose": [152], "sup": []}}
+Other run 2 (by token): {"7d1.3": {"lit": [], "loose": [152, 155], "sup": [154]}}
+
+### ταῦτά  ['7d2.9']
+Why flagged: another run differs
+Greek: 7d2: καλὸν καὶ αἰσχρὸν καὶ ἀγαθὸν καὶ κακόν. ἆρα οὐ ταῦτά
+English: and[157] wrong[158] and[159] noble[160] and[161] disgraceful[162] and[163] good[164] and[165] bad[166] Are[167] not[168] these[169] the[170] questions[171] about[172] which[173] you[174] and[175] I[176] and[177] other[178] people[179] become[180] enemies[181] when[182] we[183]
+This run: lit [169], loose [], sup [], why ""
+Other run 1 (by token): {"7d2.9": {"lit": [169], "loose": [], "sup": [170, 171]}}
+Other run 2 (by token): {"7d2.9": {"lit": [169], "loose": [], "sup": [170, 171]}}
+
+### ὧν  ['7d3.2']
+Why flagged: another run differs
+Greek: 7d3: ἐστιν περὶ ὧν διενεχθέντες καὶ οὐ δυνάμενοι ἐπὶ ἱκανὴν
+English: wrong[158] and[159] noble[160] and[161] disgraceful[162] and[163] good[164] and[165] bad[166] Are[167] not[168] these[169] the[170] questions[171] about[172] which[173] you[174] and[175] I[176] and[177] other[178] people[179] become[180] enemies[181] when[182] we[183] do[184] become[185]
+This run: lit [173], loose [], sup [170, 171], why "ὧν 'which' has no antecedent written, 'the things about which'; Fowler names it "the questions"."
+Other run 1 (by token): {"7d3.2": {"lit": [173], "loose": [], "sup": []}}
+Other run 2 (by token): {"7d3.2": {"lit": [173], "loose": [], "sup": []}}
+
+### διενεχθέντες  ['7d3.3']
+Why flagged: hard: διαφέρω aor part pass masc nom/voc pl
+Greek: 7d3: ἐστιν περὶ ὧν διενεχθέντες καὶ οὐ δυνάμενοι ἐπὶ ἱκανὴν
+English: and[175] I[176] and[177] other[178] people[179] become[180] enemies[181] when[182] we[183] do[184] become[185] enemies[186] because[187] we[188] differ[189] about[190] them[191] and[192] cannot[193] reach[194] any[195] satisfactory[196] agreement[197] Yes[198] Socrates[199] these[200] are[201]
+This run: lit [187, 188, 189], loose [], sup [], why ""
+Other run 1 (by token): {"7d3.3": {"lit": [187, 188, 189], "loose": [], "sup": []}}
+Other run 2 (by token): {"7d3.3": {"lit": [187, 188, 189], "loose": [], "sup": []}}
+
+### οὐ δυνάμενοι  ['7d3.5', '7d3.6']
+Why flagged: hard: δύναμαι pres part mp masc nom/voc pl
+Greek: 7d3: ἐστιν περὶ ὧν διενεχθέντες καὶ οὐ δυνάμενοι ἐπὶ ἱκανὴν
+English: enemies[181] when[182] we[183] do[184] become[185] enemies[186] because[187] we[188] differ[189] about[190] them[191] and[192] cannot[193] reach[194] any[195] satisfactory[196] agreement[197] Yes[198] Socrates[199] these[200] are[201] the[202] questions[203] about[204] which[205]
+This run: lit [193], loose [], sup [], why ""
+Other run 1 (by token): {"7d3.5": {"lit": [193], "loose": [], "sup": []}, "7d3.6": {"lit": [193], "loose": [], "sup": []}}
+Other run 2 (by token): {"7d3.5": {"lit": [193], "loose": [], "sup": []}, "7d3.6": {"lit": [193], "loose": [], "sup": []}}
+
+### ἱκανὴν  ['7d3.8']
+Why flagged: another run differs
+Greek: 7d3: ἐστιν περὶ ὧν διενεχθέντες καὶ οὐ δυνάμενοι ἐπὶ ἱκανὴν
+English: we[183] do[184] become[185] enemies[186] because[187] we[188] differ[189] about[190] them[191] and[192] cannot[193] reach[194] any[195] satisfactory[196] agreement[197] Yes[198] Socrates[199] these[200] are[201] the[202] questions[203] about[204] which[205] we[206] should[207] become[208]
+This run: lit [196], loose [], sup [], why ""
+Other run 1 (by token): {"7d3.8": {"lit": [196], "loose": [], "sup": [195]}}
+Other run 2 (by token): {"7d3.8": {"lit": [196], "loose": [], "sup": []}}
+
+### κρίσιν  ['7d4.0']
+Why flagged: aligner unsure; another run differs
+Greek: 7d4: κρίσιν αὐτῶν ἐλθεῖν ἐχθροὶ ἀλλήλοις γιγνόμεθα, ὅταν γιγνώμεθα,
+English: we[183] do[184] become[185] enemies[186] because[187] we[188] differ[189] about[190] them[191] and[192] cannot[193] reach[194] any[195] satisfactory[196] agreement[197] Yes[198] Socrates[199] these[200] are[201] the[202] questions[203] about[204] which[205] we[206] should[207] become[208] enemies[209]
+This run: lit [195], loose [197], sup [], why "κρίσιν 'decision'; Fowler writes "agreement"."
+Other run 1 (by token): {"7d4.0": {"lit": [], "loose": [197], "sup": []}}
+Other run 2 (by token): {"7d4.0": {"lit": [], "loose": [197], "sup": [195]}}
+
+### αὐτῶν  ['7d4.1']
+Why flagged: aligner unsure; another run differs
+Greek: 7d4: κρίσιν αὐτῶν ἐλθεῖν ἐχθροὶ ἀλλήλοις γιγνόμεθα, ὅταν γιγνώμεθα,
+English: other[178] people[179] become[180] enemies[181] when[182] we[183] do[184] become[185] enemies[186] because[187] we[188] differ[189] about[190] them[191] and[192] cannot[193] reach[194] any[195] satisfactory[196] agreement[197] Yes[198] Socrates[199] these[200] are[201] the[202] questions[203]
+This run: lit [190, 191], loose [], sup [], why "αὐτῶν 'of them' depends on κρίσιν, 'a decision about them'; Fowler moves "about them" to "differ"."
+Other run 1 (by token): {"7d4.1": {"lit": [], "loose": [190, 191], "sup": []}}
+Other run 2 (by token): {"7d4.1": {"lit": [], "loose": [190, 191], "sup": []}}
+
+### ἐλθεῖν  ['7d4.2']
+Why flagged: hard: ἔρχομαι aor inf act (attic epic doric)
+Greek: 7d4: κρίσιν αὐτῶν ἐλθεῖν ἐχθροὶ ἀλλήλοις γιγνόμεθα, ὅταν γιγνώμεθα,
+English: when[182] we[183] do[184] become[185] enemies[186] because[187] we[188] differ[189] about[190] them[191] and[192] cannot[193] reach[194] any[195] satisfactory[196] agreement[197] Yes[198] Socrates[199] these[200] are[201] the[202] questions[203] about[204] which[205] we[206]
+This run: lit [194], loose [], sup [], why ""
+Other run 1 (by token): {"7d4.2": {"lit": [194], "loose": [], "sup": []}}
+Other run 2 (by token): {"7d4.2": {"lit": [194], "loose": [], "sup": []}}
+
+### Ἀλλ'  ['7d6.0']
+Why flagged: aligner unsure; another run differs
+Greek: 7d6: Ἀλλ' ἔστιν αὕτη ἡ διαφορά, ὦ Σώκρατες, καὶ
+English: enemies[186] because[187] we[188] differ[189] about[190] them[191] and[192] cannot[193] reach[194] any[195] satisfactory[196] agreement[197] Yes[198] Socrates[199] these[200] are[201] the[202] questions[203] about[204] which[205] we[206] should[207] become[208] enemies[209] And[210]
+This run: lit [198], loose [], sup [], why "ἀλλά 'well' opens an answer that agrees; Fowler writes "Yes"."
+Other run 1 (by token): {"7d6.0": {"lit": [], "loose": [198], "sup": []}}
+Other run 2 (by token): {"7d6.0": {"lit": [], "loose": [198], "sup": []}}
+
+### αὕτη  ['7d6.2']
+Why flagged: another run differs
+Greek: 7d6: Ἀλλ' ἔστιν αὕτη ἡ διαφορά, ὦ Σώκρατες, καὶ
+English: we[188] differ[189] about[190] them[191] and[192] cannot[193] reach[194] any[195] satisfactory[196] agreement[197] Yes[198] Socrates[199] these[200] are[201] the[202] questions[203] about[204] which[205] we[206] should[207] become[208] enemies[209] And[210] how[211] about[212]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"7d6.2": {"lit": [], "loose": [200], "sup": []}}
+Other run 2 (by token): {"7d6.2": {"lit": [200], "loose": [], "sup": []}}
+
+### ἡ διαφορά  ['7d6.3', '7d6.4']
+Why flagged: another run differs
+Greek: 7d6: Ἀλλ' ἔστιν αὕτη ἡ διαφορά, ὦ Σώκρατες, καὶ
+English: about[190] them[191] and[192] cannot[193] reach[194] any[195] satisfactory[196] agreement[197] Yes[198] Socrates[199] these[200] are[201] the[202] questions[203] about[204] which[205] we[206] should[207] become[208] enemies[209] And[210] how[211] about[212] the[213] gods[214] Euthyphro[215] If[216] they[217] disagree[218] would[219] they[220] not[221]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"7d6.3": {"lit": [], "loose": [206, 207, 208, 209], "sup": []}, "7d6.4": {"lit": [], "loose": [206, 207, 208, 209], "sup": []}}
+Other run 2 (by token): {"7d6.3": {"lit": [], "loose": [202, 203], "sup": []}, "7d6.4": {"lit": [], "loose": [202, 203], "sup": []}}
+
+### τούτων  ['7d7.1']
+Why flagged: another run differs
+Greek: 7d7: περὶ τούτων.
+English: we[188] differ[189] about[190] them[191] and[192] cannot[193] reach[194] any[195] satisfactory[196] agreement[197] Yes[198] Socrates[199] these[200] are[201] the[202] questions[203] about[204] which[205] we[206] should[207] become[208] enemies[209] And[210] how[211] about[212] the[213] gods[214] Euthyphro[215] If[216] they[217]
+This run: lit [200], loose [205], sup [202, 203], why "τούτων 'these things'; Fowler turns 'about these' into "these are the questions about which", adding the noun "questions"."
+Other run 1 (by token): {"7d7.1": {"lit": [], "loose": [202, 203, 205], "sup": []}}
+Other run 2 (by token): {"7d7.1": {"lit": [], "loose": [205], "sup": []}}
+
+### Τί  ['7d8.0']
+Why flagged: aligner unsure; another run differs
+Greek: 7d8: Τί δὲ οἱ θεοί, ὦ Εὐθύφρων; οὐκ εἴπερ τι διαφέρονται,
+English: Socrates[199] these[200] are[201] the[202] questions[203] about[204] which[205] we[206] should[207] become[208] enemies[209] And[210] how[211] about[212] the[213] gods[214] Euthyphro[215] If[216] they[217] disagree[218] would[219] they[220] not[221] disagree[222] about[223] these[224]
+This run: lit [211, 212], loose [], sup [], why "Τί δέ with a nominative, 'and what of …?'; Fowler writes "how about"."
+Other run 1 (by token): {"7d8.0": {"lit": [211, 212], "loose": [], "sup": []}}
+Other run 2 (by token): {"7d8.0": {"lit": [], "loose": [211, 212], "sup": []}}
+
+### ἄν  ['7d9.4']
+Why flagged: hard: ἄν
+Greek: 7d9: δι' αὐτὰ ταῦτα διαφέροιντ' ἄν;
+English: should[207] become[208] enemies[209] And[210] how[211] about[212] the[213] gods[214] Euthyphro[215] If[216] they[217] disagree[218] would[219] they[220] not[221] disagree[222] about[223] these[224] questions[225] Necessarily[226] Then[227] my[228] noble[229] Euthyphro[230] according[231]
+This run: lit [219], loose [], sup [], why ""
+Other run 1 (by token): {"7d9.4": {"lit": [219], "loose": [], "sup": []}}
+Other run 2 (by token): {"7d9.4": {"lit": [219], "loose": [], "sup": []}}
+
+### ἀνάγκη  ['7d10.1']
+Why flagged: another run differs
+Greek: 7d10: Πολλὴ ἀνάγκη.
+English: gods[214] Euthyphro[215] If[216] they[217] disagree[218] would[219] they[220] not[221] disagree[222] about[223] these[224] questions[225] Necessarily[226] Then[227] my[228] noble[229] Euthyphro[230] according[231] to[232] what[233] you[234] say[235] some[236] of[237] the[238]
+This run: lit [226], loose [], sup [], why ""
+Other run 1 (by token): {"7d10.1": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"7d10.1": {"lit": [], "loose": [], "sup": []}}
+
+### γενναῖε  ['7e1.5']
+Why flagged: another run differs
+Greek: 7e1: Καὶ τῶν θεῶν ἄρα, ὦ γενναῖε Εὐθύφρων, ἄλλοι
+English: If[216] they[217] disagree[218] would[219] they[220] not[221] disagree[222] about[223] these[224] questions[225] Necessarily[226] Then[227] my[228] noble[229] Euthyphro[230] according[231] to[232] what[233] you[234] say[235] some[236] of[237] the[238] gods[239] too[240] think[241]
+This run: lit [228, 229], loose [], sup [], why ""
+Other run 1 (by token): {"7e1.5": {"lit": [229], "loose": [], "sup": []}}
+Other run 2 (by token): {"7e1.5": {"lit": [228, 229], "loose": [], "sup": []}}
+
+### ἄλλοι  ['7e1.7']
+Why flagged: another run differs
+Greek: 7e1: Καὶ τῶν θεῶν ἄρα, ὦ γενναῖε Εὐθύφρων, ἄλλοι
+English: these[224] questions[225] Necessarily[226] Then[227] my[228] noble[229] Euthyphro[230] according[231] to[232] what[233] you[234] say[235] some[236] of[237] the[238] gods[239] too[240] think[241] some[242] things[243] are[244] right[245] or[246] wrong[247] and[248]
+This run: lit [236], loose [], sup [], why ""
+Other run 1 (by token): {"7e1.7": {"lit": [], "loose": [236], "sup": []}}
+Other run 2 (by token): {"7e1.7": {"lit": [236], "loose": [], "sup": []}}
+
+### ἄλλα  ['7e2.0']
+Why flagged: another run differs
+Greek: 7e2: ἄλλα δίκαια ἡγοῦνται κατὰ τὸν σὸν λόγον, καὶ καλὰ καὶ
+English: Euthyphro[230] according[231] to[232] what[233] you[234] say[235] some[236] of[237] the[238] gods[239] too[240] think[241] some[242] things[243] are[244] right[245] or[246] wrong[247] and[248] noble[249] or[250] disgraceful[251] and[252] good[253] or[254] bad[255] and[256] others[257] disagree[258] for[259] they[260] would[261] not[262] quarrel[263] with[264] each[265] other[266] if[267] they[268] did[269] not[270]
+This run: lit [242, 243], loose [], sup [], why ""
+Other run 1 (by token): {"7e2.0": {"lit": [], "loose": [242, 243], "sup": []}}
+Other run 2 (by token): {"7e2.0": {"lit": [], "loose": [242, 243, 256, 257, 258], "sup": []}}
+
+### δίκαια  ['7e2.1']
+Why flagged: another run differs
+Greek: 7e2: ἄλλα δίκαια ἡγοῦνται κατὰ τὸν σὸν λόγον, καὶ καλὰ καὶ
+English: what[233] you[234] say[235] some[236] of[237] the[238] gods[239] too[240] think[241] some[242] things[243] are[244] right[245] or[246] wrong[247] and[248] noble[249] or[250] disgraceful[251] and[252] good[253] or[254] bad[255] and[256] others[257] disagree[258] for[259]
+This run: lit [245], loose [], sup [], why ""
+Other run 1 (by token): {"7e2.1": {"lit": [245], "loose": [], "sup": [246, 247]}}
+Other run 2 (by token): {"7e2.1": {"lit": [245], "loose": [], "sup": [246, 247]}}
+
+### ἡγοῦνται  ['7e2.2']
+Why flagged: another run differs
+Greek: 7e2: ἄλλα δίκαια ἡγοῦνται κατὰ τὸν σὸν λόγον, καὶ καλὰ καὶ
+English: noble[229] Euthyphro[230] according[231] to[232] what[233] you[234] say[235] some[236] of[237] the[238] gods[239] too[240] think[241] some[242] things[243] are[244] right[245] or[246] wrong[247] and[248] noble[249] or[250] disgraceful[251] and[252] good[253] or[254] bad[255] and[256]
+This run: lit [241], loose [], sup [244], why "ἡγοῦνται 'they think' takes δίκαια as a predicate (sc. εἶναι); Fowler adds "are"."
+Other run 1 (by token): {"7e2.2": {"lit": [241, 244], "loose": [], "sup": []}}
+Other run 2 (by token): {"7e2.2": {"lit": [241, 244], "loose": [], "sup": []}}
+
+### ἄν  ['7e3.7']
+Why flagged: hard: ἄν
+Greek: 7e3: αἰσχρὰ καὶ ἀγαθὰ καὶ κακά· οὐ γὰρ ἄν που ἐστασίαζον
+English: noble[249] or[250] disgraceful[251] and[252] good[253] or[254] bad[255] and[256] others[257] disagree[258] for[259] they[260] would[261] not[262] quarrel[263] with[264] each[265] other[266] if[267] they[268] did[269] not[270] disagree[271] about[272] these[273]
+This run: lit [261], loose [], sup [], why ""
+Other run 1 (by token): {"7e3.7": {"lit": [261], "loose": [], "sup": []}}
+Other run 2 (by token): {"7e3.7": {"lit": [261], "loose": [], "sup": []}}
+
+### τούτων  ['7e4.4']
+Why flagged: another run differs
+Greek: 7e4: ἀλλήλοις εἰ μὴ περὶ τούτων διεφέροντο· ἦ γάρ;
+English: would[261] not[262] quarrel[263] with[264] each[265] other[266] if[267] they[268] did[269] not[270] disagree[271] about[272] these[273] matters[274] Is[275] that[276] the[277] case[278] You[279] are[280] right[281] Then[282] the[283] gods[284] in[285] each[286]
+This run: lit [273, 274], loose [], sup [], why ""
+Other run 1 (by token): {"7e4.4": {"lit": [273], "loose": [], "sup": [274]}}
+Other run 2 (by token): {"7e4.4": {"lit": [273, 274], "loose": [], "sup": []}}
+
+### Ὀρθῶς  ['7e5.0']
+Why flagged: another run differs
+Greek: 7e5: Ὀρθῶς λέγεις.
+English: did[269] not[270] disagree[271] about[272] these[273] matters[274] Is[275] that[276] the[277] case[278] You[279] are[280] right[281] Then[282] the[283] gods[284] in[285] each[286] group[287] love[288] the[289] things[290] which[291] they[292] consider[293]
+This run: lit [281], loose [], sup [], why ""
+Other run 1 (by token): {"7e5.0": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"7e5.0": {"lit": [281], "loose": [], "sup": []}}
+
+### λέγεις  ['7e5.1']
+Why flagged: another run differs
+Greek: 7e5: Ὀρθῶς λέγεις.
+English: if[267] they[268] did[269] not[270] disagree[271] about[272] these[273] matters[274] Is[275] that[276] the[277] case[278] You[279] are[280] right[281] Then[282] the[283] gods[284] in[285] each[286] group[287] love[288] the[289] things[290] which[291] they[292]
+This run: lit [279, 280], loose [], sup [], why ""
+Other run 1 (by token): {"7e5.1": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"7e5.1": {"lit": [], "loose": [279, 280], "sup": []}}
+
+### ἕκαστοι  ['7e6.4']
+Why flagged: another run differs
+Greek: 7e6: Οὐκοῦν ἅπερ καλὰ ἡγοῦνται ἕκαστοι καὶ ἀγαθὰ καὶ
+English: disagree[271] about[272] these[273] matters[274] Is[275] that[276] the[277] case[278] You[279] are[280] right[281] Then[282] the[283] gods[284] in[285] each[286] group[287] love[288] the[289] things[290] which[291] they[292] consider[293] good[294] and[295] right[296] and[297] hate[298] the[299]
+This run: lit [286, 287], loose [], sup [283, 284, 285], why "ἕκαστοι, plural, 'each group'; Fowler adds "the gods in" from the context."
+Other run 1 (by token): {"7e6.4": {"lit": [285, 286, 287], "loose": [], "sup": [283, 284]}}
+Other run 2 (by token): {"7e6.4": {"lit": [], "loose": [285, 286, 287], "sup": [283, 284]}}
+
+### καὶ  ['7e6.5']
+Why flagged: another run differs
+Greek: 7e6: Οὐκοῦν ἅπερ καλὰ ἡγοῦνται ἕκαστοι καὶ ἀγαθὰ καὶ
+English: the[283] gods[284] in[285] each[286] group[287] love[288] the[289] things[290] which[291] they[292] consider[293] good[294] and[295] right[296] and[297] hate[298] the[299] opposites[300] of[301] these[302] things[303] Certainly[304] But[305] you[306] say[307]
+This run: lit [], loose [], sup [], why "This καί 'and' joins καλά to ἀγαθά; it goes unrendered with καλά."
+Other run 1 (by token): {"7e6.5": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"7e6.5": {"lit": [295], "loose": [], "sup": []}}
+
+### καὶ  ['7e6.7']
+Why flagged: another run differs
+Greek: 7e6: Οὐκοῦν ἅπερ καλὰ ἡγοῦνται ἕκαστοι καὶ ἀγαθὰ καὶ
+English: the[283] gods[284] in[285] each[286] group[287] love[288] the[289] things[290] which[291] they[292] consider[293] good[294] and[295] right[296] and[297] hate[298] the[299] opposites[300] of[301] these[302] things[303] Certainly[304] But[305] you[306] say[307]
+This run: lit [295], loose [], sup [], why ""
+Other run 1 (by token): {"7e6.7": {"lit": [295], "loose": [], "sup": []}}
+Other run 2 (by token): {"7e6.7": {"lit": [], "loose": [], "sup": []}}
+
+### ταῦτα  ['7e7.1']
+Why flagged: another run differs
+Greek: 7e7: δίκαια, ταῦτα καὶ φιλοῦσιν, τὰ δὲ ἐναντία τούτων μισοῦσιν;
+English: the[277] case[278] You[279] are[280] right[281] Then[282] the[283] gods[284] in[285] each[286] group[287] love[288] the[289] things[290] which[291] they[292] consider[293] good[294] and[295] right[296] and[297] hate[298] the[299] opposites[300] of[301] these[302]
+This run: lit [289, 290], loose [], sup [], why "ταῦτα 'these things' takes up the relative clause ἅπερ … δίκαια; Fowler writes "the things"."
+Other run 1 (by token): {"7e7.1": {"lit": [289, 290], "loose": [], "sup": []}}
+Other run 2 (by token): {"7e7.1": {"lit": [], "loose": [289, 290], "sup": []}}
+
+### φιλοῦσιν  ['7e7.3']
+Why flagged: hard: φιλέω pres part act masc/neut dat pl (attic epic doric) pres ind act 3rd pl (attic epic doric)
+Greek: 7e7: δίκαια, ταῦτα καὶ φιλοῦσιν, τὰ δὲ ἐναντία τούτων μισοῦσιν;
+English: that[276] the[277] case[278] You[279] are[280] right[281] Then[282] the[283] gods[284] in[285] each[286] group[287] love[288] the[289] things[290] which[291] they[292] consider[293] good[294] and[295] right[296] and[297] hate[298] the[299] opposites[300]
+This run: lit [288], loose [], sup [], why ""
+Other run 1 (by token): {"7e7.3": {"lit": [288], "loose": [], "sup": []}}
+Other run 2 (by token): {"7e7.3": {"lit": [288], "loose": [], "sup": []}}
+
+### μισοῦσιν  ['7e7.8']
+Why flagged: hard: μισέω pres part act masc/neut dat pl (attic epic doric) pres ind act 3rd pl (attic epic doric)
+Greek: 7e7: δίκαια, ταῦτα καὶ φιλοῦσιν, τὰ δὲ ἐναντία τούτων μισοῦσιν;
+English: each[286] group[287] love[288] the[289] things[290] which[291] they[292] consider[293] good[294] and[295] right[296] and[297] hate[298] the[299] opposites[300] of[301] these[302] things[303] Certainly[304] But[305] you[306] say[307] that[308] the[309] same[310]
+This run: lit [298], loose [], sup [], why ""
+Other run 1 (by token): {"7e7.8": {"lit": [298], "loose": [], "sup": []}}
+Other run 2 (by token): {"7e7.8": {"lit": [298], "loose": [], "sup": []}}
+
+### ἃ  ['8a1.4']
+Why flagged: another run differs
+Greek: 8a1: οἱ δὲ ἄδικα, περὶ ἃ καὶ ἀμφισβητοῦντες στασιάζουσί τε καὶ
+English: things[311] are[312] considered[313] right[314] by[315] some[316] of[317] them[318] and[319] wrong[320] by[321] others[322] and[323] it[324] is[325] because[326] they[327] disagree[328] about[329] these[330] things[331] that[332] they[333] quarrel[334] and[335] wage[336] war[337] with[338] each[339] other[340] Is[341] not[342] this[343]
+This run: lit [323, 330, 331], loose [], sup [], why "ἅ 'which' joins the clause to what goes before; such a relative has the force of a demonstrative with a connective (Smyth 2490), Fowler's "and … these things"."
+Other run 1 (by token): {"8a1.4": {"lit": [], "loose": [330, 331], "sup": []}}
+Other run 2 (by token): {"8a1.4": {"lit": [], "loose": [330, 331], "sup": []}}
+
+### καὶ  ['8a1.5']
+Why flagged: aligner unsure; another run differs
+Greek: 8a1: οἱ δὲ ἄδικα, περὶ ἃ καὶ ἀμφισβητοῦντες στασιάζουσί τε καὶ
+English: things[311] are[312] considered[313] right[314] by[315] some[316] of[317] them[318] and[319] wrong[320] by[321] others[322] and[323] it[324] is[325] because[326] they[327] disagree[328] about[329] these[330] things[331] that[332] they[333] quarrel[334] and[335] wage[336] war[337] with[338] each[339] other[340] Is[341] not[342] this[343] what[344]
+This run: lit [], loose [324, 325, 332], sup [], why "καί 'also' stresses ἀμφισβητοῦντες; Fowler gives the stress by "it is … that"."
+Other run 1 (by token): {"8a1.5": {"lit": [], "loose": [323], "sup": []}}
+Other run 2 (by token): {"8a1.5": {"lit": [], "loose": [323], "sup": []}}
+
+### ἀμφισβητοῦντες  ['8a1.6']
+Why flagged: another run differs; hard: ἀμφισβητέω pres part act masc nom/voc pl (attic epic doric)
+Greek: 8a1: οἱ δὲ ἄδικα, περὶ ἃ καὶ ἀμφισβητοῦντες στασιάζουσί τε καὶ
+English: are[312] considered[313] right[314] by[315] some[316] of[317] them[318] and[319] wrong[320] by[321] others[322] and[323] it[324] is[325] because[326] they[327] disagree[328] about[329] these[330] things[331] that[332] they[333] quarrel[334] and[335] wage[336] war[337] with[338] each[339] other[340] Is[341] not[342] this[343] what[344]
+This run: lit [326, 327, 328], loose [], sup [], why ""
+Other run 1 (by token): {"8a1.6": {"lit": [326, 327, 328], "loose": [324, 325, 332], "sup": []}}
+Other run 2 (by token): {"8a1.6": {"lit": [], "loose": [324, 325, 326, 327, 328], "sup": []}}
+
+### στασιάζουσί  ['8a1.7']
+Why flagged: another run differs; hard: στασιάζω pres part act masc/neut dat pl (attic epic doric ionic) pres ind act 3rd pl (attic epic doric ionic)
+Greek: 8a1: οἱ δὲ ἄδικα, περὶ ἃ καὶ ἀμφισβητοῦντες στασιάζουσί τε καὶ
+English: wrong[320] by[321] others[322] and[323] it[324] is[325] because[326] they[327] disagree[328] about[329] these[330] things[331] that[332] they[333] quarrel[334] and[335] wage[336] war[337] with[338] each[339] other[340] Is[341] not[342] this[343] what[344] you[345] said[346]
+This run: lit [333, 334], loose [], sup [], why ""
+Other run 1 (by token): {"8a1.7": {"lit": [333, 334], "loose": [], "sup": []}}
+Other run 2 (by token): {"8a1.7": {"lit": [], "loose": [332, 333, 334], "sup": []}}
+
+### πολεμοῦσιν  ['8a2.0']
+Why flagged: hard: πολεμέω pres part act masc/neut dat pl (attic epic doric) pres ind act 3rd pl (attic epic doric)
+Greek: 8a2: πολεμοῦσιν ἀλλήλοις· ἆρα οὐχ οὕτω;
+English: it[324] is[325] because[326] they[327] disagree[328] about[329] these[330] things[331] that[332] they[333] quarrel[334] and[335] wage[336] war[337] with[338] each[339] other[340] Is[341] not[342] this[343] what[344] you[345] said[346] It[347] is[348] Then[349]
+This run: lit [336, 337], loose [], sup [], why ""
+Other run 1 (by token): {"8a2.0": {"lit": [336, 337], "loose": [], "sup": []}}
+Other run 2 (by token): {"8a2.0": {"lit": [336, 337], "loose": [], "sup": []}}
+
+### οὕτω  ['8a2.4']
+Why flagged: another run differs
+Greek: 8a2: πολεμοῦσιν ἀλλήλοις· ἆρα οὐχ οὕτω;
+English: about[329] these[330] things[331] that[332] they[333] quarrel[334] and[335] wage[336] war[337] with[338] each[339] other[340] Is[341] not[342] this[343] what[344] you[345] said[346] It[347] is[348] Then[349] as[350] it[351] seems[352] the[353] same[354] things[355] are[356] hated[357] and[358]
+This run: lit [], loose [343], sup [341, 344, 345, 346], why "οὕτω 'so'; the Greek is only 'is it not so?' (sc. ἐστί), and Fowler fills it out as "Is not this what you said?"."
+Other run 1 (by token): {"8a2.4": {"lit": [], "loose": [341, 343], "sup": [344, 345, 346]}}
+Other run 2 (by token): {"8a2.4": {"lit": [], "loose": [343, 344, 345, 346], "sup": [341]}}
+
+### ἂν  ['8a5.8']
+Why flagged: hard: ἄν
+Greek: 8a5: καὶ φιλεῖται, καὶ θεομισῆ τε καὶ θεοφιλῆ ταὔτ' ἂν εἴη.
+English: things[355] are[356] hated[357] and[358] loved[359] by[360] the[361] gods[362] and[363] the[364] same[365] things[366] would[367] be[368] dear[369] and[370] hateful[371] to[372] the[373] gods[374] So[375] it[376] seems[377] And[378] then[379]
+This run: lit [367], loose [], sup [], why ""
+Other run 1 (by token): {"8a5.8": {"lit": [367], "loose": [], "sup": []}}
+Other run 2 (by token): {"8a5.8": {"lit": [367], "loose": [], "sup": []}}
+
+### Ἔοικεν  ['8a6.0']
+Why flagged: another run differs
+Greek: 8a6: Ἔοικεν.
+English: and[363] the[364] same[365] things[366] would[367] be[368] dear[369] and[370] hateful[371] to[372] the[373] gods[374] So[375] it[376] seems[377] And[378] then[379] the[380] same[381] things[382] would[383] be[384] both[385] holy[386] and[387] unholy[388] Euthyphro[389]
+This run: lit [375, 376, 377], loose [], sup [], why ""
+Other run 1 (by token): {"8a6.0": {"lit": [375, 376, 377], "loose": [], "sup": []}}
+Other run 2 (by token): {"8a6.0": {"lit": [376, 377], "loose": [], "sup": [375]}}
+
+### Καὶ  ['8a7.0']
+Why flagged: another run differs
+Greek: 8a7: Καὶ ὅσια ἄρα καὶ ἀνόσια τὰ αὐτὰ ἂν εἴη, ὦ Εὐθύφρων,
+English: things[366] would[367] be[368] dear[369] and[370] hateful[371] to[372] the[373] gods[374] So[375] it[376] seems[377] And[378] then[379] the[380] same[381] things[382] would[383] be[384] both[385] holy[386] and[387] unholy[388] Euthyphro[389] according[390] to[391] this[392] statement[393] I[394] suppose[395] so[396] Then[397]
+This run: lit [378], loose [], sup [], why ""
+Other run 1 (by token): {"8a7.0": {"lit": [385], "loose": [], "sup": []}}
+Other run 2 (by token): {"8a7.0": {"lit": [378], "loose": [], "sup": []}}
+
+### ἄρα  ['8a7.2']
+Why flagged: another run differs
+Greek: 8a7: Καὶ ὅσια ἄρα καὶ ἀνόσια τὰ αὐτὰ ἂν εἴη, ὦ Εὐθύφρων,
+English: things[366] would[367] be[368] dear[369] and[370] hateful[371] to[372] the[373] gods[374] So[375] it[376] seems[377] And[378] then[379] the[380] same[381] things[382] would[383] be[384] both[385] holy[386] and[387] unholy[388] Euthyphro[389] according[390] to[391]
+This run: lit [379], loose [], sup [], why ""
+Other run 1 (by token): {"8a7.2": {"lit": [379], "loose": [], "sup": [378]}}
+Other run 2 (by token): {"8a7.2": {"lit": [379], "loose": [], "sup": []}}
+
+### ἂν  ['8a7.7']
+Why flagged: hard: ἄν
+Greek: 8a7: Καὶ ὅσια ἄρα καὶ ἀνόσια τὰ αὐτὰ ἂν εἴη, ὦ Εὐθύφρων,
+English: hateful[371] to[372] the[373] gods[374] So[375] it[376] seems[377] And[378] then[379] the[380] same[381] things[382] would[383] be[384] both[385] holy[386] and[387] unholy[388] Euthyphro[389] according[390] to[391] this[392] statement[393] I[394] suppose[395]
+This run: lit [383], loose [], sup [], why ""
+Other run 1 (by token): {"8a7.7": {"lit": [383], "loose": [], "sup": []}}
+Other run 2 (by token): {"8a7.7": {"lit": [383], "loose": [], "sup": []}}
+
+### τῷ λόγῳ  ['8a8.1', '8a8.2']
+Why flagged: another run differs
+Greek: 8a8: τούτῳ τῷ λόγῳ.
+English: And[378] then[379] the[380] same[381] things[382] would[383] be[384] both[385] holy[386] and[387] unholy[388] Euthyphro[389] according[390] to[391] this[392] statement[393] I[394] suppose[395] so[396] Then[397] you[398] did[399] not[400] answer[401] my[402] question[403] my[404] friend[405]
+This run: lit [390, 391, 393], loose [], sup [], why "τῷ λόγῳ is a dative of manner, 'by this account'; "according to" spells out the case."
+Other run 1 (by token): {"8a8.1": {"lit": [393], "loose": [390, 391], "sup": []}, "8a8.2": {"lit": [393], "loose": [390, 391], "sup": []}}
+Other run 2 (by token): {"8a8.1": {"lit": [393], "loose": [], "sup": []}, "8a8.2": {"lit": [393], "loose": [], "sup": []}}
+
+### ὃ  ['8a10.2']
+Why flagged: another run differs
+Greek: 8a10: Οὐκ ἄρα ὃ ἠρόμην ἀπεκρίνω, ὦ θαυμάσιε. οὐ γὰρ
+English: according[390] to[391] this[392] statement[393] I[394] suppose[395] so[396] Then[397] you[398] did[399] not[400] answer[401] my[402] question[403] my[404] friend[405] For[406] I[407] did[408] not[409] ask[410] you[411] what[412] is[413] at[414] once[415]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"8a10.2": {"lit": [], "loose": [402, 403], "sup": []}}
+Other run 2 (by token): {"8a10.2": {"lit": [], "loose": [403], "sup": []}}
+
+### ἠρόμην  ['8a10.3']
+Why flagged: another run differs
+Greek: 8a10: Οὐκ ἄρα ὃ ἠρόμην ἀπεκρίνω, ὦ θαυμάσιε. οὐ γὰρ
+English: according[390] to[391] this[392] statement[393] I[394] suppose[395] so[396] Then[397] you[398] did[399] not[400] answer[401] my[402] question[403] my[404] friend[405] For[406] I[407] did[408] not[409] ask[410] you[411] what[412] is[413] at[414] once[415]
+This run: lit [], loose [402, 403], sup [], why "ἠρόμην 'I asked' is a verb; Fowler makes it the noun "my question"."
+Other run 1 (by token): {"8a10.3": {"lit": [], "loose": [402, 403], "sup": []}}
+Other run 2 (by token): {"8a10.3": {"lit": [], "loose": [402], "sup": []}}
+
+### θαυμάσιε  ['8a10.6']
+Why flagged: another run differs
+Greek: 8a10: Οὐκ ἄρα ὃ ἠρόμην ἀπεκρίνω, ὦ θαυμάσιε. οὐ γὰρ
+English: this[392] statement[393] I[394] suppose[395] so[396] Then[397] you[398] did[399] not[400] answer[401] my[402] question[403] my[404] friend[405] For[406] I[407] did[408] not[409] ask[410] you[411] what[412] is[413] at[414] once[415] holy[416] and[417]
+This run: lit [], loose [404, 405], sup [], why "θαυμάσιε 'wonderful man', said with slight irony; Fowler writes "my friend"."
+Other run 1 (by token): {"8a10.6": {"lit": [], "loose": [405], "sup": []}}
+Other run 2 (by token): {"8a10.6": {"lit": [], "loose": [404, 405], "sup": []}}
+
+### τοῦτό ὃ  ['8a11.0', '8a11.3']
+Why flagged: another run differs
+Greek: 8a11: τοῦτό γε ἠρώτων, ὃ τυγχάνει ταὐτὸν ὂν ὅσιόν τε καὶ ἀνόσιον·
+English: not[400] answer[401] my[402] question[403] my[404] friend[405] For[406] I[407] did[408] not[409] ask[410] you[411] what[412] is[413] at[414] once[415] holy[416] and[417] unholy[418] but[419] judging[420] from[421] your[422] reply[423] what[424]
+This run: lit [412], loose [], sup [], why "τοῦτο … ὅ 'that which'; Fowler's "what" stands for both words."
+Other run 1 (by token): {"8a11.0": {"lit": [], "loose": [], "sup": []}, "8a11.3": {"lit": [412], "loose": [], "sup": []}}
+Other run 2 (by token): {"8a11.0": {"lit": [], "loose": [], "sup": []}, "8a11.3": {"lit": [412], "loose": [], "sup": []}}
+
+### ὂν  ['8a11.6']
+Why flagged: hard: εἰμί pres part act masc voc sg pres part act neut nom/voc/acc sg
+Greek: 8a11: τοῦτό γε ἠρώτων, ὃ τυγχάνει ταὐτὸν ὂν ὅσιόν τε καὶ ἀνόσιον·
+English: answer[401] my[402] question[403] my[404] friend[405] For[406] I[407] did[408] not[409] ask[410] you[411] what[412] is[413] at[414] once[415] holy[416] and[417] unholy[418] but[419] judging[420] from[421] your[422] reply[423] what[424] is[425]
+This run: lit [413], loose [], sup [], why ""
+Other run 1 (by token): {"8a11.6": {"lit": [413], "loose": [], "sup": []}}
+Other run 2 (by token): {"8a11.6": {"lit": [413], "loose": [], "sup": []}}
+
+### ἂν  ['8a12.2']
+Why flagged: hard: ἄν
+Greek: 8a12: ὃ δ' ἂν θεοφιλὲς ᾖ καὶ θεομισές ἐστιν, ὡς ἔοικεν.
+English: Yes[0] we[1] have[2] said[3] that[4] But[5] what[6] things[7] is[8] the[9] disagreement[10] about[11] which[12] causes[13]
+This run: lit [], loose [], sup [], why "ἄν with the subjunctive ᾖ makes the relative general, 'whatever is'; it has no English word."
+Other run 1 (by token): {"8a12.2": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"8a12.2": {"lit": [], "loose": [], "sup": []}}
+
+### ὡς  ['8a12.8']
+Why flagged: another run differs
+Greek: 8a12: ὃ δ' ἂν θεοφιλὲς ᾖ καὶ θεομισές ἐστιν, ὡς ἔοικεν.
+English: did[408] not[409] ask[410] you[411] what[412] is[413] at[414] once[415] holy[416] and[417] unholy[418] but[419] judging[420] from[421] your[422] reply[423] what[424] is[425] dear[426] to[427] the[428] gods[429] is[430] also[431] hateful[432] to[433] the[434] gods[435]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"8a12.8": {"lit": [], "loose": [420, 421, 422, 423], "sup": []}}
+Other run 2 (by token): {"8a12.8": {"lit": [], "loose": [], "sup": []}}
+
+### ἔοικεν  ['8a12.9']
+Why flagged: another run differs
+Greek: 8a12: ὃ δ' ἂν θεοφιλὲς ᾖ καὶ θεομισές ἐστιν, ὡς ἔοικεν.
+English: did[408] not[409] ask[410] you[411] what[412] is[413] at[414] once[415] holy[416] and[417] unholy[418] but[419] judging[420] from[421] your[422] reply[423] what[424] is[425] dear[426] to[427] the[428] gods[429] is[430] also[431] hateful[432] to[433] the[434] gods[435]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"8a12.9": {"lit": [], "loose": [420, 421, 422, 423], "sup": []}}
+Other run 2 (by token): {"8a12.9": {"lit": [], "loose": [420, 421, 422, 423], "sup": []}}
+
+### κολάζων  ['8b1.9']
+Why flagged: hard: κολάζω pres part act masc nom sg
+Greek: 8b1: ὥστε, ὦ Εὐθύφρων, ὃ σὺ νῦν ποιεῖς τὸν πατέρα κολάζων,
+English: to[433] the[434] gods[435] And[436] so[437] Euthyphro[438] it[439] would[440] not[441] be[442] surprising[443] if[444] in[445] punishing[446] your[447] father[448] as[449] you[450] are[451] doing[452] you[453] were[454] performing[455] an[456] act[457] that[458]
+This run: lit [445, 446], loose [], sup [], why ""
+Other run 1 (by token): {"8b1.9": {"lit": [445, 446], "loose": [], "sup": []}}
+Other run 2 (by token): {"8b1.9": {"lit": [445, 446], "loose": [], "sup": []}}
+
+### οὐδὲν  ['8b2.0']
+Why flagged: another run differs
+Greek: 8b2: οὐδὲν θαυμαστὸν εἰ τοῦτο δρῶν τῷ μὲν Διὶ προσφιλὲς
+English: gods[429] is[430] also[431] hateful[432] to[433] the[434] gods[435] And[436] so[437] Euthyphro[438] it[439] would[440] not[441] be[442] surprising[443] if[444] in[445] punishing[446] your[447] father[448] as[449] you[450] are[451] doing[452] you[453]
+This run: lit [441], loose [], sup [], why ""
+Other run 1 (by token): {"8b2.0": {"lit": [], "loose": [441], "sup": []}}
+Other run 2 (by token): {"8b2.0": {"lit": [], "loose": [441], "sup": []}}
+
+### τοῦτο δρῶν  ['8b2.3', '8b2.4']
+Why flagged: another run differs; hard: δράω pres part act masc voc sg (attic epic doric aeolic) pres part act neut nom/voc/acc sg (attic epic doric aeolic) pres part act masc nom sg (attic epic doric ionic aeolic) imperf ind act 3rd pl (attic epic doric aeolic) imperf ind act 1st sg (attic epic doric aeolic)
+Greek: 8b2: οὐδὲν θαυμαστὸν εἰ τοῦτο δρῶν τῷ μὲν Διὶ προσφιλὲς
+English: be[442] surprising[443] if[444] in[445] punishing[446] your[447] father[448] as[449] you[450] are[451] doing[452] you[453] were[454] performing[455] an[456] act[457] that[458] is[459] pleasing[460] to[461] Zeus[462] but[463] hateful[464] to[465] Cronus[466] and[467] Uranus[468] and[469]
+This run: lit [], loose [], sup [], why "τοῦτο δρῶν 'in doing this' takes up ὃ σὺ νῦν ποιεῖς again; Fowler says it only once."
+Other run 1 (by token): {"8b2.3": {"lit": [], "loose": [456, 457], "sup": []}, "8b2.4": {"lit": [], "loose": [454, 455], "sup": []}}
+Other run 2 (by token): {"8b2.3": {"lit": [], "loose": [456, 457], "sup": []}, "8b2.4": {"lit": [455], "loose": [], "sup": []}}
+
+### προσφιλὲς  ['8b2.8']
+Why flagged: another run differs
+Greek: 8b2: οὐδὲν θαυμαστὸν εἰ τοῦτο δρῶν τῷ μὲν Διὶ προσφιλὲς
+English: if[444] in[445] punishing[446] your[447] father[448] as[449] you[450] are[451] doing[452] you[453] were[454] performing[455] an[456] act[457] that[458] is[459] pleasing[460] to[461] Zeus[462] but[463] hateful[464] to[465] Cronus[466] and[467] Uranus[468] and[469] pleasing[470] to[471] Hephaestus[472]
+This run: lit [458, 459, 460], loose [], sup [456, 457], why "προσφιλές 'a thing dear', a neuter adjective used as a noun; Fowler adds the noun "an act"."
+Other run 1 (by token): {"8b2.8": {"lit": [460], "loose": [], "sup": []}}
+Other run 2 (by token): {"8b2.8": {"lit": [460], "loose": [], "sup": []}}
+
+### ποιεῖς  ['8b3.0']
+Why flagged: another run differs
+Greek: 8b3: ποιεῖς, τῷ δὲ Κρόνῳ καὶ τῷ Οὐρανῷ ἐχθρόν, καὶ τῷ μὲν
+English: not[441] be[442] surprising[443] if[444] in[445] punishing[446] your[447] father[448] as[449] you[450] are[451] doing[452] you[453] were[454] performing[455] an[456] act[457] that[458] is[459] pleasing[460] to[461] Zeus[462] but[463] hateful[464] to[465] Cronus[466] and[467] Uranus[468] and[469] pleasing[470] to[471]
+This run: lit [453, 454, 455], loose [], sup [], why ""
+Other run 1 (by token): {"8b3.0": {"lit": [], "loose": [453, 458, 459], "sup": []}}
+Other run 2 (by token): {"8b3.0": {"lit": [], "loose": [453, 454, 458, 459], "sup": []}}
+
+### καὶ  ['8b4.6']
+Why flagged: another run differs
+Greek: 8b4: Ἡφαίστῳ φίλον, τῇ δὲ Ἥρᾳ ἐχθρόν, καὶ εἴ τις ἄλλος τῶν
+English: to[465] Cronus[466] and[467] Uranus[468] and[469] pleasing[470] to[471] Hephaestus[472] but[473] hateful[474] to[475] Hera[476] and[477] so[478] forth[479] in[480] respect[481] to[482] the[483] other[484] gods[485] if[486] any[487] disagree[488] with[489]
+This run: lit [477], loose [], sup [], why ""
+Other run 1 (by token): {"8b4.6": {"lit": [477], "loose": [], "sup": []}}
+Other run 2 (by token): {"8b4.6": {"lit": [], "loose": [], "sup": []}}
+
+### ἕτερος  ['8b5.1']
+Why flagged: another run differs
+Greek: 8b5: θεῶν ἕτερος ἑτέρῳ διαφέρεται περὶ αὐτοῦ, καὶ ἐκείνοις κατὰ
+English: so[478] forth[479] in[480] respect[481] to[482] the[483] other[484] gods[485] if[486] any[487] disagree[488] with[489] any[490] other[491] about[492] it[493]
+This run: lit [], loose [], sup [], why "ἕτερος 'one' is in apposition to τις; Fowler's "any" at τις covers it."
+Other run 1 (by token): {"8b5.1": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"8b5.1": {"lit": [], "loose": [490], "sup": []}}
+
+### ἑτέρῳ  ['8b5.2']
+Why flagged: another run differs
+Greek: 8b5: θεῶν ἕτερος ἑτέρῳ διαφέρεται περὶ αὐτοῦ, καὶ ἐκείνοις κατὰ
+English: and[477] so[478] forth[479] in[480] respect[481] to[482] the[483] other[484] gods[485] if[486] any[487] disagree[488] with[489] any[490] other[491] about[492] it[493]
+This run: lit [489, 490, 491], loose [], sup [], why ""
+Other run 1 (by token): {"8b5.2": {"lit": [489, 490, 491], "loose": [], "sup": []}}
+Other run 2 (by token): {"8b5.2": {"lit": [489, 491], "loose": [], "sup": []}}
+
+### καὶ  ['8b5.6']
+Why flagged: another run differs
+Greek: 8b5: θεῶν ἕτερος ἑτέρῳ διαφέρεται περὶ αὐτοῦ, καὶ ἐκείνοις κατὰ
+English: to[465] Cronus[466] and[467] Uranus[468] and[469] pleasing[470] to[471] Hephaestus[472] but[473] hateful[474] to[475] Hera[476] and[477] so[478] forth[479] in[480] respect[481] to[482] the[483] other[484] gods[485] if[486] any[487] disagree[488] with[489]
+This run: lit [], loose [], sup [], why "καί 'also' goes with ἐκείνοις, 'for them too'; Fowler leaves it unsaid."
+Other run 1 (by token): {"8b5.6": {"lit": [], "loose": [], "sup": []}}
+Other run 2 (by token): {"8b5.6": {"lit": [477], "loose": [], "sup": []}}
+
+### ἐκείνοις  ['8b5.7']
+Why flagged: another run differs
+Greek: 8b5: θεῶν ἕτερος ἑτέρῳ διαφέρεται περὶ αὐτοῦ, καὶ ἐκείνοις κατὰ
+English: Uranus[468] and[469] pleasing[470] to[471] Hephaestus[472] but[473] hateful[474] to[475] Hera[476] and[477] so[478] forth[479] in[480] respect[481] to[482] the[483] other[484] gods[485] if[486] any[487] disagree[488] with[489] any[490] other[491] about[492] it[493]
+This run: lit [], loose [480, 481, 482], sup [], why "ἐκείνοις 'for those', a dative; Fowler writes "in respect to" and names them from the εἰ clause."
+Other run 1 (by token): {"8b5.7": {"lit": [], "loose": [480, 481, 482], "sup": []}}
+Other run 2 (by token): {"8b5.7": {"lit": [], "loose": [482], "sup": []}}
+
+### κατὰ  ['8b5.8']
+Why flagged: another run differs
+Greek: 8b5: θεῶν ἕτερος ἑτέρῳ διαφέρεται περὶ αὐτοῦ, καὶ ἐκείνοις κατὰ
+English: Cronus[466] and[467] Uranus[468] and[469] pleasing[470] to[471] Hephaestus[472] but[473] hateful[474] to[475] Hera[476] and[477] so[478] forth[479] in[480] respect[481] to[482] the[483] other[484] gods[485] if[486] any[487] disagree[488] with[489] any[490] other[491] about[492] it[493]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"8b5.8": {"lit": [], "loose": [478, 479], "sup": []}}
+Other run 2 (by token): {"8b5.8": {"lit": [480, 481], "loose": [], "sup": []}}
+
+### τὰ αὐτά  ['8b6.0', '8b6.1']
+Why flagged: another run differs
+Greek: 8b6: τὰ αὐτά.
+English: Cronus[466] and[467] Uranus[468] and[469] pleasing[470] to[471] Hephaestus[472] but[473] hateful[474] to[475] Hera[476] and[477] so[478] forth[479] in[480] respect[481] to[482] the[483] other[484] gods[485] if[486] any[487] disagree[488] with[489] any[490] other[491]
+This run: lit [], loose [], sup [], why ""
+Other run 1 (by token): {"8b6.0": {"lit": [], "loose": [478, 479], "sup": []}, "8b6.1": {"lit": [], "loose": [478, 479], "sup": []}}
+Other run 2 (by token): {"8b6.0": {"lit": [], "loose": [478, 479], "sup": []}, "8b6.1": {"lit": [], "loose": [478, 479], "sup": []}}

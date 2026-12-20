@@ -1,4989 +1,4989 @@
 {
-"units": [
-{
-"g": [
-"2a1.0"
-],
-"lit": [
-0
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a1.1"
-],
-"lit": [
-1,
-2
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a1.2"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a1.3"
-],
-"lit": [
-5
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a1.4"
-],
-"lit": [
-3,
-4
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a1.5"
-],
-"lit": [
-6
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a1.6"
-],
-"lit": [
-7
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a1.7"
-],
-"lit": [
-10
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a1.8"
-],
-"lit": [
-13
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a2.0"
-],
-"lit": [
-14,
-15
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a2.1"
-],
-"lit": [
-8,
-9,
-16
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a2.2"
-],
-"lit": [
-12
-],
-"loose": [
-11
-],
-"sup": [],
-"why": "διατριβάς ‘ways of passing time, haunts’; \"accustomed\" spells out the habitual sense and is the translator’s addition.",
-"check": false
-},
-{
-"g": [
-"2a2.3"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ἐνθάδε ‘here’ has no English; \"now haunting the portico\" leaves it unsaid.",
-"check": false
-},
-{
-"g": [
-"2a2.4"
-],
-"lit": [
-18
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a2.5"
-],
-"lit": [
-17,
-19
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a2.6"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "περί ‘about’ has no English of its own; \"haunting\" carries the sense of spending time at the portico.",
-"check": false
-},
-{
-"g": [
-"2a2.7",
-"2a3.2"
-],
-"lit": [
-20,
-21
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a3.0",
-"2a3.1"
-],
-"lit": [
-23,
-24,
-25
-],
-"loose": [
-22,
-26
-],
-"sup": [],
-"why": "τοῦ βασιλέως ‘of the king’ is recast as a relative clause, \"where the king archon sits\".",
-"check": true
-},
-{
-"g": [
-"2a3.3"
-],
-"lit": [],
-"loose": [
-29
-],
-"sup": [],
-"why": "οὐ ‘not’ with γάρ που ‘surely not’ becomes \"cannot\".",
-"check": true
-},
-{
-"g": [
-"2a3.4"
-],
-"lit": [
-27
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a3.5"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "που ‘I suppose, surely’ is part of the phrase translated \"it … be that\".",
-"check": false
-},
-{
-"g": [
-"2a3.6"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "καί ‘also’ has no English; \"you … have\" carries no \"too\".",
-"check": false
-},
-{
-"g": [
-"2a3.7"
-],
-"lit": [
-32
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a3.8"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "γε ‘at least’ stresses σοί; the English leaves it unsaid.",
-"check": false
-},
-{
-"g": [
-"2a3.9"
-],
-"lit": [
-35
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a3.10"
-],
-"lit": [
-34
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a3.11"
-],
-"lit": [
-33
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a4.0"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "τυγχάνει ‘happens to’ has no English; \"have\" renders οὖσα with the dative σοί (Smyth 2096).",
-"check": false
-},
-{
-"g": [
-"2a4.1"
-],
-"lit": [
-36
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a4.2",
-"2a4.3"
-],
-"lit": [
-37,
-38
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a4.4"
-],
-"lit": [
-39
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a4.5"
-],
-"lit": [
-40
-],
-"loose": [],
-"sup": [
-41
-],
-"why": "ἐμοί ‘to me’ gives \"I\"; the translator adds \"have\" from the earlier clause, where the Greek leaves the verb understood.",
-"check": false
-},
-{
-"g": [
-"2a5.0"
-],
-"lit": [
-46
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a5.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "δή ‘indeed’ has no English.",
-"check": false
-},
-{
-"g": [
-"2a5.2"
-],
-"lit": [
-43
-],
-"loose": [],
-"sup": [
-42
-],
-"why": "Ἀθηναῖοί ‘Athenians’; \"Our\" has no Greek word behind it and is added by the translator.",
-"check": false
-},
-{
-"g": [
-"2a5.3"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "γε ‘at least’ stresses Ἀθηναῖοί; the English leaves it unsaid.",
-"check": false
-},
-{
-"g": [
-"2a5.4"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a5.5"
-],
-"lit": [
-44
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a5.6"
-],
-"lit": [
-49,
-50
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a5.7"
-],
-"lit": [
-48
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a6.0"
-],
-"lit": [
-45,
-47
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a6.1"
-],
-"lit": [
-51
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2a6.2"
-],
-"lit": [
-52,
-53
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b1.0"
-],
-"lit": [
-54
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b1.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "φῄς ‘you say’ has no English; \"What?\" renders τί alone.",
-"check": false
-},
-{
-"g": [
-"2b1.2"
-],
-"lit": [
-60,
-61
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b1.3"
-],
-"lit": [
-62,
-63
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b1.4"
-],
-"lit": [
-55
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b1.5"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὡς ‘as’ is not rendered; \"it seems\" renders ἔοικε alone.",
-"check": false
-},
-{
-"g": [
-"2b1.6"
-],
-"lit": [
-57,
-58
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b1.7"
-],
-"lit": [
-56,
-59
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b1.8"
-],
-"lit": [
-66
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b2.0"
-],
-"lit": [
-64
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b2.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ἐκεῖνο ‘that’ is the object of καταγνώσομαι; the English recasts it as \"accuse you of\".",
-"check": false
-},
-{
-"g": [
-"2b2.2"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "γε ‘at least’ stresses ἐκεῖνο; the English leaves it unsaid.",
-"check": false
-},
-{
-"g": [
-"2b2.3"
-],
-"lit": [
-65
-],
-"loose": [
-67
-],
-"sup": [],
-"why": "καταγνώσομαι ‘I shall condemn, charge’; \"accuse\" is the translator’s paraphrase, and the future is not spelled out.",
-"check": true
-},
-{
-"g": [
-"2b2.4"
-],
-"lit": [],
-"loose": [
-69,
-70
-],
-"sup": [],
-"why": "ὡς ‘that’ introduces the charge; \"of having\" recasts it.",
-"check": true
-},
-{
-"g": [
-"2b2.5"
-],
-"lit": [
-68
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b2.6"
-],
-"lit": [
-74,
-75
-],
-"loose": [],
-"sup": [
-71,
-72,
-73
-],
-"why": "ἕτερον ‘another’; the Greek leaves the verb understood (sc. γέγραψαι ‘you have brought an indictment against’), and the translator supplies \"brought one against\".",
-"check": false
-},
-{
-"g": [
-"2b3.0"
-],
-"lit": [
-77
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b3.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "γάρ is part of the answer οὐ γὰρ οὖν ‘no indeed’; it has no English of its own.",
-"check": false
-},
-{
-"g": [
-"2b3.2"
-],
-"lit": [
-76
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b4.0"
-],
-"lit": [
-78
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b4.1"
-],
-"lit": [
-81,
-82
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b4.2"
-],
-"lit": [
-79,
-80
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b5.0"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b5.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b6.0"
-],
-"lit": [
-85
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b6.1"
-],
-"lit": [
-87
-],
-"loose": [],
-"sup": [
-86
-],
-"why": "οὗτος ‘this man’ has a predicate noun in the question and no verb; the translator adds \"is\" (sc. ἐστί).",
-"check": false
-},
-{
-"g": [
-"2b7.0"
-],
-"lit": [
-89
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b7.1"
-],
-"lit": [
-95
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b7.2"
-],
-"lit": [
-93
-],
-"loose": [
-94
-],
-"sup": [],
-"why": "πάνυ ‘very much, altogether’; \"very well\" adds \"well\" to the sense.",
-"check": false
-},
-{
-"g": [
-"2b7.3"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "τι ‘at all’ stresses πάνυ; the English does not render it.",
-"check": false
-},
-{
-"g": [
-"2b7.4"
-],
-"lit": [
-88,
-90
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b7.5"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b7.6"
-],
-"lit": [
-96
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b7.7",
-"2b8.0"
-],
-"lit": [
-91,
-92
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b8.1"
-],
-"lit": [
-103,
-106
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b8.2"
-],
-"lit": [
-97
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b8.3"
-],
-"lit": [
-102
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b8.4"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "μοι ‘to me’ has no English; the translator writes \"he seems\" without it.",
-"check": false
-},
-{
-"g": [
-"2b8.5"
-],
-"lit": [
-98,
-99,
-100,
-101
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b8.6"
-],
-"lit": [
-104
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b8.7"
-],
-"lit": [
-105
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b8.8"
-],
-"lit": [],
-"loose": [
-108,
-110
-],
-"sup": [],
-"why": "ὀνομάζουσι ‘they name’ is impersonal; the translator makes it \"His name is\".",
-"check": true
-},
-{
-"g": [
-"2b9.0"
-],
-"lit": [
-109
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b9.1"
-],
-"lit": [],
-"loose": [
-107
-],
-"sup": [],
-"why": "αὐτόν ‘him’ is the object of ὀνομάζουσι; recast as \"His\" with \"name\".",
-"check": true
-},
-{
-"g": [
-"2b9.2"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὡς ‘as’ goes with ἐγᾦμαι; the English writes \"I believe\" without \"as\".",
-"check": false
-},
-{
-"g": [
-"2b9.3"
-],
-"lit": [
-112,
-113
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b9.4"
-],
-"lit": [
-111
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b9.5"
-],
-"lit": [
-115,
-116
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b9.6"
-],
-"lit": [
-114
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b9.7",
-"2b9.8"
-],
-"lit": [
-117,
-118,
-119
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b10.0"
-],
-"lit": [
-120,
-121
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b10.1"
-],
-"lit": [
-122
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b10.2"
-],
-"lit": [
-125
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b10.3"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "νῷ ‘in mind’ is part of the idiom ἔχεις νῷ ‘you have in mind’.",
-"check": false
-},
-{
-"g": [
-"2b10.4"
-],
-"lit": [
-123
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b10.5"
-],
-"lit": [
-126
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b10.6"
-],
-"lit": [
-127
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b10.7"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "οἷον ‘of such a kind that’ introduces the description; the English uses \"with\" for the compound adjective.",
-"check": false
-},
-{
-"g": [
-"2b10.8"
-],
-"lit": [
-128,
-129,
-130
-],
-"loose": [],
-"sup": [],
-"why": "τετανότριχα ‘with lank hair’; \"long\" renders τετανός ‘stretched, straight’ loosely.",
-"check": true
-},
-{
-"g": [
-"2b11.0"
-],
-"lit": [
-131
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b11.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b11.2"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b11.3"
-],
-"lit": [
-135
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b11.4"
-],
-"lit": [
-137,
-138,
-139,
-140
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b11.5"
-],
-"lit": [
-136
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b12.0"
-],
-"lit": [
-142
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b12.1"
-],
-"lit": [
-141,
-143
-],
-"loose": [],
-"sup": [
-144
-],
-"why": "ἐννοῶ ‘I notice, I have in mind’; the translator adds \"him\", an object the Greek leaves out.",
-"check": false
-},
-{
-"g": [
-"2b12.2"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b12.3"
-],
-"lit": [
-145
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b12.4"
-],
-"lit": [
-146
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2b12.5"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "δή ‘then’ marks the shift of question; the English leaves it unsaid.",
-"check": false
-},
-{
-"g": [
-"2b12.6"
-],
-"lit": [
-147
-],
-"loose": [
-148,
-149
-],
-"sup": [],
-"why": "τίνα ‘what’; \"sort of\" recasts the question as ‘what kind’.",
-"check": true
-},
-{
-"g": [
-"2b12.7"
-],
-"lit": [
-150,
-151
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c1.0"
-],
-"lit": [
-155,
-156
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c1.1"
-],
-"lit": [
-152,
-153,
-154
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c2.0"
-],
-"lit": [
-157
-],
-"loose": [],
-"sup": [
-158
-],
-"why": "ἥντινα ‘what?’ repeats the question; the translator adds \"sort\" from the previous speech.",
-"check": false
-},
-{
-"g": [
-"2c2.1"
-],
-"lit": [
-159
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c2.2"
-],
-"lit": [
-160,
-161
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c2.3"
-],
-"lit": [
-164,
-165
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c2.4"
-],
-"lit": [
-162,
-163
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c2.5",
-"2c3.3"
-],
-"lit": [
-167,
-168,
-169,
-174,
-175,
-176
-],
-"loose": [],
-"sup": [],
-"why": "τὸ … ἐγνωκέναι ‘the having apprehended’ is an articular perfect infinitive; \"the fact that he has apprehended\" spells it out (Smyth 2025).",
-"check": false
-},
-{
-"g": [
-"2c2.6"
-],
-"lit": [
-166
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c2.7"
-],
-"lit": [
-170
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c3.0"
-],
-"lit": [
-171,
-172,
-173
-],
-"loose": [],
-"sup": [],
-"why": "ὄντα ‘being’ is concessive; \"as he is\" renders it after \"young\".",
-"check": false
-},
-{
-"g": [
-"2c3.1"
-],
-"lit": [
-177,
-178
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": true
-},
-{
-"g": [
-"2c3.2"
-],
-"lit": [
-179,
-180
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c3.4"
-],
-"lit": [
-182
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c3.5"
-],
-"lit": [
-183
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c3.6"
-],
-"lit": [],
-"loose": [
-181,
-184,
-185,
-186
-],
-"sup": [],
-"why": "ἐστιν with οὐ φαῦλον ‘is not trivial’ is recast: \"reflects no small credit upon him\".",
-"check": true
-},
-{
-"g": [
-"2c3.7"
-],
-"lit": [
-188
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c4.0"
-],
-"lit": [
-187
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c4.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὥς ‘as’ goes with φησιν; the English writes \"he says\" without \"as\".",
-"check": false
-},
-{
-"g": [
-"2c4.2"
-],
-"lit": [
-189
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c4.3"
-],
-"lit": [
-190,
-191
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c4.4"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c4.5"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c4.6",
-"2c4.7"
-],
-"lit": [
-193,
-194
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c4.8"
-],
-"lit": [
-195,
-196
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c4.9"
-],
-"lit": [
-197
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c5.0"
-],
-"lit": [
-198
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c5.1",
-"2c5.2"
-],
-"lit": [
-199,
-201,
-202
-],
-"loose": [],
-"sup": [
-200
-],
-"why": "The Greek has no verb; the translator adds \"are\" (sc. εἰσίν).",
-"check": false
-},
-{
-"g": [
-"2c5.3"
-],
-"lit": [
-203
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c5.4"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "καί ‘and’ opens the next sentence in the Greek; the English starts a new sentence without it.",
-"check": false
-},
-{
-"g": [
-"2c5.5"
-],
-"lit": [
-204
-],
-"loose": [
-205
-],
-"sup": [],
-"why": "κινδυνεύει ‘is likely, may well’; \"must\" is stronger than the Greek.",
-"check": true
-},
-{
-"g": [
-"2c5.6"
-],
-"lit": [
-208,
-209
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c5.7"
-],
-"lit": [
-207
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c6.0"
-],
-"lit": [
-206
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c6.1"
-],
-"lit": [
-216
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c6.2",
-"2c6.4"
-],
-"lit": [],
-"loose": [
-213,
-214,
-215
-],
-"sup": [],
-"why": "ἀμαθία ‘ignorance’; \"lack of wisdom\" is the translator’s paraphrase.",
-"check": true
-},
-{
-"g": [
-"2c6.3"
-],
-"lit": [
-212
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c6.5"
-],
-"lit": [
-210,
-211
-],
-"loose": [],
-"sup": [],
-"why": "κατιδών ‘having seen’ is a participle; the English makes it a relative clause, \"who, seeing\".",
-"check": false
-},
-{
-"g": [
-"2c6.6"
-],
-"lit": [
-217
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c6.7"
-],
-"lit": [
-218,
-219,
-220
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c6.8",
-"2c7.0"
-],
-"lit": [
-222
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c7.1"
-],
-"lit": [
-221
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c7.2"
-],
-"lit": [
-223
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c7.3"
-],
-"lit": [
-234,
-235
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c7.4"
-],
-"lit": [
-236
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c7.5"
-],
-"lit": [
-227
-],
-"loose": [],
-"sup": [
-228,
-229,
-230
-],
-"why": "ὥσπερ πρὸς μητέρα ‘as to a mother’; the translator adds \"a boy runs\" to make the comparison a clause.",
-"check": false
-},
-{
-"g": [
-"2c7.6"
-],
-"lit": [
-231
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c8.0"
-],
-"lit": [
-233
-],
-"loose": [],
-"sup": [
-232
-],
-"why": "μητέρα ‘mother’ has no possessive in Greek; the translator adds \"his\".",
-"check": false
-},
-{
-"g": [
-"2c8.1"
-],
-"lit": [
-224
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c8.2",
-"2c8.3"
-],
-"lit": [
-225,
-226
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c8.4"
-],
-"lit": [
-237
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c8.5"
-],
-"lit": [
-238,
-239,
-242
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c8.6"
-],
-"lit": [
-240,
-241
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2c8.7",
-"2c8.8"
-],
-"lit": [
-247,
-248,
-249,
-250
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d1.0"
-],
-"lit": [
-244,
-245,
-246
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d1.1"
-],
-"lit": [],
-"loose": [
-243,
-251,
-252
-],
-"sup": [],
-"why": "ἄρχεσθαι ‘to begin’ is recast as a relative clause, \"be … who begins\".",
-"check": true
-},
-{
-"g": [
-"2d1.2"
-],
-"lit": [
-253,
-254,
-255,
-256
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d1.3"
-],
-"lit": [
-258,
-259,
-260
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d1.4"
-],
-"lit": [
-257
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d1.5"
-],
-"lit": [
-261
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d1.6",
-"2d1.7"
-],
-"lit": [
-265,
-266,
-267,
-268
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d1.8"
-],
-"lit": [
-269
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d2.0"
-],
-"lit": [
-262,
-263,
-264
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d2.1"
-],
-"lit": [
-270
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d2.2"
-],
-"lit": [],
-"loose": [
-271,
-272
-],
-"sup": [],
-"why": "ἔσονται ‘they will be’ is recast as \"make them\".",
-"check": true
-},
-{
-"g": [
-"2d2.3"
-],
-"lit": [
-273,
-275,
-276
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d2.4"
-],
-"lit": [
-274
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d2.5"
-],
-"lit": [
-277,
-278
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d2.6"
-],
-"lit": [
-279,
-281
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d3.0"
-],
-"lit": [
-280
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d3.1",
-"2d3.3"
-],
-"lit": [
-286,
-287,
-289
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d3.2"
-],
-"lit": [
-288
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d3.4"
-],
-"lit": [],
-"loose": [
-282,
-283
-],
-"sup": [],
-"why": "εἰκός ‘likely, natural’; \"will naturally\" recasts it as an adverb with a future.",
-"check": true
-},
-{
-"g": [
-"2d3.5"
-],
-"lit": [
-290
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d3.6"
-],
-"lit": [
-284,
-285
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d3.7"
-],
-"lit": [
-292
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d4.0"
-],
-"lit": [
-291
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d4.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "τοῦτο ‘this’ is absorbed in \"afterwards\".",
-"check": false
-},
-{
-"g": [
-"2d4.2"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "καί ‘also’ has no English.",
-"check": false
-},
-{
-"g": [
-"2d4.3",
-"2d4.4"
-],
-"lit": [
-293,
-294,
-295
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d4.5"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d4.6"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d4.7"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d4.8"
-],
-"lit": [
-298
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d4.9"
-],
-"lit": [
-299
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"2d4.10"
-],
-"lit": [
-301
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a1.0"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "μέν ‘on the one hand’ looks ahead to ἔπειτα; the English leaves it unsaid.",
-"check": false
-},
-{
-"g": [
-"3a1.1"
-],
-"lit": [
-304
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a1.2"
-],
-"lit": [
-300,
-302,
-303
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a1.3",
-"3a1.8"
-],
-"lit": [
-305,
-306
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a1.4",
-"3a1.5"
-],
-"lit": [],
-"loose": [
-308
-],
-"sup": [],
-"why": "τῶν νέων ‘of the young’; the translator makes the genitive an adjective, \"young\", for the \"plants\".",
-"check": true
-},
-{
-"g": [
-"3a1.6",
-"3a1.7"
-],
-"lit": [
-307,
-309
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a2.0"
-],
-"lit": [
-310
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a2.1"
-],
-"lit": [
-311,
-312
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a2.2"
-],
-"lit": [
-313
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a2.3"
-],
-"lit": [
-314
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a2.4"
-],
-"lit": [
-315
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a2.5"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a2.6"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a2.7",
-"3a2.8"
-],
-"lit": [
-322,
-323,
-324,
-325
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a3.0"
-],
-"lit": [
-316,
-317,
-318
-],
-"loose": [
-319,
-320,
-321
-],
-"sup": [],
-"why": "ἐπιμεληθείς ‘having taken care of’; \"turned his attention\" is the translator’s recasting.",
-"check": true
-},
-{
-"g": [
-"3a3.1"
-],
-"lit": [],
-"loose": [
-329
-],
-"sup": [],
-"why": "πλείστων ‘most, very many’; \"countless\" is the translator’s word.",
-"check": true
-},
-{
-"g": [
-"3a3.2"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "καί ‘and’ is not rendered; the English runs the two adjectives together.",
-"check": false
-},
-{
-"g": [
-"3a3.3"
-],
-"lit": [],
-"loose": [
-330,
-331
-],
-"sup": [],
-"why": "μεγίστων ‘greatest’; \"most precious\" is the translator’s word.",
-"check": true
-},
-{
-"g": [
-"3a3.4"
-],
-"lit": [
-332
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a3.5"
-],
-"lit": [],
-"loose": [
-328
-],
-"sup": [],
-"why": "αἴτιος ‘cause of’ with γενήσεται ‘will become’ is recast as \"bring\".",
-"check": true
-},
-{
-"g": [
-"3a4.0",
-"3a4.1"
-],
-"lit": [
-334,
-335
-],
-"loose": [
-333
-],
-"sup": [],
-"why": "τῇ πόλει ‘for the city’; \"upon\" is the translator’s word for the dative.",
-"check": true
-},
-{
-"g": [
-"3a4.2"
-],
-"lit": [
-326,
-327
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a4.3"
-],
-"lit": [],
-"loose": [
-338,
-339
-],
-"sup": [],
-"why": "ὥς ‘as’ is recast as \"that is\".",
-"check": true
-},
-{
-"g": [
-"3a4.4"
-],
-"lit": [
-336,
-337
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a4.5",
-"3a4.6"
-],
-"lit": [
-340,
-341
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a4.7"
-],
-"lit": [],
-"loose": [
-342
-],
-"sup": [],
-"why": "συμβῆναι ‘to come about’ is made a noun, \"outcome\".",
-"check": true
-},
-{
-"g": [
-"3a4.8"
-],
-"lit": [],
-"loose": [
-343
-],
-"sup": [],
-"why": "ἐκ ‘from’; \"of\" recasts it.",
-"check": true
-},
-{
-"g": [
-"3a4.9"
-],
-"lit": [],
-"loose": [
-344
-],
-"sup": [],
-"why": "τοιαύτης ‘such’ is rendered \"the\".",
-"check": true
-},
-{
-"g": [
-"3a5.0"
-],
-"lit": [
-345
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a5.1"
-],
-"lit": [],
-"loose": [
-346,
-347,
-348
-],
-"sup": [],
-"why": "ἀρξαμένῳ ‘to him having begun’ is recast as a relative clause, \"he has made\".",
-"check": true
-},
-{
-"g": [
-"3a6.0"
-],
-"lit": [
-349
-],
-"loose": [
-350
-],
-"sup": [
-351,
-352,
-353,
-354
-],
-"why": "Βουλοίμην ‘I should wish’; the translator writes \"I hope\" and adds \"it may be so\" for the thing wished, which the Greek leaves understood.",
-"check": true
-},
-{
-"g": [
-"3a6.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ἄν ‘would’ with the optative; \"hope\" carries the sense without \"would\".",
-"check": false
-},
-{
-"g": [
-"3a6.2"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a6.3"
-],
-"lit": [
-355
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a6.4"
-],
-"lit": [
-356
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a6.5"
-],
-"lit": [
-357,
-358
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a6.6"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "μή ‘lest’ after a verb of fearing has no English; \"I fear … may\" carries it (Smyth 2221).",
-"check": false
-},
-{
-"g": [
-"3a6.7"
-],
-"lit": [
-359,
-360
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a7.0"
-],
-"lit": [
-361
-],
-"loose": [
-362
-],
-"sup": [],
-"why": "γένηται ‘may come about’; \"result\" is the translator’s word.",
-"check": true
-},
-{
-"g": [
-"3a7.1"
-],
-"lit": [
-377
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a7.2"
-],
-"lit": [
-363
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a7.3"
-],
-"lit": [
-366,
-367
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a7.4"
-],
-"lit": [
-364,
-365
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a7.5"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a7.6"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a7.7"
-],
-"lit": [
-368,
-369,
-370
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a8.0"
-],
-"lit": [
-372
-],
-"loose": [
-371
-],
-"sup": [],
-"why": "κακουργεῖν ‘to do harm’; \"by\" recasts \"begins to\" as \"begins by\".",
-"check": false
-},
-{
-"g": [
-"3a8.1",
-"3a8.2"
-],
-"lit": [
-373,
-374
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a8.3"
-],
-"lit": [
-379,
-380,
-381
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a8.4"
-],
-"lit": [
-382,
-383
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a8.5"
-],
-"lit": [
-384
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a8.6"
-],
-"lit": [],
-"loose": [
-385
-],
-"sup": [],
-"why": "καί ‘and’ is rendered \"Now\", a loose connective.",
-"check": false
-},
-{
-"g": [
-"3a8.7"
-],
-"lit": [
-387
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a8.8"
-],
-"lit": [
-386
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a9.0"
-],
-"lit": [
-388
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a9.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "καί ‘ever, pray’ stresses the question; the English leaves it unsaid.",
-"check": false
-},
-{
-"g": [
-"3a9.2"
-],
-"lit": [
-393
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a9.3"
-],
-"lit": [
-392
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a9.4"
-],
-"lit": [
-389,
-390,
-391
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3a9.5"
-],
-"lit": [],
-"loose": [
-394,
-395
-],
-"sup": [],
-"why": "διαφθείρειν ‘to corrupt’ is recast as a relative clause, \"that corrupts\".",
-"check": true
-},
-{
-"g": [
-"3a9.6",
-"3a9.7"
-],
-"lit": [
-396,
-397
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b1.0"
-],
-"lit": [
-398,
-399
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b1.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b1.2"
-],
-"lit": [
-400,
-401
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b1.3"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b1.4"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b1.5"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b1.6"
-],
-"lit": [
-404
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b1.7"
-],
-"lit": [
-406,
-407
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b1.8"
-],
-"lit": [
-405
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b2.0"
-],
-"lit": [
-408
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b2.1"
-],
-"lit": [
-410,
-411
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b2.2"
-],
-"lit": [
-409
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b2.3"
-],
-"lit": [
-412,
-413
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b2.4"
-],
-"lit": [
-414
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b2.5"
-],
-"lit": [
-415
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b2.6"
-],
-"lit": [
-418
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b2.7"
-],
-"lit": [
-416,
-417
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b2.8"
-],
-"lit": [
-419
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b2.9",
-"3b3.1"
-],
-"lit": [
-425,
-426,
-427
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b3.0"
-],
-"lit": [
-420
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b3.2"
-],
-"lit": [
-422
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b3.3"
-],
-"lit": [
-421,
-423,
-424
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b3.4"
-],
-"lit": [
-428,
-429
-],
-"loose": [],
-"sup": [
-430
-],
-"why": "ἐγράψατο ‘he indicted’; the Greek leaves out the object, and the translator adds \"me\".",
-"check": false
-},
-{
-"g": [
-"3b3.5"
-],
-"lit": [
-435
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b3.6"
-],
-"lit": [],
-"loose": [],
-"sup": [
-436,
-437
-],
-"why": "αὐτῶν ‘the very’ is not rendered; the translator adds \"old ones\" from the earlier clause to say which gods.",
-"check": false
-},
-{
-"g": [
-"3b3.7"
-],
-"lit": [
-431,
-432,
-433,
-434
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b4.0"
-],
-"lit": [
-438
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b4.1"
-],
-"lit": [
-439,
-440
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b5.0"
-],
-"lit": [
-441,
-442
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b5.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b5.2"
-],
-"lit": [
-443
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b5.3"
-],
-"lit": [
-446
-],
-"loose": [],
-"sup": [
-444,
-445
-],
-"why": "ὅτι ‘because’; the translator adds \"it is\" to make a main clause.",
-"check": false
-},
-{
-"g": [
-"3b5.4"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "δή ‘indeed’ has no English.",
-"check": false
-},
-{
-"g": [
-"3b5.5"
-],
-"lit": [
-447
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b5.6",
-"3b5.7"
-],
-"lit": [
-449,
-450,
-451
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b6.0"
-],
-"lit": [
-448
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b6.1"
-],
-"lit": [
-454,
-455
-],
-"loose": [],
-"sup": [],
-"why": "σαυτῷ ‘to yourself’; the English \"to you\" drops the reflexive.",
-"check": false
-},
-{
-"g": [
-"3b6.2"
-],
-"lit": [],
-"loose": [
-452
-],
-"sup": [],
-"why": "ἑκάστοτε ‘on each occasion’ is rendered \"keeps\".",
-"check": false
-},
-{
-"g": [
-"3b6.3"
-],
-"lit": [
-453
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b6.4"
-],
-"lit": [],
-"loose": [
-464
-],
-"sup": [],
-"why": "ὡς ‘on the ground that’ is rendered \"for\".",
-"check": true
-},
-{
-"g": [
-"3b6.5"
-],
-"lit": [
-456
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b6.6"
-],
-"lit": [
-465,
-466
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b7.0"
-],
-"lit": [
-463
-],
-"loose": [
-462
-],
-"sup": [],
-"why": "σου ‘you’ is the genitive absolute subject; \"against\" is supplied from the sense of γέγραπται.",
-"check": true
-},
-{
-"g": [
-"3b7.1"
-],
-"lit": [],
-"loose": [
-467
-],
-"sup": [],
-"why": "περί ‘about, concerning’ is rendered \"in\".",
-"check": true
-},
-{
-"g": [
-"3b7.2",
-"3b7.3"
-],
-"lit": [],
-"loose": [
-468
-],
-"sup": [],
-"why": "τὰ θεῖα ‘the divine things’ is rendered \"religion\".",
-"check": false
-},
-{
-"g": [
-"3b7.4"
-],
-"lit": [
-457,
-458,
-459
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b7.5"
-],
-"lit": [],
-"loose": [
-460
-],
-"sup": [],
-"why": "ταύτην ‘this’ is rendered \"the\".",
-"check": false
-},
-{
-"g": [
-"3b7.6",
-"3b7.7"
-],
-"lit": [
-461
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b7.8"
-],
-"lit": [
-469
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b7.9"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὡς ‘as’ with the future participle marks purpose; \"to slander\" carries it.",
-"check": false
-},
-{
-"g": [
-"3b8.0"
-],
-"lit": [
-475,
-476
-],
-"loose": [],
-"sup": [
-477
-],
-"why": "διαβαλῶν ‘about to slander’; the Greek leaves out the object, and the translator adds \"you\".",
-"check": false
-},
-{
-"g": [
-"3b8.1"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "δή ‘indeed’ has no English.",
-"check": false
-},
-{
-"g": [
-"3b8.2"
-],
-"lit": [
-470,
-471,
-472
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b8.3"
-],
-"lit": [
-473
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b8.4",
-"3b8.5"
-],
-"lit": [
-474
-],
-"loose": [],
-"sup": [],
-"why": "τὸ δικαστήριον ‘the court’; the English \"into court\" drops the article.",
-"check": false
-},
-{
-"g": [
-"3b8.6"
-],
-"lit": [
-478
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b8.7"
-],
-"lit": [
-479
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b8.8"
-],
-"lit": [],
-"loose": [
-480,
-484,
-485,
-486
-],
-"sup": [],
-"why": "εὐδιάβολα ‘easy to slander’ is recast as \"slanders … are readily accepted\".",
-"check": true
-},
-{
-"g": [
-"3b9.0",
-"3b9.1"
-],
-"lit": [
-482,
-483
-],
-"loose": [
-481
-],
-"sup": [],
-"why": "τὰ τοιαῦτα ‘such things’; \"on … subjects\" recasts the neuter.",
-"check": true
-},
-{
-"g": [
-"3b9.2"
-],
-"lit": [],
-"loose": [
-487
-],
-"sup": [],
-"why": "πρός ‘in the eyes of’ is rendered \"by\".",
-"check": true
-},
-{
-"g": [
-"3b9.3",
-"3b9.4"
-],
-"lit": [
-488,
-489
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b9.5"
-],
-"lit": [
-492
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b9.6"
-],
-"lit": [
-494,
-495
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3b9.7"
-],
-"lit": [],
-"loose": [
-490
-],
-"sup": [],
-"why": "γάρ τοι ‘for, you know’ is rendered \"Why\", introducing an explanation.",
-"check": true
-},
-{
-"g": [
-"3b9.8"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "τοι ‘you know’ is not rendered separately.",
-"check": false
-},
-{
-"g": [
-"3c1.0"
-],
-"lit": [
-501
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c1.1"
-],
-"lit": [
-504
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c1.2"
-],
-"lit": [
-502,
-503
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c1.3"
-],
-"lit": [
-505
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c1.4",
-"3c1.5"
-],
-"lit": [
-506,
-507
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c1.6"
-],
-"lit": [
-508
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c1.7",
-"3c1.8"
-],
-"lit": [
-509,
-510
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c1.9"
-],
-"lit": [
-511,
-512
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c2.0"
-],
-"lit": [
-515,
-516
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c2.1",
-"3c2.2"
-],
-"lit": [
-513,
-514
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c2.3"
-],
-"lit": [
-491,
-493
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c2.4"
-],
-"lit": [],
-"loose": [
-496,
-497
-],
-"sup": [],
-"why": "ὡς with the participle μαινομένου ‘as being mad’ is recast as \"and say\".",
-"check": true
-},
-{
-"g": [
-"3c2.5"
-],
-"lit": [
-498,
-499,
-500
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c2.6"
-],
-"lit": [
-517,
-518
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c3.0"
-],
-"lit": [],
-"loose": [
-519,
-520,
-521,
-522
-],
-"sup": [],
-"why": "οὐδὲν ‘nothing’ is recast as \"there is not one\".",
-"check": true
-},
-{
-"g": [
-"3c3.1"
-],
-"lit": [
-529
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c3.2"
-],
-"lit": [
-531
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c3.3"
-],
-"lit": [
-532
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c3.4"
-],
-"lit": [],
-"loose": [
-530
-],
-"sup": [],
-"why": "εἴρηκα ‘I have said’ is recast as \"that is\".",
-"check": true
-},
-{
-"g": [
-"3c3.5"
-],
-"lit": [
-523,
-524,
-525
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c3.6"
-],
-"lit": [
-526,
-527,
-528
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c3.7"
-],
-"lit": [
-533
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c3.8"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὅμως ‘nevertheless’ has no English; \"but\" carries the contrast.",
-"check": false
-},
-{
-"g": [
-"3c3.9"
-],
-"lit": [
-534,
-535,
-536,
-537
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c4.0"
-],
-"lit": [],
-"loose": [
-541,
-542,
-543,
-544,
-545
-],
-"sup": [],
-"why": "ἡμῖν ‘us’ is recast as \"such men as you and I are\".",
-"check": true
-},
-{
-"g": [
-"3c4.1"
-],
-"lit": [
-538
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c4.2",
-"3c4.3"
-],
-"lit": [
-539,
-540
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c4.4"
-],
-"lit": [
-546
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c4.5"
-],
-"lit": [
-549
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c4.6"
-],
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "αὐτῶν ‘about them’ has no English; \"disturbed\" has no object.",
-"check": false
-},
-{
-"g": [
-"3c4.7"
-],
-"lit": [
-547,
-548
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c5.0"
-],
-"lit": [],
-"loose": [
-550,
-551
-],
-"sup": [],
-"why": "φροντίζειν ‘to care, worry’ is rendered \"be disturbed\".",
-"check": true
-},
-{
-"g": [
-"3c5.1"
-],
-"lit": [
-552
-],
-"loose": [],
-"sup": [],
-"why": "",
-"check": false
-},
-{
-"g": [
-"3c5.2"
-],
-"lit": [],
-"loose": [
-555,
-556,
-557
-],
-"sup": [],
-"why": "ὁμόσε ‘to the same place’; \"to close quarters\" is the idiom’s sense.",
-"check": true
-},
-{
-"g": [
-"3c5.3"
-],
-"lit": [
-554
-],
-"loose": [],
-"sup": [
-553,
-558,
-559
-],
-"why": "ἰέναι ‘to go’; the translator repeats \"must\" from the earlier clause and adds \"with them\".",
-"check": false
-}
-],
-"phrases": [
-{
-"g": [
-"2a1.2",
-"2a1.3"
-],
-"kind": "voc-o",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὦ marks the address; Fowler has no \"O\"."
-},
-{
-"g": [
-"2a1.7",
-"2a1.8",
-"2a2.0",
-"2a2.2"
-],
-"kind": "art-possessive",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "τάς is rendered \"your\", so it stays a word of its own in a phrase with its noun διατριβάς; ἐν Λυκείῳ stands between them (Smyth 1121)."
-},
-{
-"g": [
-"2a1.8",
-"2a2.0"
-],
-"kind": "prep-phrase",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ἐν with the dative ‘in’ (Smyth 1636)."
-},
-{
-"g": [
-"2a2.6",
-"2a2.7",
-"2a3.2",
-"2a3.0",
-"2a3.1"
-],
-"kind": "prep-phrase",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "περί with the accusative ‘about’; τοῦ βασιλέως stands in attributive position between article and noun (Smyth 1636)."
-},
-{
-"g": [
-"2a3.3",
-"2a3.4",
-"2a3.5"
-],
-"kind": "prt-combination",
-"lit": [],
-"loose": [
-28,
-30,
-31
-],
-"sup": [],
-"why": "οὐ γάρ που ‘for surely not’ introduces a question expecting no; Fowler writes a statement, \"it cannot be that\"."
-},
-{
-"g": [
-"2a4.0",
-"2a3.11"
-],
-"kind": "ptc-supp-tynchano",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "τυγχάνει with the participle οὖσα ‘happens to be’; the English says only \"have\" (Smyth 2096)."
-},
-{
-"g": [
-"2a4.1",
-"2a4.2",
-"2a4.3"
-],
-"kind": "prep-phrase",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "πρός with the accusative, here ‘before’ a magistrate (Smyth 1695)."
-},
-{
-"g": [
-"2a5.4",
-"2a5.5"
-],
-"kind": "voc-o",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὦ marks the address; Fowler has no \"O\"."
-},
-{
-"g": [
-"2b3.0",
-"2b3.1",
-"2b3.2"
-],
-"kind": "idiom-answer",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "οὐ γὰρ οὖν ‘no indeed’ answers a question with a denial; Fowler writes \"Certainly not\" (Smyth 2901)."
-},
-{
-"g": [
-"2b5.0",
-"2b5.1"
-],
-"kind": "idiom-answer",
-"lit": [
-83,
-84
-],
-"loose": [],
-"sup": [],
-"why": "πάνυ γε ‘certainly’ is a fixed reply; Fowler writes \"Quite so\"."
-},
-{
-"g": [
-"2b7.5",
-"2b7.6"
-],
-"kind": "voc-o",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὦ marks the address; Fowler has no \"O\"."
-},
-{
-"g": [
-"2b10.3",
-"2b10.4"
-],
-"kind": "idiom-unit",
-"lit": [],
-"loose": [
-124
-],
-"sup": [],
-"why": "ἔχεις νῷ ‘you have in mind’ is \"remember\"."
-},
-{
-"g": [
-"2b11.1",
-"2b11.2"
-],
-"kind": "idiom-unit",
-"lit": [],
-"loose": [
-132,
-133,
-134
-],
-"sup": [],
-"why": "οὐ πάνυ ‘not very’; the translator writes \"only a little\"."
-},
-{
-"g": [
-"2b12.2",
-"2b12.3"
-],
-"kind": "voc-o",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὦ marks the address; Fowler has no \"O\"."
-},
-{
-"g": [
-"2c4.4",
-"2c4.5"
-],
-"kind": "idiom-unit",
-"lit": [
-192
-],
-"loose": [],
-"sup": [],
-"why": "τίνα τρόπον ‘in what manner’ is \"how\"."
-},
-{
-"g": [
-"2c6.2",
-"2c6.3",
-"2c6.4"
-],
-"kind": "pron-possessive",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ἐμήν stands between τήν and ἀμαθίαν (Smyth 1182)."
-},
-{
-"g": [
-"2c7.5",
-"2c7.6",
-"2c8.0"
-],
-"kind": "prep-phrase",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "πρός with the accusative ‘to’ (Smyth 1695)."
-},
-{
-"g": [
-"2c8.1",
-"2c8.2",
-"2c8.3"
-],
-"kind": "prep-phrase",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "πρός with the accusative ‘to’ (Smyth 1695)."
-},
-{
-"g": [
-"2c8.7",
-"2c8.8",
-"2d1.0"
-],
-"kind": "case-gen-part",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "μόνος with the partitive genitive τῶν πολιτικῶν ‘the only one of the public men’ (Smyth 1306)."
-},
-{
-"g": [
-"2d3.7",
-"2d4.1"
-],
-"kind": "prep-phrase",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "μετὰ τοῦτο ‘after this’ is \"afterwards\"."
-},
-{
-"g": [
-"2d4.5",
-"2d4.6",
-"2d4.7"
-],
-"kind": "prt-combination",
-"lit": [],
-"loose": [
-296,
-297
-],
-"sup": [],
-"why": "καὶ δὴ καί ‘and so then also’ opens a new step; Fowler writes \"And so\"."
-},
-{
-"g": [
-"3a2.3",
-"3a2.4"
-],
-"kind": "prep-phrase",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "μετὰ τοῦτο ‘after this’ (Smyth 1636)."
-},
-{
-"g": [
-"3a2.5",
-"3a2.6"
-],
-"kind": "idiom-unit",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "δῆλον ὅτι ‘evidently’ has no English; the translator leaves it out."
-},
-{
-"g": [
-"3a6.2",
-"3a6.3"
-],
-"kind": "voc-o",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὦ marks the address; Fowler has no \"O\"."
-},
-{
-"g": [
-"3a7.5",
-"3a7.6"
-],
-"kind": "idiom-unit",
-"lit": [],
-"loose": [
-375,
-376,
-378
-],
-"sup": [],
-"why": "ἀφ’ ἑστίας ‘from the hearth’ is a proverb for beginning at the centre; Fowler writes \"at its … heart\"."
-},
-{
-"g": [
-"3b1.1",
-"3b1.2"
-],
-"kind": "voc-o",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὦ with θαυμάσιε ‘my good sir’; Fowler has no \"O\"."
-},
-{
-"g": [
-"3b1.3",
-"3b1.4",
-"3b1.5",
-"3b1.6"
-],
-"kind": "idiom-unit",
-"lit": [],
-"loose": [
-402,
-403
-],
-"sup": [],
-"why": "ὡς … ἀκοῦσαι ‘so to speak, as to hearing’ limits the claim to how it sounds; οὕτω γε ‘so at least’; Fowler writes \"at first\" with \"hearing\"."
-},
-{
-"g": [
-"3b3.5",
-"3b3.6",
-"3b3.7"
-],
-"kind": "prep-phrase",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ἕνεκα ‘for the sake of’ follows its genitive τούτων αὐτῶν (Smyth 1700)."
-},
-{
-"g": [
-"3b5.1",
-"3b5.2"
-],
-"kind": "voc-o",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὦ marks the address; Fowler has no \"O\"."
-},
-{
-"g": [
-"3b6.4",
-"3b6.6",
-"3b7.0"
-],
-"kind": "ptc-with-particle",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὡς with the genitive absolute σου καινοτομοῦντος ‘you innovating’ gives the ground of the charge (Smyth 2085)."
-},
-{
-"g": [
-"3b7.1",
-"3b7.2",
-"3b7.3"
-],
-"kind": "prep-phrase",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "περί with the accusative ‘about’ (Smyth 1636)."
-},
-{
-"g": [
-"3b9.2",
-"3b9.3",
-"3b9.4"
-],
-"kind": "prep-phrase",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "πρός with the accusative ‘with’ the many (Smyth 1695)."
-},
-{
-"g": [
-"3c1.3",
-"3c1.4",
-"3c1.5"
-],
-"kind": "prep-phrase",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ἐν with the dative ‘in’ (Smyth 1636)."
-},
-{
-"g": [
-"3c1.6",
-"3c1.7",
-"3c1.8"
-],
-"kind": "prep-phrase",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "περί with the genitive ‘about’ (Smyth 1636)."
-},
-{
-"g": [
-"3c2.4",
-"3c2.5"
-],
-"kind": "ptc-with-particle",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὡς with the genitive participle μαινομένου, agreeing with ἐμοῦ (Smyth 2085)."
-},
-{
-"g": [
-"3c5.2",
-"3c5.3"
-],
-"kind": "idiom-unit",
-"lit": [],
-"loose": [],
-"sup": [],
-"why": "ὁμόσε ἰέναι ‘go to the same spot’ is \"come to close quarters\", to grapple with an opponent."
-}
-],
-"free": []
+ "units": [
+  {
+   "g": [
+    "2a1.0"
+   ],
+   "lit": [
+    0
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a1.1"
+   ],
+   "lit": [
+    1,
+    2
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a1.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a1.3"
+   ],
+   "lit": [
+    5
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a1.4"
+   ],
+   "lit": [
+    3,
+    4
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a1.5"
+   ],
+   "lit": [
+    6
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a1.6"
+   ],
+   "lit": [
+    7
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a1.7"
+   ],
+   "lit": [
+    10
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a1.8"
+   ],
+   "lit": [
+    13
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a2.0"
+   ],
+   "lit": [
+    14,
+    15
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a2.1"
+   ],
+   "lit": [
+    8,
+    9,
+    16
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a2.2"
+   ],
+   "lit": [
+    12
+   ],
+   "loose": [
+    11
+   ],
+   "sup": [],
+   "why": "διατριβάς ‘ways of passing time, haunts’; \"accustomed\" spells out the habitual sense and is the translator’s addition.",
+   "check": false
+  },
+  {
+   "g": [
+    "2a2.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐνθάδε ‘here’ has no English; \"now haunting the portico\" leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "2a2.4"
+   ],
+   "lit": [
+    18
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a2.5"
+   ],
+   "lit": [
+    17,
+    19
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a2.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "περί ‘about’ has no English of its own; \"haunting\" carries the sense of spending time at the portico.",
+   "check": false
+  },
+  {
+   "g": [
+    "2a2.7",
+    "2a3.2"
+   ],
+   "lit": [
+    20,
+    21
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a3.0",
+    "2a3.1"
+   ],
+   "lit": [
+    23,
+    24,
+    25
+   ],
+   "loose": [
+    22,
+    26
+   ],
+   "sup": [],
+   "why": "τοῦ βασιλέως ‘of the king’ is recast as a relative clause, \"where the king archon sits\".",
+   "check": true
+  },
+  {
+   "g": [
+    "2a3.3"
+   ],
+   "lit": [],
+   "loose": [
+    29
+   ],
+   "sup": [],
+   "why": "οὐ ‘not’ with γάρ που ‘surely not’ becomes \"cannot\".",
+   "check": true
+  },
+  {
+   "g": [
+    "2a3.4"
+   ],
+   "lit": [
+    27
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a3.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "που ‘I suppose, surely’ is part of the phrase translated \"it … be that\".",
+   "check": false
+  },
+  {
+   "g": [
+    "2a3.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί ‘also’ has no English; \"you … have\" carries no \"too\".",
+   "check": false
+  },
+  {
+   "g": [
+    "2a3.7"
+   ],
+   "lit": [
+    32
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a3.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "γε ‘at least’ stresses σοί; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "2a3.9"
+   ],
+   "lit": [
+    35
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a3.10"
+   ],
+   "lit": [
+    34
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a3.11"
+   ],
+   "lit": [
+    33
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a4.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τυγχάνει ‘happens to’ has no English; \"have\" renders οὖσα with the dative σοί (Smyth 2096).",
+   "check": false
+  },
+  {
+   "g": [
+    "2a4.1"
+   ],
+   "lit": [
+    36
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a4.2",
+    "2a4.3"
+   ],
+   "lit": [
+    37,
+    38
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a4.4"
+   ],
+   "lit": [
+    39
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a4.5"
+   ],
+   "lit": [
+    40
+   ],
+   "loose": [],
+   "sup": [
+    41
+   ],
+   "why": "ἐμοί ‘to me’ gives \"I\"; the translator adds \"have\" from the earlier clause, where the Greek leaves the verb understood.",
+   "check": false
+  },
+  {
+   "g": [
+    "2a5.0"
+   ],
+   "lit": [
+    46
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a5.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δή ‘indeed’ has no English.",
+   "check": false
+  },
+  {
+   "g": [
+    "2a5.2"
+   ],
+   "lit": [
+    43
+   ],
+   "loose": [],
+   "sup": [
+    42
+   ],
+   "why": "Ἀθηναῖοί ‘Athenians’; \"Our\" has no Greek word behind it and is added by the translator.",
+   "check": false
+  },
+  {
+   "g": [
+    "2a5.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "γε ‘at least’ stresses Ἀθηναῖοί; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "2a5.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a5.5"
+   ],
+   "lit": [
+    44
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a5.6"
+   ],
+   "lit": [
+    49,
+    50
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a5.7"
+   ],
+   "lit": [
+    48
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a6.0"
+   ],
+   "lit": [
+    45,
+    47
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a6.1"
+   ],
+   "lit": [
+    51
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2a6.2"
+   ],
+   "lit": [
+    52,
+    53
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b1.0"
+   ],
+   "lit": [
+    54
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b1.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "φῄς ‘you say’ has no English; \"What?\" renders τί alone.",
+   "check": false
+  },
+  {
+   "g": [
+    "2b1.2"
+   ],
+   "lit": [
+    60,
+    61
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b1.3"
+   ],
+   "lit": [
+    62,
+    63
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b1.4"
+   ],
+   "lit": [
+    55
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b1.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὡς ‘as’ is not rendered; \"it seems\" renders ἔοικε alone.",
+   "check": false
+  },
+  {
+   "g": [
+    "2b1.6"
+   ],
+   "lit": [
+    57,
+    58
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b1.7"
+   ],
+   "lit": [
+    56,
+    59
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b1.8"
+   ],
+   "lit": [
+    66
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b2.0"
+   ],
+   "lit": [
+    64
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b2.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐκεῖνο ‘that’ is the object of καταγνώσομαι; the English recasts it as \"accuse you of\".",
+   "check": false
+  },
+  {
+   "g": [
+    "2b2.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "γε ‘at least’ stresses ἐκεῖνο; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "2b2.3"
+   ],
+   "lit": [
+    65
+   ],
+   "loose": [
+    67
+   ],
+   "sup": [],
+   "why": "καταγνώσομαι ‘I shall condemn, charge’; \"accuse\" is the translator’s paraphrase, and the future is not spelled out.",
+   "check": true
+  },
+  {
+   "g": [
+    "2b2.4"
+   ],
+   "lit": [],
+   "loose": [
+    69,
+    70
+   ],
+   "sup": [],
+   "why": "ὡς ‘that’ introduces the charge; \"of having\" recasts it.",
+   "check": true
+  },
+  {
+   "g": [
+    "2b2.5"
+   ],
+   "lit": [
+    68
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b2.6"
+   ],
+   "lit": [
+    74,
+    75
+   ],
+   "loose": [],
+   "sup": [
+    71,
+    72,
+    73
+   ],
+   "why": "ἕτερον ‘another’; the Greek leaves the verb understood (sc. γέγραψαι ‘you have brought an indictment against’), and the translator supplies \"brought one against\".",
+   "check": false
+  },
+  {
+   "g": [
+    "2b3.0"
+   ],
+   "lit": [
+    77
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b3.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "γάρ is part of the answer οὐ γὰρ οὖν ‘no indeed’; it has no English of its own.",
+   "check": false
+  },
+  {
+   "g": [
+    "2b3.2"
+   ],
+   "lit": [
+    76
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b4.0"
+   ],
+   "lit": [
+    78
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b4.1"
+   ],
+   "lit": [
+    81,
+    82
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b4.2"
+   ],
+   "lit": [
+    79,
+    80
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b5.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b5.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b6.0"
+   ],
+   "lit": [
+    85
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b6.1"
+   ],
+   "lit": [
+    87
+   ],
+   "loose": [],
+   "sup": [
+    86
+   ],
+   "why": "οὗτος ‘this man’ has a predicate noun in the question and no verb; the translator adds \"is\" (sc. ἐστί).",
+   "check": false
+  },
+  {
+   "g": [
+    "2b7.0"
+   ],
+   "lit": [
+    89
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b7.1"
+   ],
+   "lit": [
+    95
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b7.2"
+   ],
+   "lit": [
+    93
+   ],
+   "loose": [
+    94
+   ],
+   "sup": [],
+   "why": "πάνυ ‘very much, altogether’; \"very well\" adds \"well\" to the sense.",
+   "check": false
+  },
+  {
+   "g": [
+    "2b7.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τι ‘at all’ stresses πάνυ; the English does not render it.",
+   "check": false
+  },
+  {
+   "g": [
+    "2b7.4"
+   ],
+   "lit": [
+    88,
+    90
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b7.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b7.6"
+   ],
+   "lit": [
+    96
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b7.7",
+    "2b8.0"
+   ],
+   "lit": [
+    91,
+    92
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b8.1"
+   ],
+   "lit": [
+    103,
+    106
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b8.2"
+   ],
+   "lit": [
+    97
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b8.3"
+   ],
+   "lit": [
+    102
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b8.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μοι ‘to me’ has no English; the translator writes \"he seems\" without it.",
+   "check": false
+  },
+  {
+   "g": [
+    "2b8.5"
+   ],
+   "lit": [
+    98,
+    99,
+    100,
+    101
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b8.6"
+   ],
+   "lit": [
+    104
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b8.7"
+   ],
+   "lit": [
+    105
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b8.8"
+   ],
+   "lit": [],
+   "loose": [
+    108,
+    110
+   ],
+   "sup": [],
+   "why": "ὀνομάζουσι ‘they name’ is impersonal; the translator makes it \"His name is\".",
+   "check": true
+  },
+  {
+   "g": [
+    "2b9.0"
+   ],
+   "lit": [
+    109
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b9.1"
+   ],
+   "lit": [],
+   "loose": [
+    107
+   ],
+   "sup": [],
+   "why": "αὐτόν ‘him’ is the object of ὀνομάζουσι; recast as \"His\" with \"name\".",
+   "check": true
+  },
+  {
+   "g": [
+    "2b9.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὡς ‘as’ goes with ἐγᾦμαι; the English writes \"I believe\" without \"as\".",
+   "check": false
+  },
+  {
+   "g": [
+    "2b9.3"
+   ],
+   "lit": [
+    112,
+    113
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b9.4"
+   ],
+   "lit": [
+    111
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b9.5"
+   ],
+   "lit": [
+    115,
+    116
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b9.6"
+   ],
+   "lit": [
+    114
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b9.7",
+    "2b9.8"
+   ],
+   "lit": [
+    117,
+    118,
+    119
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b10.0"
+   ],
+   "lit": [
+    120,
+    121
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b10.1"
+   ],
+   "lit": [
+    122
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b10.2"
+   ],
+   "lit": [
+    125
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b10.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "νῷ ‘in mind’ is part of the idiom ἔχεις νῷ ‘you have in mind’.",
+   "check": false
+  },
+  {
+   "g": [
+    "2b10.4"
+   ],
+   "lit": [
+    123
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b10.5"
+   ],
+   "lit": [
+    126
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b10.6"
+   ],
+   "lit": [
+    127
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b10.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "οἷον ‘of such a kind that’ introduces the description; the English uses \"with\" for the compound adjective.",
+   "check": false
+  },
+  {
+   "g": [
+    "2b10.8"
+   ],
+   "lit": [
+    128,
+    129,
+    130
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τετανότριχα ‘with lank hair’; \"long\" renders τετανός ‘stretched, straight’ loosely.",
+   "check": true
+  },
+  {
+   "g": [
+    "2b11.0"
+   ],
+   "lit": [
+    131
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b11.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b11.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b11.3"
+   ],
+   "lit": [
+    135
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b11.4"
+   ],
+   "lit": [
+    137,
+    138,
+    139,
+    140
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b11.5"
+   ],
+   "lit": [
+    136
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b12.0"
+   ],
+   "lit": [
+    142
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b12.1"
+   ],
+   "lit": [
+    141,
+    143
+   ],
+   "loose": [],
+   "sup": [
+    144
+   ],
+   "why": "ἐννοῶ ‘I notice, I have in mind’; the translator adds \"him\", an object the Greek leaves out.",
+   "check": false
+  },
+  {
+   "g": [
+    "2b12.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b12.3"
+   ],
+   "lit": [
+    145
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b12.4"
+   ],
+   "lit": [
+    146
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2b12.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δή ‘then’ marks the shift of question; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "2b12.6"
+   ],
+   "lit": [
+    147
+   ],
+   "loose": [
+    148,
+    149
+   ],
+   "sup": [],
+   "why": "τίνα ‘what’; \"sort of\" recasts the question as ‘what kind’.",
+   "check": true
+  },
+  {
+   "g": [
+    "2b12.7"
+   ],
+   "lit": [
+    150,
+    151
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c1.0"
+   ],
+   "lit": [
+    155,
+    156
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c1.1"
+   ],
+   "lit": [
+    152,
+    153,
+    154
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c2.0"
+   ],
+   "lit": [
+    157
+   ],
+   "loose": [],
+   "sup": [
+    158
+   ],
+   "why": "ἥντινα ‘what?’ repeats the question; the translator adds \"sort\" from the previous speech.",
+   "check": false
+  },
+  {
+   "g": [
+    "2c2.1"
+   ],
+   "lit": [
+    159
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c2.2"
+   ],
+   "lit": [
+    160,
+    161
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c2.3"
+   ],
+   "lit": [
+    164,
+    165
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c2.4"
+   ],
+   "lit": [
+    162,
+    163
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c2.5",
+    "2c3.3"
+   ],
+   "lit": [
+    167,
+    168,
+    169,
+    174,
+    175,
+    176
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τὸ … ἐγνωκέναι ‘the having apprehended’ is an articular perfect infinitive; \"the fact that he has apprehended\" spells it out (Smyth 2025).",
+   "check": false
+  },
+  {
+   "g": [
+    "2c2.6"
+   ],
+   "lit": [
+    166
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c2.7"
+   ],
+   "lit": [
+    170
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c3.0"
+   ],
+   "lit": [
+    171,
+    172,
+    173
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "ὄντα ‘being’ is concessive; \"as he is\" renders it after \"young\".",
+   "check": false
+  },
+  {
+   "g": [
+    "2c3.1"
+   ],
+   "lit": [
+    177,
+    178
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": true
+  },
+  {
+   "g": [
+    "2c3.2"
+   ],
+   "lit": [
+    179,
+    180
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c3.4"
+   ],
+   "lit": [
+    182
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c3.5"
+   ],
+   "lit": [
+    183
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c3.6"
+   ],
+   "lit": [],
+   "loose": [
+    181,
+    184,
+    185,
+    186
+   ],
+   "sup": [],
+   "why": "ἐστιν with οὐ φαῦλον ‘is not trivial’ is recast: \"reflects no small credit upon him\".",
+   "check": true
+  },
+  {
+   "g": [
+    "2c3.7"
+   ],
+   "lit": [
+    188
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c4.0"
+   ],
+   "lit": [
+    187
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c4.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὥς ‘as’ goes with φησιν; the English writes \"he says\" without \"as\".",
+   "check": false
+  },
+  {
+   "g": [
+    "2c4.2"
+   ],
+   "lit": [
+    189
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c4.3"
+   ],
+   "lit": [
+    190,
+    191
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c4.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c4.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c4.6",
+    "2c4.7"
+   ],
+   "lit": [
+    193,
+    194
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c4.8"
+   ],
+   "lit": [
+    195,
+    196
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c4.9"
+   ],
+   "lit": [
+    197
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c5.0"
+   ],
+   "lit": [
+    198
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c5.1",
+    "2c5.2"
+   ],
+   "lit": [
+    199,
+    201,
+    202
+   ],
+   "loose": [],
+   "sup": [
+    200
+   ],
+   "why": "The Greek has no verb; the translator adds \"are\" (sc. εἰσίν).",
+   "check": false
+  },
+  {
+   "g": [
+    "2c5.3"
+   ],
+   "lit": [
+    203
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c5.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί ‘and’ opens the next sentence in the Greek; the English starts a new sentence without it.",
+   "check": false
+  },
+  {
+   "g": [
+    "2c5.5"
+   ],
+   "lit": [
+    204
+   ],
+   "loose": [
+    205
+   ],
+   "sup": [],
+   "why": "κινδυνεύει ‘is likely, may well’; \"must\" is stronger than the Greek.",
+   "check": true
+  },
+  {
+   "g": [
+    "2c5.6"
+   ],
+   "lit": [
+    208,
+    209
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c5.7"
+   ],
+   "lit": [
+    207
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c6.0"
+   ],
+   "lit": [
+    206
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c6.1"
+   ],
+   "lit": [
+    216
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c6.2",
+    "2c6.4"
+   ],
+   "lit": [],
+   "loose": [
+    213,
+    214,
+    215
+   ],
+   "sup": [],
+   "why": "ἀμαθία ‘ignorance’; \"lack of wisdom\" is the translator’s paraphrase.",
+   "check": true
+  },
+  {
+   "g": [
+    "2c6.3"
+   ],
+   "lit": [
+    212
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c6.5"
+   ],
+   "lit": [
+    210,
+    211
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "κατιδών ‘having seen’ is a participle; the English makes it a relative clause, \"who, seeing\".",
+   "check": false
+  },
+  {
+   "g": [
+    "2c6.6"
+   ],
+   "lit": [
+    217
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c6.7"
+   ],
+   "lit": [
+    218,
+    219,
+    220
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c6.8",
+    "2c7.0"
+   ],
+   "lit": [
+    222
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c7.1"
+   ],
+   "lit": [
+    221
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c7.2"
+   ],
+   "lit": [
+    223
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c7.3"
+   ],
+   "lit": [
+    234,
+    235
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c7.4"
+   ],
+   "lit": [
+    236
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c7.5"
+   ],
+   "lit": [
+    227
+   ],
+   "loose": [],
+   "sup": [
+    228,
+    229,
+    230
+   ],
+   "why": "ὥσπερ πρὸς μητέρα ‘as to a mother’; the translator adds \"a boy runs\" to make the comparison a clause.",
+   "check": false
+  },
+  {
+   "g": [
+    "2c7.6"
+   ],
+   "lit": [
+    231
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c8.0"
+   ],
+   "lit": [
+    233
+   ],
+   "loose": [],
+   "sup": [
+    232
+   ],
+   "why": "μητέρα ‘mother’ has no possessive in Greek; the translator adds \"his\".",
+   "check": false
+  },
+  {
+   "g": [
+    "2c8.1"
+   ],
+   "lit": [
+    224
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c8.2",
+    "2c8.3"
+   ],
+   "lit": [
+    225,
+    226
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c8.4"
+   ],
+   "lit": [
+    237
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c8.5"
+   ],
+   "lit": [
+    238,
+    239,
+    242
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c8.6"
+   ],
+   "lit": [
+    240,
+    241
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2c8.7",
+    "2c8.8"
+   ],
+   "lit": [
+    247,
+    248,
+    249,
+    250
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d1.0"
+   ],
+   "lit": [
+    244,
+    245,
+    246
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d1.1"
+   ],
+   "lit": [],
+   "loose": [
+    243,
+    251,
+    252
+   ],
+   "sup": [],
+   "why": "ἄρχεσθαι ‘to begin’ is recast as a relative clause, \"be … who begins\".",
+   "check": true
+  },
+  {
+   "g": [
+    "2d1.2"
+   ],
+   "lit": [
+    253,
+    254,
+    255,
+    256
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d1.3"
+   ],
+   "lit": [
+    258,
+    259,
+    260
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d1.4"
+   ],
+   "lit": [
+    257
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d1.5"
+   ],
+   "lit": [
+    261
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d1.6",
+    "2d1.7"
+   ],
+   "lit": [
+    265,
+    266,
+    267,
+    268
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d1.8"
+   ],
+   "lit": [
+    269
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d2.0"
+   ],
+   "lit": [
+    262,
+    263,
+    264
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d2.1"
+   ],
+   "lit": [
+    270
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d2.2"
+   ],
+   "lit": [],
+   "loose": [
+    271,
+    272
+   ],
+   "sup": [],
+   "why": "ἔσονται ‘they will be’ is recast as \"make them\".",
+   "check": true
+  },
+  {
+   "g": [
+    "2d2.3"
+   ],
+   "lit": [
+    273,
+    275,
+    276
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d2.4"
+   ],
+   "lit": [
+    274
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d2.5"
+   ],
+   "lit": [
+    277,
+    278
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d2.6"
+   ],
+   "lit": [
+    279,
+    281
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d3.0"
+   ],
+   "lit": [
+    280
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d3.1",
+    "2d3.3"
+   ],
+   "lit": [
+    286,
+    287,
+    289
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d3.2"
+   ],
+   "lit": [
+    288
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d3.4"
+   ],
+   "lit": [],
+   "loose": [
+    282,
+    283
+   ],
+   "sup": [],
+   "why": "εἰκός ‘likely, natural’; \"will naturally\" recasts it as an adverb with a future.",
+   "check": true
+  },
+  {
+   "g": [
+    "2d3.5"
+   ],
+   "lit": [
+    290
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d3.6"
+   ],
+   "lit": [
+    284,
+    285
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d3.7"
+   ],
+   "lit": [
+    292
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d4.0"
+   ],
+   "lit": [
+    291
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d4.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τοῦτο ‘this’ is absorbed in \"afterwards\".",
+   "check": false
+  },
+  {
+   "g": [
+    "2d4.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί ‘also’ has no English.",
+   "check": false
+  },
+  {
+   "g": [
+    "2d4.3",
+    "2d4.4"
+   ],
+   "lit": [
+    293,
+    294,
+    295
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d4.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d4.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d4.7"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d4.8"
+   ],
+   "lit": [
+    298
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d4.9"
+   ],
+   "lit": [
+    299
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "2d4.10"
+   ],
+   "lit": [
+    301
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a1.0"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μέν ‘on the one hand’ looks ahead to ἔπειτα; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "3a1.1"
+   ],
+   "lit": [
+    304
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a1.2"
+   ],
+   "lit": [
+    300,
+    302,
+    303
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a1.3",
+    "3a1.8"
+   ],
+   "lit": [
+    305,
+    306
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a1.4",
+    "3a1.5"
+   ],
+   "lit": [],
+   "loose": [
+    308
+   ],
+   "sup": [],
+   "why": "τῶν νέων ‘of the young’; the translator makes the genitive an adjective, \"young\", for the \"plants\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3a1.6",
+    "3a1.7"
+   ],
+   "lit": [
+    307,
+    309
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a2.0"
+   ],
+   "lit": [
+    310
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a2.1"
+   ],
+   "lit": [
+    311,
+    312
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a2.2"
+   ],
+   "lit": [
+    313
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a2.3"
+   ],
+   "lit": [
+    314
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a2.4"
+   ],
+   "lit": [
+    315
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a2.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a2.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a2.7",
+    "3a2.8"
+   ],
+   "lit": [
+    322,
+    323,
+    324,
+    325
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a3.0"
+   ],
+   "lit": [
+    316,
+    317,
+    318
+   ],
+   "loose": [
+    319,
+    320,
+    321
+   ],
+   "sup": [],
+   "why": "ἐπιμεληθείς ‘having taken care of’; \"turned his attention\" is the translator’s recasting.",
+   "check": true
+  },
+  {
+   "g": [
+    "3a3.1"
+   ],
+   "lit": [],
+   "loose": [
+    329
+   ],
+   "sup": [],
+   "why": "πλείστων ‘most, very many’; \"countless\" is the translator’s word.",
+   "check": true
+  },
+  {
+   "g": [
+    "3a3.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί ‘and’ is not rendered; the English runs the two adjectives together.",
+   "check": false
+  },
+  {
+   "g": [
+    "3a3.3"
+   ],
+   "lit": [],
+   "loose": [
+    330,
+    331
+   ],
+   "sup": [],
+   "why": "μεγίστων ‘greatest’; \"most precious\" is the translator’s word.",
+   "check": true
+  },
+  {
+   "g": [
+    "3a3.4"
+   ],
+   "lit": [
+    332
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a3.5"
+   ],
+   "lit": [],
+   "loose": [
+    328
+   ],
+   "sup": [],
+   "why": "αἴτιος ‘cause of’ with γενήσεται ‘will become’ is recast as \"bring\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3a4.0",
+    "3a4.1"
+   ],
+   "lit": [
+    334,
+    335
+   ],
+   "loose": [
+    333
+   ],
+   "sup": [],
+   "why": "τῇ πόλει ‘for the city’; \"upon\" is the translator’s word for the dative.",
+   "check": true
+  },
+  {
+   "g": [
+    "3a4.2"
+   ],
+   "lit": [
+    326,
+    327
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a4.3"
+   ],
+   "lit": [],
+   "loose": [
+    338,
+    339
+   ],
+   "sup": [],
+   "why": "ὥς ‘as’ is recast as \"that is\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3a4.4"
+   ],
+   "lit": [
+    336,
+    337
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a4.5",
+    "3a4.6"
+   ],
+   "lit": [
+    340,
+    341
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a4.7"
+   ],
+   "lit": [],
+   "loose": [
+    342
+   ],
+   "sup": [],
+   "why": "συμβῆναι ‘to come about’ is made a noun, \"outcome\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3a4.8"
+   ],
+   "lit": [],
+   "loose": [
+    343
+   ],
+   "sup": [],
+   "why": "ἐκ ‘from’; \"of\" recasts it.",
+   "check": true
+  },
+  {
+   "g": [
+    "3a4.9"
+   ],
+   "lit": [],
+   "loose": [
+    344
+   ],
+   "sup": [],
+   "why": "τοιαύτης ‘such’ is rendered \"the\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3a5.0"
+   ],
+   "lit": [
+    345
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a5.1"
+   ],
+   "lit": [],
+   "loose": [
+    346,
+    347,
+    348
+   ],
+   "sup": [],
+   "why": "ἀρξαμένῳ ‘to him having begun’ is recast as a relative clause, \"he has made\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3a6.0"
+   ],
+   "lit": [
+    349
+   ],
+   "loose": [
+    350
+   ],
+   "sup": [
+    351,
+    352,
+    353,
+    354
+   ],
+   "why": "Βουλοίμην ‘I should wish’; the translator writes \"I hope\" and adds \"it may be so\" for the thing wished, which the Greek leaves understood.",
+   "check": true
+  },
+  {
+   "g": [
+    "3a6.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἄν ‘would’ with the optative; \"hope\" carries the sense without \"would\".",
+   "check": false
+  },
+  {
+   "g": [
+    "3a6.2"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a6.3"
+   ],
+   "lit": [
+    355
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a6.4"
+   ],
+   "lit": [
+    356
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a6.5"
+   ],
+   "lit": [
+    357,
+    358
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a6.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μή ‘lest’ after a verb of fearing has no English; \"I fear … may\" carries it (Smyth 2221).",
+   "check": false
+  },
+  {
+   "g": [
+    "3a6.7"
+   ],
+   "lit": [
+    359,
+    360
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a7.0"
+   ],
+   "lit": [
+    361
+   ],
+   "loose": [
+    362
+   ],
+   "sup": [],
+   "why": "γένηται ‘may come about’; \"result\" is the translator’s word.",
+   "check": true
+  },
+  {
+   "g": [
+    "3a7.1"
+   ],
+   "lit": [
+    377
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a7.2"
+   ],
+   "lit": [
+    363
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a7.3"
+   ],
+   "lit": [
+    366,
+    367
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a7.4"
+   ],
+   "lit": [
+    364,
+    365
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a7.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a7.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a7.7"
+   ],
+   "lit": [
+    368,
+    369,
+    370
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a8.0"
+   ],
+   "lit": [
+    372
+   ],
+   "loose": [
+    371
+   ],
+   "sup": [],
+   "why": "κακουργεῖν ‘to do harm’; \"by\" recasts \"begins to\" as \"begins by\".",
+   "check": false
+  },
+  {
+   "g": [
+    "3a8.1",
+    "3a8.2"
+   ],
+   "lit": [
+    373,
+    374
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a8.3"
+   ],
+   "lit": [
+    379,
+    380,
+    381
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a8.4"
+   ],
+   "lit": [
+    382,
+    383
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a8.5"
+   ],
+   "lit": [
+    384
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a8.6"
+   ],
+   "lit": [],
+   "loose": [
+    385
+   ],
+   "sup": [],
+   "why": "καί ‘and’ is rendered \"Now\", a loose connective.",
+   "check": false
+  },
+  {
+   "g": [
+    "3a8.7"
+   ],
+   "lit": [
+    387
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a8.8"
+   ],
+   "lit": [
+    386
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a9.0"
+   ],
+   "lit": [
+    388
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a9.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "καί ‘ever, pray’ stresses the question; the English leaves it unsaid.",
+   "check": false
+  },
+  {
+   "g": [
+    "3a9.2"
+   ],
+   "lit": [
+    393
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a9.3"
+   ],
+   "lit": [
+    392
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a9.4"
+   ],
+   "lit": [
+    389,
+    390,
+    391
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3a9.5"
+   ],
+   "lit": [],
+   "loose": [
+    394,
+    395
+   ],
+   "sup": [],
+   "why": "διαφθείρειν ‘to corrupt’ is recast as a relative clause, \"that corrupts\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3a9.6",
+    "3a9.7"
+   ],
+   "lit": [
+    396,
+    397
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b1.0"
+   ],
+   "lit": [
+    398,
+    399
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b1.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b1.2"
+   ],
+   "lit": [
+    400,
+    401
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b1.3"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b1.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b1.5"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b1.6"
+   ],
+   "lit": [
+    404
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b1.7"
+   ],
+   "lit": [
+    406,
+    407
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b1.8"
+   ],
+   "lit": [
+    405
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b2.0"
+   ],
+   "lit": [
+    408
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b2.1"
+   ],
+   "lit": [
+    410,
+    411
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b2.2"
+   ],
+   "lit": [
+    409
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b2.3"
+   ],
+   "lit": [
+    412,
+    413
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b2.4"
+   ],
+   "lit": [
+    414
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b2.5"
+   ],
+   "lit": [
+    415
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b2.6"
+   ],
+   "lit": [
+    418
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b2.7"
+   ],
+   "lit": [
+    416,
+    417
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b2.8"
+   ],
+   "lit": [
+    419
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b2.9",
+    "3b3.1"
+   ],
+   "lit": [
+    425,
+    426,
+    427
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b3.0"
+   ],
+   "lit": [
+    420
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b3.2"
+   ],
+   "lit": [
+    422
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b3.3"
+   ],
+   "lit": [
+    421,
+    423,
+    424
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b3.4"
+   ],
+   "lit": [
+    428,
+    429
+   ],
+   "loose": [],
+   "sup": [
+    430
+   ],
+   "why": "ἐγράψατο ‘he indicted’; the Greek leaves out the object, and the translator adds \"me\".",
+   "check": false
+  },
+  {
+   "g": [
+    "3b3.5"
+   ],
+   "lit": [
+    435
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b3.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [
+    436,
+    437
+   ],
+   "why": "αὐτῶν ‘the very’ is not rendered; the translator adds \"old ones\" from the earlier clause to say which gods.",
+   "check": false
+  },
+  {
+   "g": [
+    "3b3.7"
+   ],
+   "lit": [
+    431,
+    432,
+    433,
+    434
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b4.0"
+   ],
+   "lit": [
+    438
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b4.1"
+   ],
+   "lit": [
+    439,
+    440
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b5.0"
+   ],
+   "lit": [
+    441,
+    442
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b5.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b5.2"
+   ],
+   "lit": [
+    443
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b5.3"
+   ],
+   "lit": [
+    446
+   ],
+   "loose": [],
+   "sup": [
+    444,
+    445
+   ],
+   "why": "ὅτι ‘because’; the translator adds \"it is\" to make a main clause.",
+   "check": false
+  },
+  {
+   "g": [
+    "3b5.4"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δή ‘indeed’ has no English.",
+   "check": false
+  },
+  {
+   "g": [
+    "3b5.5"
+   ],
+   "lit": [
+    447
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b5.6",
+    "3b5.7"
+   ],
+   "lit": [
+    449,
+    450,
+    451
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b6.0"
+   ],
+   "lit": [
+    448
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b6.1"
+   ],
+   "lit": [
+    454,
+    455
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "σαυτῷ ‘to yourself’; the English \"to you\" drops the reflexive.",
+   "check": false
+  },
+  {
+   "g": [
+    "3b6.2"
+   ],
+   "lit": [],
+   "loose": [
+    452
+   ],
+   "sup": [],
+   "why": "ἑκάστοτε ‘on each occasion’ is rendered \"keeps\".",
+   "check": false
+  },
+  {
+   "g": [
+    "3b6.3"
+   ],
+   "lit": [
+    453
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b6.4"
+   ],
+   "lit": [],
+   "loose": [
+    464
+   ],
+   "sup": [],
+   "why": "ὡς ‘on the ground that’ is rendered \"for\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3b6.5"
+   ],
+   "lit": [
+    456
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b6.6"
+   ],
+   "lit": [
+    465,
+    466
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b7.0"
+   ],
+   "lit": [
+    463
+   ],
+   "loose": [
+    462
+   ],
+   "sup": [],
+   "why": "σου ‘you’ is the genitive absolute subject; \"against\" is supplied from the sense of γέγραπται.",
+   "check": true
+  },
+  {
+   "g": [
+    "3b7.1"
+   ],
+   "lit": [],
+   "loose": [
+    467
+   ],
+   "sup": [],
+   "why": "περί ‘about, concerning’ is rendered \"in\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3b7.2",
+    "3b7.3"
+   ],
+   "lit": [],
+   "loose": [
+    468
+   ],
+   "sup": [],
+   "why": "τὰ θεῖα ‘the divine things’ is rendered \"religion\".",
+   "check": false
+  },
+  {
+   "g": [
+    "3b7.4"
+   ],
+   "lit": [
+    457,
+    458,
+    459
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b7.5"
+   ],
+   "lit": [],
+   "loose": [
+    460
+   ],
+   "sup": [],
+   "why": "ταύτην ‘this’ is rendered \"the\".",
+   "check": false
+  },
+  {
+   "g": [
+    "3b7.6",
+    "3b7.7"
+   ],
+   "lit": [
+    461
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b7.8"
+   ],
+   "lit": [
+    469
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b7.9"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὡς ‘as’ with the future participle marks purpose; \"to slander\" carries it.",
+   "check": false
+  },
+  {
+   "g": [
+    "3b8.0"
+   ],
+   "lit": [
+    475,
+    476
+   ],
+   "loose": [],
+   "sup": [
+    477
+   ],
+   "why": "διαβαλῶν ‘about to slander’; the Greek leaves out the object, and the translator adds \"you\".",
+   "check": false
+  },
+  {
+   "g": [
+    "3b8.1"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δή ‘indeed’ has no English.",
+   "check": false
+  },
+  {
+   "g": [
+    "3b8.2"
+   ],
+   "lit": [
+    470,
+    471,
+    472
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b8.3"
+   ],
+   "lit": [
+    473
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b8.4",
+    "3b8.5"
+   ],
+   "lit": [
+    474
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τὸ δικαστήριον ‘the court’; the English \"into court\" drops the article.",
+   "check": false
+  },
+  {
+   "g": [
+    "3b8.6"
+   ],
+   "lit": [
+    478
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b8.7"
+   ],
+   "lit": [
+    479
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b8.8"
+   ],
+   "lit": [],
+   "loose": [
+    480,
+    484,
+    485,
+    486
+   ],
+   "sup": [],
+   "why": "εὐδιάβολα ‘easy to slander’ is recast as \"slanders … are readily accepted\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3b9.0",
+    "3b9.1"
+   ],
+   "lit": [
+    482,
+    483
+   ],
+   "loose": [
+    481
+   ],
+   "sup": [],
+   "why": "τὰ τοιαῦτα ‘such things’; \"on … subjects\" recasts the neuter.",
+   "check": true
+  },
+  {
+   "g": [
+    "3b9.2"
+   ],
+   "lit": [],
+   "loose": [
+    487
+   ],
+   "sup": [],
+   "why": "πρός ‘in the eyes of’ is rendered \"by\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3b9.3",
+    "3b9.4"
+   ],
+   "lit": [
+    488,
+    489
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b9.5"
+   ],
+   "lit": [
+    492
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b9.6"
+   ],
+   "lit": [
+    494,
+    495
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3b9.7"
+   ],
+   "lit": [],
+   "loose": [
+    490
+   ],
+   "sup": [],
+   "why": "γάρ τοι ‘for, you know’ is rendered \"Why\", introducing an explanation.",
+   "check": true
+  },
+  {
+   "g": [
+    "3b9.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τοι ‘you know’ is not rendered separately.",
+   "check": false
+  },
+  {
+   "g": [
+    "3c1.0"
+   ],
+   "lit": [
+    501
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c1.1"
+   ],
+   "lit": [
+    504
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c1.2"
+   ],
+   "lit": [
+    502,
+    503
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c1.3"
+   ],
+   "lit": [
+    505
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c1.4",
+    "3c1.5"
+   ],
+   "lit": [
+    506,
+    507
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c1.6"
+   ],
+   "lit": [
+    508
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c1.7",
+    "3c1.8"
+   ],
+   "lit": [
+    509,
+    510
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c1.9"
+   ],
+   "lit": [
+    511,
+    512
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c2.0"
+   ],
+   "lit": [
+    515,
+    516
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c2.1",
+    "3c2.2"
+   ],
+   "lit": [
+    513,
+    514
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c2.3"
+   ],
+   "lit": [
+    491,
+    493
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c2.4"
+   ],
+   "lit": [],
+   "loose": [
+    496,
+    497
+   ],
+   "sup": [],
+   "why": "ὡς with the participle μαινομένου ‘as being mad’ is recast as \"and say\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3c2.5"
+   ],
+   "lit": [
+    498,
+    499,
+    500
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c2.6"
+   ],
+   "lit": [
+    517,
+    518
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c3.0"
+   ],
+   "lit": [],
+   "loose": [
+    519,
+    520,
+    521,
+    522
+   ],
+   "sup": [],
+   "why": "οὐδὲν ‘nothing’ is recast as \"there is not one\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3c3.1"
+   ],
+   "lit": [
+    529
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c3.2"
+   ],
+   "lit": [
+    531
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c3.3"
+   ],
+   "lit": [
+    532
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c3.4"
+   ],
+   "lit": [],
+   "loose": [
+    530
+   ],
+   "sup": [],
+   "why": "εἴρηκα ‘I have said’ is recast as \"that is\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3c3.5"
+   ],
+   "lit": [
+    523,
+    524,
+    525
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c3.6"
+   ],
+   "lit": [
+    526,
+    527,
+    528
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c3.7"
+   ],
+   "lit": [
+    533
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c3.8"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὅμως ‘nevertheless’ has no English; \"but\" carries the contrast.",
+   "check": false
+  },
+  {
+   "g": [
+    "3c3.9"
+   ],
+   "lit": [
+    534,
+    535,
+    536,
+    537
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c4.0"
+   ],
+   "lit": [],
+   "loose": [
+    541,
+    542,
+    543,
+    544,
+    545
+   ],
+   "sup": [],
+   "why": "ἡμῖν ‘us’ is recast as \"such men as you and I are\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3c4.1"
+   ],
+   "lit": [
+    538
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c4.2",
+    "3c4.3"
+   ],
+   "lit": [
+    539,
+    540
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c4.4"
+   ],
+   "lit": [
+    546
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c4.5"
+   ],
+   "lit": [
+    549
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c4.6"
+   ],
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "αὐτῶν ‘about them’ has no English; \"disturbed\" has no object.",
+   "check": false
+  },
+  {
+   "g": [
+    "3c4.7"
+   ],
+   "lit": [
+    547,
+    548
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c5.0"
+   ],
+   "lit": [],
+   "loose": [
+    550,
+    551
+   ],
+   "sup": [],
+   "why": "φροντίζειν ‘to care, worry’ is rendered \"be disturbed\".",
+   "check": true
+  },
+  {
+   "g": [
+    "3c5.1"
+   ],
+   "lit": [
+    552
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "",
+   "check": false
+  },
+  {
+   "g": [
+    "3c5.2"
+   ],
+   "lit": [],
+   "loose": [
+    555,
+    556,
+    557
+   ],
+   "sup": [],
+   "why": "ὁμόσε ‘to the same place’; \"to close quarters\" is the idiom’s sense.",
+   "check": true
+  },
+  {
+   "g": [
+    "3c5.3"
+   ],
+   "lit": [
+    554
+   ],
+   "loose": [],
+   "sup": [
+    553,
+    558,
+    559
+   ],
+   "why": "ἰέναι ‘to go’; the translator repeats \"must\" from the earlier clause and adds \"with them\".",
+   "check": false
+  }
+ ],
+ "phrases": [
+  {
+   "g": [
+    "2a1.2",
+    "2a1.3"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "2a1.7",
+    "2a1.8",
+    "2a2.0",
+    "2a2.2"
+   ],
+   "kind": "art-possessive",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τάς is rendered \"your\", so it stays a word of its own in a phrase with its noun διατριβάς; ἐν Λυκείῳ stands between them (Smyth 1121)."
+  },
+  {
+   "g": [
+    "2a1.8",
+    "2a2.0"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐν with the dative ‘in’ (Smyth 1636)."
+  },
+  {
+   "g": [
+    "2a2.6",
+    "2a2.7",
+    "2a3.2",
+    "2a3.0",
+    "2a3.1"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "περί with the accusative ‘about’; τοῦ βασιλέως stands in attributive position between article and noun (Smyth 1636)."
+  },
+  {
+   "g": [
+    "2a3.3",
+    "2a3.4",
+    "2a3.5"
+   ],
+   "kind": "prt-combination",
+   "lit": [],
+   "loose": [
+    28,
+    30,
+    31
+   ],
+   "sup": [],
+   "why": "οὐ γάρ που ‘for surely not’ introduces a question expecting no; Fowler writes a statement, \"it cannot be that\"."
+  },
+  {
+   "g": [
+    "2a4.0",
+    "2a3.11"
+   ],
+   "kind": "ptc-supp-tynchano",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "τυγχάνει with the participle οὖσα ‘happens to be’; the English says only \"have\" (Smyth 2096)."
+  },
+  {
+   "g": [
+    "2a4.1",
+    "2a4.2",
+    "2a4.3"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πρός with the accusative, here ‘before’ a magistrate (Smyth 1695)."
+  },
+  {
+   "g": [
+    "2a5.4",
+    "2a5.5"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "2b3.0",
+    "2b3.1",
+    "2b3.2"
+   ],
+   "kind": "idiom-answer",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "οὐ γὰρ οὖν ‘no indeed’ answers a question with a denial; Fowler writes \"Certainly not\" (Smyth 2958)."
+  },
+  {
+   "g": [
+    "2b5.0",
+    "2b5.1"
+   ],
+   "kind": "idiom-answer",
+   "lit": [
+    83,
+    84
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "πάνυ γε ‘certainly’ is a fixed reply; Fowler writes \"Quite so\"."
+  },
+  {
+   "g": [
+    "2b7.5",
+    "2b7.6"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "2b10.3",
+    "2b10.4"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "loose": [
+    124
+   ],
+   "sup": [],
+   "why": "ἔχεις νῷ ‘you have in mind’ is \"remember\"."
+  },
+  {
+   "g": [
+    "2b11.1",
+    "2b11.2"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "loose": [
+    132,
+    133,
+    134
+   ],
+   "sup": [],
+   "why": "οὐ πάνυ ‘not very’; the translator writes \"only a little\"."
+  },
+  {
+   "g": [
+    "2b12.2",
+    "2b12.3"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "2c4.4",
+    "2c4.5"
+   ],
+   "kind": "idiom-unit",
+   "lit": [
+    192
+   ],
+   "loose": [],
+   "sup": [],
+   "why": "τίνα τρόπον ‘in what manner’ is \"how\"."
+  },
+  {
+   "g": [
+    "2c6.2",
+    "2c6.3",
+    "2c6.4"
+   ],
+   "kind": "pron-possessive",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐμήν stands between τήν and ἀμαθίαν (Smyth 1182)."
+  },
+  {
+   "g": [
+    "2c7.5",
+    "2c7.6",
+    "2c8.0"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πρός with the accusative ‘to’ (Smyth 1695)."
+  },
+  {
+   "g": [
+    "2c8.1",
+    "2c8.2",
+    "2c8.3"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πρός with the accusative ‘to’ (Smyth 1695)."
+  },
+  {
+   "g": [
+    "2c8.7",
+    "2c8.8",
+    "2d1.0"
+   ],
+   "kind": "case-gen-part",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μόνος with the partitive genitive τῶν πολιτικῶν ‘the only one of the public men’ (Smyth 1306)."
+  },
+  {
+   "g": [
+    "2d3.7",
+    "2d4.1"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μετὰ τοῦτο ‘after this’ is \"afterwards\"."
+  },
+  {
+   "g": [
+    "2d4.5",
+    "2d4.6",
+    "2d4.7"
+   ],
+   "kind": "prt-combination",
+   "lit": [],
+   "loose": [
+    296,
+    297
+   ],
+   "sup": [],
+   "why": "καὶ δὴ καί ‘and so then also’ opens a new step; Fowler writes \"And so\"."
+  },
+  {
+   "g": [
+    "3a2.3",
+    "3a2.4"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "μετὰ τοῦτο ‘after this’ (Smyth 1636)."
+  },
+  {
+   "g": [
+    "3a2.5",
+    "3a2.6"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "δῆλον ὅτι ‘evidently’ has no English; the translator leaves it out."
+  },
+  {
+   "g": [
+    "3a6.2",
+    "3a6.3"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "3a7.5",
+    "3a7.6"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "loose": [
+    375,
+    376,
+    378
+   ],
+   "sup": [],
+   "why": "ἀφ’ ἑστίας ‘from the hearth’ is a proverb for beginning at the centre; Fowler writes \"at its … heart\"."
+  },
+  {
+   "g": [
+    "3b1.1",
+    "3b1.2"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ with θαυμάσιε ‘my good sir’; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "3b1.3",
+    "3b1.4",
+    "3b1.5",
+    "3b1.6"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "loose": [
+    402,
+    403
+   ],
+   "sup": [],
+   "why": "ὡς … ἀκοῦσαι ‘so to speak, as to hearing’ limits the claim to how it sounds; οὕτω γε ‘so at least’; Fowler writes \"at first\" with \"hearing\"."
+  },
+  {
+   "g": [
+    "3b3.5",
+    "3b3.6",
+    "3b3.7"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἕνεκα ‘for the sake of’ follows its genitive τούτων αὐτῶν (Smyth 1700)."
+  },
+  {
+   "g": [
+    "3b5.1",
+    "3b5.2"
+   ],
+   "kind": "voc-o",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὦ marks the address; Fowler has no \"O\"."
+  },
+  {
+   "g": [
+    "3b6.4",
+    "3b6.6",
+    "3b7.0"
+   ],
+   "kind": "ptc-with-particle",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὡς with the genitive absolute σου καινοτομοῦντος ‘you innovating’ gives the ground of the charge (Smyth 2086)."
+  },
+  {
+   "g": [
+    "3b7.1",
+    "3b7.2",
+    "3b7.3"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "περί with the accusative ‘about’ (Smyth 1636)."
+  },
+  {
+   "g": [
+    "3b9.2",
+    "3b9.3",
+    "3b9.4"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "πρός with the accusative ‘with’ the many (Smyth 1695)."
+  },
+  {
+   "g": [
+    "3c1.3",
+    "3c1.4",
+    "3c1.5"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ἐν with the dative ‘in’ (Smyth 1636)."
+  },
+  {
+   "g": [
+    "3c1.6",
+    "3c1.7",
+    "3c1.8"
+   ],
+   "kind": "prep-phrase",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "περί with the genitive ‘about’ (Smyth 1636)."
+  },
+  {
+   "g": [
+    "3c2.4",
+    "3c2.5"
+   ],
+   "kind": "ptc-with-particle",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὡς with the genitive participle μαινομένου, agreeing with ἐμοῦ (Smyth 2086)."
+  },
+  {
+   "g": [
+    "3c5.2",
+    "3c5.3"
+   ],
+   "kind": "idiom-unit",
+   "lit": [],
+   "loose": [],
+   "sup": [],
+   "why": "ὁμόσε ἰέναι ‘go to the same spot’ is \"come to close quarters\", to grapple with an opponent."
+  }
+ ],
+ "free": []
 }

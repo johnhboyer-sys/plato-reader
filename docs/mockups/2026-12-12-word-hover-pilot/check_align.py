@@ -89,7 +89,9 @@ def check(cut, al):
         if eng and len(u["g"]) == 1 and forms[0] == "αρα" and "\u0342" in unicodedata.normalize("NFD", toks.get(u["g"][0], "")):
             flags.append(("ara-english", where, "ἆρα has English"))
         own = u.get("lit", []) + u.get("loose", [])
-        if own and u["g"] and all(f == "ω" for f in forms):
+        # the interjection ὦ (smooth breathing, no iota subscript), not the relative ᾧ or ᾗ-type forms
+        is_o = lambda t: bare(t) == "ω" and not {"\u0314", "\u0345"} & set(unicodedata.normalize("NFD", t))
+        if own and u["g"] and all(is_o(toks.get(t, "")) for t in u["g"]):
             flags.append(("o-english", where, "ὦ alone has English"))
         flags += note_flags(where, why)
     unit_of = {t: n for n, u in enumerate(units) for t in u["g"]}
