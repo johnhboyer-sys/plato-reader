@@ -159,8 +159,6 @@
 ## eu14e
 91 units judged, 25 fixed, 16 unsure.
 
-- **σοι** (14e8.4): Literal "you"; Loose none; Supplied none.  — case-dat-to: dative as English subject, as μοι "I" with δοκεῖ; here with ἥδιον, not δοκεῖ
-- **ἔμοιγε** (14e9.3): Literal "I"; Loose none; Supplied none.  — case-dat-to: dative as English subject, as μοι "I" with δοκεῖ; prt-ge "I" for ἔγωγε; here with ἥδιον, not δοκεῖ
 - **τυγχάνει οὖσα** (14e10.8+14e10.9): Literal "accrues"; Loose none; Supplied none. τυγχάνει οὖσα 'happens to be'; οὖσα takes "accrues", and τυγχάνει 'happens' is left unsaid. — ptc-supp-tynchano; Ast εἰμί I.I 'quod obtingit, evenit' (14e under no sense) covers "accrues to"
 - **παντὶ** (15a1.0): Literal "everybody"; Loose none; Supplied none. παντί 'to everyone' becomes "everybody", the subject of Fowler's "knows". — case-dat-to: the dative made the English subject, as μοι "I" with δοκεῖ; matches σοι "you" at 14e8
 - **Ἀλλ'** (15a5.0): Literal "Why"; Loose none; Supplied none.  — prt-connective: ἀλλά 'but / well'; Ast ἀλλά I.D 'at, quin, immo (in obiiciendo)' and I.I 'interrog. (nun, denn)' (15a under no sense) come near the protesting "Why"

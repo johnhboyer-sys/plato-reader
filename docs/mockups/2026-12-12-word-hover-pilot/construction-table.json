@@ -1205,6 +1205,10 @@
    {
     "en": "us, you (ethical dative), or no English with a note",
     "call": "Literal"
+   },
+   {
+    "en": "the English subject of an impersonal expression where the lexicon gives it (δοκεῖ μοι \"I think\"; οὔ μοι ἥδιόν ἐστι \"I had rather\")",
+    "call": "Literal"
    }
   ],
   "level": "word",
@@ -1222,7 +1226,7 @@
   ],
   "gmt": [],
   "hard": false,
-  "john": "Rows: Apology 17b3 μοι \"I\" Literal (with ἔδοξεν \"thought\"); 18a2 μοι \"to me\" Literal.",
+  "john": "Rows: Apology 17b3 μοι \"I\" Literal (with ἔδοξεν \"thought\"); 18a2 μοι \"to me\" Literal. 2026-12-21 (John): a dative made the English subject of an impersonal expression is Literal where the lexicon gives that rendering (TABLE-DECISIONS 28).",
   "conflict": null,
   "check": null
  },

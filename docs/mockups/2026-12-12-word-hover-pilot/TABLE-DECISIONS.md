@@ -2,6 +2,7 @@
 
 **Answered 2026-12-21** (from the Euthyphro judge pass):
 - **27** ἕτερον (with ἐστί written or understood) "differ" is Literal: "I think differ is not loose (it's semantically equivalent) I guess. Bit arbitrary where the line gets drawn." An adjective with "be" given as one English verb keeps the sense in another word class, as in 26. Euthyphro 10a8 (twice), 10d13. His eu10 rows already have it Literal; the judged Fable base has it Literal; Opus and Sonnet had it Loose. Added to prompt v7's Literal examples.
+- **28** A dative made the English subject of an impersonal expression is Literal where the lexicon gives that rendering, as with δοκεῖ μοι "I think": "the dative functioning as subject … depends on how commonly this is rendered that way"; then "Sure" to the ruling. Middle Liddell ἡδύς: οὔ μοι ἥδιόν ἐστι λέγειν "I had rather not say". Euthyphro 14e8 σοι "you", 14e9 ἔμοιγε "I" (the judged Fable base has both Literal; ἥδιον "like" stays Loose). `case-dat-to`; added to prompt v7's Literal examples.
 
 **Answered 2026-12-16** (after the v7 rerun; the questions came from where both models and his rows differ). He took the recommendation on all four:
 - **23** διὰ τοῦτο "for this reason", δι' ἄλλο τι "for some other reason": "reason" is Literal on the phrase, not Supplied (LSJ διά + acc. 'by reason of'). `prep-phrase`. Euthyphro 10b2, 10b3, 10d4 (twice), 10d5.
