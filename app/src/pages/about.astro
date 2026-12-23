@@ -18,7 +18,7 @@ const compared = WORKS.filter((w) => visibleTranslations(w).length > 1).length;
 const pageTitle = 'About the Plato Reader — Plato in Greek & English, Free';
 const metaDescription =
   `The Plato Reader is a free website for reading Plato in Greek and English: ${WORKS.length} works,` +
-  ' side by side, with parsing and LSJ on every Greek word, Stephanus numbers, and full-text search.';
+  ' side by side, with click-to-parse Greek, the LSJ dictionary, Stephanus numbers, and full-text search.';
 const canonical = Astro.site
   ? new URL(`${base}/about/`, Astro.site).href : undefined;
 const ogImage = Astro.site
@@ -82,7 +82,7 @@ const jsonLd = {
         <h2 class="xp-h2">What you can do</h2>
         <ul>
           <li>Click a Greek word for its form, its meaning, and its entry in Liddell, Scott, and Jones.</li>
-          <li><a href={`${base}/search`}>Search</a> the Greek, the English, or both. A search for a Greek word finds all its forms.</li>
+          <li><a href={`${base}/search`}>Search</a> the Greek, the English, or both. By default, a search for a Greek word finds all its forms.</li>
           <li>Find and cite any passage by Stephanus number.</li>
           <li>Compare translations. {compared} works have more than one.</li>
           <li>Look up a word in the <a href={`${base}/lemma/`}>lexicon</a> and see where Plato uses it.</li>
