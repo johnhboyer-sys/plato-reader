@@ -136,13 +136,13 @@ const outline = Array.from({ length: work.books }, (_, i) => {
 });
 const chapterHref = (b: number, chapter: string) =>
   b === n ? `#ch-${b}-${chapter}` : `${base}${workPath(workId, b)}#ch-${b}-${chapter}`;
-// The visible tab title + og:title. Front-loads the work name (what people
-// search) and appends the parallel-text long-tail phrasing ("greek english
+// The visible tab title + og:title. Front-loads the author and the work (what
+// people search) and appends the parallel-text long-tail phrasing ("greek english
 // translation") that these deep book pages can realistically rank for, since
 // they can't win the bare head term against Wikipedia/SEP on a github.io path.
 const pageTitle = bookless
-  ? `${work.title} — Greek Text & English Translation`
-  : `${work.title}, Book ${label} — Greek Text & English Translation`;
+  ? `${work.author}, ${work.title} — Greek Text & English Translation`
+  : `${work.author}, ${work.title}, Book ${label} — Greek Text & English Translation`;
 
 // ── SEO: server-rendered signals ───────────────────────────────────────────
 // The reading text is now server-rendered (bookData is read at build above and
