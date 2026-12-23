@@ -1,6 +1,16 @@
 # Deploy status
 
 ## Current
+- **2026-12-23 (54th deploy): search titles, author record, About page (#140)**
+  — app build (`cd app && PUBLIC_SHOW_PRIVATE=0 PUBLIC_DATA_ROOT=https://plato-data.johnhboyer.com npm run build`,
+  Node 22.23.5) at main `2042e5abe1`, with `build/dist` fetched from R2 by the bucket record (7,554 of 7,591 keys;
+  the build makes the rest), each MD5 checked against its ETag. John: "Do it all", then "Great" to putting it on all the sites.
+  Reading-page titles open with "Plato", work pages end in "(Free)", the home page's record names the author, and
+  `/about` is new.
+  Gate: link integrity **0 broken**; verify-rebuild all passed, lemma slugs byte-identical (5,345); 5482 pages
+  against 5481 live; 0 data files to upload. Worker version `0f8d6c27`; tag `deploy/2026-12-23` at `2042e5abe1`.
+  Live-verified: every work page and 20 lexicon entries byte-identical to the build (two served the old copy for
+  about a minute after the deploy); a word click on `/Republic/book/1/` opens its entry, no console errors in Chrome.
 - **2026-11-23 (53rd deploy): lexicon sort; lemma-accents review fixes**
   — app build (`cd app && PUBLIC_SHOW_PRIVATE=0 PUBLIC_DATA_ROOT=https://plato-data.johnhboyer.com npm run build`,
   Node 22) in a fresh worktree at main `efdf26fb6c` (PRs #137, #138), with `build/dist` fetched from R2 by the
